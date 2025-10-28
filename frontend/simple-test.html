@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple API Test</title>
+</head>
+<body>
+    <h1>Simple API Test</h1>
+    <input type="text" id="test-input" placeholder="Enter text" value="hello">
+    <button onclick="testVocabulary()">Test Vocabulary</button>
+    <div id="result"></div>
+
+    <script>
+        async function testVocabulary() {
+            const input = document.getElementById('test-input');
+            const result = document.getElementById('result');
+            
+            const text = input.value.trim();
+            console.log('Input text:', JSON.stringify(text));
+            
+            if (!text) {
+                result.innerHTML = '<p style="color: red;">Empty input!</p>';
+                return;
+            }
+            
+            const payload = {
+                query: text,
+                source_language: 'en',
+                target_language: 'es'
+            };
+            
+            console.log('Payload:', JSON.stringify(payload));
+            
+            try {
+                const response = await fetch('http://localhost:8000/api/vocabulary/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(payload)
+                });
+                
+                console.log('Response status:', response.status);
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+                
+                if (response.ok) {
+                    result.innerHTML = `<pre style="color: green;">${JSON.stringify(data, null, 2)}</pre>`;
+                } else {
+                    result.innerHTML = `<pre style="color: red;">Error ${response.status}: ${JSON.stringify(data, null, 2)}</pre>`;
+                }
+                
+            } catch (error) {
+                console.error('Error:', error);
+                result.innerHTML = `<p style="color: red;">Network error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

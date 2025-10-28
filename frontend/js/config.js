@@ -27,11 +27,11 @@ const CONFIG = {
     
     // API Endpoints
     ENDPOINTS: {
-        VOCABULARY: '/vocabulary',
-        CORRECTION: '/correction',
-        GRAMMAR: '/grammar',
-        PHRASAL_VERBS: '/phrasal-verbs',
-        HISTORY: '/history',
+        VOCABULARY: '/vocabulary/',
+        CORRECTION: '/correction/',
+        GRAMMAR: '/grammar/',
+        PHRASAL_VERBS: '/phrasal-verbs/',
+        HISTORY: '/history/',
         HEALTH: '/health'
     },
     

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Test - English Assistant</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; }
+        button { padding: 10px 15px; margin: 5px; background: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        pre { background: #f8f9fa; padding: 10px; border-radius: 3px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>English Assistant API Test</h1>
+    
+    <div class="test-section">
+        <h2>Vocabulary Test</h2>
+        <button onclick="testVocabulary()">Test Vocabulary API</button>
+        <div id="vocabulary-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>Grammar Test</h2>
+        <button onclick="testGrammar()">Test Grammar API</button>
+        <div id="grammar-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>Correction Test</h2>
+        <button onclick="testCorrection()">Test Correction API</button>
+        <div id="correction-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>History Test</h2>
+        <button onclick="testHistory()">Test History API</button>
+        <div id="history-result"></div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000/api';
+        
+        async function makeRequest(endpoint, method = 'GET', body = null) {
+            try {
+                const options = {
+                    method,
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                };
+                
+                if (body) {
+                    options.body = JSON.stringify(body);
+                }
+                
+                const response = await fetch(`${API_BASE}${endpoint}`, options);
+                const data = await response.json();
+                
+                return {
+                    success: response.ok,
+                    status: response.status,
+                    data
+                };
+            } catch (error) {
+                return {
+                    success: false,
+                    error: error.message
+                };
+            }
+        }
+        
+        function displayResult(elementId, result) {
+            const element = document.getElementById(elementId);
+            const section = element.parentElement;
+            
+            if (result.success) {
+                section.className = 'test-section success';
+                element.innerHTML = `
+                    <h3>✅ Success (${result.status})</h3>
+                    <pre>${JSON.stringify(result.data, null, 2)}</pre>
+                `;
+            } else {
+                section.className = 'test-section error';
+                element.innerHTML = `
+                    <h3>❌ Error ${result.status ? `(${result.status})` : ''}</h3>
+                    <pre>${result.error || JSON.stringify(result.data, null, 2)}</pre>
+                `;
+            }
+        }
+        
+        async function testVocabulary() {
+            const result = await makeRequest('/vocabulary/', 'POST', {
+                query: 'hello',
+                source_language: 'en',
+                target_language: 'es'
+            });
+            displayResult('vocabulary-result', result);
+        }
+        
+        async function testGrammar() {
+            const result = await makeRequest('/grammar/', 'POST', {
+                question: 'What is the difference between present simple and present continuous?',
+                question_type: 'explanation'
+            });
+            displayResult('grammar-result', result);
+        }
+        
+        async function testCorrection() {
+            const result = await makeRequest('/correction/', 'POST', {
+                text: 'I are going to the store yesterday.',
+                correction_level: 'comprehensive'
+            });
+            displayResult('correction-result', result);
+        }
+        
+        async function testHistory() {
+            const result = await makeRequest('/history/');
+            displayResult('history-result', result);
+        }
+    </script>
+</body>
+</html>

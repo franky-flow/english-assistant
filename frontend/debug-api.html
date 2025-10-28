@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug API</title>
+</head>
+<body>
+    <h1>Debug API Test</h1>
+    <button onclick="testAPI()">Test Vocabulary API</button>
+    <div id="result"></div>
+
+    <script>
+        async function testAPI() {
+            const resultDiv = document.getElementById('result');
+            
+            try {
+                console.log('Making request...');
+                
+                const response = await fetch('http://localhost:8000/api/vocabulary/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        query: 'hello',
+                        source_language: 'en',
+                        target_language: 'es'
+                    })
+                });
+                
+                console.log('Response status:', response.status);
+                console.log('Response headers:', response.headers);
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+                
+                if (response.ok) {
+                    resultDiv.innerHTML = `<pre style="background: #d4edda; padding: 10px;">${JSON.stringify(data, null, 2)}</pre>`;
+                } else {
+                    resultDiv.innerHTML = `<pre style="background: #f8d7da; padding: 10px;">Error ${response.status}: ${JSON.stringify(data, null, 2)}</pre>`;
+                }
+                
+            } catch (error) {
+                console.error('Request failed:', error);
+                resultDiv.innerHTML = `<pre style="background: #f8d7da; padding: 10px;">Network Error: ${error.message}</pre>`;
+            }
+        }
+    </script>
+</body>
+</html>

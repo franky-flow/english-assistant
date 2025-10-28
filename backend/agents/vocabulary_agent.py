@@ -114,8 +114,6 @@ class VocabularyAgent:
             language_mapping = {
                 "es": "es",
                 "en": "en",
-                "ca": "es",  # Catalan -> Spanish (similar)
-                "pt": "es",  # Portuguese -> Spanish (similar)
             }
             
             return language_mapping.get(detected, "en")  # Default to English

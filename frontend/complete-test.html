@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Assistant - Complete Test</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8fafc;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            color: #2563eb;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        
+        .header p {
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+        
+        .tabs {
+            display: flex;
+            background: white;
+            border-radius: 12px;
+            padding: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+        
+        .tab {
+            flex: 1;
+            padding: 12px 20px;
+            text-align: center;
+            background: transparent;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            min-width: 120px;
+        }
+        
+        .tab:hover {
+            background: #f1f5f9;
+        }
+        
+        .tab.active {
+            background: #2563eb;
+            color: white;
+        }
+        
+        .tab-content {
+            display: none;
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #374151;
+        }
+        
+        .form-input, .form-select, .form-textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+        }
+        
+        .btn:disabled {
+            background: #9ca3af;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .btn-secondary {
+            background: #6b7280;
+        }
+        
+        .btn-secondary:hover {
+            background: #4b5563;
+        }
+        
+        .result-section {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .result-success {
+            background: #ecfdf5;
+            border-left-color: #10b981;
+        }
+        
+        .result-error {
+            background: #fef2f2;
+            border-left-color: #ef4444;
+        }
+        
+        .result-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #374151;
+        }
+        
+        .result-content {
+            font-family: 'Monaco', 'Menlo', monospace;
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #2563eb;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 10px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        
+        .status-success { background: #10b981; }
+        .status-error { background: #ef4444; }
+        .status-pending { background: #f59e0b; }
+        
+        .filters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 English Assistant</h1>
+            <p>Complete API Test Suite - All Features</p>
+        </div>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="switchTab('vocabulary')">📖 Vocabulary</button>
+            <button class="tab" onclick="switchTab('grammar')">📝 Grammar</button>
+            <button class="tab" onclick="switchTab('correction')">✏️ Correction</button>
+            <button class="tab" onclick="switchTab('phrasal-verbs')">🔤 Phrasal Verbs</button>
+            <button class="tab" onclick="switchTab('history')">📊 History</button>
+        </div>
+        
+        <!-- Vocabulary Tab -->
+        <div id="vocabulary" class="tab-content active">
+            <h2>📖 Vocabulary Explanation</h2>
+            <p style="margin-bottom: 20px; color: #64748b;">Translate and explain words or phrases between languages.</p>
+            
+            <form onsubmit="testVocabulary(event)">
+                <div class="form-group">
+                    <label class="form-label">Word or Phrase</label>
+                    <textarea id="vocab-query" class="form-textarea" placeholder="Enter a word or phrase to explain..." required>hello</textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Source Language</label>
+                        <select id="vocab-source" class="form-select">
+                            <option value="en">English</option>
+                            <option value="es">Spanish</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Target Language</label>
+                        <select id="vocab-target" class="form-select">
+                            <option value="es">Spanish</option>
+                            <option value="en">English</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn" id="vocab-btn">
+                    <span class="btn-text">Explain Vocabulary</span>
+                </button>
+            </form>
+            
+            <div id="vocab-result"></div>
+        </div>
+        
+        <!-- Grammar Tab -->
+        <div id="grammar" class="tab-content">
+            <h2>📝 Grammar Explanation</h2>
+            <p style="margin-bottom: 20px; color: #64748b;">Get detailed explanations of grammar rules and concepts.</p>
+            
+            <form onsubmit="testGrammar(event)">
+                <div class="form-group">
+                    <label class="form-label">Grammar Question</label>
+                    <textarea id="grammar-question" class="form-textarea" placeholder="Ask about grammar rules, word differences, or usage..." required>What is the difference between present simple and present continuous?</textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Question Type</label>
+                    <select id="grammar-type" class="form-select">
+                        <option value="explanation">Explanation</option>
+                        <option value="comparison">Comparison</option>
+                        <option value="usage">Usage</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn" id="grammar-btn">
+                    <span class="btn-text">Explain Grammar</span>
+                </button>
+            </form>
+            
+            <div id="grammar-result"></div>
+        </div>
+        
+        <!-- Correction Tab -->
+        <div id="correction" class="tab-content">
+            <h2>✏️ Writing Correction</h2>
+            <p style="margin-bottom: 20px; color: #64748b;">Correct grammar, spelling, and style in your English writing.</p>
+            
+            <form onsubmit="testCorrection(event)">
+                <div class="form-group">
+                    <label class="form-label">Text to Correct</label>
+                    <textarea id="correction-text" class="form-textarea" placeholder="Enter text that needs correction..." required>I are going to the store yesterday and buy some foods.</textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Correction Level</label>
+                    <select id="correction-level" class="form-select">
+                        <option value="basic">Basic (Grammar & Spelling)</option>
+                        <option value="comprehensive">Comprehensive (Grammar, Style & Flow)</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn" id="correction-btn">
+                    <span class="btn-text">Correct Text</span>
+                </button>
+            </form>
+            
+            <div id="correction-result"></div>
+        </div>
+        
+        <!-- Phrasal Verbs Tab -->
+        <div id="phrasal-verbs" class="tab-content">
+            <h2>🔤 Phrasal Verbs</h2>
+            <p style="margin-bottom: 20px; color: #64748b;">Browse, search, and track your progress with phrasal verbs.</p>
+            
+            <div class="filters">
+                <div class="form-group">
+                    <label class="form-label">Search</label>
+                    <input type="text" id="pv-search" class="form-input" placeholder="Search phrasal verbs...">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Difficulty</label>
+                    <select id="pv-difficulty" class="form-select">
+                        <option value="">All Levels</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Status</label>
+                    <select id="pv-status" class="form-select">
+                        <option value="">All Status</option>
+                        <option value="pending">Pending</option>
+                        <option value="in_progress">In Progress</option>
+                        <option value="learned">Learned</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Limit</label>
+                    <select id="pv-limit" class="form-select">
+                        <option value="10">10 results</option>
+                        <option value="25">25 results</option>
+                        <option value="50">50 results</option>
+                        <option value="100">100 results</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <button class="btn" onclick="getPhrasalVerbs()">
+                    <span class="btn-text">Get Phrasal Verbs</span>
+                </button>
+                <button class="btn btn-secondary" onclick="getRecommendations()">
+                    <span class="btn-text">Get Recommendations</span>
+                </button>
+                <button class="btn btn-secondary" onclick="searchPhrasalVerbs()">
+                    <span class="btn-text">Search</span>
+                </button>
+            </div>
+            
+            <div id="phrasal-verbs-result"></div>
+        </div>
+        
+        <!-- History Tab -->
+        <div id="history" class="tab-content">
+            <h2>📊 Learning History</h2>
+            <p style="margin-bottom: 20px; color: #64748b;">View your learning history and statistics.</p>
+            
+            <div class="filters">
+                <div class="form-group">
+                    <label class="form-label">Section</label>
+                    <select id="history-section" class="form-select">
+                        <option value="">All Sections</option>
+                        <option value="vocabulary">Vocabulary</option>
+                        <option value="grammar">Grammar</option>
+                        <option value="correction">Correction</option>
+                        <option value="phrasal_verbs">Phrasal Verbs</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Search</label>
+                    <input type="text" id="history-search" class="form-input" placeholder="Search in history...">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Limit</label>
+                    <select id="history-limit" class="form-select">
+                        <option value="20">20 results</option>
+                        <option value="50">50 results</option>
+                        <option value="100">100 results</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <button class="btn" onclick="getHistory()">
+                    <span class="btn-text">Get History</span>
+                </button>
+                <button class="btn btn-secondary" onclick="getHistoryStats()">
+                    <span class="btn-text">Get Statistics</span>
+                </button>
+            </div>
+            
+            <div id="history-result"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000/api';
+        
+        // Tab switching
+        function switchTab(tabName) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+        
+        // Generic API request function
+        async function makeRequest(endpoint, method = 'GET', body = null) {
+            try {
+                const options = {
+                    method,
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                };
+                
+                if (body) {
+                    options.body = JSON.stringify(body);
+                }
+                
+                console.log(`Making ${method} request to ${API_BASE}${endpoint}`);
+                console.log('Request body:', body);
+                
+                const response = await fetch(`${API_BASE}${endpoint}`, options);
+                const data = await response.json();
+                
+                console.log('Response status:', response.status);
+                console.log('Response data:', data);
+                
+                return {
+                    success: response.ok,
+                    status: response.status,
+                    data
+                };
+            } catch (error) {
+                console.error('Request failed:', error);
+                return {
+                    success: false,
+                    error: error.message
+                };
+            }
+        }
+        
+        // Display result function
+        function displayResult(elementId, result) {
+            const element = document.getElementById(elementId);
+            
+            if (result.success) {
+                element.innerHTML = `
+                    <div class="result-section result-success">
+                        <div class="result-title">
+                            <span class="status-indicator status-success"></span>
+                            Success (${result.status})
+                        </div>
+                        <div class="result-content">${JSON.stringify(result.data, null, 2)}</div>
+                    </div>
+                `;
+            } else {
+                element.innerHTML = `
+                    <div class="result-section result-error">
+                        <div class="result-title">
+                            <span class="status-indicator status-error"></span>
+                            Error ${result.status ? `(${result.status})` : ''}
+                        </div>
+                        <div class="result-content">${result.error || JSON.stringify(result.data, null, 2)}</div>
+                    </div>
+                `;
+            }
+        }
+        
+        // Show loading state
+        function showLoading(buttonId) {
+            const button = document.getElementById(buttonId);
+            const textSpan = button.querySelector('.btn-text');
+            button.disabled = true;
+            textSpan.innerHTML = '<span class="loading"></span>Loading...';
+        }
+        
+        // Hide loading state
+        function hideLoading(buttonId, originalText) {
+            const button = document.getElementById(buttonId);
+            const textSpan = button.querySelector('.btn-text');
+            button.disabled = false;
+            textSpan.textContent = originalText;
+        }
+        
+        // Vocabulary test
+        async function testVocabulary(event) {
+            event.preventDefault();
+            
+            const query = document.getElementById('vocab-query').value.trim();
+            const sourceLanguage = document.getElementById('vocab-source').value;
+            const targetLanguage = document.getElementById('vocab-target').value;
+            
+            if (!query) {
+                alert('Please enter a word or phrase');
+                return;
+            }
+            
+            showLoading('vocab-btn');
+            
+            const result = await makeRequest('/vocabulary/', 'POST', {
+                query,
+                source_language: sourceLanguage,
+                target_language: targetLanguage
+            });
+            
+            displayResult('vocab-result', result);
+            hideLoading('vocab-btn', 'Explain Vocabulary');
+        }
+        
+        // Grammar test
+        async function testGrammar(event) {
+            event.preventDefault();
+            
+            const question = document.getElementById('grammar-question').value.trim();
+            const questionType = document.getElementById('grammar-type').value;
+            
+            if (!question) {
+                alert('Please enter a grammar question');
+                return;
+            }
+            
+            showLoading('grammar-btn');
+            
+            const result = await makeRequest('/grammar/', 'POST', {
+                question,
+                question_type: questionType
+            });
+            
+            displayResult('grammar-result', result);
+            hideLoading('grammar-btn', 'Explain Grammar');
+        }
+        
+        // Correction test
+        async function testCorrection(event) {
+            event.preventDefault();
+            
+            const text = document.getElementById('correction-text').value.trim();
+            const correctionLevel = document.getElementById('correction-level').value;
+            
+            if (!text) {
+                alert('Please enter text to correct');
+                return;
+            }
+            
+            showLoading('correction-btn');
+            
+            const result = await makeRequest('/correction/', 'POST', {
+                text,
+                correction_level: correctionLevel
+            });
+            
+            displayResult('correction-result', result);
+            hideLoading('correction-btn', 'Correct Text');
+        }
+        
+        // Phrasal Verbs functions
+        async function getPhrasalVerbs() {
+            const search = document.getElementById('pv-search').value.trim();
+            const difficulty = document.getElementById('pv-difficulty').value;
+            const status = document.getElementById('pv-status').value;
+            const limit = document.getElementById('pv-limit').value;
+            
+            const params = new URLSearchParams();
+            if (search) params.append('search', search);
+            if (difficulty) params.append('difficulty', difficulty);
+            if (status) params.append('status', status);
+            if (limit) params.append('limit', limit);
+            
+            const queryString = params.toString();
+            const endpoint = queryString ? `/phrasal-verbs/?${queryString}` : '/phrasal-verbs/';
+            
+            const result = await makeRequest(endpoint);
+            displayResult('phrasal-verbs-result', result);
+        }
+        
+        async function getRecommendations() {
+            const result = await makeRequest('/phrasal-verbs/recommendations/practice?limit=5');
+            displayResult('phrasal-verbs-result', result);
+        }
+        
+        async function searchPhrasalVerbs() {
+            const search = document.getElementById('pv-search').value.trim();
+            
+            if (!search) {
+                alert('Please enter a search term');
+                return;
+            }
+            
+            const result = await makeRequest(`/phrasal-verbs/search/${encodeURIComponent(search)}`);
+            displayResult('phrasal-verbs-result', result);
+        }
+        
+        // History functions
+        async function getHistory() {
+            const section = document.getElementById('history-section').value;
+            const search = document.getElementById('history-search').value.trim();
+            const limit = document.getElementById('history-limit').value;
+            
+            const params = new URLSearchParams();
+            if (section) params.append('section', section);
+            if (search) params.append('search', search);
+            if (limit) params.append('limit', limit);
+            
+            const queryString = params.toString();
+            const endpoint = queryString ? `/history/?${queryString}` : '/history/';
+            
+            const result = await makeRequest(endpoint);
+            displayResult('history-result', result);
+        }
+        
+        async function getHistoryStats() {
+            const result = await makeRequest('/history/stats/summary');
+            displayResult('history-result', result);
+        }
+        
+        // Initialize with some default values
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('English Assistant Complete Test Suite loaded');
+            console.log('API Base URL:', API_BASE);
+        });
+    </script>
+</body>
+</html>
