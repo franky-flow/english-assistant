@@ -258,7 +258,7 @@ class APIClient {
     // Health Check
     async healthCheck() {
         // Health endpoint is at root level, not under /api
-        const url = 'http://localhost:8000/health';
+        const url = '/health';
         try {
             const response = await fetch(url);
             const data = await response.json();

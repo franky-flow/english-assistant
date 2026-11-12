@@ -1,0 +1,7 @@
+REMOTE_HOST=oci-server
+REMOTE_PATH=/opt/apps/english-assistant
+COMPOSE_FILE=deployment/docker-compose.yml
+COMPOSE_DEV_FILE=deployment/docker-compose.dev.yml
+APP_URL=https://frankyclaw-server.tailef14cf.ts.net/assistant/
+RSYNC_EXCLUDE=".env dev.env .git/ __pycache__/ *.pyc .venv/ frontend/node_modules/ backend/models_cache/"
+WATCH_EXCLUDE="(\.git|__pycache__|\.pyc|\.env|\.venv|node_modules|models_cache)"

@@ -4,7 +4,7 @@
 
 const CONFIG = {
     // API Configuration
-    API_BASE_URL: 'http://localhost:8000/api',
+    API_BASE_URL: '/api',
     API_TIMEOUT: 30000, // 30 seconds
     
     // Application Settings

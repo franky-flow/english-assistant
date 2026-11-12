@@ -1,4 +1,5 @@
 # English Assistant Development Makefile
+include /opt/PERSONAL/scripts/Makefile.deploy
 
 .PHONY: help dev dev-backend dev-frontend install setup test clean build
 
@@ -160,11 +161,6 @@ db-migrate:
 	@echo "🗄️  Running database migrations..."
 	@echo "Database migrations not implemented yet"
 
-# Docker commands (for future use)
+# Docker commands
 docker-build:
-	@echo "🐳 Building Docker images..."
-	@echo "Docker configuration not implemented yet"
-
-docker-dev:
-	@echo "🐳 Starting Docker development environment..."
-	@echo "Docker configuration not implemented yet"
+	@echo "Use 'make dev-up' to start on the server, or 'make deploy' for prod."
