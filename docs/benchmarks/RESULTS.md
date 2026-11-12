@@ -1,0 +1,72 @@
+# Phase 0 — Local model benchmark results
+
+Date: 2026-11-12. Host: `oci-server` (OCI Ampere A1, 4 × Neoverse-N1 with `asimddp` and no `i8mm`/SVE, 23 GB RAM, no GPU). Ollama 0.40.16, Q4 default tags, endpoint `/v1/chat/completions` with `response_format: json_schema`, temperature 0.2.
+
+Task: the Write correction prompt from `bench.py` (CEFR B1, explanations in Spanish) over `write_set.jsonl`, which has 30 sentences with typical Spanish-speaker errors. Raw outputs are in `results/` and `speed/`.
+
+## Decision
+
+- **Local model: `gemma4:e4b`**, with thinking disabled (`reasoning_effort: "none"`).
+- **`num_thread`: 3** by default, configurable. 4 is about 20% faster but leaves no core for the API, LanguageTool and Postgres, and collapses if another CPU-heavy service comes back (see "Threads" below).
+- **Cloud (OpenRouter):** not benchmarked, because no key is configured yet. It stays the `deep` option. Choose the model when the key exists, using the same `bench.py --base-url https://openrouter.ai/api/v1`.
+
+## Quality (30 sentences, all models at 2 threads)
+
+| | gemma4:e4b | qwen3.5:4b | gemma3:4b | granite4.2:3b |
+|---|---|---|---|---|
+| Valid JSON / schema | 100% | 100% | 93% | 100% |
+| Exact match with reference | **87%** | 80% | 37% | 37% |
+| Changed the text at all | 97% | 97% | 87% | 53% |
+| Category recall / precision | **0.75 / 0.77** | 0.72 / 0.67 | 0.48 / 0.43 | 0.37 / 0.43 |
+| Explanations in Spanish (as instructed) | **91%** | 40% | 5% | 0% |
+| Output tokens (mean) | 164 | 189 | 284 | 163 |
+
+Notes from reading the outputs:
+- **gemma4:e4b** gives accurate, concise explanations suited to B1, and points out Spanish interference where it matters (*"En español decimos 'Estoy de acuerdo', pero en inglés usamos solo 'I agree'."*). Two of its four "misses" (#24 register, #27 punctuation) are acceptable alternative corrections. Its real misses are the false friends *actually* (#5) and *library* (#7).
+- **qwen3.5:4b** has serious failures: on #20 it translated the sentence into Spanish, and on #6 it invented an error. It mislabels collocations as false friends and often ignores the explanation language.
+- **gemma3:4b** produces long outputs, two of them invalid JSON, and explains in English.
+- **granite4.2:3b** is fast but left about half of the sentences uncorrected.
+- **No model** caught *actually* = "currently" or *library* = "bookshop". False friends need extra help (see the actions below).
+
+## Speed
+
+### Threads (the critical finding)
+
+`openclaw` was using 1.4–2.2 cores constantly at the time. With Ollama's default 4 threads, llama.cpp competed with it for cores and generation collapsed:
+
+| Model | 2 threads | 4 threads (with openclaw running) |
+|---|---|---|
+| gemma3:4b | 6.2 tok/s | 0.8 tok/s |
+| granite4.2:3b | 7.5 tok/s | 0.8 tok/s |
+| qwen3.5:4b | 5.5 tok/s | 0.6 tok/s |
+
+(`diag.jsonl`: native API, 64 tokens, schema on/off. The schema had no measurable cost.)
+
+`openclaw` was stopped on 2026-11-12. gemma4:e4b on the freed CPU (5 sentences, `speed/`):
+
+| num_thread | Time to first token | Total | tok/s |
+|---|---|---|---|
+| 2 | 10.5 s | 38.0 s | 5.6 |
+| 3 | 7.2 s | 27.7 s | 7.7 |
+| 4 | 5.4 s | 22.6 s | 9.2 |
+
+### Thinking mode
+
+qwen3.5 and gemma4 think by default. That cost 10.8 min per sentence for qwen3.5 (12,000 characters of reasoning) and 2.4 min for gemma4, with no quality gain observed. Sending `reasoning_effort: "none"` on `/v1` disables it. This is mandatory in the app config.
+
+## What this means for v2
+
+1. A **Write** request takes about 25–30 s end to end at 3 threads, and streaming starts after about 7 s. That's acceptable with streaming plus the instant LanguageTool pass, but requests are serialized, so with several users at once the queue-position event in the UI matters.
+2. Lookup and Ask outputs are of similar size, so expect similar latency. Caching and pre-generated content remain important.
+3. **False friends:** add a curated Spanish→English false-friend list (part of the pre-generated confusables content). The Write prompt should receive matching entries as hints, the same way it receives LanguageTool matches. Re-run this benchmark afterwards; #5 and #7 are the regression checks.
+4. Prompt improvement for later: the language instruction is followed 91% of the time. Validate the explanation language and retry, or translate, if it drifts.
+5. Production settings: a Modelfile with `PARAMETER num_thread 3`; `OLLAMA_NUM_PARALLEL=1`; `OLLAMA_MAX_LOADED_MODELS=1`; `OLLAMA_KEEP_ALIVE=24h`; memory limit 10 GB (gemma4:e4b uses about 7 GB loaded).
+
+## Reproduce
+
+```sh
+docker run -d --name ollama-bench -p 127.0.0.1:11434:11434 -v ollama-bench:/root/.ollama ollama/ollama
+docker exec ollama-bench ollama pull gemma4:e4b
+printf 'FROM gemma4:e4b\nPARAMETER num_thread 3\n' | docker exec -i ollama-bench sh -c 'cat >/tmp/Mf && ollama create gemma4-t3 -f /tmp/Mf'
+python3 bench.py --model gemma4-t3 --extra '{"reasoning_effort": "none"}' --out results/gemma4-t3.jsonl
+```

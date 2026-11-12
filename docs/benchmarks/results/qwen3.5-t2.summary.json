@@ -1,0 +1,18 @@
+{
+  "model": "qwen3.5-t2",
+  "n": 30,
+  "ok": 30,
+  "json_valid_pct": 100.0,
+  "schema_valid_pct": 100.0,
+  "ttft_s_mean": 12.485,
+  "total_s_mean": 45.91,
+  "total_s_p90": 56.5,
+  "tok_per_s_mean": 5.644,
+  "reasoning_chars_mean": 0,
+  "completion_tokens_mean": 188.633,
+  "category_recall_mean": 0.717,
+  "category_precision_mean": 0.667,
+  "exact_match_pct": 80.0,
+  "changed_pct": 96.7,
+  "schema_mode": true
+}

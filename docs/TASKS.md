@@ -4,13 +4,13 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 0 — Model benchmark (decides the local model)
 
-- [ ] Build `docs/benchmarks/write_set.jsonl`: 30 sentences with typical Spanish-speaker errors and their expected categories
-- [ ] `docs/benchmarks/bench.py`: send the Write prompt to an OpenAI-compatible endpoint; record time to first token, tok/s, total time, JSON validity, category accuracy
-- [ ] Run Ollama temporarily on `oci-server` (internal only) and pull the candidates: `qwen3:4b`, `gemma3:4b`, `phi4-mini`, `llama3.2:3b`
-- [ ] Check that `/v1` `response_format: json_schema` is honoured, per model
-- [ ] Run the benchmark: idle, and with `openclaw` busy
-- [ ] Run the same set against 1–2 OpenRouter models as a quality reference
-- [ ] Write up results in `docs/benchmarks/RESULTS.md`; choose the local model and the cloud default
+- [x] Build `docs/benchmarks/write_set.jsonl`: 30 sentences with typical Spanish-speaker errors and their expected categories
+- [x] `docs/benchmarks/bench.py`: send the Write prompt to an OpenAI-compatible endpoint; record time to first token, tok/s, total time, JSON validity, category accuracy
+- [x] Run Ollama temporarily on `oci-server` (internal only) and pull the candidates: `gemma4:e4b`, `qwen3.5:4b`, `gemma3:4b`, `granite4.2:3b` (updated list, 2026-11-12)
+- [x] Check that `/v1` `response_format: json_schema` is honoured, per model (yes, all 4)
+- [x] Run the benchmark with `openclaw` running (2 threads), then a thread sweep after stopping `openclaw`
+- [ ] Run the same set against 1–2 OpenRouter models as a quality reference (blocked: no API key yet)
+- [x] Write up results in `docs/benchmarks/RESULTS.md`; local model = `gemma4:e4b`, num_thread 3, thinking off (cloud default pending)
 
 ## Phase 1 — Skeleton, auth, LLM layer
 
@@ -32,6 +32,8 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [ ] `entries` and `mistakes` tables; persist on `done`
 - [ ] UI: editor, streamed rendering (`partial-json`), diff view, error cards, "make cloze" button
 - [ ] Add the Write prompt to the benchmark set and tune it
+- [ ] Feed false-friend hints from the confusables list into the Write prompt (benchmark #5 and #7 are regression checks)
+- [ ] Validate the explanation language and retry if it drifts (gemma4 follows it 91% of the time)
 
 ## Phase 3 — Lookup, Ask, cards, history
 

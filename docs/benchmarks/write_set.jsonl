@@ -1,0 +1,30 @@
+{"id": 1, "text": "I am agree with you about this topic.", "reference": "I agree with you about this topic.", "categories": ["verb_form"]}
+{"id": 2, "text": "She has 25 years and she works in a hospital.", "reference": "She is 25 years old and she works in a hospital.", "categories": ["verb_form"]}
+{"id": 3, "text": "The people is very friendly in my city.", "reference": "The people are very friendly in my city.", "categories": ["subject_verb_agreement"]}
+{"id": 4, "text": "I have been in London last summer.", "reference": "I was in London last summer.", "categories": ["verb_tense"]}
+{"id": 5, "text": "Actually I am working as a nurse, but before I was a teacher.", "reference": "Currently I am working as a nurse, but before I was a teacher.", "categories": ["false_friend"]}
+{"id": 6, "text": "I am very embarrassed, I am going to have a baby in March.", "reference": "I am very excited, I am going to have a baby in March.", "categories": ["false_friend"]}
+{"id": 7, "text": "Yesterday I went to the library to buy a book.", "reference": "Yesterday I went to the bookshop to buy a book.", "categories": ["false_friend"]}
+{"id": 8, "text": "I like very much the football.", "reference": "I like football very much.", "categories": ["word_order", "article"]}
+{"id": 9, "text": "He is a very good person and very intelligent man.", "reference": "He is a very good person and a very intelligent man.", "categories": ["article"]}
+{"id": 10, "text": "I want that you come to my party.", "reference": "I want you to come to my party.", "categories": ["verb_form"]}
+{"id": 11, "text": "We arrived to the airport at 6 in the morning.", "reference": "We arrived at the airport at 6 in the morning.", "categories": ["preposition"]}
+{"id": 12, "text": "It depends of the weather.", "reference": "It depends on the weather.", "categories": ["preposition"]}
+{"id": 13, "text": "I need to do a decision before Friday.", "reference": "I need to make a decision before Friday.", "categories": ["collocation"]}
+{"id": 14, "text": "Can you explain me how this works?", "reference": "Can you explain to me how this works?", "categories": ["preposition"]}
+{"id": 15, "text": "I have many informations about the project.", "reference": "I have a lot of information about the project.", "categories": ["plural_countable"]}
+{"id": 16, "text": "She gave me some advices for the interview.", "reference": "She gave me some advice for the interview.", "categories": ["plural_countable"]}
+{"id": 17, "text": "Is very important to study every day.", "reference": "It is very important to study every day.", "categories": ["pronoun"]}
+{"id": 18, "text": "My sister and me went to the cinema.", "reference": "My sister and I went to the cinema.", "categories": ["pronoun"]}
+{"id": 19, "text": "I live in Madrid since 2015.", "reference": "I have lived in Madrid since 2015.", "categories": ["verb_tense"]}
+{"id": 20, "text": "When I will finish my studies, I will travel.", "reference": "When I finish my studies, I will travel.", "categories": ["verb_tense"]}
+{"id": 21, "text": "I didn't went to work yesterday because I was sick.", "reference": "I didn't go to work yesterday because I was sick.", "categories": ["verb_form"]}
+{"id": 22, "text": "The meeting is on monday at the morning.", "reference": "The meeting is on Monday in the morning.", "categories": ["capitalization", "preposition"]}
+{"id": 23, "text": "I am living here since two years.", "reference": "I have been living here for two years.", "categories": ["verb_tense", "preposition"]}
+{"id": 24, "text": "Dear Sir, I want to know if you can send me the invoice, thanks.", "reference": "Dear Sir, I would like to know if you could send me the invoice. Thank you.", "categories": ["register"]}
+{"id": 25, "text": "The life is beautiful when you have good friends.", "reference": "Life is beautiful when you have good friends.", "categories": ["article"]}
+{"id": 26, "text": "I recieved your mesage yesterday.", "reference": "I received your message yesterday.", "categories": ["spelling"]}
+{"id": 27, "text": "In my opinion the goverment should invest more in education, and in health.", "reference": "In my opinion, the government should invest more in education and health.", "categories": ["spelling", "punctuation"]}
+{"id": 28, "text": "I am thinking to change my job.", "reference": "I am thinking of changing my job.", "categories": ["preposition", "verb_form"]}
+{"id": 29, "text": "We discussed about the budget during two hours.", "reference": "We discussed the budget for two hours.", "categories": ["preposition"]}
+{"id": 30, "text": "The children was playing in the park when started to rain.", "reference": "The children were playing in the park when it started to rain.", "categories": ["subject_verb_agreement", "pronoun"]}

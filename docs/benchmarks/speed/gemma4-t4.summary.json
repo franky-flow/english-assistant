@@ -1,0 +1,18 @@
+{
+  "model": "gemma4-t4",
+  "n": 5,
+  "ok": 5,
+  "json_valid_pct": 100.0,
+  "schema_valid_pct": 100.0,
+  "ttft_s_mean": 5.386,
+  "total_s_mean": 22.649,
+  "total_s_p90": 23.5,
+  "tok_per_s_mean": 9.194,
+  "reasoning_chars_mean": 0,
+  "completion_tokens_mean": 158.4,
+  "category_recall_mean": 0.8,
+  "category_precision_mean": 0.8,
+  "exact_match_pct": 80.0,
+  "changed_pct": 80.0,
+  "schema_mode": true
+}

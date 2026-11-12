@@ -25,7 +25,7 @@ v1's "LangGraph agents" did not use LangGraph. Grammar answers came from a hardc
 | Constraint | Consequence |
 |---|---|
 | Local inference preferred | Ollama runs in the stack. Cloud is opt-in per user. |
-| `oci-server`: OCI Ampere A1, 4 ARM Neoverse-N1 cores, 23 GB RAM (~18 GB free), no GPU, 29 GB free disk; also runs `openclaw` | Only a 3–4B model at Q4 fits. Expect roughly 6–10 tok/s (to be measured in phase 0), so one request at a time, streaming, caching, and pre-generating static content. |
+| `oci-server`: OCI Ampere A1, 4 ARM Neoverse-N1 cores, 23 GB RAM (~18 GB free), no GPU, 29 GB free disk; `openclaw` stopped on 2026-11-12 | Only a small (~4B effective) model at Q4 fits. Measured: 7.7 tok/s with gemma4:e4b at 3 threads, so one request at a time, streaming, caching, and pre-generating static content. |
 | Multiple users, Tailscale-only | Admin-created accounts, sessions, per-user settings and data. |
 | Phone use | Responsive PWA; reviews work offline. |
 
@@ -47,7 +47,7 @@ web (nginx) ──► api (FastAPI, Python 3.12)
 
 Only `web` publishes a port. The `api`, `db`, `ollama` and `languagetool` containers are internal (v1 exposed 5432 and 8000 on the host).
 
-RAM budget: ollama with a 4B Q4 model ~4 GB (limit 8 GB), languagetool ~1.5 GB (`Java_Xmx=1g`), postgres ~0.5 GB, api ~0.3 GB.
+RAM budget: ollama with gemma4:e4b ~7.2 GB (limit 10 GB), languagetool ~1.5 GB (`Java_Xmx=1g`), postgres ~0.5 GB, api ~0.3 GB.
 
 ### Tech stack
 
@@ -77,7 +77,7 @@ class LLM:
 - **Cache.** Key: `sha256(task, prompt_version, profile.model, normalized_input, cefr_level, explain_lang)`. Hits return instantly and are never charged to cloud quota.
 - **Prompts.** Live in `backend/app/llm/prompts/<task>.md` with a `version:` header. Bumping the version invalidates that task's cache.
 - **Accounting.** The `llm_calls` table records profile, model, task, tokens, latency, cost (from OpenRouter usage), and cache hits.
-- **Model notes.** Qwen3 has thinking disabled (`/no_think`) for speed. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=24h`, so the model stays loaded and the first token arrives quickly.
+- **Model notes** (from [benchmarks/RESULTS.md](benchmarks/RESULTS.md)). Local model `gemma4:e4b`; every request sends `reasoning_effort: "none"` (thinking otherwise costs minutes per request). A Modelfile pins `num_thread 3` (configurable): on 4 cores, oversubscribing threads makes generation about 10× slower. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=24h`. Expect about 7 s to first token and about 28 s per correction.
 
 ## 5. Features
 
@@ -224,5 +224,5 @@ The v1 directories (`backend/agents`, `backend/api`, `backend/utils`, `database/
 | Local latency too high for the Write feature | Measure in phase 0. Options: a smaller model, a shorter schema (explanations generated on demand per error), or making `deep` the default for allowed users. |
 | Small model is poor at categorizing errors | Feed LanguageTool categories as hints. The benchmark set tracks this. |
 | Ollama `/v1` ignores `json_schema` for some models | Fall back to Ollama's native `/api/chat` `format` field inside the same client. |
-| Shared CPU with `openclaw` | Container CPU limits; measure under load in phase 0. |
+| Another CPU-heavy service on the host (e.g. `openclaw` restarted) | Thread count is configurable; drop to 2 threads. Measured: 4 threads under contention ran at 0.7 tok/s. |
 | Offline review conflicts (same user on two devices) | Replay by timestamp; FSRS tolerates reordering well enough for personal use. |
