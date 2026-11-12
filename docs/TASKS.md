@@ -1,0 +1,63 @@
+# English Assistant v2 — Tasks
+
+See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs alongside v1 (different port) until cut-over.
+
+## Phase 0 — Model benchmark (decides the local model)
+
+- [ ] Build `docs/benchmarks/write_set.jsonl`: 30 sentences with typical Spanish-speaker errors and their expected categories
+- [ ] `docs/benchmarks/bench.py`: send the Write prompt to an OpenAI-compatible endpoint; record time to first token, tok/s, total time, JSON validity, category accuracy
+- [ ] Run Ollama temporarily on `oci-server` (internal only) and pull the candidates: `qwen3:4b`, `gemma3:4b`, `phi4-mini`, `llama3.2:3b`
+- [ ] Check that `/v1` `response_format: json_schema` is honoured, per model
+- [ ] Run the benchmark: idle, and with `openclaw` busy
+- [ ] Run the same set against 1–2 OpenRouter models as a quality reference
+- [ ] Write up results in `docs/benchmarks/RESULTS.md`; choose the local model and the cloud default
+
+## Phase 1 — Skeleton, auth, LLM layer
+
+- [ ] Remove the v1 code, keeping `deployment/` as a reference until phase 6
+- [ ] `backend/`: uv project, FastAPI app factory, settings, async SQLAlchemy, Alembic baseline (`users`, `sessions`, `llm_cache`, `llm_calls`)
+- [ ] Auth: argon2 hashing, session cookie, login rate limit, CSRF header check, `create-user` CLI
+- [ ] LLM client: profiles, routing (quick/deep, quota), semaphore with queue position, cache, accounting, schema validation with retry
+- [ ] SSE helper with the event types `lt | queued | delta | done | error`
+- [ ] `/health` checking db, ollama and languagetool
+- [ ] `frontend/`: Svelte 5 + Vite + TS + Tailwind 4, `base=/assistant/`, login page, app shell, settings page
+- [ ] Compose v2: `web`, `api`, `db`, `ollama`, `languagetool`; only `web` publishes a port; memory/CPU limits
+- [ ] pytest setup with Postgres and `FakeLLM`; ruff; Makefile targets
+- [ ] Rewrite `CLAUDE.md` for v2
+
+## Phase 2 — Write and the mistake log
+
+- [ ] LanguageTool client (`motherTongue=es`) and instant underline in the editor
+- [ ] Write prompt and schema, error taxonomy enum, server-side diff
+- [ ] `entries` and `mistakes` tables; persist on `done`
+- [ ] UI: editor, streamed rendering (`partial-json`), diff view, error cards, "make cloze" button
+- [ ] Add the Write prompt to the benchmark set and tune it
+
+## Phase 3 — Lookup, Ask, cards, history
+
+- [ ] Lookup prompt and schema; UI with "Add to deck"
+- [ ] Ask prompt and schema; markdown rendering; suggested cards
+- [ ] `cards` table and CRUD; automatic cloze from mistakes (per-user setting)
+- [ ] History: list, full-text search, open stored output, redo
+
+## Phase 4 — Review and progress
+
+- [ ] FSRS scheduling with `fsrs`; `review_logs`
+- [ ] `/reviews/due`, `/reviews/batch` (timestamp-ordered replay)
+- [ ] Review UI (keyboard and touch), with the four ratings
+- [ ] Progress: focus categories, streak, mistakes-per-category chart, vocabulary growth
+- [ ] Home dashboard: due count, focus areas, quick actions
+
+## Phase 5 — Pre-generated content
+
+- [ ] `app.content.generate` for phrasal verbs, grammar topics and confusables
+- [ ] Generate (cloud profile), owner reviews `content/` in git, then `app.content.seed`
+- [ ] Browse UI by level; add to deck; Ask links to topics
+
+## Phase 6 — PWA, admin, cut-over
+
+- [ ] `vite-plugin-pwa`: manifest, icons, service worker; IndexedDB due queue; offline review queue and sync
+- [ ] Admin UI: users, cloud permission and limit, `llm_calls` usage view
+- [ ] Playwright smoke test (login → write → review)
+- [ ] Cut-over on `oci-server`: stop v1, point `/assistant/` at v2, remove v1 volumes after confirmation
+- [ ] Merge `v2` → `main`

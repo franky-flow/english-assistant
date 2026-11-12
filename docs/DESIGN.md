@@ -1,0 +1,228 @@
+# English Assistant v2 — Design
+
+Status: draft, 2026-11-12. Branch: `v2` (replaces v1 in place at cut-over).
+
+## 1. Goals
+
+A self-hosted English tutor for Spanish speakers (the owner plus family and friends), built around a **learning loop**:
+
+```
+ Write / Lookup / Ask  ──►  entries + mistakes  ──►  cards  ──►  Review (FSRS)
+          ▲                                                         │
+          └──────────────  Progress: recurring errors, focus  ◄─────┘
+```
+
+Every interaction should either teach something immediately (an explanation suited to the user's level) or feed a card the user will review later.
+
+Non-goals: public sign-up, native mobile apps, speech/pronunciation (maybe later).
+
+### Why a rewrite
+
+v1's "LangGraph agents" did not use LangGraph. Grammar answers came from a hardcoded dictionary, vocabulary explanations were string templates, and phrasal verbs were a Python list. History lived in a Python list in memory (lost on restart). The torch/transformers/Java stack was heavy and could not explain *why* something is wrong. Nothing in the agent code carries over. The deployment approach (Docker Compose on `oci-server`, `/assistant/` over Tailscale) and the feature ideas do.
+
+## 2. Constraints
+
+| Constraint | Consequence |
+|---|---|
+| Local inference preferred | Ollama runs in the stack. Cloud is opt-in per user. |
+| `oci-server`: OCI Ampere A1, 4 ARM Neoverse-N1 cores, 23 GB RAM (~18 GB free), no GPU, 29 GB free disk; also runs `openclaw` | Only a 3–4B model at Q4 fits. Expect roughly 6–10 tok/s (to be measured in phase 0), so one request at a time, streaming, caching, and pre-generating static content. |
+| Multiple users, Tailscale-only | Admin-created accounts, sessions, per-user settings and data. |
+| Phone use | Responsive PWA; reviews work offline. |
+
+Container images verified to publish arm64: `ollama/ollama`, `erikvl87/languagetool`, `postgres`.
+
+## 3. Architecture
+
+```
+Browser (Svelte PWA)
+   │  /assistant/          static assets (nginx)
+   │  /assistant/api/*     JSON + SSE
+   ▼
+web (nginx) ──► api (FastAPI, Python 3.12)
+                  ├── db            Postgres 15
+                  ├── ollama        local LLM (OpenAI-compatible /v1)
+                  ├── languagetool  instant rule-based error detection
+                  └── OpenRouter    optional cloud LLM (HTTPS)
+```
+
+Only `web` publishes a port. The `api`, `db`, `ollama` and `languagetool` containers are internal (v1 exposed 5432 and 8000 on the host).
+
+RAM budget: ollama with a 4B Q4 model ~4 GB (limit 8 GB), languagetool ~1.5 GB (`Java_Xmx=1g`), postgres ~0.5 GB, api ~0.3 GB.
+
+### Tech stack
+
+- **Backend:** FastAPI, SQLAlchemy 2 (async, psycopg 3), Alembic, Pydantic v2, `httpx`, `openai` SDK (pointed at Ollama or OpenRouter), `fsrs` (py-fsrs), `argon2-cffi`. Tooling: `uv`, `ruff`, `pytest`.
+- **Frontend:** Svelte 5 + Vite + TypeScript, Tailwind 4, `vite-plugin-pwa`, `idb` (IndexedDB), `partial-json` (rendering JSON while it streams). Vite `base: '/assistant/'`.
+
+## 4. LLM layer
+
+One client, two profiles. Both Ollama and OpenRouter speak the OpenAI Chat Completions API:
+
+```python
+class LLMProfile:   # from settings
+    name: Literal["local", "cloud"]
+    base_url: str   # http://ollama:11434/v1  |  https://openrouter.ai/api/v1
+    api_key: str    # "ollama"                |  ${OPENROUTER_API_KEY}
+    model: str      # e.g. qwen3:4b           |  e.g. anthropic/claude-haiku-5.5
+    max_concurrency: int  # 1 for local
+
+class LLM:
+    async def stream_json(task, messages, schema, *, user) -> AsyncIterator[Chunk]
+    async def complete_json(task, messages, schema, *, user) -> dict
+```
+
+- **Routing.** A request asks for `mode = quick | deep`. `quick` uses local. `deep` uses cloud only if `user.cloud_allowed` and they are under `user.cloud_daily_limit`; otherwise it falls back to local and says so in the response.
+- **Structured output.** Every task has a Pydantic schema passed as `response_format: json_schema`. The output is validated, with one retry that includes the validation error. For cloud, only models that support structured outputs on OpenRouter may be configured. Phase 0 checks that Ollama's `/v1` endpoint honours `json_schema` with the chosen model.
+- **Concurrency.** An `asyncio.Semaphore` per profile. While a request waits, the SSE stream sends `{"type":"queued","position":n}` so the UI can show "waiting, 2 ahead".
+- **Cache.** Key: `sha256(task, prompt_version, profile.model, normalized_input, cefr_level, explain_lang)`. Hits return instantly and are never charged to cloud quota.
+- **Prompts.** Live in `backend/app/llm/prompts/<task>.md` with a `version:` header. Bumping the version invalidates that task's cache.
+- **Accounting.** The `llm_calls` table records profile, model, task, tokens, latency, cost (from OpenRouter usage), and cache hits.
+- **Model notes.** Qwen3 has thinking disabled (`/no_think`) for speed. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=24h`, so the model stays loaded and the first token arrives quickly.
+
+## 5. Features
+
+### 5.1 Write (correction)
+
+1. **Instant (< 1 s):** LanguageTool `/v2/check` with `motherTongue=es`. Matches are underlined in the editor right away.
+2. **LLM (streamed):** the input is the text, the LanguageTool matches as hints, and the user's level and language. Output schema:
+
+```json
+{
+  "corrected": "string",
+  "errors": [
+    {"original": "string", "correction": "string",
+     "category": "<taxonomy>", "explanation": "string (in explain_lang, at CEFR level)",
+     "tip": "string | null"}
+  ],
+  "overall_feedback": "string",
+  "natural_rewrite": "string | null"
+}
+```
+
+3. The server computes a word-level diff with `difflib`; the LLM does not produce it.
+4. Each error becomes a `mistakes` row. The user can turn any error into a cloze card with one click (or automatically, depending on a setting).
+
+**Error taxonomy** (fixed, so statistics work): `article`, `preposition`, `verb_tense`, `verb_form`, `subject_verb_agreement`, `word_order`, `false_friend`, `collocation`, `word_choice`, `plural_countable`, `pronoun`, `spelling`, `punctuation`, `capitalization`, `register`, `other`.
+
+### 5.2 Lookup (word or phrase, ES→EN or EN→ES)
+
+```json
+{
+  "headword": "string", "direction": "en-es | es-en",
+  "translations": ["string"], "part_of_speech": "string",
+  "meanings": [{"definition": "string", "register": "neutral|formal|informal|slang"}],
+  "examples": [{"en": "string", "es": "string"}],
+  "collocations": ["string"],
+  "false_friends": [{"word": "string", "note": "string"}],
+  "notes": "string | null"
+}
+```
+
+There's an "Add to deck" button. Cached results make repeated lookups instant for every user at the same level and language.
+
+### 5.3 Ask (grammar questions, comparisons)
+
+Free-form question in, then `{answer_md, examples[], related_topics[], suggested_cards[]}` out. Suggested cards are added with one click. Pre-generated topics (5.5) are checked first, and the answer can link to them.
+
+### 5.4 Review (spaced repetition)
+
+- **Card types:** `vocab` (front/back), `cloze` (made from a mistake: "I'm agree" → "I ___ (agree)"), `phrasal_verb`, `grammar`.
+- **Scheduling:** FSRS via `fsrs`, with ratings Again/Hard/Good/Easy. Card state is stored in columns (`due`, `stability`, `difficulty`, `state`, `reps`, `lapses`, `last_review`) so "due today" is just an indexed query.
+- **Offline:** the PWA downloads the due queue (plus the next 24 h) into IndexedDB. Reviews are queued locally with their client timestamps. `POST /reviews/batch` replays them on the server in timestamp order. The server state is authoritative.
+
+### 5.5 Pre-generated content
+
+Phrasal verbs (~300, A2–C1), grammar topics (~60), and common confusables for Spanish speakers (*make/do*, *say/tell*, *actually/actualmente*…).
+
+- `python -m app.content.generate <kind> --profile cloud|local` writes `content/<kind>/*.json`. The owner reviews these in git before they are loaded.
+- `python -m app.content.seed` upserts them into `content_items`.
+- Users browse them and add them to their deck. Progress comes from the card state, not from a separate status field.
+
+Using cloud for this one-off batch job is recommended: it's a small one-time cost and the quality matters because everyone reuses the content.
+
+### 5.6 Progress
+
+- Mistakes per category over time (weekly). Top 3 "focus" categories (frequent and not decreasing) are shown on the home page, each linking to its grammar topic.
+- Review streak, cards due, cards mature (stability > 21 days), plus a vocabulary growth chart.
+
+### 5.7 History
+
+Every Write, Lookup and Ask is an `entries` row. History is searchable (Postgres full-text search on input) and filterable by kind. Opening an entry shows its stored output, with no LLM call. "Redo" runs it again.
+
+## 6. Users and auth
+
+- The first admin account is created with `python -m app.admin create-user --admin`. The admin UI then creates and disables users and sets `cloud_allowed` and `cloud_daily_limit`.
+- Passwords are hashed with argon2id. Sessions use a random 32-byte token, stored hashed in `sessions`, in a cookie with `HttpOnly; Secure; SameSite=Lax; Path=/assistant/` and a 30-day sliding expiry.
+- Requests that change data must carry the `X-Requested-With` header (CSRF defence on top of SameSite). Logins are rate-limited per username and IP.
+- **Per-user settings:** `cefr_level` (A2–C1), `explain_lang` (`es` or `en`), default mode (`quick` or `deep`), and automatic cloze creation on/off.
+- All queries are scoped by `user_id`. Shared tables (`content_items`, `llm_cache`) contain no user text beyond the normalized input.
+
+## 7. Data model
+
+```
+users(id, username UNIQUE, password_hash, display_name, is_admin, is_active,
+      cefr_level, explain_lang, default_mode, auto_cloze,
+      cloud_allowed, cloud_daily_limit, created_at)
+sessions(id, user_id FK, token_hash UNIQUE, expires_at, created_at, user_agent)
+entries(id, user_id FK, kind[write|lookup|ask], input TEXT, output JSONB,
+        profile, model, cached BOOL, created_at, tsv TSVECTOR)
+mistakes(id, user_id FK, entry_id FK, category, original, correction, created_at)
+cards(id, user_id FK, type, front, back, extra JSONB,
+      source_entry_id FK NULL, content_item_id FK NULL,
+      due, stability, difficulty, state, reps, lapses, last_review,
+      suspended BOOL, created_at)
+review_logs(id, card_id FK, user_id FK, rating, reviewed_at, elapsed_days, state_before)
+content_items(id, kind, key UNIQUE(kind,key), level, data JSONB, version, updated_at)
+llm_cache(key PK, task, output JSONB, created_at, hits)
+llm_calls(id, user_id FK NULL, task, profile, model, tokens_in, tokens_out,
+          latency_ms, cost_usd, cache_hit, ok, created_at)
+```
+
+Indexes: `cards(user_id, due) WHERE NOT suspended`, `mistakes(user_id, created_at)`, `entries(user_id, created_at)`, GIN on `entries.tsv`.
+
+## 8. API (prefix `/assistant/api`)
+
+| Method | Path | Notes |
+|---|---|---|
+| POST | `/auth/login`, `/auth/logout` · GET `/auth/me` | session cookie |
+| PATCH | `/me/settings` | level, language, mode |
+| POST | `/write` | SSE: `lt` → `queued` → `delta`… → `done` (final JSON and diff) |
+| POST | `/lookup`, `/ask` | SSE, same event shape |
+| GET | `/entries?kind=&q=&cursor=` · GET `/entries/{id}` | history |
+| GET/POST/PATCH/DELETE | `/cards` | manual and one-click creation |
+| GET | `/reviews/due?until=` · POST `/reviews/batch` | offline sync |
+| GET | `/content/{kind}` · GET `/content/{kind}/{key}` | pre-generated content |
+| GET | `/progress/summary` | focus areas, streak, charts |
+| GET | `/health` | db, ollama, languagetool status |
+| * | `/admin/users…` | admin only |
+
+## 9. Repository layout (after cut-over)
+
+```
+backend/
+  app/{main.py, config.py, db.py, auth/, llm/{client.py, prompts/}, features/{write,lookup,ask,cards,review,progress,content,history,admin}/}
+  alembic/  tests/  pyproject.toml
+frontend/
+  src/{lib/{api.ts, sse.ts, offline/}, routes/…}  vite.config.ts  package.json
+content/            reviewed pre-generated JSON (in git)
+deployment/         docker-compose.yml, docker-compose.dev.yml, nginx.conf, Dockerfiles
+docs/               DESIGN.md, TASKS.md, benchmarks/
+```
+
+The v1 directories (`backend/agents`, `backend/api`, `backend/utils`, `database/`, the loose test HTML and scripts, and `.kiro/`) are removed at cut-over.
+
+## 10. Testing
+
+- **Backend:** pytest against a real Postgres (testcontainers or a compose service), with a `FakeLLM` that returns fixture JSON. Schema contract tests make sure each prompt's sample output validates.
+- **Prompt evaluation:** `docs/benchmarks/` holds a set of 30 sentences with errors typical of Spanish speakers and their expected categories. A small script reports category accuracy, JSON validity rate, and latency per model.
+- **Frontend:** Vitest for the offline queue and FSRS sync logic, plus a Playwright smoke test (login → write → review).
+
+## 11. Risks and open points
+
+| Risk | Mitigation |
+|---|---|
+| Local latency too high for the Write feature | Measure in phase 0. Options: a smaller model, a shorter schema (explanations generated on demand per error), or making `deep` the default for allowed users. |
+| Small model is poor at categorizing errors | Feed LanguageTool categories as hints. The benchmark set tracks this. |
+| Ollama `/v1` ignores `json_schema` for some models | Fall back to Ollama's native `/api/chat` `format` field inside the same client. |
+| Shared CPU with `openclaw` | Container CPU limits; measure under load in phase 0. |
+| Offline review conflicts (same user on two devices) | Replay by timestamp; FSRS tolerates reordering well enough for personal use. |
