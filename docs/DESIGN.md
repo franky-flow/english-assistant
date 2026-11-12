@@ -79,7 +79,7 @@ class LLM:
 - **Cache.** Key: `sha256(task, prompt_version, profile.model, normalized_input, cefr_level, explain_lang)`. Hits return instantly and are never charged to cloud quota.
 - **Prompts.** Live in `backend/app/llm/prompts/<task>.md` with a `version:` header. Bumping the version invalidates that task's cache.
 - **Accounting.** The `llm_calls` table records profile, model, task, tokens, latency, cost (from OpenRouter usage), and cache hits.
-- **Model notes** (from [benchmarks/RESULTS.md](benchmarks/RESULTS.md)). Local model `gemma4:e4b`; every request sends `reasoning_effort: "none"` (thinking otherwise costs minutes per request). A Modelfile pins `num_thread 3` (configurable): on 4 cores, oversubscribing threads makes generation about 10× slower. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=24h`. Expect about 7 s to first token and about 28 s per correction.
+- **Model notes** (from [benchmarks/RESULTS.md](benchmarks/RESULTS.md)). Local model `gemma4:e4b`; every request sends `reasoning_effort: "none"` (thinking otherwise costs minutes per request). A Modelfile pins `num_thread 3` (configurable): on 4 cores, oversubscribing threads makes generation about 10× slower. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=-1` (cold load takes ~100 s; ollama-init preloads). Expect about 7 s to first token and about 28 s per correction.
 
 ## 5. Features
 

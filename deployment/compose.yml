@@ -61,7 +61,8 @@ services:
     environment:
       OLLAMA_NUM_PARALLEL: "1"
       OLLAMA_MAX_LOADED_MODELS: "1"
-      OLLAMA_KEEP_ALIVE: 24h
+      # Never unload: a cold load of gemma4:e4b from disk takes ~100 s; it uses ~7 GB RAM.
+      OLLAMA_KEEP_ALIVE: "-1"
     volumes:
       - ollama:/root/.ollama
     healthcheck:

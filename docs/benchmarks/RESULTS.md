@@ -60,7 +60,7 @@ qwen3.5 and gemma4 think by default. That cost 10.8 min per sentence for qwen3.5
 2. Lookup and Ask outputs are of similar size, so expect similar latency. Caching and pre-generated content remain important.
 3. **False friends:** add a curated Spanish→English false-friend list (part of the pre-generated confusables content). The Write prompt should receive matching entries as hints, the same way it receives LanguageTool matches. Re-run this benchmark afterwards; #5 and #7 are the regression checks.
 4. Prompt improvement for later: the language instruction is followed 91% of the time. Validate the explanation language and retry, or translate, if it drifts.
-5. Production settings: a Modelfile with `PARAMETER num_thread 3`; `OLLAMA_NUM_PARALLEL=1`; `OLLAMA_MAX_LOADED_MODELS=1`; `OLLAMA_KEEP_ALIVE=24h`; memory limit 10 GB (gemma4:e4b uses about 7 GB loaded).
+5. Production settings: a Modelfile with `PARAMETER num_thread 3`; `OLLAMA_NUM_PARALLEL=1`; `OLLAMA_MAX_LOADED_MODELS=1`; `OLLAMA_KEEP_ALIVE=-1` (cold load takes ~100 s; ollama-init preloads); memory limit 10 GB (gemma4:e4b uses about 7 GB loaded).
 
 ## Reproduce
 
