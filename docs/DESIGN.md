@@ -31,6 +31,8 @@ v1's "LangGraph agents" did not use LangGraph. Grammar answers came from a hardc
 
 Container images verified to publish arm64: `ollama/ollama`, `erikvl87/languagetool`, `postgres`.
 
+Development: code is edited on the laptop and rsynced to `/opt/apps/english-assistant-v2` on `oci-server` (`make watch` + `make dev-up`), separate from v1's `/opt/apps/english-assistant`. Backend unit tests run locally on SQLite with a fake LLM; Postgres-specific behaviour is exercised on the server.
+
 ## 3. Architecture
 
 ```
@@ -39,7 +41,7 @@ Browser (Svelte PWA)
    │  /assistant/api/*     JSON + SSE
    ▼
 web (nginx) ──► api (FastAPI, Python 3.12)
-                  ├── db            Postgres 15
+                  ├── db            Postgres 17
                   ├── ollama        local LLM (OpenAI-compatible /v1)
                   ├── languagetool  instant rule-based error detection
                   └── OpenRouter    optional cloud LLM (HTTPS)

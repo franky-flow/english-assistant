@@ -1,7 +1,8 @@
 REMOTE_HOST=oci-server
-REMOTE_PATH=/opt/apps/english-assistant
-COMPOSE_FILE=deployment/docker-compose.yml
-COMPOSE_DEV_FILE=deployment/docker-compose.dev.yml
+# Separate path from v1 (/opt/apps/english-assistant) so syncing v2 never touches the running v1.
+REMOTE_PATH=/opt/apps/english-assistant-v2
+COMPOSE_FILE=deployment/compose.yml
+COMPOSE_DEV_FILE=deployment/compose.dev.yml
 APP_URL=https://frankyclaw-server.tailef14cf.ts.net/assistant/
-RSYNC_EXCLUDE=".env dev.env .git/ __pycache__/ *.pyc .venv/ frontend/node_modules/ backend/models_cache/"
-WATCH_EXCLUDE="(\.git|__pycache__|\.pyc|\.env|\.venv|node_modules|models_cache)"
+RSYNC_EXCLUDE=".env .git/ __pycache__/ *.pyc .venv/ node_modules/ frontend/dist/ .pytest_cache/ .ruff_cache/ *.db"
+WATCH_EXCLUDE="(\.git|__pycache__|\.pyc|\.env|\.venv|node_modules|dist|\.pytest_cache|\.ruff_cache)"

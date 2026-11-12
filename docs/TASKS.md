@@ -14,16 +14,18 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 1 — Skeleton, auth, LLM layer
 
-- [ ] Remove the v1 code, keeping `deployment/` as a reference until phase 6
-- [ ] `backend/`: uv project, FastAPI app factory, settings, async SQLAlchemy, Alembic baseline (`users`, `sessions`, `llm_cache`, `llm_calls`)
-- [ ] Auth: argon2 hashing, session cookie, login rate limit, CSRF header check, `create-user` CLI
-- [ ] LLM client: profiles, routing (quick/deep, quota), semaphore with queue position, cache, accounting, schema validation with retry
-- [ ] SSE helper with the event types `lt | queued | delta | done | error`
-- [ ] `/health` checking db, ollama and languagetool
-- [ ] `frontend/`: Svelte 5 + Vite + TS + Tailwind 4, `base=/assistant/`, login page, app shell, settings page
-- [ ] Compose v2: `web`, `api`, `db`, `ollama`, `languagetool`; only `web` publishes a port; memory/CPU limits
-- [ ] pytest setup with Postgres and `FakeLLM`; ruff; Makefile targets
-- [ ] Rewrite `CLAUDE.md` for v2
+- [x] Remove the v1 code (it stays in git history; v1 keeps running from its own server path)
+- [x] `backend/`: uv project, FastAPI app factory, settings, async SQLAlchemy, Alembic baseline (`users`, `sessions`, `llm_cache`, `llm_calls`)
+- [x] Auth: argon2 hashing, session cookie, login rate limit, CSRF header check, `create-user` CLI
+- [x] LLM client: profiles, routing (quick/deep, quota), semaphore with queue position, cache, accounting, schema validation with retry
+- [x] SSE helper with the event types `lt | queued | delta | done | error`
+- [x] `/health` checking db, ollama and languagetool
+- [x] `frontend/`: Svelte 5 + Vite + TS + Tailwind 4, `base=/assistant/`, login page, app shell, settings page
+- [x] Compose v2: `web`, `api`, `db`, `ollama`, `languagetool`; only `web` publishes a port; memory/CPU limits
+- [x] pytest setup (SQLite locally, `TEST_DATABASE_URL` for Postgres) with `FakeBackend`; ruff; Makefile targets
+- [x] Rewrite `CLAUDE.md` for v2
+- [ ] Run v2 on oci-server next to v1 and verify login + `/admin/llm-test` end to end
+- [ ] Host nginx: add `location /assistant/` → 127.0.0.1:8090 (needs owner approval)
 
 ## Phase 2 — Write and the mistake log
 
