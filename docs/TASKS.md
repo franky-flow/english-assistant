@@ -25,8 +25,8 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] pytest setup (SQLite locally, `TEST_DATABASE_URL` for Postgres) with `FakeBackend`; ruff; Makefile targets
 - [x] Rewrite `CLAUDE.md` for v2
 - [x] Run v2 on oci-server next to v1 and verify login + `/admin/llm-test` end to end (2026-11-12: warm first token 1.5 s; cold model load ~100 s, so the model is kept loaded and preloaded by ollama-init)
-- [ ] Install `rsync` on oci-server so `make sync`/`watch` work (needs owner approval; until then copy with tar over ssh)
-- [ ] Host nginx: add `location /assistant/` → 127.0.0.1:8090 (needs owner approval)
+- [x] Install `rsync` on oci-server (2026-11-13)
+- [x] Host nginx: `location /assistant/` → 127.0.0.1:8090; v2 bound to loopback with secure cookies (2026-11-13)
 
 ## Phase 2 — Write and the mistake log
 
