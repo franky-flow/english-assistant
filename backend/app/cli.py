@@ -23,6 +23,10 @@ def _read_password() -> str:
     # EA_PASSWORD allows non-interactive use (e.g. scripted setup); otherwise prompt twice.
     if pw := os.environ.get("EA_PASSWORD"):
         return pw
+    if not sys.stdin.isatty():
+        sys.exit(
+            "No terminal to read the password from: run with `ssh -t` and `docker compose exec` from a real terminal."
+        )
     pw = getpass.getpass("Password (min 10 chars): ")
     if pw != getpass.getpass("Repeat: "):
         sys.exit("Passwords do not match")

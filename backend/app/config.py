@@ -21,6 +21,8 @@ class Settings(BaseSettings):
     local_llm_extra: dict[str, Any] = Field(default_factory=lambda: {"reasoning_effort": "none"})
     local_llm_concurrency: int = 1
     local_llm_timeout_s: float = 180
+    # Seconds between checks that the local model is resident in Ollama (0 disables). See llm/warmup.py.
+    local_llm_keep_warm_s: float = 60
 
     cloud_llm_base_url: str = "https://openrouter.ai/api/v1"
     cloud_llm_api_key: str = ""
