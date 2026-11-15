@@ -30,13 +30,14 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 2 — Write and the mistake log
 
-- [ ] LanguageTool client (`motherTongue=es`) and instant underline in the editor
-- [ ] Write prompt and schema, error taxonomy enum, server-side diff
-- [ ] `entries` and `mistakes` tables; persist on `done`
-- [ ] UI: editor, streamed rendering (`partial-json`), diff view, error cards, "make cloze" button
-- [ ] Add the Write prompt to the benchmark set and tune it
-- [ ] Feed false-friend hints from the confusables list into the Write prompt (benchmark #5 and #7 are regression checks)
-- [ ] Validate the explanation language and retry if it drifts (gemma4 follows it 91% of the time)
+- [x] LanguageTool client (`motherTongue=es`) and instant underline in the editor (`/write/check`, debounced while typing)
+- [x] Write prompt and schema, error taxonomy enum, server-side diff
+- [x] `entries` and `mistakes` tables; persist on `done` (`entries.tsv` full-text search moves to phase 3 with History)
+- [x] UI: editor, streamed rendering (`partial-json`), diff view, error cards, mistake log page
+- [ ] "Make cloze" button on error cards: moved to phase 3 (needs the `cards` table)
+- [x] Benchmark the production prompt (`python -m app.write.bench`, see RESULTS.md): 83% exact, recall 0.75, explanations 100% Spanish, ~33 s
+- [x] False-friend hints in the prompt (41 entries). gemma4 still misses #5/#7 even with hints, so the result also shows fixed false-friend notes from the list. Retest with the cloud model.
+- [x] Validate the explanation language and retry once if it drifts (stopword vote; failed answers are not cached)
 
 ## Phase 3 — Lookup, Ask, cards, history
 

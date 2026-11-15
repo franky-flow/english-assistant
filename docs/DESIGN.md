@@ -79,28 +79,28 @@ class LLM:
 - **Cache.** Key: `sha256(task, prompt_version, profile.model, normalized_input, cefr_level, explain_lang)`. Hits return instantly and are never charged to cloud quota.
 - **Prompts.** Live in `backend/app/llm/prompts/<task>.md` with a `version:` header. Bumping the version invalidates that task's cache.
 - **Accounting.** The `llm_calls` table records profile, model, task, tokens, latency, cost (from OpenRouter usage), and cache hits.
-- **Model notes** (from [benchmarks/RESULTS.md](benchmarks/RESULTS.md)). Local model `gemma4:e4b`; every request sends `reasoning_effort: "none"` (thinking otherwise costs minutes per request). A Modelfile pins `num_thread 3` (configurable): on 4 cores, oversubscribing threads makes generation about 10× slower. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=-1` (cold load takes ~100 s; ollama-init preloads). Expect about 7 s to first token and about 28 s per correction.
+- **Model notes** (from [benchmarks/RESULTS.md](benchmarks/RESULTS.md)). Local model `gemma4:e4b`; every request sends `reasoning_effort: "none"` (thinking otherwise costs minutes per request). A Modelfile pins `num_thread 3` (configurable): on 4 cores, oversubscribing threads makes generation about 10× slower. `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_MAX_LOADED_MODELS=1`, `OLLAMA_KEEP_ALIVE=-1` (cold load takes ~100 s; the API reloads the model if it is missing, see `app/llm/warmup.py`). Expect about 7 s to first token and about 28 s per correction.
 
 ## 5. Features
 
 ### 5.1 Write (correction)
 
 1. **Instant (< 1 s):** LanguageTool `/v2/check` with `motherTongue=es`. Matches are underlined in the editor right away.
-2. **LLM (streamed):** the input is the text, the LanguageTool matches as hints, and the user's level and language. Output schema:
+2. **LLM (streamed):** the input is the text, the LanguageTool matches as hints, false-friend hints (`app/write/false_friends.py`, matched against the text), and the user's level and language. Output schema (`app/write/schema.py`, the same shape benchmarked in phase 0):
 
 ```json
 {
   "corrected": "string",
   "errors": [
     {"original": "string", "correction": "string",
-     "category": "<taxonomy>", "explanation": "string (in explain_lang, at CEFR level)",
-     "tip": "string | null"}
+     "category": "<taxonomy>", "explanation": "string (in explain_lang, at CEFR level)"}
   ],
-  "overall_feedback": "string",
-  "natural_rewrite": "string | null"
+  "overall_feedback": "string"
 }
 ```
 
+   `tip` and `natural_rewrite` were dropped: each output token costs about 0.13 s on the local CPU. They can return as deep-mode extras.
+   The explanation language is checked with a stopword vote (`app/write/langcheck.py`); if it is wrong, the model gets one retry with feedback. An answer that still fails is shown but not cached.
 3. The server computes a word-level diff with `difflib`; the LLM does not produce it.
 4. Each error becomes a `mistakes` row. The user can turn any error into a cloze card with one click (or automatically, depending on a setting).
 
@@ -168,7 +168,7 @@ users(id, username UNIQUE, password_hash, display_name, is_admin, is_active,
 sessions(id, user_id FK, token_hash UNIQUE, expires_at, created_at, user_agent)
 entries(id, user_id FK, kind[write|lookup|ask], input TEXT, output JSONB,
         profile, model, cached BOOL, created_at, tsv TSVECTOR)
-mistakes(id, user_id FK, entry_id FK, category, original, correction, created_at)
+mistakes(id, user_id FK, entry_id FK, category, original, correction, explanation, created_at)
 cards(id, user_id FK, type, front, back, extra JSONB,
       source_entry_id FK NULL, content_item_id FK NULL,
       due, stability, difficulty, state, reps, lapses, last_review,
@@ -188,7 +188,9 @@ Indexes: `cards(user_id, due) WHERE NOT suspended`, `mistakes(user_id, created_a
 |---|---|---|
 | POST | `/auth/login`, `/auth/logout` · GET `/auth/me` | session cookie |
 | PATCH | `/me/settings` | level, language, mode |
-| POST | `/write` | SSE: `lt` → `queued` → `delta`… → `done` (final JSON and diff) |
+| POST | `/write` | SSE: `lt` → `queued` → `delta`… → `done` (final JSON, `diff`, `entry_id`) |
+| POST | `/write/check` | LanguageTool only, for underlining while typing |
+| GET | `/mistakes?category=&limit=` | mistake log: counts per category and recent items |
 | POST | `/lookup`, `/ask` | SSE, same event shape |
 | GET | `/entries?kind=&q=&cursor=` · GET `/entries/{id}` | history |
 | GET/POST/PATCH/DELETE | `/cards` | manual and one-click creation |

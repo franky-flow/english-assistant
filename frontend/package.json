@@ -19,5 +19,8 @@
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
     "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "partial-json": "^0.1.7"
   }
 }

@@ -7,12 +7,13 @@
   import ComingSoon from './routes/ComingSoon.svelte'
   import Home from './routes/Home.svelte'
   import Login from './routes/Login.svelte'
+  import Mistakes from './routes/Mistakes.svelte'
   import Settings from './routes/Settings.svelte'
+  import Write from './routes/Write.svelte'
 
   onMount(loadSession)
 
   const upcoming: Record<string, { title: string; phase: number; blurb: string }> = {
-    '/write': { title: 'Write', phase: 2, blurb: 'Get your English corrected, with each mistake explained at your level.' },
     '/lookup': { title: 'Lookup', phase: 3, blurb: 'Words and phrases in both directions, with examples and false friends.' },
     '/ask': { title: 'Ask', phase: 3, blurb: 'Grammar questions and word comparisons such as make vs do.' },
     '/review': { title: 'Review', phase: 4, blurb: 'Spaced-repetition review of your words and past mistakes.' },
@@ -30,6 +31,10 @@
     <main class="mx-auto max-w-3xl px-4 py-6">
       {#if route.path === '/'}
         <Home user={session.user} />
+      {:else if route.path === '/write'}
+        <Write user={session.user} />
+      {:else if route.path === '/mistakes'}
+        <Mistakes />
       {:else if route.path === '/settings'}
         <Settings user={session.user} />
       {:else if route.path === '/admin/llm' && session.user.is_admin}

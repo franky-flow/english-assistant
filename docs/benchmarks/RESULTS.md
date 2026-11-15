@@ -62,6 +62,22 @@ qwen3.5 and gemma4 think by default. That cost 10.8 min per sentence for qwen3.5
 4. Prompt improvement for later: the language instruction is followed 91% of the time. Validate the explanation language and retry, or translate, if it drifts.
 5. Production settings: a Modelfile with `PARAMETER num_thread 3`; `OLLAMA_NUM_PARALLEL=1`; `OLLAMA_MAX_LOADED_MODELS=1`; `OLLAMA_KEEP_ALIVE=-1` (cold load takes ~100 s; ollama-init preloads); memory limit 10 GB (gemma4:e4b uses about 7 GB loaded).
 
+## Phase 2: production Write prompt (2026-11-15)
+
+`python -m app.write.bench` inside the api container uses the exact `/write` messages, with LanguageTool notes, false-friend hints and the language retry. gemma4-ea, 3 threads, B1, Spanish:
+
+| | Phase 0 prompt | Production prompt v1 |
+|---|---|---|
+| Exact match | 87% | 83% |
+| Category recall / precision | 0.75 / 0.77 | 0.75 / 0.74 |
+| Explanations in Spanish | 91% | **100%** (no retries needed) |
+| Time to first token / total | 7.2 s / 27.7 s | 9.9 s / 32.9 s |
+
+- The longer prompt (hints, delimiters) adds about 3 s to first token and 5 s in total.
+- The language gain probably comes from the delimited user message: the hints rarely apply.
+- **False friends #5 and #7 are still missed**, even with explicit hints and a v2 wording that told the model to decide from context (tested on #5 to #7, no change). So the app shows fixed false-friend notes from the list instead of relying on the model. With the "embarrassed" hint, #6 became "I am very pregnant", which has the right meaning but is not natural.
+- #24 (register) and #27 (punctuation) remain acceptable alternatives.
+
 ## Reproduce
 
 ```sh

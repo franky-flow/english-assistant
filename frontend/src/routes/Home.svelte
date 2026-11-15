@@ -9,6 +9,7 @@
     { path: '/lookup', title: 'Lookup', text: 'Look up a word or phrase, English ⇄ Spanish.' },
     { path: '/ask', title: 'Ask', text: 'Ask a grammar question or compare two words.' },
     { path: '/review', title: 'Review', text: 'Practise the cards that are due today.' },
+    { path: '/mistakes', title: 'Mistake log', text: 'Every mistake from your texts, by category.' },
   ]
 </script>
 

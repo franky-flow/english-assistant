@@ -4,7 +4,7 @@ import hashlib
 import json
 import logging
 import time
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Callable
 from contextlib import aclosing
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -183,7 +183,14 @@ class LLMService:
         cache_input: dict[str, Any],
         user: User,
         mode: Mode | None = None,
+        check: Callable[[dict[str, Any]], str | None] | None = None,
     ) -> AsyncIterator[LLMEvent]:
+        """Stream one structured answer.
+
+        `check` runs on schema-valid output; if it returns a message, the model gets that message
+        as feedback and one retry (shared with the schema retry). An answer that still fails is returned
+        but not cached.
+        """
         profile, fallback = await self.choose_profile(user, mode or Mode(user.default_mode))
         key = cache_key(task, prompt_version, profile.model, cache_input)
 
@@ -201,6 +208,7 @@ class LLMService:
         usage: Any = None
         try:
             msgs = list(messages)
+            problem: str | None = None
             for attempt in range(2):
                 text_parts: list[str] = []
                 async for chunk in self.backend.stream(
@@ -224,7 +232,6 @@ class LLMService:
                 text = clean_json_text("".join(text_parts))
                 try:
                     data = schema.model_validate_json(text).model_dump(mode="json")
-                    break
                 except ValidationError as e:
                     if attempt == 1:
                         raise
@@ -240,6 +247,17 @@ class LLMService:
                             "Answer again with only valid JSON matching the schema.",
                         },
                     ]
+                    continue
+                problem = check(data) if check else None
+                if problem is None:
+                    break
+                if attempt == 1:
+                    # A valid answer with a soft problem beats an error: keep it.
+                    log.warning("task=%s profile=%s check still failing after retry: %s", task, profile.name, problem)
+                    break
+                log.warning("task=%s profile=%s check failed, retrying: %s", task, profile.name, problem)
+                yield Retrying("check_failed")
+                msgs = [*messages, {"role": "assistant", "content": text}, {"role": "user", "content": problem}]
         except Exception as e:  # noqa: BLE001 - any provider/validation failure becomes an error event
             log.exception("task=%s profile=%s failed", task, profile.name)
             await self._record(user.id, task, profile, usage=usage, started=started, ok=False, error=repr(e)[:500])
@@ -248,7 +266,8 @@ class LLMService:
         finally:
             gate.release()
 
-        await self._cache_put(key, task, data)
+        if problem is None:  # don't pin an answer that still failed its check
+            await self._cache_put(key, task, data)
         await self._record(user.id, task, profile, usage=usage, started=started)
         yield Done(data, profile.name, profile.model, cached=False, fallback_reason=fallback)
 

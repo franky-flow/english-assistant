@@ -12,8 +12,10 @@ from app.config import Settings, get_settings
 from app.csrf import RequireAjaxHeader
 from app.db import Database
 from app.health import router as health_router
+from app.languagetool import LanguageTool
 from app.llm.client import ChatBackend, LLMService, profiles_from_settings
 from app.llm.warmup import keep_warm, native_base_url
+from app.write.routes import router as write_router
 
 
 def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None = None) -> FastAPI:
@@ -28,6 +30,7 @@ def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None
         app.state.llm = LLMService(profiles_from_settings(settings), app.state.db.sessions, backend=llm_backend)
         app.state.login_limiter = LoginRateLimiter(settings.login_max_failures, settings.login_window_s)
         app.state.http = httpx.AsyncClient(timeout=5)
+        app.state.lt = LanguageTool(app.state.http, settings.languagetool_url)
         warm = None
         if llm_backend is None and settings.local_llm_keep_warm_s > 0:
             warm = asyncio.create_task(
@@ -54,6 +57,7 @@ def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None
     api.include_router(health_router)
     api.include_router(auth_router)
     api.include_router(admin_router)
+    api.include_router(write_router)
     app.include_router(api)
     app.add_middleware(RequireAjaxHeader, prefix=settings.api_prefix)
     return app
