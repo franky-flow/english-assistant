@@ -78,6 +78,20 @@ qwen3.5 and gemma4 think by default. That cost 10.8 min per sentence for qwen3.5
 - **False friends #5 and #7 are still missed**, even with explicit hints and a v2 wording that told the model to decide from context (tested on #5 to #7, no change). So the app shows fixed false-friend notes from the list instead of relying on the model. With the "embarrassed" hint, #6 became "I am very pregnant", which has the right meaning but is not natural.
 - #24 (register) and #27 (punctuation) remain acceptable alternatives.
 
+## Phase 3: Lookup and Ask (2026-11-17)
+
+Spot check on the server (gemma4:e4b, local), not a scored benchmark: Lookup `librería`, `actually`, `get over`, `darse cuenta`; Ask `since or for?`, `¿Cuándo uso el present perfect?`.
+
+| | Prompt v1 | Prompt v2 |
+|---|---|---|
+| Lookup total / output tokens | 46 s / 288 | 41–45 s / 274–297 |
+| Ask total / output tokens | 54 s / 313 | 39–43 s / 215–260 |
+
+- v1 wrote a Lookup definition in English for a Spanish user ("A shop that sells books."). The language check missed it because a one-line definition is too short to vote on. v2 says "written in $lang_name" in each field line; all v2 definitions and notes were in Spanish.
+- v1 Ask examples carried Spanish notes and asterisks; v2 asks for plain sentences and gets them.
+- False friends are good in Lookup (library/librería, actually/actualmente), unlike in Write.
+- Weak spots: "darse cuenta" labelled "phrasal verb"; the present perfect answer had a confusing sentence about *when*/*if*. Deep mode should do better.
+
 ## Reproduce
 
 ```sh

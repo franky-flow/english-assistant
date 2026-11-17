@@ -61,7 +61,7 @@
     {#each items as m (m.id)}
       <li>
         <p class="mb-1 text-xs text-slate-400">{fmt.format(new Date(m.created_at))}</p>
-        <ErrorCard error={m} />
+        <ErrorCard error={m} mistake={{ id: m.id, card_id: m.card_id }} />
       </li>
     {/each}
   </ul>

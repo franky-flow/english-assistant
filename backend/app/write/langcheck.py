@@ -5,9 +5,15 @@ stopword vote is enough to catch the misses (English-only explanations for a Spa
 """
 
 import re
+from collections.abc import Callable
+from typing import Any
+
+LANG_NAMES = {"es": "Spanish", "en": "English"}
 
 _WORD = re.compile(r"[a-záéíóúñü]+", re.I)
 _QUOTED = re.compile(r"[\"“'‘][^\"”'’]*[\"”'’]")
+# Markdown code and emphasis usually hold English examples (Ask answers).
+_MD_EXAMPLE = re.compile(r"`[^`]*`|\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_")
 
 STOPWORDS = {
     "es": {
@@ -75,7 +81,7 @@ STOPWORDS = {
 
 def detect(text: str) -> str | None:
     """'es', 'en', or None if there isn't enough signal. Quoted examples are ignored."""
-    words = [w.lower() for w in _WORD.findall(_QUOTED.sub(" ", text))]
+    words = [w.lower() for w in _WORD.findall(_QUOTED.sub(" ", _MD_EXAMPLE.sub(" ", text)))]
     scores = {lang: sum(w in sw for w in words) for lang, sw in STOPWORDS.items()}
     best = max(scores, key=lambda k: scores[k])
     other = min(scores, key=lambda k: scores[k])
@@ -88,3 +94,21 @@ def wrong_language(texts: list[str], expected: str) -> str | None:
     """Return the detected language if it clearly isn't `expected`, else None."""
     lang = detect(" ".join(texts))
     return lang if lang and lang != expected else None
+
+
+def language_check(
+    expected: str, pick: Callable[[dict[str, Any]], list[str]]
+) -> Callable[[dict[str, Any]], str | None]:
+    """A `check` for LLMService.stream_json: feedback for the model if the picked texts are in the wrong language."""
+
+    def check(data: dict[str, Any]) -> str | None:
+        if (got := wrong_language(pick(data), expected)) is None:
+            return None
+        want = LANG_NAMES[expected]
+        return (
+            f"Your explanations are in {LANG_NAMES[got]}, but they must be in {want}. "
+            f"Answer again with the same content, and write every explanation in {want} "
+            "(English examples stay in English)."
+        )
+
+    return check

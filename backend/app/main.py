@@ -6,15 +6,19 @@ import httpx
 from fastapi import APIRouter, FastAPI
 
 from app.admin.routes import router as admin_router
+from app.ask.routes import router as ask_router
 from app.auth.ratelimit import LoginRateLimiter
 from app.auth.routes import router as auth_router
+from app.cards.routes import router as cards_router
 from app.config import Settings, get_settings
 from app.csrf import RequireAjaxHeader
 from app.db import Database
 from app.health import router as health_router
+from app.history.routes import router as history_router
 from app.languagetool import LanguageTool
 from app.llm.client import ChatBackend, LLMService, profiles_from_settings
 from app.llm.warmup import keep_warm, native_base_url
+from app.lookup.routes import router as lookup_router
 from app.write.routes import router as write_router
 
 
@@ -57,7 +61,8 @@ def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None
     api.include_router(health_router)
     api.include_router(auth_router)
     api.include_router(admin_router)
-    api.include_router(write_router)
+    for r in (write_router, lookup_router, ask_router, cards_router, history_router):
+        api.include_router(r)
     app.include_router(api)
     app.add_middleware(RequireAjaxHeader, prefix=settings.api_prefix)
     return app

@@ -7,3 +7,38 @@
 html {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* Markdown answers from Ask (no typography plugin; keep it small). */
+.prose-answer {
+  @apply space-y-3 leading-relaxed text-slate-800;
+}
+.prose-answer ul {
+  @apply list-disc space-y-1 pl-5;
+}
+.prose-answer ol {
+  @apply list-decimal space-y-1 pl-5;
+}
+.prose-answer em {
+  @apply text-indigo-800;
+}
+.prose-answer strong {
+  @apply font-semibold;
+}
+.prose-answer code {
+  @apply rounded bg-slate-100 px-1 text-sm;
+}
+.prose-answer h1,
+.prose-answer h2,
+.prose-answer h3 {
+  @apply font-semibold;
+}
+.prose-answer table {
+  @apply w-full border-collapse text-sm;
+}
+.prose-answer th,
+.prose-answer td {
+  @apply border border-slate-200 px-2 py-1 text-left align-top;
+}
+.prose-answer th {
+  @apply bg-slate-50;
+}

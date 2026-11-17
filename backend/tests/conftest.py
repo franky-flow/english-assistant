@@ -10,6 +10,7 @@ import pytest
 from app.auth.security import hash_password
 from app.config import Settings
 from app.db import Base
+from app.languagetool import LTMatch
 from app.main import create_app
 from app.models import User
 
@@ -101,3 +102,29 @@ def parse_sse(body: str) -> list[tuple[str, Any]]:
         if data is not None:
             events.append((name, data))
     return events
+
+
+class FakeLT:
+    def __init__(self, matches: list[LTMatch] | None):
+        self.matches = matches
+        self.calls: list[str] = []
+
+    async def check(self, text: str) -> list[LTMatch] | None:
+        self.calls.append(text)
+        return self.matches
+
+
+LT_MATCH = LTMatch(
+    offset=2,
+    length=8,
+    message="Did you mean 'I agree'?",
+    replacements=["agree"],
+    rule_id="BE_AGREE",
+    category="GRAMMAR",
+)
+
+
+@pytest.fixture
+def lt(app) -> FakeLT:
+    app.state.lt = FakeLT([LT_MATCH])
+    return app.state.lt

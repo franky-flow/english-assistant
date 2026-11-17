@@ -102,7 +102,7 @@ class LLM:
    `tip` and `natural_rewrite` were dropped: each output token costs about 0.13 s on the local CPU. They can return as deep-mode extras.
    The explanation language is checked with a stopword vote (`app/write/langcheck.py`); if it is wrong, the model gets one retry with feedback. An answer that still fails is shown but not cached.
 3. The server computes a word-level diff with `difflib`; the LLM does not produce it.
-4. Each error becomes a `mistakes` row. The user can turn any error into a cloze card with one click (or automatically, depending on a setting).
+4. Each error becomes a `mistakes` row. The user can turn any error into a cloze card with one click ("Practise this", from the result, the mistake log or History), or automatically with the `auto_cloze` setting. The cloze (`app/cards/cloze.py`) blanks the correction inside its sentence of the corrected text and shows what the student wrote: `_____ with you. (not: "I am agree")` → `I agree with you.` The done event carries `mistakes: [{id, card_id}]`, aligned with `errors`.
 
 **Error taxonomy** (fixed, so statistics work): `article`, `preposition`, `verb_tense`, `verb_form`, `subject_verb_agreement`, `word_order`, `false_friend`, `collocation`, `word_choice`, `plural_countable`, `pronoun`, `spelling`, `punctuation`, `capitalization`, `register`, `other`.
 
@@ -112,7 +112,7 @@ class LLM:
 {
   "headword": "string", "direction": "en-es | es-en",
   "translations": ["string"], "part_of_speech": "string",
-  "meanings": [{"definition": "string", "register": "neutral|formal|informal|slang"}],
+  "meanings": [{"definition": "string", "style": "neutral|formal|informal|slang"}],
   "examples": [{"en": "string", "es": "string"}],
   "collocations": ["string"],
   "false_friends": [{"word": "string", "note": "string"}],
@@ -120,11 +120,11 @@ class LLM:
 }
 ```
 
-There's an "Add to deck" button. Cached results make repeated lookups instant for every user at the same level and language.
+`style` is the register (`register` would shadow a Pydantic attribute). The direction is `auto` (the model decides), `en-es` or `es-en`; the result offers to redo it the other way. Known false friends (`lookup_false_friends`, matched on the English word or its Spanish lookalike) are passed as hints. "Add to deck" makes a vocab card with the English term on the front. The cache key uses the lowercased query, so repeated lookups are instant for every user at the same level and language. Measured with prompt v2: about 43 s (≈280 output tokens; a third of them are JSON keys), with translations visible after about 10 s while streaming.
 
 ### 5.3 Ask (grammar questions, comparisons)
 
-Free-form question in, then `{answer_md, examples[], related_topics[], suggested_cards[]}` out. Suggested cards are added with one click. Pre-generated topics (5.5) are checked first, and the answer can link to them.
+Free-form question in, then `{answer_md, examples[], related_topics[], suggested_cards[{front, back}]}` out. The Markdown is rendered with `marked` and sanitized with DOMPurify. Suggested cards are added with one click (type `grammar`); related topics link to a new Ask. The language check ignores Markdown emphasis and code, where the English examples go. About 40 s per answer (≈240 output tokens). Pre-generated topics (5.5, phase 5) will be checked first, and the answer will link to them.
 
 ### 5.4 Review (spaced repetition)
 
@@ -149,7 +149,7 @@ Using cloud for this one-off batch job is recommended: it's a small one-time cos
 
 ### 5.7 History
 
-Every Write, Lookup and Ask is an `entries` row. History is searchable (Postgres full-text search on input) and filterable by kind. Opening an entry shows its stored output, with no LLM call. "Redo" runs it again.
+Every Write, Lookup and Ask is an `entries` row. History is searchable and filterable by kind, with cursor pagination on `id`. Search is Postgres full-text search on `to_tsvector('simple', input)` (GIN expression index `ix_entries_input_fts`; `simple` because inputs mix English and Spanish) OR'ed with `ILIKE` for partial words; SQLite (tests) uses `ILIKE` only. Accents are not folded (`libreria` doesn't find `librería`). Opening an entry shows its stored output with no LLM call; the Write diff and false-friend notes are recomputed. "Redo" opens the feature page with the same input. Deleting an entry deletes its mistakes; cards made from it stay (`ON DELETE SET NULL`).
 
 ## 6. Users and auth
 
@@ -167,11 +167,11 @@ users(id, username UNIQUE, password_hash, display_name, is_admin, is_active,
       cloud_allowed, cloud_daily_limit, created_at)
 sessions(id, user_id FK, token_hash UNIQUE, expires_at, created_at, user_agent)
 entries(id, user_id FK, kind[write|lookup|ask], input TEXT, output JSONB,
-        profile, model, cached BOOL, created_at, tsv TSVECTOR)
+        profile, model, cached BOOL, created_at)
 mistakes(id, user_id FK, entry_id FK, category, original, correction, explanation, created_at)
 cards(id, user_id FK, type, front, back, extra JSONB,
-      source_entry_id FK NULL, content_item_id FK NULL,
-      due, stability, difficulty, state, reps, lapses, last_review,
+      source_entry_id FK NULL, source_mistake_id FK NULL UNIQUE, content_item_id FK NULL (phase 5),
+      due, state, step, stability, difficulty, reps, lapses, last_review,   -- mirrors fsrs.Card
       suspended BOOL, created_at)
 review_logs(id, card_id FK, user_id FK, rating, reviewed_at, elapsed_days, state_before)
 content_items(id, kind, key UNIQUE(kind,key), level, data JSONB, version, updated_at)
@@ -180,7 +180,7 @@ llm_calls(id, user_id FK NULL, task, profile, model, tokens_in, tokens_out,
           latency_ms, cost_usd, cache_hit, ok, created_at)
 ```
 
-Indexes: `cards(user_id, due) WHERE NOT suspended`, `mistakes(user_id, created_at)`, `entries(user_id, created_at)`, GIN on `entries.tsv`.
+Indexes: `cards(user_id, due)`, `mistakes(user_id, created_at)`, `entries(user_id, created_at)`, GIN on `to_tsvector('simple', entries.input)` (Postgres only). SQLite runs with `PRAGMA foreign_keys=ON` so cascades behave as in Postgres.
 
 ## 8. API (prefix `/assistant/api`)
 
@@ -192,8 +192,9 @@ Indexes: `cards(user_id, due) WHERE NOT suspended`, `mistakes(user_id, created_a
 | POST | `/write/check` | LanguageTool only, for underlining while typing |
 | GET | `/mistakes?category=&limit=` | mistake log: counts per category and recent items |
 | POST | `/lookup`, `/ask` | SSE, same event shape |
-| GET | `/entries?kind=&q=&cursor=` · GET `/entries/{id}` | history |
-| GET/POST/PATCH/DELETE | `/cards` | manual and one-click creation |
+| GET | `/entries?kind=&q=&cursor=&limit=` · GET/DELETE `/entries/{id}` | history; detail adds `extra` (Write: `diff`, `false_friends`, `mistakes`) |
+| GET `/cards?type=&q=` · POST `/cards` · PATCH/DELETE `/cards/{id}` | cards | POST returns `{card, created}`; an existing card with the same type and front is returned instead of a duplicate |
+| POST | `/cards/from-mistake/{mistake_id}` | cloze card, one per mistake |
 | GET | `/reviews/due?until=` · POST `/reviews/batch` | offline sync |
 | GET | `/content/{kind}` · GET `/content/{kind}/{key}` | pre-generated content |
 | GET | `/progress/summary` | focus areas, streak, charts |

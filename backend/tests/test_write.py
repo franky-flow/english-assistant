@@ -1,14 +1,13 @@
 import httpx
-import pytest
 from sqlalchemy import func, select
 
-from app.languagetool import LanguageTool, LTMatch
+from app.languagetool import LanguageTool
 from app.models import Entry, Mistake
 from app.write.diff import word_diff
 from app.write.false_friends import find_false_friends
 from app.write.langcheck import detect, wrong_language
 from app.write.prompt import build_messages, prompt_version
-from tests.conftest import AJAX, PREFIX, login, make_user, parse_sse
+from tests.conftest import AJAX, PREFIX, FakeLT, login, make_user, parse_sse
 
 ES_ANSWER = {
     "corrected": "I agree with you.",
@@ -30,32 +29,6 @@ EN_ANSWER = {
     ],
     "overall_feedback": "Good job, there is only one typical error in the sentence.",
 }
-
-
-class FakeLT:
-    def __init__(self, matches: list[LTMatch] | None):
-        self.matches = matches
-        self.calls: list[str] = []
-
-    async def check(self, text: str) -> list[LTMatch] | None:
-        self.calls.append(text)
-        return self.matches
-
-
-LT_MATCH = LTMatch(
-    offset=2,
-    length=8,
-    message="Did you mean 'I agree'?",
-    replacements=["agree"],
-    rule_id="BE_AGREE",
-    category="GRAMMAR",
-)
-
-
-@pytest.fixture
-def lt(app) -> FakeLT:
-    app.state.lt = FakeLT([LT_MATCH])
-    return app.state.lt
 
 
 async def write(client, text="I am agree with you.", **kw):

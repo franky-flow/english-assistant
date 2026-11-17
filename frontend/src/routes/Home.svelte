@@ -10,6 +10,8 @@
     { path: '/ask', title: 'Ask', text: 'Ask a grammar question or compare two words.' },
     { path: '/review', title: 'Review', text: 'Practise the cards that are due today.' },
     { path: '/mistakes', title: 'Mistake log', text: 'Every mistake from your texts, by category.' },
+    { path: '/deck', title: 'My deck', text: 'The cards you are learning: add, edit or pause them.' },
+    { path: '/history', title: 'History', text: 'Everything you wrote, looked up or asked, searchable.' },
   ]
 </script>
 

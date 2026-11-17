@@ -1,7 +1,9 @@
 <script lang="ts">
+  import CardButton from './CardButton.svelte'
+  import { cardFromMistake, type MistakeRef } from './cards'
   import { categoryLabel, type WriteError } from './write'
 
-  let { error }: { error: Partial<WriteError> } = $props()
+  let { error, mistake }: { error: Partial<WriteError>; mistake?: MistakeRef } = $props()
 </script>
 
 <div class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
@@ -16,4 +18,9 @@
       <span class="font-medium text-emerald-700">{error.correction}</span>{/if}
   </div>
   {#if error.explanation}<p class="mt-2 text-sm text-slate-700">{error.explanation}</p>{/if}
+  {#if mistake}
+    <div class="mt-3">
+      <CardButton create={() => cardFromMistake(mistake.id)} label="Practise this" done={mistake.card_id !== null} />
+    </div>
+  {/if}
 </div>

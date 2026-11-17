@@ -34,17 +34,19 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] Write prompt and schema, error taxonomy enum, server-side diff
 - [x] `entries` and `mistakes` tables; persist on `done` (`entries.tsv` full-text search moves to phase 3 with History)
 - [x] UI: editor, streamed rendering (`partial-json`), diff view, error cards, mistake log page
-- [ ] "Make cloze" button on error cards: moved to phase 3 (needs the `cards` table)
+- [x] "Make cloze" button on error cards: done in phase 3 ("Practise this")
 - [x] Benchmark the production prompt (`python -m app.write.bench`, see RESULTS.md): 83% exact, recall 0.75, explanations 100% Spanish, ~33 s
 - [x] False-friend hints in the prompt (41 entries). gemma4 still misses #5/#7 even with hints, so the result also shows fixed false-friend notes from the list. Retest with the cloud model.
 - [x] Validate the explanation language and retry once if it drifts (stopword vote; failed answers are not cached)
 
 ## Phase 3 — Lookup, Ask, cards, history
 
-- [ ] Lookup prompt and schema; UI with "Add to deck"
-- [ ] Ask prompt and schema; markdown rendering; suggested cards
-- [ ] `cards` table and CRUD; automatic cloze from mistakes (per-user setting)
-- [ ] History: list, full-text search, open stored output, redo
+- [x] Lookup prompt and schema; UI with "Add to deck" (direction auto/en-es/es-en, false-friend hints, ~43 s)
+- [x] Ask prompt and schema; markdown rendering (marked + DOMPurify); suggested cards (~40 s)
+- [x] `cards` table (FSRS columns ready for phase 4) and CRUD; Deck page; cloze from mistakes, one click or automatic (`auto_cloze`)
+- [x] History: list, full-text search (GIN expression index), open stored output, redo, delete
+- [ ] Accent-insensitive search (`unaccent`), if it turns out to matter
+- [ ] Lookup/Ask latency: ~40% of output tokens are JSON keys; try shorter keys or a cloud default if it feels slow
 
 ## Phase 4 — Review and progress
 

@@ -7,21 +7,27 @@ function current(): string {
   return path.replace(/\/$/, '') || '/'
 }
 
-export const route = $state({ path: current() })
+export const route = $state({ path: current(), query: new URLSearchParams(location.search) })
 
+function sync(): void {
+  route.path = current()
+  route.query = new URLSearchParams(location.search)
+}
+
+/** `path` may include a query string, e.g. "/lookup?q=library". */
 export function navigate(path: string, replace = false): void {
   const url = `${BASE}${path === '/' ? '/' : path}`
   if (replace) history.replaceState(null, '', url)
   else history.pushState(null, '', url)
-  route.path = current()
-  window.scrollTo(0, 0)
+  sync()
+  if (!replace) window.scrollTo(0, 0)
 }
 
 export function href(path: string): string {
   return `${BASE}${path}`
 }
 
-window.addEventListener('popstate', () => (route.path = current()))
+window.addEventListener('popstate', sync)
 
 // Intercept same-origin <a href="/assistant/..."> clicks so links don't reload the page.
 document.addEventListener('click', (e) => {
@@ -30,5 +36,5 @@ document.addEventListener('click', (e) => {
   if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return
   if (!a.pathname.startsWith(`${BASE}/`) && a.pathname !== BASE) return
   e.preventDefault()
-  navigate(a.pathname.slice(BASE.length) || '/')
+  navigate((a.pathname.slice(BASE.length) || '/') + a.search)
 })

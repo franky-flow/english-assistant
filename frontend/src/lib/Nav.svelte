@@ -11,6 +11,12 @@
     { path: '/ask', label: 'Ask', icon: '?' },
     { path: '/review', label: 'Review', icon: '↻' },
   ]
+  // Desktop only; on mobile these are reached from Home.
+  const extra = [
+    { path: '/deck', label: 'Deck' },
+    { path: '/history', label: 'History' },
+    { path: '/progress', label: 'Progress' },
+  ]
 </script>
 
 <!-- Desktop: top bar -->
@@ -25,7 +31,14 @@
           : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
       >
     {/each}
-    <a href={href('/progress')} class="rounded-md px-3 py-1.5 text-sm text-slate-600 hover:bg-slate-100">Progress</a>
+    {#each extra as item (item.path)}
+      <a
+        href={href(item.path)}
+        class="rounded-md px-3 py-1.5 text-sm {route.path.startsWith(item.path)
+          ? 'bg-indigo-50 font-medium text-indigo-700'
+          : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
+      >
+    {/each}
     <a href={href('/settings')} class="ml-auto rounded-md px-3 py-1.5 text-sm text-slate-600 hover:bg-slate-100"
       >{user.display_name}</a
     >

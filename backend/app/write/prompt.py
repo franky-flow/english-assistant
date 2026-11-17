@@ -3,9 +3,9 @@
 from app.languagetool import LTMatch
 from app.llm import prompts
 from app.write.false_friends import FalseFriend, hint_lines
+from app.write.langcheck import LANG_NAMES
 from app.write.schema import ErrorCategory
 
-LANG_NAMES = {"es": "Spanish", "en": "English"}
 MAX_LT_HINTS = 12
 
 

@@ -1,7 +1,7 @@
 from datetime import datetime
 from enum import StrEnum
 
-from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Index, Integer, String, Text
+from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Index, Integer, String, Text, text
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db import Base, JSONType, utcnow
@@ -92,7 +92,13 @@ class Entry(Base):
     """One Write/Lookup/Ask request and its final answer: the user's history."""
 
     __tablename__ = "entries"
-    __table_args__ = (Index("ix_entries_user_created", "user_id", "created_at"),)
+    __table_args__ = (
+        Index("ix_entries_user_created", "user_id", "created_at"),
+        # Full-text search for History. Postgres only; SQLite (tests) falls back to LIKE.
+        Index("ix_entries_input_fts", text("to_tsvector('simple', input)"), postgresql_using="gin").ddl_if(
+            dialect="postgresql"
+        ),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
@@ -118,4 +124,38 @@ class Mistake(Base):
     original: Mapped[str] = mapped_column(Text)
     correction: Mapped[str] = mapped_column(Text)
     explanation: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class CardType(StrEnum):
+    vocab = "vocab"
+    cloze = "cloze"  # made from a mistake
+    phrasal_verb = "phrasal_verb"
+    grammar = "grammar"
+
+
+class Card(Base):
+    """A review card. The scheduling columns mirror fsrs.Card so "due now" is one indexed query (phase 4)."""
+
+    __tablename__ = "cards"
+    __table_args__ = (Index("ix_cards_user_due", "user_id", "due"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    type: Mapped[str] = mapped_column(String(16))
+    front: Mapped[str] = mapped_column(Text)
+    back: Mapped[str] = mapped_column(Text)
+    extra: Mapped[dict] = mapped_column(JSONType, default=dict)
+    source_entry_id: Mapped[int | None] = mapped_column(ForeignKey("entries.id", ondelete="SET NULL"))
+    # Unique: one cloze card per mistake (NULLs don't collide in Postgres or SQLite).
+    source_mistake_id: Mapped[int | None] = mapped_column(ForeignKey("mistakes.id", ondelete="SET NULL"), unique=True)
+    due: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    state: Mapped[int] = mapped_column(Integer, default=1)  # fsrs.State: 1 learning, 2 review, 3 relearning
+    step: Mapped[int | None] = mapped_column(Integer, default=0)
+    stability: Mapped[float | None] = mapped_column(Float)
+    difficulty: Mapped[float | None] = mapped_column(Float)
+    reps: Mapped[int] = mapped_column(Integer, default=0)
+    lapses: Mapped[int] = mapped_column(Integer, default=0)
+    last_review: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    suspended: Mapped[bool] = mapped_column(Boolean, default=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)

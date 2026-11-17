@@ -5,16 +5,19 @@ from fastapi import APIRouter, Query, Request
 from fastapi.sse import EventSourceResponse
 from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import func, select
+from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.auth.deps import DB, CurrentUser
+from app.cards.routes import cloze_from_mistake
+from app.db import as_utc
+from app.entries import stream_task
 from app.languagetool import LTMatch
-from app.llm.client import Done
-from app.models import Entry, EntryKind, Mistake, Mode, User
-from app.sse import llm_event_to_sse, sse
+from app.models import Card, Entry, EntryKind, Mistake, Mode, User
+from app.sse import sse
 from app.write.diff import word_diff
-from app.write.false_friends import find_false_friends
-from app.write.langcheck import wrong_language
-from app.write.prompt import LANG_NAMES, build_messages, prompt_version
+from app.write.false_friends import FalseFriend, find_false_friends
+from app.write.langcheck import language_check as _language_check
+from app.write.prompt import build_messages, prompt_version
 from app.write.schema import ErrorCategory, WriteOut
 
 router = APIRouter()
@@ -45,17 +48,7 @@ class CheckOut(BaseModel):
 
 
 def language_check(expected: str):
-    def check(data: dict[str, Any]) -> str | None:
-        texts = [e["explanation"] for e in data["errors"]] + [data["overall_feedback"]]
-        if (got := wrong_language(texts, expected)) is None:
-            return None
-        want = LANG_NAMES[expected]
-        return (
-            f"Your explanations are in {LANG_NAMES[got]}, but they must be in {want}. "
-            f"Answer again with the same corrections, and write every explanation and the overall feedback in {want}."
-        )
-
-    return check
+    return _language_check(expected, lambda d: [e["explanation"] for e in d["errors"]] + [d["overall_feedback"]])
 
 
 def clean_result(data: dict[str, Any]) -> dict[str, Any]:
@@ -64,32 +57,30 @@ def clean_result(data: dict[str, Any]) -> dict[str, Any]:
     return {**data, "errors": errors}
 
 
-async def save_entry(request: Request, user: User, text: str, ev: Done) -> int:
-    async with request.app.state.db.sessions() as s:
-        entry = Entry(
-            user_id=user.id,
-            kind=EntryKind.write,
-            input=text,
-            output=ev.data,
-            profile=ev.profile,
-            model=ev.model,
-            cached=ev.cached,
-        )
-        s.add(entry)
-        await s.flush()
-        for e in ev.data["errors"]:
-            s.add(
-                Mistake(
-                    user_id=user.id,
-                    entry_id=entry.id,
-                    category=e["category"],
-                    original=e["original"],
-                    correction=e["correction"],
-                    explanation=e["explanation"],
-                )
+def false_friend_notes(false_friends: list[FalseFriend]) -> list[dict[str, str]]:
+    # Shown as fixed notes: the local model misses most false friends even with hints.
+    return [{k: v for k, v in asdict(ff).items() if k != "forms"} for ff in false_friends]
+
+
+def write_on_save(user: User):
+    async def on_save(s: AsyncSession, entry: Entry) -> dict[str, Any]:
+        out = []
+        for e in entry.output["errors"]:
+            m = Mistake(
+                user_id=user.id,
+                entry_id=entry.id,
+                category=e["category"],
+                original=e["original"],
+                correction=e["correction"],
+                explanation=e["explanation"],
             )
-        await s.commit()
-        return entry.id
+            s.add(m)
+            await s.flush()
+            card = await cloze_from_mistake(s, user.id, m, entry.output["corrected"]) if user.auto_cloze else None
+            out.append({"id": m.id, "card_id": card.id if card else None})
+        return {"mistakes": out}  # aligned with result.errors
+
+    return on_save
 
 
 @router.post("/write", response_class=EventSourceResponse)
@@ -100,29 +91,25 @@ async def write(body: WriteIn, request: Request, user: CurrentUser):
     yield sse("lt", {"available": matches is not None, "matches": [m.model_dump() for m in matches or []]})
 
     false_friends = find_false_friends(text)
-    messages = build_messages(text, user.cefr_level, user.explain_lang, matches or [], false_friends)
-    async for ev in request.app.state.llm.stream_json(
-        task="write",
+    async for ev in stream_task(
+        request,
+        user,
+        kind=EntryKind.write,
+        text=text,
         prompt_version=prompt_version(),
-        messages=messages,
+        messages=build_messages(text, user.cefr_level, user.explain_lang, matches or [], false_friends),
         schema=WriteOut,
         cache_input={"text": text, "level": user.cefr_level, "lang": user.explain_lang},
-        user=user,
         mode=body.mode,
         check=language_check(user.explain_lang),
+        clean=clean_result,
+        on_save=write_on_save(user),
+        done_extra=lambda data: {
+            "diff": word_diff(text, data["corrected"]),
+            "false_friends": false_friend_notes(false_friends),
+        },
     ):
-        if isinstance(ev, Done):
-            ev.data = clean_result(ev.data)
-            entry_id = await save_entry(request, user, text, ev)
-            extra = {
-                "entry_id": entry_id,
-                "diff": word_diff(text, ev.data["corrected"]),
-                # Shown as fixed notes: the local model misses most false friends even with hints.
-                "false_friends": [{k: v for k, v in asdict(ff).items() if k != "forms"} for ff in false_friends],
-            }
-            yield llm_event_to_sse(ev, extra)
-        else:
-            yield llm_event_to_sse(ev)
+        yield ev
 
 
 @router.post("/write/check", response_model=CheckOut)
@@ -142,6 +129,7 @@ class MistakeOut(BaseModel):
     correction: str
     explanation: str
     created_at: str
+    card_id: int | None
 
 
 class MistakesOut(BaseModel):
@@ -165,10 +153,10 @@ async def list_mistakes(
             )
         ).all()
     )
-    q = select(Mistake).where(Mistake.user_id == user.id)
+    q = select(Mistake, Card.id).outerjoin(Card, Card.source_mistake_id == Mistake.id).where(Mistake.user_id == user.id)
     if category:
         q = q.where(Mistake.category == category)
-    rows = (await db.scalars(q.order_by(Mistake.created_at.desc(), Mistake.id.desc()).limit(limit))).all()
+    rows = (await db.execute(q.order_by(Mistake.created_at.desc(), Mistake.id.desc()).limit(limit))).all()
     items = [
         MistakeOut(
             id=m.id,
@@ -177,8 +165,9 @@ async def list_mistakes(
             original=m.original,
             correction=m.correction,
             explanation=m.explanation,
-            created_at=m.created_at.isoformat(),
+            created_at=as_utc(m.created_at).isoformat(),
+            card_id=card_id,
         )
-        for m in rows
+        for m, card_id in rows
     ]
     return MistakesOut(counts=counts, items=items)

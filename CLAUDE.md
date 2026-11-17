@@ -26,11 +26,14 @@ Always run Python through `env -u PYTHONPATH`: the shell has ROS Jazzy on `PYTHO
 - `backend/app/`: FastAPI. `main.py` is the app factory (`create_app(settings, llm_backend)`); all routes sit under `/assistant/api`.
   - `auth/`: argon2 passwords, session cookie (`ea_session`, hashed in the DB, 30-day sliding expiry), login rate limit, `deps.py` (`DB`, `CurrentUser`, `AdminUser`).
   - `llm/client.py`: `LLMService.stream_json(...)` is the only way to call a model. It handles routing (quick = local Ollama, deep = cloud via OpenRouter if allowed and under quota), the FIFO `Gate` with queue position, strict JSON-schema output with one retry, the cache (`llm_cache`) and accounting (`llm_calls`).
+  - `entries.py`: `stream_task(...)` runs one LLM task as SSE and saves the answer as an `entries` row (History); Write, Lookup and Ask all use it. `on_save` adds rows in the same transaction (Write: mistakes, auto-cloze cards).
+  - `write/`, `lookup/`, `ask/`: one folder per feature (schema, prompt building, routes). Prompts are `llm/prompts/<task>.md`; bump `version:` when you change one (it is part of the cache key).
+  - `cards/`: CRUD and `cloze.py` (mistake → cloze card). `history/`: list, search, detail, delete.
   - `sse.py`: maps LLM events to the SSE event names `lt | queued | delta | retry | done | error`. Routes use `response_class=EventSourceResponse` and `yield`.
   - `csrf.py`: every non-GET request under the API prefix must carry `X-Requested-With`.
   - `cli.py`: `python -m app.cli create-user|set-password|list-users`.
 - `backend/alembic/`: migrations. They must work on both Postgres (prod) and SQLite (tests), so use `app.db.JSONType` and `as_utc()`.
-- `frontend/src/`: Svelte 5 (runes) + Vite + Tailwind 4, base `/assistant/`. `lib/api.ts` (fetch + types), `lib/sse.ts` (POST SSE parser), `lib/session.svelte.ts`, `lib/router.svelte.ts` (tiny history router), `routes/*.svelte`.
+- `frontend/src/`: Svelte 5 (runes) + Vite + Tailwind 4, base `/assistant/`. `lib/api.ts` (fetch + types), `lib/sse.ts` (POST SSE parser), `lib/task.svelte.ts` (`StreamTask`: queue/stream/done state for one LLM request), result views reused by History (`WriteResultView`, `LookupView`, `AskView`), `lib/session.svelte.ts`, `lib/router.svelte.ts` (tiny history router), `routes/*.svelte`.
 - `deployment/`: `compose.yml` (db, api, web, ollama, ollama-init, languagetool), `compose.dev.yml`, `ollama-init.sh`, `.env.example`.
 
 ## Rules that matter

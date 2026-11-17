@@ -6,6 +6,7 @@ and the model decides whether the student used it with the Spanish meaning.
 """
 
 import re
+import unicodedata
 from dataclasses import dataclass
 
 
@@ -98,3 +99,18 @@ def hint_lines(found: list[FalseFriend]) -> list[str]:
         f'"{ff.word}" means "{ff.means}" in English. If the student meant "{ff.trap}", the English is: {ff.instead}.'
         for ff in found
     ]
+
+
+def _fold(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn").strip()
+
+
+_TRAPS = [(ff, _fold(re.sub(r"\(.*?\)", "", ff.trap))) for ff in FALSE_FRIENDS]
+
+
+def lookup_false_friends(term: str) -> list[FalseFriend]:
+    """False friends relevant to a looked-up term: the English word itself, or its Spanish lookalike."""
+    folded = _fold(term)
+    by_trap = [ff for ff, trap in _TRAPS if trap == folded]
+    by_word = [ff for ff, pat in _PATTERNS if pat.fullmatch(term.strip())]
+    return list(dict.fromkeys(by_word + by_trap))

@@ -21,6 +21,8 @@
     "vite": "^8.3.6"
   },
   "dependencies": {
+    "dompurify": "^3.4.18",
+    "marked": "^18.2.1",
     "partial-json": "^0.1.7"
   }
 }

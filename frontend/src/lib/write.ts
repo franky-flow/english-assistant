@@ -73,6 +73,7 @@ export interface Mistake extends WriteError {
   id: number
   entry_id: number
   created_at: string
+  card_id: number | null
 }
 
 export interface FalseFriendNote {
