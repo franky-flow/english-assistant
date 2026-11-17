@@ -50,11 +50,13 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 4 — Review and progress
 
-- [ ] FSRS scheduling with `fsrs`; `review_logs`
-- [ ] `/reviews/due`, `/reviews/batch` (timestamp-ordered replay)
-- [ ] Review UI (keyboard and touch), with the four ratings
-- [ ] Progress: focus categories, streak, mistakes-per-category chart, vocabulary growth
-- [ ] Home dashboard: due count, focus areas, quick actions
+- [x] FSRS scheduling with `fsrs`; `review_logs`
+- [x] `/reviews/due`, `/reviews/batch` (timestamp-ordered replay)
+- [x] Review UI (keyboard and touch), with the four ratings
+- [x] Progress: focus categories, streak, mistakes-per-category chart, vocabulary growth
+- [x] Home dashboard: due count, focus areas, quick actions
+- [ ] Daily limit on new cards, if auto-cloze makes sessions too long
+- [ ] Offline "Hard"/"Good" on a new card does not bring it back in the same session (no schedule until sync); fine for phase 4, revisit with the IndexedDB queue
 
 ## Phase 5 — Pre-generated content
 

@@ -29,11 +29,12 @@ Always run Python through `env -u PYTHONPATH`: the shell has ROS Jazzy on `PYTHO
   - `entries.py`: `stream_task(...)` runs one LLM task as SSE and saves the answer as an `entries` row (History); Write, Lookup and Ask all use it. `on_save` adds rows in the same transaction (Write: mistakes, auto-cloze cards).
   - `write/`, `lookup/`, `ask/`: one folder per feature (schema, prompt building, routes). Prompts are `llm/prompts/<task>.md`; bump `version:` when you change one (it is part of the cache key).
   - `cards/`: CRUD and `cloze.py` (mistake → cloze card). `history/`: list, search, detail, delete.
+  - `reviews/`: FSRS (`scheduler.py` maps `cards` columns ↔ `fsrs.Card`), `/reviews/due`, `/reviews/batch` (idempotent by `client_id`). `progress/`: `/progress/summary` (streak, focus areas, weekly charts in the user's `tz`).
   - `sse.py`: maps LLM events to the SSE event names `lt | queued | delta | retry | done | error`. Routes use `response_class=EventSourceResponse` and `yield`.
   - `csrf.py`: every non-GET request under the API prefix must carry `X-Requested-With`.
   - `cli.py`: `python -m app.cli create-user|set-password|list-users`.
 - `backend/alembic/`: migrations. They must work on both Postgres (prod) and SQLite (tests), so use `app.db.JSONType` and `as_utc()`.
-- `frontend/src/`: Svelte 5 (runes) + Vite + Tailwind 4, base `/assistant/`. `lib/api.ts` (fetch + types), `lib/sse.ts` (POST SSE parser), `lib/task.svelte.ts` (`StreamTask`: queue/stream/done state for one LLM request), result views reused by History (`WriteResultView`, `LookupView`, `AskView`), `lib/session.svelte.ts`, `lib/router.svelte.ts` (tiny history router), `routes/*.svelte`.
+- `frontend/src/`: Svelte 5 (runes) + Vite + Tailwind 4, base `/assistant/`. `lib/api.ts` (fetch + types), `lib/sse.ts` (POST SSE parser), `lib/task.svelte.ts` (`StreamTask`: queue/stream/done state for one LLM request), result views reused by History (`WriteResultView`, `LookupView`, `AskView`), `lib/reviews.ts` (rating queue in localStorage, flushed as batches), `lib/progress.ts`, `lib/Columns.svelte` (one-hue column chart), `lib/session.svelte.ts`, `lib/router.svelte.ts` (tiny history router), `routes/*.svelte`.
 - `deployment/`: `compose.yml` (db, api, web, ollama, ollama-init, languagetool), `compose.dev.yml`, `ollama-init.sh`, `.env.example`.
 
 ## Rules that matter

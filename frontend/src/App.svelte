@@ -2,10 +2,10 @@
   import { onMount } from 'svelte'
   import Nav from './lib/Nav.svelte'
   import { route } from './lib/router.svelte'
+  import { startReviewSync } from './lib/reviews'
   import { loadSession, session } from './lib/session.svelte'
   import AdminLLM from './routes/AdminLLM.svelte'
   import Ask from './routes/Ask.svelte'
-  import ComingSoon from './routes/ComingSoon.svelte'
   import Deck from './routes/Deck.svelte'
   import Entry from './routes/Entry.svelte'
   import History from './routes/History.svelte'
@@ -13,15 +13,19 @@
   import Login from './routes/Login.svelte'
   import Lookup from './routes/Lookup.svelte'
   import Mistakes from './routes/Mistakes.svelte'
+  import Progress from './routes/Progress.svelte'
+  import Review from './routes/Review.svelte'
   import Settings from './routes/Settings.svelte'
   import Write from './routes/Write.svelte'
 
   onMount(loadSession)
 
-  const upcoming: Record<string, { title: string; phase: number; blurb: string }> = {
-    '/review': { title: 'Review', phase: 4, blurb: 'Spaced-repetition review of your words and past mistakes.' },
-    '/progress': { title: 'Progress', phase: 4, blurb: 'Your recurring mistakes and what to focus on next.' },
-  }
+  // Ratings answered offline are sent from any page, not only from Review.
+  $effect(() => {
+    const id = session.user?.id
+    if (id !== undefined) return startReviewSync(id)
+  })
+
 </script>
 
 {#if session.loading}
@@ -46,14 +50,16 @@
         <History />
       {:else if route.path === '/history/entry'}
         <Entry />
+      {:else if route.path === '/review'}
+        <Review user={session.user} />
+      {:else if route.path === '/progress'}
+        <Progress />
       {:else if route.path === '/deck'}
         <Deck />
       {:else if route.path === '/settings'}
         <Settings user={session.user} />
       {:else if route.path === '/admin/llm' && session.user.is_admin}
         <AdminLLM />
-      {:else if upcoming[route.path]}
-        <ComingSoon {...upcoming[route.path]} />
       {:else}
         <p class="text-slate-500">Page not found.</p>
       {/if}

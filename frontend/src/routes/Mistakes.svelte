@@ -1,12 +1,13 @@
 <script lang="ts">
+  import { untrack } from 'svelte'
   import { api } from '../lib/api'
   import ErrorCard from '../lib/ErrorCard.svelte'
-  import { href } from '../lib/router.svelte'
+  import { href, route } from '../lib/router.svelte'
   import { categoryLabel, type Mistake } from '../lib/write'
 
   let counts = $state<Record<string, number>>({})
   let items = $state<Mistake[]>([])
-  let category = $state<string | null>(null)
+  let category = $state<string | null>(untrack(() => route.query.get('category'))) // Progress links here
   let loading = $state(true)
   let error = $state('')
 

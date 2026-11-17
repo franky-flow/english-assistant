@@ -129,8 +129,10 @@ Free-form question in, then `{answer_md, examples[], related_topics[], suggested
 ### 5.4 Review (spaced repetition)
 
 - **Card types:** `vocab` (front/back), `cloze` (made from a mistake: "I'm agree" → "I ___ (agree)"), `phrasal_verb`, `grammar`.
-- **Scheduling:** FSRS via `fsrs`, with ratings Again/Hard/Good/Easy. Card state is stored in columns (`due`, `stability`, `difficulty`, `state`, `reps`, `lapses`, `last_review`) so "due today" is just an indexed query.
-- **Offline:** the PWA downloads the due queue (plus the next 24 h) into IndexedDB. Reviews are queued locally with their client timestamps. `POST /reviews/batch` replays them on the server in timestamp order. The server state is authoritative.
+- **Scheduling:** FSRS via `fsrs` (`app/reviews/scheduler.py`: desired retention 0.9, learning steps 1 and 10 min, fuzzing on), with ratings Again/Hard/Good/Easy. Card state is stored in columns (`due`, `stability`, `difficulty`, `state`, `step`, `reps`, `lapses`, `last_review`) so "due today" is just an indexed query. `/reviews/due` returns, for each card, the interval each rating would give (computed without fuzzing) for the button labels. Suspended cards are never due.
+- **Sync:** every rating carries a client-generated `client_id` (unique per user) and its client timestamp. `POST /reviews/batch` sorts by timestamp and replays; ids already applied come back as `duplicate`, so retrying a batch is safe. Timestamps more than 5 min in the future are treated as now, and ones older than the card's last review are moved up to it (FSRS needs time to move forward). The server state is authoritative.
+- **Session (phase 4):** the Review page rates one card at a time through a localStorage queue (one per user, since family members share devices) flushed after every answer, so a dropped connection loses nothing. Cards whose new due time is within 20 min (learning steps) come back in the same session. Keyboard: Space/Enter shows the answer, 1–4 rate.
+- **Offline (phase 6):** the PWA downloads the due queue (plus the next 24 h, `until=`) into IndexedDB and uses the same batch endpoint.
 
 ### 5.5 Pre-generated content
 
@@ -144,8 +146,11 @@ Using cloud for this one-off batch job is recommended: it's a small one-time cos
 
 ### 5.6 Progress
 
-- Mistakes per category over time (weekly). Top 3 "focus" categories (frequent and not decreasing) are shown on the home page, each linking to its grammar topic.
-- Review streak, cards due, cards mature (stability > 21 days), plus a vocabulary growth chart.
+`GET /progress/summary?tz=` buckets days and weeks in the user's time zone (sent by the browser), in Python; per-user volumes are small.
+
+- Mistakes per category per week (8 weeks), shown as a heatmap. **Focus:** the top 3 categories by `2 × last 14 days + previous 14 days` whose count is not decreasing (if all are decreasing, the most frequent anyway). Categories that at least halved are listed as "improving". Focus areas link to the filtered mistake log and to an Ask question; phase 5 will link them to grammar topics.
+- Review streak (consecutive days with a review, still alive if the last one was yesterday), reviews per day for 30 days, cards due now and by the end of the day, cards learned (stability > 21 days), and words in the deck per week (vocab + phrasal-verb cards).
+- Home shows the due count, streak and focus areas above the quick actions.
 
 ### 5.7 History
 
@@ -173,14 +178,15 @@ cards(id, user_id FK, type, front, back, extra JSONB,
       source_entry_id FK NULL, source_mistake_id FK NULL UNIQUE, content_item_id FK NULL (phase 5),
       due, state, step, stability, difficulty, reps, lapses, last_review,   -- mirrors fsrs.Card
       suspended BOOL, created_at)
-review_logs(id, card_id FK, user_id FK, rating, reviewed_at, elapsed_days, state_before)
+review_logs(id, card_id FK, user_id FK, client_id UNIQUE(user_id, client_id), rating, reviewed_at,
+            duration_ms, state_before, elapsed_days, created_at)
 content_items(id, kind, key UNIQUE(kind,key), level, data JSONB, version, updated_at)
 llm_cache(key PK, task, output JSONB, created_at, hits)
 llm_calls(id, user_id FK NULL, task, profile, model, tokens_in, tokens_out,
           latency_ms, cost_usd, cache_hit, ok, created_at)
 ```
 
-Indexes: `cards(user_id, due)`, `mistakes(user_id, created_at)`, `entries(user_id, created_at)`, GIN on `to_tsvector('simple', entries.input)` (Postgres only). SQLite runs with `PRAGMA foreign_keys=ON` so cascades behave as in Postgres.
+Indexes: `cards(user_id, due)`, `review_logs(user_id, reviewed_at)`, `mistakes(user_id, created_at)`, `entries(user_id, created_at)`, GIN on `to_tsvector('simple', entries.input)` (Postgres only). SQLite runs with `PRAGMA foreign_keys=ON` so cascades behave as in Postgres.
 
 ## 8. API (prefix `/assistant/api`)
 
@@ -195,9 +201,9 @@ Indexes: `cards(user_id, due)`, `mistakes(user_id, created_at)`, `entries(user_i
 | GET | `/entries?kind=&q=&cursor=&limit=` · GET/DELETE `/entries/{id}` | history; detail adds `extra` (Write: `diff`, `false_friends`, `mistakes`) |
 | GET `/cards?type=&q=` · POST `/cards` · PATCH/DELETE `/cards/{id}` | cards | POST returns `{card, created}`; an existing card with the same type and front is returned instead of a duplicate |
 | POST | `/cards/from-mistake/{mistake_id}` | cloze card, one per mistake |
-| GET | `/reviews/due?until=` · POST `/reviews/batch` | offline sync |
+| GET | `/reviews/due?until=&limit=` · POST `/reviews/batch` | due cards with interval previews; batch of `{client_id, card_id, rating, reviewed_at}` → `applied`, `duplicate`, `rejected`, new card states |
 | GET | `/content/{kind}` · GET `/content/{kind}/{key}` | pre-generated content |
-| GET | `/progress/summary` | focus areas, streak, charts |
+| GET | `/progress/summary?tz=` | focus areas, streak, charts |
 | GET | `/health` | db, ollama, languagetool status |
 | * | `/admin/users…` | admin only |
 

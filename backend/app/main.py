@@ -19,6 +19,8 @@ from app.languagetool import LanguageTool
 from app.llm.client import ChatBackend, LLMService, profiles_from_settings
 from app.llm.warmup import keep_warm, native_base_url
 from app.lookup.routes import router as lookup_router
+from app.progress.routes import router as progress_router
+from app.reviews.routes import router as reviews_router
 from app.write.routes import router as write_router
 
 
@@ -61,7 +63,7 @@ def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None
     api.include_router(health_router)
     api.include_router(auth_router)
     api.include_router(admin_router)
-    for r in (write_router, lookup_router, ask_router, cards_router, history_router):
+    for r in (write_router, lookup_router, ask_router, cards_router, history_router, reviews_router, progress_router):
         api.include_router(r)
     app.include_router(api)
     app.add_middleware(RequireAjaxHeader, prefix=settings.api_prefix)
