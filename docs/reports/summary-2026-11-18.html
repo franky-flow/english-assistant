@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Assistant v2 — Status and model evaluation — 2026-11-18</title>
+<style>
+  :root {
+    --surface: #fcfcfb; --card: #ffffff; --ink: #1e293b; --ink-2: #475569; --muted: #94a3b8;
+    --line: #e2e8f0; --grid: #eef2f6; --bar: #2a78d6; --bar-soft: #cde2fb; --accent: #4f46e5;
+    --good: #047857; --good-bg: #ecfdf5; --warn: #92400e; --warn-bg: #fffbeb; --bad: #9f1239; --bad-bg: #fff1f2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --surface: #0f1419; --card: #161d24; --ink: #e2e8f0; --ink-2: #b6c2d1; --muted: #7b8a9c;
+      --line: #263241; --grid: #1d2733; --bar: #5598e7; --bar-soft: #184f95; --accent: #a5b4fc;
+      --good: #6ee7b7; --good-bg: #0f2a22; --warn: #fcd34d; --warn-bg: #2a2210; --bad: #fda4af; --bad-bg: #2a1218;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink); font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 28px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 40px 0 6px; }
+  h3 { font-size: 16px; margin: 24px 0 6px; }
+  p { margin: 6px 0; }
+  .sub { color: var(--ink-2); }
+  .muted { color: var(--muted); font-size: 13px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; font-size: 13px; color: var(--ink-2); }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 16px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .tile .n { font-size: 26px; font-weight: 650; }
+  .tile .l { font-size: 12px; color: var(--ink-2); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin-top: 12px; }
+  .loop { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 550; }
+  .arrow { color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--ink-2); font-size: 13px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.win td { font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); }
+  .ok { color: var(--good); background: var(--good-bg); border-color: transparent; }
+  .wip { color: var(--warn); background: var(--warn-bg); border-color: transparent; }
+  .no { color: var(--bad); background: var(--bad-bg); border-color: transparent; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .callout { border-left: 3px solid var(--accent); padding: 10px 14px; background: var(--card); border-radius: 0 10px 10px 0; margin-top: 12px; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin: 3px 0; }
+  code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+  /* Horizontal bar chart: one hue, 20px bars, 4px rounded data end, square at the baseline, value at the tip. */
+  .chart { margin-top: 10px; }
+  .chart .row { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 10px; height: 30px; }
+  .chart .lab { font-size: 13px; color: var(--ink-2); text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chart .track { position: relative; height: 100%; display: flex; align-items: center;
+    background-image: linear-gradient(to right, var(--grid) 1px, transparent 1px); background-size: 25% 100%; border-left: 1px solid var(--muted); }
+  .chart .bar { height: 20px; background: var(--bar); border-radius: 0 4px 4px 0; cursor: default; }
+  .chart .bar:hover, .chart .bar:focus-visible { outline: 2px solid var(--surface); box-shadow: 0 0 0 4px var(--bar); }
+  .chart .val { margin-left: 6px; font-size: 12px; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .chart .axis { display: grid; grid-template-columns: 130px 1fr; gap: 10px; font-size: 11px; color: var(--muted); }
+  .chart .axis div:last-child { display: flex; justify-content: space-between; }
+  .chart-title { font-size: 14px; font-weight: 600; margin: 0; }
+  #tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 12px;
+    padding: 6px 9px; border-radius: 6px; opacity: 0; transition: opacity .08s; max-width: 260px; z-index: 10; }
+  footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>English Assistant v2</h1>
+  <p class="sub">Status after phase 4, and how the local model was chosen and validated</p>
+  <div class="meta">
+    <span>Date: <b>2026-11-18</b></span>
+    <span>Branch: <b>v2</b> (last commit <code>13629a4</code>)</span>
+    <span>Server: <b>oci-server</b>, ARM, 4 cores, no GPU</span>
+    <span>URL: <b>/assistant/</b></span>
+  </div>
+</header>
+
+<section>
+  <div class="tiles">
+    <div class="tile"><div class="n">5 / 7</div><div class="l">phases done (0–4)</div></div>
+    <div class="tile"><div class="n">72</div><div class="l">automated tests, all passing</div></div>
+    <div class="tile"><div class="n">gemma4:e4b</div><div class="l">local model, 3 threads, thinking off</div></div>
+    <div class="tile"><div class="n">~33 s</div><div class="l">per Write correction (first text at ~10 s)</div></div>
+    <div class="tile"><div class="n">100%</div><div class="l">explanations in the user's language (Write)</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>What we built</h2>
+  <p>A self-hosted English tutor for Spanish speakers (you, family and friends). It runs on your own server and mostly on a local model, so no text leaves the machine. A cloud model is planned as an option but not connected yet. Everything is organised around one learning loop:</p>
+  <div class="loop" aria-label="Learning loop">
+    <span class="step">Write · Lookup · Ask</span><span class="arrow">→</span>
+    <span class="step">Mistakes and cards</span><span class="arrow">→</span>
+    <span class="step">Spaced-repetition Review</span><span class="arrow">→</span>
+    <span class="step">Progress and focus areas</span><span class="arrow">↺</span>
+  </div>
+
+  <table>
+    <thead><tr><th>Phase</th><th>Delivered</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>Benchmark of local models on the server; model and settings chosen</td><td><span class="tag ok">done</span></td></tr>
+      <tr><td>1</td><td>Multi-user login, per-user settings (level, explanation language, mode), model layer with queue, cache, usage log and retry; deployment</td><td><span class="tag ok">done</span></td></tr>
+      <tr><td>2</td><td><b>Write</b>: instant grammar-checker underlines while typing, then a streamed correction with categories and explanations; mistake log</td><td><span class="tag ok">done</span></td></tr>
+      <tr><td>3</td><td><b>Lookup</b> (English ⇄ Spanish, false-friend warnings), <b>Ask</b> (grammar questions), <b>My deck</b>, searchable <b>History</b>, “Practise this” on mistakes</td><td><span class="tag ok">done</span></td></tr>
+      <tr><td>4</td><td><b>Review</b> with FSRS scheduling, safe when offline; <b>Progress</b> (streak, focus areas, charts); Home dashboard</td><td><span class="tag ok">done</span></td></tr>
+      <tr><td>5</td><td>Pre-generated content: phrasal verbs, grammar topics, confusable words</td><td><span class="tag wip">next</span></td></tr>
+      <tr><td>6</td><td>Installable app with offline mode, admin screens, switch from v1 to v2</td><td><span class="tag">planned</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">How it is built</h3>
+      <ul>
+        <li>Backend: FastAPI and Postgres; one folder per feature.</li>
+        <li>Every model call goes through one service: queue, cache, retry, accounting.</li>
+        <li>Frontend: Svelte 5 and Tailwind; answers stream word by word.</li>
+        <li>Tests use a fake model, so they never call a real one.</li>
+        <li>Docker Compose behind the host nginx.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Where the app compensates for the model</h3>
+      <ul>
+        <li>A curated list of about 40 false friends, shown as fixed notes.</li>
+        <li>Automatic language check with one retry.</li>
+        <li>A fixed list of error categories, so statistics stay comparable.</li>
+        <li>Output forced into a JSON schema.</li>
+        <li>An instant grammar checker (LanguageTool) before the model answers.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Phase 0: choosing the local model</h2>
+  <p class="muted">2026-11-12 · 30 test sentences · Ollama on oci-server · same prompt for every model</p>
+
+  <h3>Method</h3>
+  <ol>
+    <li><b>Test set.</b> 30 sentences with typical Spanish-speaker errors (<i>“I am agree”</i>, <i>“She has 25 years”</i>, <i>actually</i> and <i>library</i> used as false friends), each with a correct reference version and the expected error categories (<code>write_set.jsonl</code>).</li>
+    <li><b>Automatic scoring</b> (<code>bench.py</code>): valid JSON and schema; exact match with the reference (ignoring case and spacing); share of the expected error categories found, and share of the model's categories that were right; whether the text was changed; explanation language; time to first word, words per second, total time.</li>
+    <li><b>Reading the outputs.</b> The scores were a first filter only: a correction that differs from the reference can still be acceptable, and a high score can hide an invented error.</li>
+    <li><b>Speed experiments</b> one variable at a time: number of threads, “thinking” on or off, JSON schema on or off.</li>
+  </ol>
+
+  <div class="grid2">
+    <div class="card">
+      <p class="chart-title">Exact match with the reference</p>
+      <p class="muted">Share of the 30 sentences corrected exactly as expected</p>
+      <div class="chart" data-max="100" data-unit="%" data-rows='[["gemma4:e4b",87],["qwen3.5:4b",80],["gemma3:4b",37],["granite4.2:3b",37]]'></div>
+    </div>
+    <div class="card">
+      <p class="chart-title">Explanations in Spanish, as instructed</p>
+      <p class="muted">Share of answers that followed the language instruction</p>
+      <div class="chart" data-max="100" data-unit="%" data-rows='[["gemma4:e4b",91],["qwen3.5:4b",40],["gemma3:4b",5],["granite4.2:3b",0]]'></div>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Model</th><th class="num">Exact match</th><th class="num">Categories found / correct</th><th class="num">In Spanish</th><th class="num">Valid JSON</th><th class="num">Output tokens</th></tr></thead>
+    <tbody>
+      <tr class="win"><td>gemma4:e4b (chosen)</td><td class="num">87%</td><td class="num">0.75 / 0.77</td><td class="num">91%</td><td class="num">100%</td><td class="num">164</td></tr>
+      <tr><td>qwen3.5:4b</td><td class="num">80%</td><td class="num">0.72 / 0.67</td><td class="num">40%</td><td class="num">100%</td><td class="num">189</td></tr>
+      <tr><td>gemma3:4b</td><td class="num">37%</td><td class="num">0.48 / 0.43</td><td class="num">5%</td><td class="num">93%</td><td class="num">284</td></tr>
+      <tr><td>granite4.2:3b</td><td class="num">37%</td><td class="num">0.37 / 0.43</td><td class="num">0%</td><td class="num">100%</td><td class="num">163</td></tr>
+    </tbody>
+  </table>
+
+  <h3>What reading the outputs showed</h3>
+  <ul>
+    <li><b>gemma4:e4b</b>: accurate, concise B1 explanations that point out Spanish interference (<i>“En español decimos ‘Estoy de acuerdo’, pero en inglés usamos solo ‘I agree’.”</i>). Two of its four “misses” were acceptable alternative corrections.</li>
+    <li><b>qwen3.5:4b</b>: translated one sentence into Spanish and invented an error in another; it often ignored the language instruction.</li>
+    <li><b>gemma3:4b</b>: long answers, two with invalid JSON, explanations in English.</li>
+    <li><b>granite4.2:3b</b>: fast, but left about half of the sentences uncorrected.</li>
+    <li><b>No model</b> caught <i>actually</i> = “currently” or <i>library</i> = “bookshop”, so false friends cannot be left to the model.</li>
+  </ul>
+
+  <h3>Speed: the two settings that made it usable</h3>
+  <div class="grid2">
+    <div class="card">
+      <p class="chart-title">gemma4:e4b, total time per correction</p>
+      <p class="muted">Seconds, 5 sentences, after the competing service was stopped</p>
+      <div class="chart" data-max="40" data-unit=" s" data-rows='[["2 threads",38.0],["3 threads (chosen)",27.7],["4 threads",22.6]]'></div>
+      <p class="muted">3 threads leaves one core for the app, Postgres and the grammar checker. Time to first word: 10.5 s, 7.2 s and 5.4 s.</p>
+    </div>
+    <div class="card">
+      <p class="chart-title">Words per second, 4 threads vs 2</p>
+      <p class="muted">While another service (<code>openclaw</code>) used about 2 of the 4 cores</p>
+      <table>
+        <thead><tr><th>Model</th><th class="num">2 threads</th><th class="num">4 threads</th></tr></thead>
+        <tbody>
+          <tr><td>gemma3:4b</td><td class="num">6.2</td><td class="num">0.8</td></tr>
+          <tr><td>granite4.2:3b</td><td class="num">7.5</td><td class="num">0.8</td></tr>
+          <tr><td>qwen3.5:4b</td><td class="num">5.5</td><td class="num">0.6</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">The first runs were 10× slower than expected. CPU monitoring showed the model competing with another service for cores; that service was stopped on 2026-11-12.</p>
+    </div>
+  </div>
+  <div class="callout">
+    <b>“Thinking” mode off.</b> gemma4 and qwen3.5 reason step by step by default: 2.4 and 10.8 minutes per sentence, with no visible gain in quality. Sending <code>reasoning_effort: "none"</code> turns it off; the app config enforces it. Forcing the JSON schema had no measurable cost (measured with it on and off).
+  </div>
+</section>
+
+<section>
+  <h2>Phase 2: the real Write prompt</h2>
+  <p class="muted">2026-11-15 · the same 30 sentences through the production prompt (grammar-checker notes, false-friend hints, language retry)</p>
+  <table>
+    <thead><tr><th></th><th class="num">Phase 0 prompt</th><th class="num">Production prompt</th></tr></thead>
+    <tbody>
+      <tr><td>Exact match</td><td class="num">87%</td><td class="num">83%</td></tr>
+      <tr><td>Categories found / correct</td><td class="num">0.75 / 0.77</td><td class="num">0.75 / 0.74</td></tr>
+      <tr class="win"><td>Explanations in Spanish</td><td class="num">91%</td><td class="num">100%</td></tr>
+      <tr><td>Time to first word / total</td><td class="num">7.2 s / 27.7 s</td><td class="num">9.9 s / 32.9 s</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>The language problem is solved, with no retries needed. The longer prompt costs about 5 s.</li>
+    <li>The 4-point drop in exact match is one sentence out of 30, within run-to-run noise.</li>
+    <li><b>False friends were still missed even with explicit hints</b>, and a second wording changed nothing. Decision: stop relying on the model; the app shows fixed false-friend notes from the curated list.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Phase 3: Lookup and Ask</h2>
+  <p class="muted">2026-11-17 · spot check, read by hand: Lookup <i>librería</i>, <i>actually</i>, <i>get over</i>, <i>darse cuenta</i>; Ask <i>since or for?</i>, <i>¿Cuándo uso el present perfect?</i></p>
+  <table>
+    <thead><tr><th></th><th class="num">Prompt v1</th><th class="num">Prompt v2</th></tr></thead>
+    <tbody>
+      <tr><td>Lookup, total time</td><td class="num">46 s</td><td class="num">41–45 s</td></tr>
+      <tr><td>Ask, total time</td><td class="num">54 s</td><td class="num">39–43 s</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>v1 wrote a definition in English for a Spanish-speaking user; the automatic language check missed it because one short sentence is too little to judge. v2 names the language on every field, and all v2 output was in the right language.</li>
+    <li>Lookup handles false friends well (<i>library/librería</i>, <i>actually/actualmente</i>), unlike Write.</li>
+    <li>Weak spots: <i>darse cuenta</i> was labelled a phrasal verb, and one Ask answer had a confusing sentence.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Conclusions</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Decided</h3>
+      <ul>
+        <li>Local model <b>gemma4:e4b</b>, 3 threads, thinking off, one request at a time.</li>
+        <li>The interface is built around its speed: streaming, instant grammar-checker underlines, visible queue position, cache for repeated requests.</li>
+        <li>Wherever the model is unreliable, the app enforces the result itself: fixed false-friend notes, language check and retry, fixed categories, JSON schema.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Limits of the evidence</h3>
+      <ul>
+        <li>30 sentences is a small set, and I wrote the references myself.</li>
+        <li>The phase 3 figures are a spot check, not a benchmark.</li>
+        <li><span class="tag no">not tested</span> The cloud model: no OpenRouter key yet, so “deep” mode has never been measured.</li>
+        <li>Review and Progress don't use the model; they were verified with automated tests and a browser run on the server.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Next: phase 5</h2>
+  <p>Pre-generated content (about 300 phrasal verbs, about 60 grammar topics, common confusable words): a generation script writes the content as JSON into the repository, you review it there, and a seed command loads it. Users can browse it by level and add items to their deck; focus areas and Ask link to the grammar topics. Generating it with the cloud model is the plan; with the local model it is possible but slow.</p>
+</section>
+
+<footer class="muted">
+  Sources: <code>docs/benchmarks/RESULTS.md</code>, <code>docs/benchmarks/bench.py</code>, <code>docs/benchmarks/write_set.jsonl</code>, <code>docs/TASKS.md</code>. Generated 2026-11-18.
+</footer>
+</main>
+
+<div id="tip" role="tooltip"></div>
+<script>
+  // Render the bar charts from data attributes and attach a hover/focus tooltip to each bar.
+  const tip = document.getElementById('tip')
+  for (const el of document.querySelectorAll('.chart[data-rows]')) {
+    const rows = JSON.parse(el.dataset.rows), max = Number(el.dataset.max), unit = el.dataset.unit || ''
+    const label = el.closest('.card')?.querySelector('.chart-title')?.textContent || ''
+    for (const [name, v] of rows) {
+      const row = document.createElement('div'); row.className = 'row'
+      const lab = document.createElement('div'); lab.className = 'lab'; lab.textContent = name
+      const track = document.createElement('div'); track.className = 'track'
+      const bar = document.createElement('div'); bar.className = 'bar'; bar.tabIndex = 0
+      bar.style.width = Math.max(0.5, (v / max) * 100) + '%'
+      const text = `${name}: ${v}${unit}`
+      bar.setAttribute('aria-label', `${label}, ${text}`)
+      const val = document.createElement('span'); val.className = 'val'; val.textContent = v + unit
+      const show = (x, y) => { tip.textContent = text; tip.style.left = (x + 12) + 'px'; tip.style.top = (y - 34) + 'px'; tip.style.opacity = 1 }
+      bar.addEventListener('pointermove', (e) => show(e.clientX, e.clientY))
+      bar.addEventListener('focus', () => { const r = bar.getBoundingClientRect(); show(r.right, r.top + 10) })
+      for (const ev of ['pointerleave', 'blur']) bar.addEventListener(ev, () => (tip.style.opacity = 0))
+      track.append(bar, val); row.append(lab, track); el.append(row)
+    }
+    const axis = document.createElement('div'); axis.className = 'axis'
+    axis.innerHTML = `<div></div><div><span>0</span><span>${max / 2}${unit}</span><span>${max}${unit}</span></div>`
+    el.append(axis)
+  }
+</script>
+</body>
+</html>
