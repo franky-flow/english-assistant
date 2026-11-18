@@ -35,6 +35,7 @@ class CardOut(BaseModel):
     extra: dict[str, Any]
     source_entry_id: int | None
     source_mistake_id: int | None
+    content_item_id: int | None
     due: UTCDateTime
     state: int
     reps: int
@@ -109,30 +110,41 @@ async def list_cards(
     return CardsOut(counts=counts, items=[CardOut.model_validate(c) for c in rows])
 
 
+async def find_or_create(
+    db: AsyncSession,
+    user_id: int,
+    type: CardType,
+    front: str,
+    back: str,
+    extra: dict[str, Any] | None = None,
+    **links: int | None,
+) -> tuple[Card, bool]:
+    """An existing card with the same type and front (case-insensitive) is returned instead of a duplicate."""
+    front, back = _norm(front), back.strip()
+    existing = await db.scalar(
+        select(Card).where(Card.user_id == user_id, Card.type == type, func.lower(Card.front) == front.lower())
+    )
+    if existing:
+        return existing, False
+    card = Card(user_id=user_id, type=type, front=front, back=back, extra=extra or {}, **links)
+    db.add(card)
+    await db.flush()
+    return card, True
+
+
 @router.post("/cards", response_model=CardCreated)
 async def create_card(body: CardIn, db: DB, user: CurrentUser, response: Response) -> CardCreated:
-    front, back = _norm(body.front), body.back.strip()
     if body.source_entry_id is not None:
         entry = await db.get(Entry, body.source_entry_id)
         if entry is None or entry.user_id != user.id:
             raise HTTPException(status.HTTP_404_NOT_FOUND, "Entry not found")
-    existing = await db.scalar(
-        select(Card).where(Card.user_id == user.id, Card.type == body.type, func.lower(Card.front) == front.lower())
+    card, created = await find_or_create(
+        db, user.id, body.type, body.front, body.back, body.extra, source_entry_id=body.source_entry_id
     )
-    if existing:
-        return CardCreated(card=CardOut.model_validate(existing), created=False)
-    card = Card(
-        user_id=user.id,
-        type=body.type,
-        front=front,
-        back=back,
-        extra=body.extra,
-        source_entry_id=body.source_entry_id,
-    )
-    db.add(card)
     await db.commit()
-    response.status_code = status.HTTP_201_CREATED
-    return CardCreated(card=CardOut.model_validate(card), created=True)
+    if created:
+        response.status_code = status.HTTP_201_CREATED
+    return CardCreated(card=CardOut.model_validate(card), created=created)
 
 
 @router.post("/cards/from-mistake/{mistake_id}", response_model=CardCreated)

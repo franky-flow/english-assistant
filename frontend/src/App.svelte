@@ -10,6 +10,8 @@
   import Entry from './routes/Entry.svelte'
   import History from './routes/History.svelte'
   import Home from './routes/Home.svelte'
+  import Learn from './routes/Learn.svelte'
+  import LearnItem from './routes/LearnItem.svelte'
   import Login from './routes/Login.svelte'
   import Lookup from './routes/Lookup.svelte'
   import Mistakes from './routes/Mistakes.svelte'
@@ -54,6 +56,10 @@
         <Review user={session.user} />
       {:else if route.path === '/progress'}
         <Progress />
+      {:else if route.path === '/learn'}
+        <Learn user={session.user} />
+      {:else if route.path === '/learn/item'}
+        <LearnItem />
       {:else if route.path === '/deck'}
         <Deck />
       {:else if route.path === '/settings'}

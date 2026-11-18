@@ -13,6 +13,7 @@
   ]
   // Desktop only; on mobile these are reached from Home.
   const extra = [
+    { path: '/learn', label: 'Learn' },
     { path: '/deck', label: 'Deck' },
     { path: '/history', label: 'History' },
     { path: '/progress', label: 'Progress' },

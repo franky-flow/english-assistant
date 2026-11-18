@@ -1,12 +1,14 @@
 // Progress summary (backend: app/progress/routes.py).
 
 import { api } from './api'
+import type { TopicRef } from './content'
 
 export interface Focus {
   category: string
   recent: number
   previous: number
   trend: 'up' | 'same' | 'down'
+  topic: TopicRef | null // a ready-made page about it
 }
 
 export interface Progress {

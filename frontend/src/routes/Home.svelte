@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import type { User } from '../lib/api'
+  import { itemPath } from '../lib/content'
   import { fetchProgress, type Progress } from '../lib/progress'
   import { pending } from '../lib/reviews'
   import { href } from '../lib/router.svelte'
@@ -21,6 +22,7 @@
     { path: '/write', title: 'Write', text: 'Get a text corrected and learn from each mistake.' },
     { path: '/lookup', title: 'Lookup', text: 'Look up a word or phrase, English ⇄ Spanish.' },
     { path: '/ask', title: 'Ask', text: 'Ask a grammar question or compare two words.' },
+    { path: '/learn', title: 'Learn', text: 'Grammar topics, phrasal verbs and confusing words, ready to study.' },
     { path: '/progress', title: 'Progress', text: 'Your streak, recurring mistakes and vocabulary.' },
     { path: '/mistakes', title: 'Mistake log', text: 'Every mistake from your texts, by category.' },
     { path: '/deck', title: 'My deck', text: 'The cards you are learning: add, edit or pause them.' },
@@ -74,7 +76,7 @@
       {#each p.focus as f (f.category)}
         <li>
           <a
-            href={href(`/mistakes?category=${f.category}`)}
+            href={href(f.topic ? itemPath(f.topic) : `/mistakes?category=${f.category}`)}
             class="inline-block rounded-full bg-amber-50 px-3 py-1 text-sm text-amber-900 ring-1 ring-amber-200 hover:bg-amber-100"
             >{categoryLabel(f.category)} <span class="text-amber-700">· {f.recent + f.previous}</span></a
           >

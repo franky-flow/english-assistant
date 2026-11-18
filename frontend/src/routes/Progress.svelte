@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Columns from '../lib/Columns.svelte'
+  import { itemPath } from '../lib/content'
   import { cellStyle, fetchProgress, focusQuestion, localDate, type Progress } from '../lib/progress'
   import { href } from '../lib/router.svelte'
   import { categoryLabel } from '../lib/write'
@@ -78,6 +79,9 @@
               >{plural(f.recent, 'mistake')} in the last two weeks, {trendText[f.trend]}</span
             >
             <span class="ml-auto flex gap-3 text-sm">
+              {#if f.topic}
+                <a href={href(itemPath(f.topic))} class="text-indigo-600 hover:underline">Study it</a>
+              {/if}
               <a href={href(`/mistakes?category=${f.category}`)} class="text-indigo-600 hover:underline">See them</a>
               <a
                 href={href(`/ask?q=${encodeURIComponent(focusQuestion(categoryLabel(f.category)))}`)}

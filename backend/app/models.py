@@ -127,6 +127,29 @@ class Mistake(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
 
+class ContentKind(StrEnum):
+    phrasal_verb = "phrasal_verb"
+    grammar = "grammar"
+    confusable = "confusable"
+
+
+class ContentItem(Base):
+    """Pre-generated, owner-reviewed content shared by all users (DESIGN.md §5.5). Loaded by app.content.seed."""
+
+    __tablename__ = "content_items"
+    __table_args__ = (UniqueConstraint("kind", "key"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    kind: Mapped[str] = mapped_column(String(16))
+    key: Mapped[str] = mapped_column(String(64))
+    level: Mapped[str] = mapped_column(String(2))
+    title: Mapped[str] = mapped_column(String(200))  # for listing and search
+    categories: Mapped[list] = mapped_column(JSONType, default=list)  # error categories it helps with
+    data: Mapped[dict] = mapped_column(JSONType)
+    version: Mapped[int] = mapped_column(Integer, default=1)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
 class CardType(StrEnum):
     vocab = "vocab"
     cloze = "cloze"  # made from a mistake
@@ -149,6 +172,7 @@ class Card(Base):
     source_entry_id: Mapped[int | None] = mapped_column(ForeignKey("entries.id", ondelete="SET NULL"))
     # Unique: one cloze card per mistake (NULLs don't collide in Postgres or SQLite).
     source_mistake_id: Mapped[int | None] = mapped_column(ForeignKey("mistakes.id", ondelete="SET NULL"), unique=True)
+    content_item_id: Mapped[int | None] = mapped_column(ForeignKey("content_items.id", ondelete="SET NULL"), index=True)
     due: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     state: Mapped[int] = mapped_column(Integer, default=1)  # fsrs.State: 1 learning, 2 review, 3 relearning
     step: Mapped[int | None] = mapped_column(Integer, default=0)

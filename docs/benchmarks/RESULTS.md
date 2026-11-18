@@ -92,6 +92,27 @@ Spot check on the server (gemma4:e4b, local), not a scored benchmark: Lookup `li
 - False friends are good in Lookup (library/librería, actually/actualmente), unlike in Write.
 - Weak spots: "darse cuenta" labelled "phrasal verb"; the present perfect answer had a confusing sentence about *when*/*if*. Deep mode should do better.
 
+## Phase 5: pre-generated content (2026-11-18)
+
+Sample of 7 items with the local model (gemma4:e4b, 3 threads), read by hand: phrasal verbs *get over*, *put up with*, *come up with*; grammar *A, an or the* and *Present perfect or past simple* (Spanish and English variants); confusables *make / do* and *actually ≠ actualmente*.
+
+| Kind | Calls per item | Output tokens per call | Time per item | Full list, local |
+|---|---|---|---|---|
+| Phrasal verb | 1 | ~245 | ~37 s | 319 × 37 s ≈ 3.3 h |
+| Grammar topic | 2 (es, en) | ~600 | ~174 s | 64 × 174 s ≈ 3.1 h |
+| Confusable | 2 (es, en) | ~490 | ~130 s | 61 × 130 s ≈ 2.2 h |
+
+About 8.5 h for everything on the local model, i.e. one night, during which users' requests wait behind one item at a time.
+
+Prompt v1 findings:
+- **Phrasal verbs: good.** Correct meanings, patterns, separability and translations for *get over* and *come up with*. The Spanish tip (`note_es`) is often weak. *put up with* failed: the model gave meanings of *put up* ("Can you put me up for the night?") twice. The particle check caught it, so nothing wrong was saved.
+- **Grammar: good to flawed, depending on the topic.** *Present perfect or past simple* was accurate (mistakes like *I have seen him yesterday*, sensible cards). *A, an or the* had a "mistake" that is correct English (*The car is fast* → *A car is fast*), a mistake whose wrong and right sentences were identical, and it missed the main article problems for Spanish speakers (*I am a teacher*, *Life is hard*).
+- **Confusables: good.** *make / do* explains that "hacer" covers both; *actually* warns about "actualmente" and gives *currently*. One awkward correction (*Currently, I am eating now.*).
+- Plain-text fields (examples, mistakes) came wrapped in `*asterisks*`.
+- All explanations were in the requested language; no language retries were needed.
+
+v2 changes: phrasal prompt asks for "exactly this phrasal verb" and meanings whose example misses a particle are dropped (the item fails only if none is left); grammar and confusable prompts say "real mistakes" and "plain text outside explanation_md"; `clean()` strips emphasis and drops no-op mistakes. Errors of judgement (a wrong rule, a missing key point) can't be caught by checks: that is what the owner's review in git, or the cloud model, is for.
+
 ## Reproduce
 
 ```sh

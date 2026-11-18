@@ -60,9 +60,13 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 5 — Pre-generated content
 
-- [ ] `app.content.generate` for phrasal verbs, grammar topics and confusables
-- [ ] Generate (cloud profile), owner reviews `content/` in git, then `app.content.seed`
-- [ ] Browse UI by level; add to deck; Ask links to topics
+- [x] Curated lists: 319 phrasal verbs, 64 grammar topics (with error categories), 61 confusables and false friends (`backend/content/lists/`)
+- [x] `app.content.generate` for phrasal verbs, grammar topics and confusables (local or cloud, resumable, checks with one retry)
+- [x] `app.content.seed`, run on every API start; migration 0005 (`content_items`, `cards.content_item_id`)
+- [x] Learn UI: browse by kind and level, search, item pages, add to deck; focus areas and Ask link to topics
+- [x] Sample generated with the local model (3 phrasal verbs, 2 grammar topics, 2 confusables) to tune the prompts
+- [ ] Full generation: cloud (needs the OpenRouter key) or local (about 9 h, overnight)
+- [ ] Owner reviews `backend/content/` in git; deploy to publish
 
 ## Phase 6 — PWA, admin, cut-over
 

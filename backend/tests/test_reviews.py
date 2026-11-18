@@ -169,7 +169,13 @@ async def test_progress_summary(app, client):
     assert body["reviews"]["streak"] == 2 and body["reviews"]["today"] == 1
     assert len(body["reviews"]["last_30"]) == 30 and body["reviews"]["last_30"][-1]["count"] == 1
     assert [f["category"] for f in body["focus"]] == ["article"]
-    assert body["improving"][0] == {"category": "preposition", "recent": 1, "previous": 2, "trend": "down"}
+    assert body["improving"][0] == {
+        "category": "preposition",
+        "recent": 1,
+        "previous": 2,
+        "trend": "down",
+        "topic": None,
+    }
     assert len(body["mistakes_weekly"]) == 8 and len(body["words_weekly"]) == 8
     assert body["words_weekly"][-1]["total"] == 2
     assert sum(sum(w["counts"].values()) for w in body["mistakes_weekly"]) >= 3

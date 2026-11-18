@@ -3,9 +3,10 @@
   import type { Mode, User } from '../lib/api'
   import type { AskResult } from '../lib/ask'
   import AskView from '../lib/AskView.svelte'
+  import { itemPath, searchContent, type ItemSummary } from '../lib/content'
   import ModeSelect from '../lib/ModeSelect.svelte'
   import ResultMeta from '../lib/ResultMeta.svelte'
-  import { route } from '../lib/router.svelte'
+  import { href, route } from '../lib/router.svelte'
   import { StreamTask } from '../lib/task.svelte'
 
   let { user }: { user: User } = $props()
@@ -13,6 +14,7 @@
   const task = new StreamTask<AskResult>()
   let question = $state(untrack(() => route.query.get('q') ?? ''))
   let mode = $state<Mode>(untrack(() => user.default_mode))
+  let pages = $state<ItemSummary[]>([])
 
   const samples = ['make or do?', '¿Cuándo uso el present perfect?', 'say vs tell', 'since or for?']
 
@@ -28,6 +30,11 @@
   async function submit(e?: SubmitEvent) {
     e?.preventDefault()
     if (task.busy || !question.trim()) return
+    // Ready-made pages show up at once, while the model takes its ~40 s.
+    pages = []
+    searchContent(question)
+      .then((r) => (pages = r))
+      .catch(() => {})
     await task.run('/ask', { question, mode })
   }
 
@@ -78,6 +85,16 @@
     <span class="ml-auto hidden text-xs text-slate-400 sm:inline">Ctrl+Enter</span>
   </div>
 </form>
+
+{#if pages.length}
+  <aside class="mt-4 rounded-lg bg-indigo-50 p-3 text-sm">
+    <span class="text-indigo-900">Ready-made {pages.length === 1 ? 'page' : 'pages'}:</span>
+    {#each pages as p, i (p.kind + p.key)}
+      <a href={href(itemPath(p))} class="font-medium text-indigo-700 hover:underline">{p.title}</a
+      >{i < pages.length - 1 ? ', ' : ''}
+    {/each}
+  </aside>
+{/if}
 
 {#if task.phase === 'error'}
   <p class="mt-4 rounded-lg bg-rose-50 p-3 text-sm text-rose-800">{task.message}</p>

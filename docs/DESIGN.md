@@ -136,13 +136,17 @@ Free-form question in, then `{answer_md, examples[], related_topics[], suggested
 
 ### 5.5 Pre-generated content
 
-Phrasal verbs (~300, A2–C1), grammar topics (~60), and common confusables for Spanish speakers (*make/do*, *say/tell*, *actually/actualmente*…).
+Phrasal verbs (319, A2–C1), grammar topics (64), and words Spanish speakers confuse (61: 36 pairs such as *make/do* and *say/tell*, plus 25 false friends such as *actually ≠ actualmente*). Browsed in **Learn** (`/learn`) by kind and level, with search.
 
-- `python -m app.content.generate <kind> --profile cloud|local` writes `content/<kind>/*.json`. The owner reviews these in git before they are loaded.
-- `python -m app.content.seed` upserts them into `content_items`.
-- Users browse them and add them to their deck. Progress comes from the card state, not from a separate status field.
+- **What to generate** is curated by hand in `backend/content/lists/*.tsv`: key, CEFR level, and for grammar the error categories the topic helps with (these link focus areas to topics). The model only fills in the details.
+- **Shape.** Phrasal verbs are language-neutral: 1–3 meanings with a simple English definition, Spanish translation, pattern (`get over sth`), separable or not, and an example with its translation. Grammar topics and confusables are prose, so each has one variant per explanation language (`data.es`, `data.en`): summary, Markdown explanation (≤220 words), examples, common Spanish-speaker mistakes, and 3 practice cards (a sentence with a blank and a hint).
+- **Checks** (one retry with feedback, as in Write): phrasal-verb examples must contain every particle (catches meanings of a different verb, e.g. *put up* for *put up with*; such meanings are dropped if a good one remains); practice fronts must have a blank; explanations must be in the variant's language.
+- `python -m app.content.generate <kind> --profile cloud|local [--limit N] [--only key] [--level B1] [--force]` writes one file per item, `backend/content/<kind>/<key>.json`, with the model, profile, prompt version and date. Existing files are skipped, so a run can be resumed. The owner reviews (and may edit) the files in git.
+- `python -m app.content.seed` upserts the files into `content_items` (by kind + key; `version` goes up when a file changes). The API runs it on every start, after the migrations, so a deploy with new files publishes them. Removing a file does not delete the row, because cards may point at it.
+- **Add to deck:** a phrasal verb gives one card (front: the verb; back: translations and the first definition); a grammar topic or confusable gives its practice cards (type `grammar`). Cards keep `content_item_id`, and duplicates (same type and front) are not created. Progress for content comes from those cards, not from a separate status.
+- **Links:** each focus area links to the closest-level grammar topic for its category (or a confusable for `false_friend`/`word_choice`). Ask searches the content as soon as a question is sent and shows matching pages while the model answers, and related topics link to a page when one matches.
 
-Using cloud for this one-off batch job is recommended: it's a small one-time cost and the quality matters because everyone reuses the content.
+Using cloud for this one-off batch job is recommended: it's a small one-time cost and the quality matters because everyone reuses the content. Generation runs in a separate process with its own queue, so with the local model users wait behind at most one item (Ollama serializes requests).
 
 ### 5.6 Progress
 
@@ -175,12 +179,12 @@ entries(id, user_id FK, kind[write|lookup|ask], input TEXT, output JSONB,
         profile, model, cached BOOL, created_at)
 mistakes(id, user_id FK, entry_id FK, category, original, correction, explanation, created_at)
 cards(id, user_id FK, type, front, back, extra JSONB,
-      source_entry_id FK NULL, source_mistake_id FK NULL UNIQUE, content_item_id FK NULL (phase 5),
+      source_entry_id FK NULL, source_mistake_id FK NULL UNIQUE, content_item_id FK NULL,
       due, state, step, stability, difficulty, reps, lapses, last_review,   -- mirrors fsrs.Card
       suspended BOOL, created_at)
 review_logs(id, card_id FK, user_id FK, client_id UNIQUE(user_id, client_id), rating, reviewed_at,
             duration_ms, state_before, elapsed_days, created_at)
-content_items(id, kind, key UNIQUE(kind,key), level, data JSONB, version, updated_at)
+content_items(id, kind, key UNIQUE(kind,key), level, title, categories JSONB, data JSONB, version, updated_at)
 llm_cache(key PK, task, output JSONB, created_at, hits)
 llm_calls(id, user_id FK NULL, task, profile, model, tokens_in, tokens_out,
           latency_ms, cost_usd, cache_hit, ok, created_at)
@@ -202,7 +206,7 @@ Indexes: `cards(user_id, due)`, `review_logs(user_id, reviewed_at)`, `mistakes(u
 | GET `/cards?type=&q=` · POST `/cards` · PATCH/DELETE `/cards/{id}` | cards | POST returns `{card, created}`; an existing card with the same type and front is returned instead of a duplicate |
 | POST | `/cards/from-mistake/{mistake_id}` | cloze card, one per mistake |
 | GET | `/reviews/due?until=&limit=` · POST `/reviews/batch` | due cards with interval previews; batch of `{client_id, card_id, rating, reviewed_at}` → `applied`, `duplicate`, `rejected`, new card states |
-| GET | `/content/{kind}` · GET `/content/{kind}/{key}` | pre-generated content |
+| GET | `/content/{kind}?level=&category=&q=` · GET `/content/{kind}/{key}` · POST `/content/{kind}/{key}/cards` · GET `/content/search?q=` | pre-generated content; detail picks the user's explanation language |
 | GET | `/progress/summary?tz=` | focus areas, streak, charts |
 | GET | `/health` | db, ollama, languagetool status |
 | * | `/admin/users…` | admin only |

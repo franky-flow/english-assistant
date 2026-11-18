@@ -14,6 +14,7 @@ from pydantic import BaseModel
 from sqlalchemy import case, func, select
 
 from app.auth.deps import DB, CurrentUser
+from app.content.routes import topic_for_categories
 from app.db import as_utc, utcnow
 from app.models import Card, CardType, Mistake, ReviewLog
 
@@ -50,6 +51,7 @@ class Focus(BaseModel):
     recent: int  # mistakes in the last FOCUS_WINDOW days
     previous: int  # in the FOCUS_WINDOW days before that
     trend: str  # up | same | down
+    topic: dict[str, str] | None = None  # {kind, key, title} of a ready-made page about it
 
 
 class WeekCounts(BaseModel):
@@ -162,6 +164,9 @@ async def summary(db: DB, user: CurrentUser, tz: Annotated[str | None, Query(max
         elif age < 2 * FOCUS_WINDOW:
             previous[cat] += 1
     focus, improving = focus_areas(recent, previous)
+    topics = await topic_for_categories(db, user.cefr_level, [f.category for f in focus])
+    for f in focus:
+        f.topic = topics.get(f.category)
 
     created = (
         await db.scalars(select(Card.created_at).where(mine, Card.type.in_([CardType.vocab, CardType.phrasal_verb])))

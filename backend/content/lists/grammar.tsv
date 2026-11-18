@@ -1,0 +1,65 @@
+# key	level	error categories (comma-separated, from app/write/schema.py)	title
+present-simple-vs-continuous	A2	verb_tense	Present simple or present continuous
+past-simple	A2	verb_tense,verb_form	The past simple: regular and irregular verbs
+past-simple-vs-continuous	A2	verb_tense	Past simple or past continuous
+going-to-vs-will	A2	verb_tense	Going to or will for the future
+present-continuous-for-future	A2	verb_tense	Present continuous for future plans
+articles-a-an-the	A2	article	A, an or the
+zero-article	B1	article	No article: talking about things in general
+countable-uncountable	A2	plural_countable	Countable and uncountable nouns
+much-many-a-lot-of	A2	plural_countable	Much, many and a lot of
+some-any	A2	plural_countable	Some and any
+plural-nouns	A2	plural_countable,spelling	Plural nouns: spelling and irregular forms
+subject-pronouns	A2	pronoun	Subject pronouns: never drop "it"
+object-possessive-pronouns	A2	pronoun	Object pronouns and possessives
+there-is-there-are	A2	subject_verb_agreement	There is and there are
+third-person-s	A2	subject_verb_agreement	The third person -s in the present simple
+prepositions-of-time	A2	preposition	In, on and at for time
+prepositions-of-place	A2	preposition	In, on and at for place
+comparatives-superlatives	A2	word_order,other	Comparatives and superlatives
+adjective-order	B1	word_order	Adjectives before the noun, and their order
+adverb-position	B1	word_order	Where to put adverbs of frequency
+question-word-order	A2	word_order	Word order in questions
+indirect-questions	B1	word_order	Indirect questions: "Can you tell me where it is?"
+present-perfect	B1	verb_tense	The present perfect: experiences and unfinished time
+present-perfect-vs-past-simple	B1	verb_tense	Present perfect or past simple
+for-since-ago	B1	verb_tense,preposition	For, since and ago
+present-perfect-continuous	B1	verb_tense	The present perfect continuous
+past-perfect	B1	verb_tense	The past perfect
+used-to-would	B1	verb_tense,verb_form	Used to and would for past habits
+be-used-to-get-used-to	B2	verb_form	Be used to and get used to
+gerund-vs-infinitive	B1	verb_form	Verb + -ing or verb + to-infinitive
+modal-verbs-ability-permission	A2	verb_form	Can, could and be able to
+modal-verbs-obligation	B1	verb_form	Must, have to and should
+modal-verbs-deduction	B2	verb_form	Must, might and can't for deductions
+first-conditional	B1	verb_tense	The first conditional
+second-conditional	B1	verb_tense	The second conditional
+third-conditional	B2	verb_tense	The third conditional
+mixed-conditionals	C1	verb_tense	Mixed conditionals
+wish-if-only	B2	verb_tense	Wish and if only
+passive-voice	B1	verb_form	The passive voice
+have-something-done	B2	verb_form	Have something done
+reported-speech	B1	verb_tense	Reported speech
+say-vs-tell	A2	word_choice	Say or tell
+relative-clauses	B1	pronoun	Relative clauses: who, which, that, whose
+non-defining-relative-clauses	B2	pronoun,punctuation	Non-defining relative clauses and commas
+make-vs-do	A2	collocation	Make or do
+have-be-age-feelings	A2	verb_form	Be, not have: age, hunger, cold
+agree-be-agree	A2	verb_form	"I agree", not "I am agree"
+like-would-like	A2	verb_form	Like and would like
+verbs-with-prepositions	B1	preposition	Verbs that need a preposition: depend on, listen to
+adjectives-with-prepositions	B1	preposition	Adjectives with prepositions: good at, interested in
+so-such	B1	word_choice	So and such
+too-enough	B1	word_order,word_choice	Too and enough
+each-every-all	B1	word_choice	Each, every and all
+either-neither-both	B1	word_choice	Either, neither and both
+quantifiers-few-little	B1	plural_countable	A few, few, a little and little
+linking-words-contrast	B1	word_choice,punctuation	Although, however, despite
+linking-words-reason-result	B1	word_choice	Because, so, as a result
+punctuation-commas	B1	punctuation	Commas in English and Spanish
+capital-letters	A2	spelling,punctuation	Capital letters: days, months, nationalities
+inversion	C1	word_order	Inversion: "Never have I seen..."
+cleft-sentences	C1	word_order	Cleft sentences: "What I need is..."
+future-continuous-perfect	B2	verb_tense	Future continuous and future perfect
+causative-let-make	B2	verb_form	Let, make and get someone to do something
+question-tags	B1	verb_form	Question tags: "It's nice, isn't it?"
