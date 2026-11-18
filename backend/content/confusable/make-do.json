@@ -1,0 +1,95 @@
+{
+  "kind": "confusable",
+  "key": "make-do",
+  "level": "A2",
+  "title": "make / do",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "make",
+    "do"
+  ],
+  "generated": {
+    "model": "gemma4-ea",
+    "profile": "local",
+    "prompt_version": "2",
+    "date": "2026-11-18"
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que 'make' se usa para crear algo, mientras que 'do' se usa para realizar una acción o tarea.",
+      "explanation_md": "Ambas palabras, 'make' y 'do', a veces confunden a los hispanohablantes porque en español usamos 'hacer' para ambas. Sin embargo, en inglés, hay una diferencia clara. Usamos 'make' cuando estamos creando o construyendo algo nuevo, como un pastel o un ruido. Por ejemplo, *make a cake*. Por otro lado, usamos 'do' para completar tareas, deberes o actividades, como hacer la tarea o hacer ejercicio. Por ejemplo, *do homework*. Si piensas en 'hacer' como una acción, pregúntate si estás creando algo (make) o si estás completando una tarea (do).",
+      "examples": [
+        {
+          "word": "make",
+          "en": "She will make a phone call.",
+          "es": "Ella hará una llamada telefónica."
+        },
+        {
+          "word": "do",
+          "en": "I do my chores every Saturday.",
+          "es": "Yo hago mis tareas cada sábado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I make my homework.",
+          "right": "I do my homework.",
+          "why": "Los deberes son una tarea que se realiza, no algo que se crea."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ my bed. (make/do)",
+          "back": "I need to make my bed."
+        },
+        {
+          "front": "What should I _____ tonight? (make/do)",
+          "back": "What should I do tonight?"
+        },
+        {
+          "front": "Can you _____ a sandwich? (make/do)",
+          "back": "Can you make a sandwich?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Make is used when creating something, while do is used for completing tasks or actions.",
+      "explanation_md": "The difference between 'make' and 'do' is often tricky for Spanish speakers because Spanish uses one verb for many English actions. 'Make' is used when you are creating something new, like a cake or a decision. Think of it as bringing something into existence. 'Do,' on the other hand, is used for general activities, tasks, or work. If it's a chore, a job, or an action you complete, you usually 'do' it. For example, you 'make' a sandwich, but you 'do' your homework.",
+      "examples": [
+        {
+          "word": "make",
+          "en": "I will make a call later.",
+          "es": "hacer"
+        },
+        {
+          "word": "do",
+          "en": "She does her chores every Saturday.",
+          "es": "hacer"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I made a homework.",
+          "right": "I did my homework.",
+          "why": "Homework is a task, so you must use 'do'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ my bed. (make/do)",
+          "back": "I need to make my bed."
+        },
+        {
+          "front": "Can you _____ me a favor? (make/do)",
+          "back": "Can you do me a favor?"
+        },
+        {
+          "front": "Let's _____ some plans for the trip. (make/do)",
+          "back": "Let's make some plans for the trip."
+        }
+      ]
+    }
+  }
+}

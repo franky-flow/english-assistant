@@ -1,0 +1,108 @@
+{
+  "kind": "grammar",
+  "key": "present-perfect-vs-past-simple",
+  "level": "B1",
+  "title": "Present perfect or past simple",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "gemma4-ea",
+    "profile": "local",
+    "prompt_version": "2",
+    "date": "2026-11-18"
+  },
+  "data": {
+    "es": {
+      "summary": "Este tema te ayuda a saber cuándo usar el Present Perfect o el Past Simple en inglés, dependiendo de si la acción tiene conexión con el presente o si ocurrió en un momento específico del pasado.",
+      "explanation_md": "Usamos el Past Simple para hablar de acciones que terminaron en un momento específico del pasado. Por ejemplo, *I visited Paris last year*. Si mencionas un tiempo definido (yesterday, last week, in 2010), casi siempre usas el Past Simple. Por otro lado, el Present Perfect se usa para hablar de experiencias de vida o acciones que empezaron en el pasado y continúan hasta ahora, o acciones pasadas cuyo resultado es importante en el presente. Usamos 'since' (desde) o 'for' (por) con el Present Perfect para indicar duración. La diferencia clave con el español es que en español a menudo usamos el pretérito para ambas situaciones, pero en inglés, si el tiempo no está especificado o si el resultado importa ahora, usamos el Present Perfect.\n\nTabla de uso:\n\n| Tiempo | Uso Principal | Ejemplo | \n| :--- | :--- | :--- | \n| Past Simple | Acción terminada en un tiempo específico | *She ate dinner at 7 PM.* | \n| Present Perfect | Experiencia o acción continua hasta ahora | *She has eaten dinner.*",
+      "examples": [
+        {
+          "en": "I have seen that movie.",
+          "es": "He visto esa película."
+        },
+        {
+          "en": "We went to the beach yesterday.",
+          "es": "Fuimos a la playa ayer."
+        },
+        {
+          "en": "She has lived here for five years.",
+          "es": "Ella ha vivido aquí por cinco años."
+        },
+        {
+          "en": "They finished the project last month.",
+          "es": "Ellos terminaron el proyecto el mes pasado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have visited Rome in 2018.",
+          "right": "I visited Rome in 2018.",
+          "why": "Cuando especificas el año (in 2018), debes usar el Past Simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ (not see) him since last week. [see]",
+          "back": "I have not seen him since last week."
+        },
+        {
+          "front": "They _____ (travel) to Spain two years ago. [travel]",
+          "back": "They traveled to Spain two years ago."
+        },
+        {
+          "front": "She _____ (finish) her homework already. [finish]",
+          "back": "She has finished her homework already."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic helps you choose between the Present Perfect and the Past Simple to talk about past actions.",
+      "explanation_md": "We use the Past Simple for actions that started and finished at a specific time in the past. Think of a finished time, like 'yesterday,' 'last week,' or 'in 2010.' We use the Present Perfect when the action happened at an unspecified time in the past, or when the action started in the past and continues up to now. It connects the past to the present. The structure for the Present Perfect is: Subject + have/has + past participle (e.g., *I have eaten*). The Past Simple is simpler: Subject + verb in the past form (e.g., *I ate*). A common mistake for Spanish speakers is using the Past Simple when the action is still relevant now, or using the Present Perfect when a specific time is mentioned.",
+      "examples": [
+        {
+          "en": "I visited Paris last year.",
+          "es": "Visité París el año pasado."
+        },
+        {
+          "en": "She has lived in this city for five years.",
+          "es": "Ella ha vivido en esta ciudad por cinco años."
+        },
+        {
+          "en": "We ate pizza yesterday.",
+          "es": "Comimos pizza ayer."
+        },
+        {
+          "en": "They have seen that movie already.",
+          "es": "Ellos ya han visto esa película."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have went to the store yesterday.",
+          "right": "I went to the store yesterday.",
+          "why": "When you use a specific time like 'yesterday,' you must use the Past Simple."
+        },
+        {
+          "wrong": "She has seen him last week.",
+          "right": "She saw him last week.",
+          "why": "The phrase 'last week' tells us the action is finished at a specific time, so we use the Past Simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ (see) that film three times.",
+          "back": "I have seen that film three times."
+        },
+        {
+          "front": "We _____ (go) to the beach last summer.",
+          "back": "We went to the beach last summer."
+        },
+        {
+          "front": "He _____ (not finish) his homework yet.",
+          "back": "He has not finished his homework yet."
+        }
+      ]
+    }
+  }
+}

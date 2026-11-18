@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-over",
+  "level": "B1",
+  "title": "get over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "gemma4-ea",
+    "profile": "local",
+    "prompt_version": "2",
+    "date": "2026-11-18"
+  },
+  "data": {
+    "spanish": [
+      "superar",
+      "olvidar",
+      "recuperarse de"
+    ],
+    "meanings": [
+      {
+        "definition": "Recover from an illness, shock, or emotional difficulty.",
+        "spanish": "recuperarse de",
+        "pattern": "get over sth",
+        "separable": false,
+        "example": "It took him months to get over the flu.",
+        "example_es": "Le tomó meses recuperarse de la gripe."
+      },
+      {
+        "definition": "Stop thinking or feeling about something difficult.",
+        "spanish": "superar",
+        "pattern": "get over sth",
+        "separable": false,
+        "example": "I hope you can get over the breakup soon.",
+        "example_es": "Espero que puedas superar la ruptura pronto."
+      }
+    ],
+    "formal": "recover from",
+    "note_es": "Recuerda que 'get over' se usa mucho para sentimientos, no solo para enfermedades."
+  }
+}

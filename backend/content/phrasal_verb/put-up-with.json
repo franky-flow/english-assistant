@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-up-with",
+  "level": "B1",
+  "title": "put up with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "gemma4-ea",
+    "profile": "local",
+    "prompt_version": "2",
+    "date": "2026-11-18"
+  },
+  "data": {
+    "spanish": [
+      "tolerar",
+      "aguantar",
+      "soportar"
+    ],
+    "meanings": [
+      {
+        "definition": "To tolerate or endure something unpleasant.",
+        "spanish": "tolerar",
+        "pattern": "sb puts up with sth",
+        "separable": false,
+        "example": "I can't put up with that noise any longer.",
+        "example_es": "No puedo tolerar ese ruido más tiempo."
+      },
+      {
+        "definition": "To accept a difficult situation or person.",
+        "spanish": "aguantar",
+        "pattern": "sb puts up with sb",
+        "separable": false,
+        "example": "She had to put up with a difficult boss.",
+        "example_es": "Ella tuvo que aguantar a un jefe difícil."
+      }
+    ],
+    "formal": "tolerate",
+    "note_es": "Recuerda que 'put up with' siempre significa soportar algo negativo."
+  }
+}

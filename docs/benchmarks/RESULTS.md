@@ -113,6 +113,13 @@ Prompt v1 findings:
 
 v2 changes: phrasal prompt asks for "exactly this phrasal verb" and meanings whose example misses a particle are dropped (the item fails only if none is left); grammar and confusable prompts say "real mistakes" and "plain text outside explanation_md"; `clean()` strips emphasis and drops no-op mistakes. Errors of judgement (a wrong rule, a missing key point) can't be caught by checks: that is what the owner's review in git, or the cloud model, is for.
 
+Prompt v2 re-run of the same 7 items (same timings):
+- *put up with* now passes on the first try; no asterisks in plain-text fields; no no-op mistakes.
+- **Judgement errors remain and vary between runs.** *A, an or the* still presents correct English as a mistake (*The dog is a good friend* → *A dog is a good friend*) and says English "almost always" needs an article where Spanish doesn't (for generalisations it's the reverse: *Life is hard* vs *la vida es dura*). *actually ≠ actualmente* got worse than in v1: a self-contradicting Spanish summary and two practice cards where both options fit (*She ___ lives in New York*).
+- Kept as starter content after reading every field: the 3 phrasal verbs, *Present perfect or past simple* and *make / do*. Dropped: *A, an or the* and *actually ≠ actualmente*.
+
+Conclusion: the local model is fine for phrasal verbs (short, factual) but grammar and confusable pages need line-by-line review; about 2 in 4 sampled pages had an error a learner would absorb. Practice cards with two valid answers are the most common weak point. Recommendation stands: generate grammar and confusables with the cloud model, and review everything before it is published.
+
 ## Reproduce
 
 ```sh

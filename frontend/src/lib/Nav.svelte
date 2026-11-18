@@ -23,11 +23,11 @@
 <!-- Desktop: top bar -->
 <header class="sticky top-0 z-10 hidden border-b border-slate-200 bg-white/90 backdrop-blur md:block">
   <div class="mx-auto flex max-w-3xl items-center gap-1 px-4 py-2">
-    <a href={href('/')} class="mr-4 font-semibold text-indigo-600">English Assistant</a>
+    <a href={href('/')} class="mr-3 shrink-0 font-semibold whitespace-nowrap text-indigo-600">English Assistant</a>
     {#each items.slice(1) as item (item.path)}
       <a
         href={href(item.path)}
-        class="rounded-md px-3 py-1.5 text-sm {route.path === item.path
+        class="rounded-md px-2.5 py-1.5 text-sm {route.path === item.path
           ? 'bg-indigo-50 font-medium text-indigo-700'
           : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
       >
@@ -35,7 +35,7 @@
     {#each extra as item (item.path)}
       <a
         href={href(item.path)}
-        class="rounded-md px-3 py-1.5 text-sm {route.path.startsWith(item.path)
+        class="rounded-md px-2.5 py-1.5 text-sm {route.path.startsWith(item.path)
           ? 'bg-indigo-50 font-medium text-indigo-700'
           : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
       >
