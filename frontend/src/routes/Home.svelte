@@ -3,14 +3,21 @@
   import type { User } from '../lib/api'
   import { itemPath } from '../lib/content'
   import { fetchProgress, type Progress } from '../lib/progress'
-  import { pending } from '../lib/reviews'
+  import { CHANGED_EVENT, pending } from '../lib/reviews'
   import { href } from '../lib/router.svelte'
   import { categoryLabel } from '../lib/write'
 
   let { user }: { user: User } = $props()
 
   let p = $state<Progress | null>(null)
-  const unsynced = $derived(pending(user.id).length)
+  let unsynced = $state(0)
+  $effect(() => {
+    const id = user.id
+    const update = async () => (unsynced = (await pending(id)).length)
+    update()
+    window.addEventListener(CHANGED_EVENT, update)
+    return () => window.removeEventListener(CHANGED_EVENT, update)
+  })
 
   onMount(() => {
     fetchProgress()

@@ -2,6 +2,7 @@
   import { onMount } from 'svelte'
   import Nav from './lib/Nav.svelte'
   import { route } from './lib/router.svelte'
+  import { applyUpdate, pwa, startPwa } from './lib/pwa.svelte'
   import { startReviewSync } from './lib/reviews'
   import { loadSession, session } from './lib/session.svelte'
   import Admin from './routes/Admin.svelte'
@@ -21,7 +22,10 @@
   import Settings from './routes/Settings.svelte'
   import Write from './routes/Write.svelte'
 
-  onMount(loadSession)
+  onMount(() => {
+    startPwa()
+    loadSession()
+  })
 
   // Ratings answered offline are sent from any page, not only from Review.
   $effect(() => {
@@ -38,6 +42,11 @@
 {:else}
   <div class="min-h-dvh pb-20 md:pb-0">
     <Nav user={session.user} />
+    {#if !pwa.online}
+      <p class="bg-amber-50 px-4 py-2 text-center text-sm text-amber-900">
+        Offline. Review works with the cards saved on this device; Write, Lookup and Ask need a connection.
+      </p>
+    {/if}
     <main class="mx-auto max-w-3xl px-4 py-6">
       {#if route.path === '/'}
         <Home user={session.user} />
@@ -73,5 +82,16 @@
         <p class="text-slate-500">Page not found.</p>
       {/if}
     </main>
+  </div>
+{/if}
+
+{#if pwa.needRefresh}
+  <div
+    class="fixed inset-x-4 bottom-20 z-20 mx-auto flex max-w-md items-center gap-3 rounded-xl bg-slate-900 px-4 py-3 text-sm text-white shadow-lg md:bottom-6"
+    role="status"
+  >
+    <span class="flex-1">A new version is available.</span>
+    <button onclick={applyUpdate} class="font-medium text-indigo-300">Reload</button>
+    <button onclick={() => (pwa.needRefresh = false)} class="text-slate-400" aria-label="Later">Later</button>
   </div>
 {/if}

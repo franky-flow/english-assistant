@@ -4,13 +4,13 @@
   import { CARD_TYPE_LABELS } from '../lib/cards'
   import { href } from '../lib/router.svelte'
   import {
+    CHANGED_EVENT,
     enqueue,
-    fetchDue,
     flush,
     formatInterval,
+    loadDue,
     pending,
     RATINGS,
-    SYNCED_EVENT,
     type Rating,
     type ReviewCard,
   } from '../lib/reviews'
@@ -28,6 +28,8 @@
   let done = $state(0)
   let unsynced = $state(0)
   let nextDue = $state<string | null>(null)
+  let offline = $state(false)
+  let savedAt = $state<string | null>(null)
   let shownAt = 0
 
   const card = $derived(queue[0])
@@ -38,9 +40,11 @@
     loading = true
     await sync()
     try {
-      const r = await fetchDue()
+      const r = await loadDue(user.id)
       queue = r.cards
-      nextDue = r.next_due
+      nextDue = r.nextDue
+      offline = r.offline
+      savedAt = r.savedAt
       error = ''
     } catch (e) {
       error = (e as Error).message
@@ -52,7 +56,7 @@
 
   async function sync() {
     const out = await flush(user.id)
-    unsynced = pending(user.id).length
+    unsynced = (await pending(user.id)).length
     return out
   }
 
@@ -64,7 +68,7 @@
   async function rate(rating: Rating) {
     const c = card
     if (!c || !revealed) return
-    enqueue(user.id, {
+    await enqueue(user.id, {
       client_id: crypto.randomUUID(),
       card_id: c.id,
       rating,
@@ -83,10 +87,11 @@
     }
     if (!queue.length && out) {
       // Refresh "next due" (it now includes the cards just rated) and pick up anything that became due.
-      const r = await fetchDue().catch(() => null)
+      const r = await loadDue(user.id).catch(() => null)
       if (r && !queue.length) {
         queue = r.cards
-        nextDue = r.next_due
+        nextDue = r.nextDue
+        offline = r.offline
         show()
       }
     }
@@ -126,9 +131,9 @@
 
   $effect(() => {
     // Background sync (App) sent the queued answers.
-    const update = () => (unsynced = pending(user.id).length)
-    window.addEventListener(SYNCED_EVENT, update)
-    return () => window.removeEventListener(SYNCED_EVENT, update)
+    const update = async () => (unsynced = (await pending(user.id)).length)
+    window.addEventListener(CHANGED_EVENT, update)
+    return () => window.removeEventListener(CHANGED_EVENT, update)
   })
 </script>
 
@@ -143,7 +148,13 @@
 
 {#if unsynced}
   <p class="mt-2 text-xs text-amber-700">
-    {unsynced} answer{unsynced === 1 ? '' : 's'} not saved yet (no connection). They will be sent automatically.
+    {unsynced} answer{unsynced === 1 ? '' : 's'} saved on this device, not sent yet. They are sent automatically when
+    you are back online.
+  </p>
+{/if}
+{#if offline}
+  <p class="mt-2 text-xs text-slate-500">
+    Offline: reviewing the cards saved on this device{savedAt ? ` (${new Date(savedAt).toLocaleString()})` : ''}.
   </p>
 {/if}
 {#if error}
