@@ -4,6 +4,7 @@
   import { route } from './lib/router.svelte'
   import { startReviewSync } from './lib/reviews'
   import { loadSession, session } from './lib/session.svelte'
+  import Admin from './routes/Admin.svelte'
   import AdminLLM from './routes/AdminLLM.svelte'
   import Ask from './routes/Ask.svelte'
   import Deck from './routes/Deck.svelte'
@@ -64,6 +65,8 @@
         <Deck />
       {:else if route.path === '/settings'}
         <Settings user={session.user} />
+      {:else if route.path === '/admin' && session.user.is_admin}
+        <Admin user={session.user} />
       {:else if route.path === '/admin/llm' && session.user.is_admin}
         <AdminLLM />
       {:else}

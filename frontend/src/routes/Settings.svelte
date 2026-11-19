@@ -122,5 +122,5 @@
 
 <div class="mt-6 flex items-center gap-4">
   <button onclick={signOut} class="text-sm text-red-600 hover:underline">Sign out</button>
-  {#if user.is_admin}<a href={href('/admin/llm')} class="text-sm text-slate-500 hover:underline">Admin: LLM test</a>{/if}
+  {#if user.is_admin}<a href={href('/admin')} class="text-sm text-slate-500 hover:underline">Admin: users and model usage</a>{/if}
 </div>
