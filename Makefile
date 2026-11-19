@@ -5,7 +5,7 @@ include /opt/PERSONAL/scripts/Makefile.deploy   # sync, watch, deploy, dev-up, d
 PY   := cd backend && env -u PYTHONPATH uv run
 NODE := cd frontend && fnm exec --using 22
 
-.PHONY: install test lint fmt check build web-dev migration logs
+.PHONY: install test lint fmt check build web-dev migration logs smoke
 
 install:
 	cd backend && uv sync
@@ -40,3 +40,7 @@ migration:
 
 logs:
 	@bash -c 'source .deploy && ssh $$REMOTE_HOST "cd $$REMOTE_PATH && docker compose -f $$COMPOSE_FILE logs -f --tail=100 api"'
+
+# Browser smoke test against the deployed app (real model, ~1 min); needs `npx playwright install chromium` once.
+smoke:
+	bash deployment/smoke.sh

@@ -1,77 +1,54 @@
-# Handoff: state and pending decisions (2026-11-18)
+# Handoff: state and pending decisions (2026-11-19)
 
 Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DESIGN.md`. Visual summary of phases 0–4 and the model evaluation: `docs/reports/summary-2026-11-18.html`.
 
 ## Where things stand
 
-- **Branch `v2`**, last commit `5f9d3e2`. Phases 0–5 are done, deployed and committed. 81 backend tests pass (`make check`).
-- **Live:** https://frankyclaw-server.tailef14cf.ts.net/assistant/ (oci-server, over Tailscale). Only user: `fran` (admin, B1, explanations in Spanish, cloud allowed).
-- **Model:** local `gemma4:e4b` (Ollama, 3 threads, thinking off, one request at a time). Cloud (OpenRouter) is wired in but **not configured**: no key, so "deep" mode silently falls back to local.
+- **Branch `v2`.** Phases 0–5 are done. Phase 6 is done except the cut-over, which the owner said to leave for now. Everything is deployed. 88 backend tests pass (`make check`), and `make smoke` (a browser test against production) passes.
+- **Live:** https://frankyclaw-server.tailef14cf.ts.net/assistant/ (oci-server, over Tailscale). Only user: `fran` (admin).
+- **Model:** local `gemma4:e4b`. Cloud (OpenRouter) is wired in but **not configured**: no key.
+- **Phase 6 delivered:**
+  - Admin page (`/admin`): users and model usage.
+  - Installable app with offline review. It is tested, but it **needs a trusted certificate** before it works on real devices; see decision B.
+  - Smoke test (`make smoke`).
+- **Content:**
+  - Owner's decision (2026-11-19): generate it with the cloud model.
+  - Review rule: the assistant reviews everything it can and marks the rest `needs_human`. Only `approved` items are published (`python -m app.content.review status`).
+  - Live today: 5 approved items.
 
-| Phase | What it delivered |
-|---|---|
-| 0 | Local model benchmark (30 sentences, 4 models): gemma4:e4b chosen; threads and "thinking" settings found by measurement |
-| 1 | Auth (multi-user, sessions), per-user settings, LLM layer (queue, cache, retry, accounting), Compose deployment |
-| 2 | Write: LanguageTool underlines while typing, streamed correction, error categories, mistake log, fixed false-friend notes |
-| 3 | Lookup, Ask, cards (My deck), History with search, cloze cards from mistakes |
-| 4 | Review with FSRS (offline-safe rating queue, background sync), Progress (streak, focus areas, charts), Home dashboard |
-| 5 | Pre-generated content pipeline (lists, generator, checks, seed on start), Learn pages, links from focus areas and Ask; 5 reviewed starter items live |
+## Owner decisions already made (2026-11-19)
 
-Key findings (details in `docs/benchmarks/RESULTS.md`):
-- Write: 83% exact match, 100% explanations in the right language, ~33 s per correction (first text ~10 s).
-- Lookup ~43 s, Ask ~40 s.
-- No local model catches false friends in Write, so the app shows fixed notes from a curated list.
-- Content on the local model: phrasal verbs are good; about half of the grammar and confusable pages had an error a learner would absorb (correct English presented as a mistake, rules stated backwards, practice cards with two valid answers).
+1. Content with the cloud model.
+2. The assistant reviews all it can; items it can't vouch for are marked for human review.
+3. Go ahead with phase 6. The cut-over (stopping v1, deleting its volumes, merging to `main`) is on hold, together with the small open items and server maintenance.
 
-## Decisions you need to make
+## Waiting on the owner
 
-### 1. How to generate the full content (blocks finishing phase 5)
+### A. Cloud key (blocks the content)
 
-319 phrasal verbs, 64 grammar topics, 61 confusables. Only 5 items exist today.
+- Create an OpenRouter key.
+- On oci-server, set `CLOUD_LLM_API_KEY` and `CLOUD_LLM_MODEL` in `/opt/apps/english-assistant-v2/deployment/.env`, then `docker compose -f deployment/compose.yml up -d api`. Never paste the key into a chat.
+- Then the assistant will:
+  1. Benchmark 1–2 candidate models with `bench.py`.
+  2. Generate everything (`--profile cloud`).
+  3. Review each item: approve it, or mark it `needs_human` with notes.
+  4. Commit and deploy.
 
-| Option | Time | Quality | Cost |
-|---|---|---|---|
-| **A. Cloud (recommended)** | minutes | expected much better for grammar and confusables; not measured yet | small, one-off |
-| B. Local, overnight | ~8.5 h; users wait behind one item at a time | phrasal verbs fine; grammar and confusables need line-by-line review | none |
-| C. Mixed | phrasal verbs locally (~3.3 h) now, the rest with cloud later | best use of each | small |
+### B. Trusted TLS certificate (blocks installing the app and offline use)
 
-For A or C you need to:
-- Create an OpenRouter key and pick a model (I'd benchmark 1–2 candidates first with `bench.py`, the same 30 sentences used for the local model).
-- Put `CLOUD_LLM_API_KEY` and `CLOUD_LLM_MODEL` in `/opt/apps/english-assistant-v2/deployment/.env` on the server yourself. Never paste the key into the chat.
-- Decide whether family users get "deep" mode (`cloud_allowed`) and the daily limit (`cloud_daily_limit`, default 20).
+- The host nginx serves a **self-signed** certificate (CN frankyclaw-server.tailef14cf.ts.net, valid until 2036). Browsers refuse to register a service worker on it, so the app can't be installed or used offline.
+- Proposal, which needs approval because it changes the host nginx:
+  1. In the Tailscale admin console, enable **HTTPS certificates** (and MagicDNS, if it's off).
+  2. On oci-server, run `sudo tailscale cert --cert-file /etc/ssl/tailscale/frankyclaw.crt --key-file /etc/ssl/tailscale/frankyclaw.key frankyclaw-server.tailef14cf.ts.net`.
+  3. Point `ssl_certificate` and `ssl_certificate_key` in `/etc/nginx/sites-available/openclaw` at those files (back up the file first), then `nginx -t && systemctl reload nginx`.
+  4. Add a monthly renewal (a systemd timer running `tailscale cert`, then an nginx reload). The certificates last 90 days.
 
-### 2. Who reviews the content, and how strictly
+### C. Later (owner said to ignore for now)
 
-Generated files land in `backend/content/<kind>/<key>.json`; nothing is published until it's committed and deployed. Choose one:
-- **You review everything** in git before it's deployed (the current design). About 440 items; grammar and confusables take the longest.
-- **I pre-screen.** I read every item, fix or drop the bad ones, and you spot-check. This is faster, but my judgement replaces yours on every item.
-- **Publish phrasal verbs after a spot check, review grammar and confusables fully.** This matches the observed error rates.
-
-### 3. Phase 6 scope and order
-
-- **PWA:** installable app, offline review with an IndexedDB queue. Do you want it on phones now, or is the web app enough?
-- **Admin UI:** create users, cloud permission and limits, usage view. Today this is done with the CLI (`python -m app.cli create-user ...`).
-- **Accounts:** when to create accounts for family and friends, and with which level and language. That can happen before phase 6.
-
-### 4. Cut-over from v1 (needs your explicit confirmation; destructive)
-
-- `/assistant/` **already points to v2** (host nginx, since 2026-11-13). v1 is only reachable on port 8080, from `/opt/apps/english-assistant`.
-- Remaining steps:
-  1. Stop v1.
-  2. Delete its volumes. This is irreversible; I'd list them for you first.
-  3. Merge `v2` → `main`.
-- Optional: the host nginx still has dead routes, `/` (openclaw, stopped) and `/english/` (nothing listening). Removing them needs your approval.
-
-### 5. Small open items (decide if and when)
-
-- A daily limit on new cards, in case automatic cards from mistakes make sessions too long.
-- Accent-insensitive search (`libreria` should find `librería`).
-- Faster Lookup and Ask: shorter JSON keys, or cloud by default.
-- Offline: Hard or Good on a new card doesn't bring it back in the same session (fix with the IndexedDB queue in phase 6).
-
-### 6. Server maintenance (yours to run)
-
-As of 2026-11-13, oci-server had about 61 package updates pending (Docker, containerd, Tailscale) and a reboot into a newer kernel. Check whether that's still pending. Run Tailscale upgrades detached (`systemd-run`), because they drop the SSH session.
+- Cut-over: stop v1, delete its volumes (irreversible), merge `v2` → `main`. `/assistant/` already points to v2.
+- Small open items in TASKS.md: daily limit on new cards, accent-insensitive search, Lookup/Ask latency.
+- Server maintenance: apt backlog and a pending reboot, as of 2026-11-13.
+- **Jetson Orin Nano 8 GB** (the owner's idea, to consider): run the model at home, on the Jetson's GPU, instead of on the server's CPU.
 
 ## Working notes for the next session
 
@@ -79,6 +56,7 @@ As of 2026-11-13, oci-server had about 61 package updates pending (Docker, conta
   - Always run Python as `env -u PYTHONPATH uv run ...`; ROS on `PYTHONPATH` breaks pytest.
   - Migrations: `make migration m="..."`, then rename the file to `000N_...` and set `revision = "000N"`.
 - **Frontend:** Node 22 runs only through `fnm exec --using 22`. The repo has **no Prettier config**, so don't run `npx prettier` on existing files: its defaults reformat everything.
+- **Smoke test:** `make smoke` (needs `npx playwright install chromium` once, in `frontend/`). The service worker can be tested on `http://localhost` through `ssh -N -L 18090:127.0.0.1:8090 oci-server`; localhost counts as a secure origin.
 - **Deploy:** `make sync`, then `ssh oci-server "cd /opt/apps/english-assistant-v2 && docker compose -f deployment/compose.yml up -d --build api web"`. The API runs migrations and the content seed on start.
 - **Generating content on the server** without restarting the API:
 
@@ -89,6 +67,7 @@ As of 2026-11-13, oci-server had about 61 package updates pending (Docker, conta
   ```
 
   Copy the files back with `scp` into `backend/content/`. The files are owned by uid 10001, so remove them from inside a container.
+- **Killing processes:** don't use `pkill -f <pattern>` from the Bash tool; the pattern matches the tool's own shell and kills it. Use `pgrep -f "[s]sh -N ..."` and then `kill`.
 - **Browser tests:**
   - Create a temporary user with `docker compose exec -T -e EA_PASSWORD=... api python -m app.cli create-user <name>`, and delete it afterwards with SQL (the delete cascades).
   - Playwright can't open `file://` URLs; serve files over local HTTP instead.

@@ -56,7 +56,7 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] Progress: focus categories, streak, mistakes-per-category chart, vocabulary growth
 - [x] Home dashboard: due count, focus areas, quick actions
 - [ ] Daily limit on new cards, if auto-cloze makes sessions too long
-- [ ] Offline "Hard"/"Good" on a new card does not bring it back in the same session (no schedule until sync); fine for phase 4, revisit with the IndexedDB queue
+- [ ] Offline "Hard"/"Good" on a new card does not bring it back in the same session (no schedule until sync); would need FSRS in the browser
 
 ## Phase 5 — Pre-generated content
 
@@ -71,8 +71,9 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 
 ## Phase 6 — PWA, admin, cut-over
 
-- [ ] `vite-plugin-pwa`: manifest, icons, service worker; IndexedDB due queue; offline review queue and sync
-- [ ] Admin UI: users, cloud permission and limit, `llm_calls` usage view
-- [ ] Playwright smoke test (login → write → review)
+- [x] `vite-plugin-pwa`: manifest, icons, service worker (app shell), update prompt; IndexedDB due cards (next 24 h) and rating queue; offline review and sync (tested on localhost with the network cut)
+- [ ] Trusted TLS certificate on oci-server (the host serves a self-signed one, so browsers refuse the service worker: no install or offline until fixed). Proposal: `tailscale cert` + host nginx change, needs the owner's approval
+- [x] Admin UI (`/admin`): users (create, edit, disable, reset password), cloud permission and limit, model usage
+- [x] Playwright smoke test (login → write → practise → review): `make smoke`, against the deployed app with a throwaway user
 - [ ] Cut-over on `oci-server`: stop v1, point `/assistant/` at v2, remove v1 volumes after confirmation
 - [ ] Merge `v2` → `main`

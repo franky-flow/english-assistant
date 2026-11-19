@@ -22,3 +22,5 @@ frontend/dist/
 .vscode/
 .idea/
 .playwright-mcp/
+frontend/test-results/
+frontend/playwright-report/

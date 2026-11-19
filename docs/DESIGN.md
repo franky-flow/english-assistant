@@ -161,9 +161,15 @@ Using cloud for this one-off batch job is recommended: it's a small one-time cos
 
 Every Write, Lookup and Ask is an `entries` row. History is searchable and filterable by kind, with cursor pagination on `id`. Search is Postgres full-text search on `to_tsvector('simple', input)` (GIN expression index `ix_entries_input_fts`; `simple` because inputs mix English and Spanish) OR'ed with `ILIKE` for partial words; SQLite (tests) uses `ILIKE` only. Accents are not folded (`libreria` doesn't find `librería`). Opening an entry shows its stored output with no LLM call; the Write diff and false-friend notes are recomputed. "Redo" opens the feature page with the same input. Deleting an entry deletes its mistakes; cards made from it stay (`ON DELETE SET NULL`).
 
+### 5.8 Installable app and offline
+
+- `vite-plugin-pwa` (`registerType: 'prompt'`): manifest, icons generated from `public/icon.svg` (`npx pwa-assets-generator`), and a service worker that precaches the app shell. API responses are never cached by the service worker. A new version shows a "Reload" prompt instead of reloading in the middle of a correction.
+- Offline review: `/reviews/due?until=now+24h` is saved in IndexedDB (per user) every time Review loads; ratings go to an IndexedDB queue (atomic updates) and are sent as batches by the Review page and by a background sync (on login, on `online`, every 30 s). The last user is cached in localStorage so the app opens offline; logout clears the device data.
+- **Requires a trusted certificate.** Browsers only register service workers on secure origins; the host currently serves a self-signed certificate, so install and offline work only after it is replaced (proposal: `tailscale cert`).
+
 ## 6. Users and auth
 
-- The first admin account is created with `python -m app.admin create-user --admin`. The admin UI then creates and disables users and sets `cloud_allowed` and `cloud_daily_limit`.
+- The first admin account is created with `python -m app.cli create-user --admin`. The admin page (`/admin`) then creates, edits and disables users (disabling ends their sessions), resets passwords (a generated one, shown once), sets `cloud_allowed` and `cloud_daily_limit`, and shows model usage (calls, cache hits, failures, latency and cost by day, user, task and model).
 - Passwords are hashed with argon2id. Sessions use a random 32-byte token, stored hashed in `sessions`, in a cookie with `HttpOnly; Secure; SameSite=Lax; Path=/assistant/` and a 30-day sliding expiry.
 - Requests that change data must carry the `X-Requested-With` header (CSRF defence on top of SameSite). Logins are rate-limited per username and IP.
 - **Per-user settings:** `cefr_level` (A2–C1), `explain_lang` (`es` or `en`), default mode (`quick` or `deep`), and automatic cloze creation on/off.
