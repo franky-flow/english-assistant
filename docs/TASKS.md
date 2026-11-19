@@ -65,8 +65,9 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] `app.content.seed`, run on every API start; migration 0005 (`content_items`, `cards.content_item_id`)
 - [x] Learn UI: browse by kind and level, search, item pages, add to deck; focus areas and Ask link to topics
 - [x] Sample generated with the local model (3 phrasal verbs, 2 grammar topics, 2 confusables) to tune the prompts
-- [ ] Full generation: cloud (needs the OpenRouter key) or local (about 9 h, overnight)
-- [ ] Owner reviews `backend/content/` in git; deploy to publish
+- [x] Review workflow: `review.status` in each file, `app.content.review` CLI, seed publishes only approved items
+- [ ] Full generation with the cloud model (owner's decision, 2026-11-19); blocked until `CLOUD_LLM_API_KEY`/`CLOUD_LLM_MODEL` are set on the server
+- [ ] Assistant reviews every generated item; marks the ones it can't vouch for `needs_human`; deploy to publish the approved ones
 
 ## Phase 6 — PWA, admin, cut-over
 

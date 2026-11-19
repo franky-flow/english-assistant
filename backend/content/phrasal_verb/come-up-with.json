@@ -38,5 +38,13 @@
     ],
     "formal": "devise",
     "note_es": "Recuerda que 'come up with' es separable, puedes poner el objeto entre el verbo y la partícula."
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-19",
+    "notes": [
+      "Read every field on 2026-11-18"
+    ]
   }
 }

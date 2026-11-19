@@ -5,6 +5,7 @@ from sqlalchemy import select
 from app.content.build import build_messages, clean, item_file, make_check
 from app.content.generate import generate_one
 from app.content.lists import CONTENT_DIR, Topic, load_topics
+from app.content.review import all_items, render, set_review
 from app.content.seed import seed
 from app.models import ContentItem, ContentKind, Entry, Mistake, Mode
 from tests.conftest import AJAX, PREFIX, login, make_user
@@ -67,10 +68,12 @@ ACTUALLY = Topic(
 )
 
 
-def write_item(base, topic: Topic, data: dict) -> None:
+def write_item(base, topic: Topic, data: dict, status: str = "approved") -> None:
     d = base / topic.kind.value
     d.mkdir(parents=True, exist_ok=True)
     item = item_file(topic, data, {"model": "test", "profile": "local", "prompt_version": "1", "date": "2026-11-18"})
+    if status != "pending":
+        item = set_review(item, status, "test", [])
     (d / f"{topic.key}.json").write_text(json.dumps(item, ensure_ascii=False))
 
 
@@ -149,6 +152,25 @@ async def test_seed_is_idempotent_and_versions_changes(app, tmp_path):
         assert await seed(s, tmp_path) == (0, 1)
         row = await s.scalar(select(ContentItem).where(ContentItem.key == "get-over"))
         assert row.version == 2 and row.data["formal"] == "overcome"
+
+
+async def test_only_approved_items_are_published(app, tmp_path):
+    write_item(tmp_path, GET_OVER, PHRASAL, status="pending")
+    write_item(tmp_path, PERFECT, {"es": grammar("es"), "en": grammar("en")}, status="needs_human")
+    write_item(tmp_path, ACTUALLY, {"es": grammar("es"), "en": grammar("en")})
+    async with app.state.db.sessions() as s:
+        assert await seed(s, tmp_path) == (1, 0)
+        assert [r.key for r in (await s.scalars(select(ContentItem))).all()] == ["actually-actualmente"]
+
+
+def test_review_helpers(tmp_path):
+    write_item(tmp_path, GET_OVER, PHRASAL, status="pending")
+    [(_, item)] = all_items(tmp_path)
+    assert item["review"] == {"status": "pending"}
+    flagged = set_review(item, "needs_human", "claude", ["Check meaning 2"])
+    assert flagged["review"]["status"] == "needs_human" and flagged["review"]["notes"] == ["Check meaning 2"]
+    text = render(flagged)
+    assert "get over" in text and "recover from" in text and "It took her months" in text
 
 
 # --- API ----------------------------------------------------------------------------------------

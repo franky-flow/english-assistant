@@ -38,5 +38,13 @@
     ],
     "formal": "recover from",
     "note_es": "Recuerda que 'get over' se usa mucho para sentimientos, no solo para enfermedades."
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-19",
+    "notes": [
+      "Read every field on 2026-11-18"
+    ]
   }
 }

@@ -120,5 +120,6 @@ def item_file(topic: Topic, data: dict[str, Any], generated: dict[str, Any]) -> 
         **({"words": topic.words} if topic.words else {}),
         **({"spanish": topic.spanish} if topic.spanish else {}),
         "generated": generated,
+        "review": {"status": "pending"},  # set by app.content.review; only "approved" items are published
         "data": data,
     }

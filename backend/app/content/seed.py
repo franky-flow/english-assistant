@@ -46,6 +46,8 @@ async def seed(s: AsyncSession, base: Path = CONTENT_DIR) -> tuple[int, int]:
     created = updated = 0
     existing = {(c.kind, c.key): c for c in (await s.scalars(select(ContentItem))).all()}
     for item in read_files(base):
+        if item.get("review", {}).get("status") != "approved":
+            continue  # pending or flagged for human review: not published (an existing row is left as it is)
         fields = _fields(item)
         row = existing.get((item["kind"], item["key"]))
         if row is None:
