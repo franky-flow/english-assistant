@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "mixed-conditionals",
+  "level": "C1",
+  "title": "Mixed conditionals",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Both: removed misleading claims that Spanish subjunctive works differently (it maps directly: si hubiera estudiado = if I had studied); cards with 'If I ___ (be)' -> hint '(be, formal)' since 'was' is also accepted informally; en card 1 added 'last year' (simple past 'listened' also fit)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Los condicionales mixtos se utilizan para conectar situaciones hipotéticas del pasado con sus consecuencias presentes o viceversa.",
+      "explanation_md": "Los condicionales mixtos combinan estructuras del segundo y tercer condicional para expresar situaciones donde el tiempo de la condición y el de la consecuencia no coinciden. \n\n| Tipo | Estructura | Uso |\n| :--- | :--- | :--- |\n| Mixto 1 | If + past perfect, would + infinitive | Condición pasada con resultado presente |\n| Mixto 2 | If + past simple, would have + past participle | Condición general con resultado pasado |\n\nEl español funciona igual (*si hubiera estudiado* = *if I had studied*; *si fuera* = *if I were*), así que puedes guiarte por él. El error más común es poner *would* en la parte del *if*: en estos condicionales el *if-clause* nunca lleva *would*. Por ejemplo, si una acción pasada (no haber estudiado) afecta a tu presente (no tener el trabajo), usamos el primer tipo: *If I had studied, I would have the job now*. Recuerda que el *past perfect* marca la irrealidad en el pasado, mientras que el *would + infinitive* marca la irrealidad en el presente. Es una herramienta esencial en el nivel C1 para matizar la causalidad temporal de eventos hipotéticos.",
+      "examples": [
+        {
+          "en": "If I had taken that flight, I would be in London right now.",
+          "es": "Si hubiera tomado ese vuelo, estaría en Londres ahora mismo."
+        },
+        {
+          "en": "If I were more organized, I would have finished the report yesterday.",
+          "es": "Si fuera más organizado, habría terminado el informe ayer."
+        },
+        {
+          "en": "If she had listened to my advice, she wouldn't be in trouble.",
+          "es": "Si ella hubiera escuchado mi consejo, no estaría en problemas."
+        },
+        {
+          "en": "If he spoke better English, he would have gotten the promotion last month.",
+          "es": "Si él hablara mejor inglés, habría conseguido el ascenso el mes pasado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would have known, I would be here.",
+          "right": "If I had known, I would be here.",
+          "why": "Nunca se usa would dentro de la cláusula que contiene if."
+        },
+        {
+          "wrong": "If I had the money, I would bought the car.",
+          "right": "If I had the money, I would have bought the car.",
+          "why": "Tras would se requiere el infinitivo have seguido del participio para expresar un resultado pasado."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If you _____ (study) harder last year, you would be in a better position now.",
+          "back": "If you had studied harder last year, you would be in a better position now."
+        },
+        {
+          "front": "If I _____ (be, formal) taller, I would have been chosen for the basketball team yesterday.",
+          "back": "If I were taller, I would have been chosen for the basketball team yesterday."
+        },
+        {
+          "front": "If they _____ (not/miss) the train, they would be here by now.",
+          "back": "If they had not missed the train, they would be here by now."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Mixed conditionals are used to express how a past event affects the present or how a present state influences a past outcome.",
+      "explanation_md": "Mixed conditionals combine different time frames to describe hypothetical situations. They are essential at the C1 level for expressing complex cause-and-effect relationships that do not fit into standard conditional patterns.\n\n| Type | Structure | Usage |\n| :--- | :--- | :--- |\n| Past to Present | If + Past Perfect, would + infinitive | Past action affecting present state |\n| Present to Past | If + Past Simple, would have + past participle | Present state affecting past outcome |\n\nSpanish works the same way (*si hubiera estudiado* = *if I had studied*; *si fuera* = *if I were*), so you can use it as a guide. For example, if you are talking about a past mistake that is currently causing you trouble, you must use the Past Perfect in the 'if' clause and the conditional in the result clause. Remember that the 'if' clause sets the condition, while the main clause describes the consequence, regardless of which time period they belong to.",
+      "examples": [
+        {
+          "en": "If I had studied harder, I would be a doctor now.",
+          "es": "Si hubiera estudiado más, ahora sería médico."
+        },
+        {
+          "en": "If I were more patient, I would have finished the project yesterday.",
+          "es": "Si fuera más paciente, habría terminado el proyecto ayer."
+        },
+        {
+          "en": "If she had taken the job, she would be living in London.",
+          "es": "Si ella hubiera aceptado el trabajo, estaría viviendo en Londres."
+        },
+        {
+          "en": "If he spoke better English, he would have gotten the promotion last month.",
+          "es": "Si hablara mejor inglés, habría conseguido el ascenso el mes pasado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would have known, I would be there.",
+          "right": "If I had known, I would be there.",
+          "why": "You cannot use 'would' in the 'if' clause; it must be the past perfect tense."
+        },
+        {
+          "wrong": "If I had the money, I would bought the car.",
+          "right": "If I had the money, I would have bought the car.",
+          "why": "The result clause of a present-to-past conditional requires the perfect infinitive (would have + past participle)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If you _____ (listen) to my advice last year, you would be in a better position today.",
+          "back": "If you had listened to my advice last year, you would be in a better position today."
+        },
+        {
+          "front": "If I _____ (be, formal) more organized, I would have finished the report on time yesterday.",
+          "back": "If I were more organized, I would have finished the report on time yesterday."
+        },
+        {
+          "front": "If they _____ (not/miss) the train, they would be here by now.",
+          "back": "If they had not missed the train, they would be here by now."
+        }
+      ]
+    }
+  }
+}

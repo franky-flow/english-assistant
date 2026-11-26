@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sort-out",
+  "level": "B1",
+  "title": "sort out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "solucionar",
+      "arreglar",
+      "organizar"
+    ],
+    "meanings": [
+      {
+        "definition": "To solve a problem or deal with a difficult situation.",
+        "spanish": "solucionar un problema",
+        "pattern": "sort sth out",
+        "separable": true,
+        "example": "We need to sort out this problem before the meeting.",
+        "example_es": "Necesitamos solucionar este problema antes de la reunión."
+      },
+      {
+        "definition": "To organize or arrange things that are untidy or in disorder.",
+        "spanish": "organizar o poner en orden",
+        "pattern": "sort sth out",
+        "separable": true,
+        "example": "I need to sort out my desk; it is a mess.",
+        "example_es": "Necesito organizar mi escritorio; es un desastre."
+      }
+    ],
+    "formal": "resolve",
+    "note_es": "No confundas 'sort out' con 'sort', que significa clasificar o separar por tipos."
+  }
+}

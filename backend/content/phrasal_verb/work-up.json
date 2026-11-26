@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "work-up",
+  "level": "B2",
+  "title": "work up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "'work up an appetite/the courage' are not separated in practice: patterns -> 'work up sth', separable -> false (both meanings)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desarrollar",
+      "provocar",
+      "reunir"
+    ],
+    "meanings": [
+      {
+        "definition": "To develop or increase a feeling or appetite.",
+        "spanish": "desarrollar o aumentar un sentimiento o apetito",
+        "pattern": "work up sth",
+        "separable": false,
+        "example": "I need to work up an appetite before dinner.",
+        "example_es": "Necesito abrir el apetito antes de cenar."
+      },
+      {
+        "definition": "To make an effort to produce or achieve something.",
+        "spanish": "esforzarse por conseguir algo",
+        "pattern": "work up sth",
+        "separable": false,
+        "example": "She had to work up the courage to speak to him.",
+        "example_es": "Tuvo que armarse de valor para hablar con él."
+      }
+    ],
+    "formal": "develop",
+    "note_es": "No confundas 'work up' con 'work out'; 'work up' implica un esfuerzo para generar una emoción o necesidad interna."
+  }
+}

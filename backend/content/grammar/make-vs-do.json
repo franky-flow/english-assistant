@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "make-vs-do",
+  "level": "A2",
+  "title": "Make or do",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en card 3 'Did you ___ your project yet?' (make also possible) -> 'Have you ___ the shopping yet?'; translation 'cometieron (hicieron)' -> 'cometieron'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía te ayuda a decidir cuándo usar los verbos make y do en inglés.",
+      "explanation_md": "En inglés, usamos *make* y *do* para diferentes situaciones, aunque en español ambos suelen traducirse como 'hacer'. \n\nUsamos **make** cuando creamos, construimos o producimos algo nuevo que no existía antes (ej. una comida, un plan). \n\nUsamos **do** para actividades, tareas, trabajos o acciones generales que no crean un objeto físico. \n\n| Verbo | Uso principal | Ejemplos |\n| :--- | :--- | :--- |\n| **Make** | Crear, producir, cocinar | *Make a cake, make a decision* |\n| **Do** | Tareas, trabajo, actividades | *Do homework, do the dishes* |\n\nUn error común es intentar traducir literalmente. Recuerda: si el resultado es algo tangible o una decisión, elige *make*. Si es una actividad rutinaria o un trabajo, elige *do*. ¡Practica estas expresiones fijas para ganar fluidez!",
+      "examples": [
+        {
+          "en": "I need to do my homework.",
+          "es": "Necesito hacer mi tarea."
+        },
+        {
+          "en": "She is making a delicious cake.",
+          "es": "Ella está haciendo un pastel delicioso."
+        },
+        {
+          "en": "Did you do the laundry today?",
+          "es": "¿Hiciste la colada hoy?"
+        },
+        {
+          "en": "They made a big mistake.",
+          "es": "Ellos cometieron un gran error."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need to make my homework.",
+          "right": "I need to do my homework.",
+          "why": "La tarea es una actividad o tarea escolar, por lo tanto usamos do."
+        },
+        {
+          "wrong": "Please do a coffee for me.",
+          "right": "Please make a coffee for me.",
+          "why": "Preparar una bebida es un proceso de creación, así que usamos make."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have to _____ the dishes after dinner. (do/make)",
+          "back": "I have to do the dishes after dinner."
+        },
+        {
+          "front": "Can you _____ a reservation for tonight? (do/make)",
+          "back": "Can you make a reservation for tonight?"
+        },
+        {
+          "front": "He is _____ a lot of exercise these days. (do/make)",
+          "back": "He is doing a lot of exercise these days."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide helps you choose between the verbs make and do in English.",
+      "explanation_md": "In English, we use *make* and *do* for different situations, which can be confusing because both often translate to *hacer* in Spanish. Generally, use **make** when you create, build, or produce something new that did not exist before. Use **do** for general activities, tasks, or jobs where you do not create a physical object.\n\n| Verb | Use for |\n| :--- | :--- |\n| **Make** | Creating, building, cooking, or decisions |\n| **Do** | Work, chores, study, or general activities |\n\nSpanish speakers often make mistakes because they translate *hacer* directly. Remember: if you are performing a task or a job, use *do*. If you are constructing or preparing something, use *make*. For example, you *do* homework (a task), but you *make* a cake (you create it from ingredients).",
+      "examples": [
+        {
+          "en": "I need to do my homework.",
+          "es": "Necesito hacer mi tarea."
+        },
+        {
+          "en": "She is making a delicious dinner.",
+          "es": "Ella está haciendo una cena deliciosa."
+        },
+        {
+          "en": "Can you do me a favor?",
+          "es": "¿Puedes hacerme un favor?"
+        },
+        {
+          "en": "They made a big mistake.",
+          "es": "Ellos cometieron un gran error."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have to make my homework.",
+          "right": "I have to do my homework.",
+          "why": "Homework is a task or activity, so we use do instead of make."
+        },
+        {
+          "wrong": "Please do a cup of coffee for me.",
+          "right": "Please make a cup of coffee for me.",
+          "why": "Making coffee involves preparing or creating a drink, so we use make."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ the dishes after dinner. (do/make)",
+          "back": "I need to do the dishes after dinner."
+        },
+        {
+          "front": "She is _____ a beautiful dress for the party. (do/make)",
+          "back": "She is making a beautiful dress for the party."
+        },
+        {
+          "front": "Have you _____ the shopping yet? (do/make)",
+          "back": "Have you done the shopping yet?"
+        }
+      ]
+    }
+  }
+}

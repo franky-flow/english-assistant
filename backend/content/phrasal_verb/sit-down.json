@@ -1,0 +1,40 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sit-down",
+  "level": "A2",
+  "title": "sit down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "sentarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To move your body into a sitting position.",
+        "spanish": "sentarse",
+        "pattern": "sit down",
+        "separable": false,
+        "example": "Please sit down and wait for the doctor.",
+        "example_es": "Por favor, siéntese y espere al doctor."
+      }
+    ],
+    "formal": "be seated",
+    "note_es": "No confundas 'sit down' (sentarse) con 'seat' (hacer sentar a alguien)."
+  }
+}

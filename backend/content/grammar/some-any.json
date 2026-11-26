@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "some-any",
+  "level": "A2",
+  "title": "Some and any",
+  "categories": [
+    "plural_countable"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed false claim that 'I have apples' sounds incomplete / some is obligatory; added some in offers/requests; mistake 1 why no longer says 'siempre'. en: removed 'we almost always need a determiner'; 'always choose any' in questions -> 'usually', with the offers/requests exception"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos some y any para hablar de cantidades indefinidas cuando no queremos o no necesitamos decir el número exacto.",
+      "explanation_md": "Usamos **some** y **any** para expresar una cantidad indeterminada. La regla general es muy sencilla:\n\n*   **Some**: Se utiliza principalmente en oraciones afirmativas. Significa \"algunos\" o \"un poco\".\n*   **Any**: Se utiliza en oraciones negativas y en preguntas. Significa \"algunos\", \"ninguno\" o \"algún\".\n\n| Tipo de oración | Palabra | Ejemplo |\n| :--- | :--- | :--- |\n| Afirmativa | Some | *I have some apples.* |\n| Negativa | Any | *I don't have any apples.* |\n| Pregunta | Any | *Do you have any apples?* |\n\n**Diferencia importante con el español:**\n*Some* equivale a menudo a \"algunos\" o \"un poco de\", y como en español, a veces no hace falta (*I have apples* también es correcto). En ofrecimientos y peticiones se usa *some* aunque sea una pregunta: *Would you like some tea?* Además, recuerda que *any* en oraciones negativas funciona como un \"no... ninguno\". ¡Ten cuidado de no usar doble negación como en español!",
+      "examples": [
+        {
+          "en": "I have some friends in London.",
+          "es": "Tengo algunos amigos en Londres."
+        },
+        {
+          "en": "There isn't any milk in the fridge.",
+          "es": "No hay nada de leche en la nevera."
+        },
+        {
+          "en": "Do you have any questions?",
+          "es": "¿Tienes alguna pregunta?"
+        },
+        {
+          "en": "I need some water, please.",
+          "es": "Necesito un poco de agua, por favor."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I don't have some money.",
+          "right": "I don't have any money.",
+          "why": "En oraciones negativas usamos any, no some."
+        },
+        {
+          "wrong": "I don't have no money.",
+          "right": "I don't have any money.",
+          "why": "El inglés no permite la doble negación; al usar don't, ya estamos negando, por lo que usamos any."
+        }
+      ],
+      "practice": [
+        {
+          "front": "There is _____ sugar in my coffee. (some/any)",
+          "back": "There is some sugar in my coffee."
+        },
+        {
+          "front": "Are there _____ students in the classroom? (some/any)",
+          "back": "Are there any students in the classroom?"
+        },
+        {
+          "front": "I don't have _____ time to talk right now. (some/any)",
+          "back": "I don't have any time to talk right now."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use some and any to talk about an indefinite quantity of something.",
+      "explanation_md": "We use **some** and **any** when we do not know the exact number or amount of something. \n\n- Use **some** in positive sentences: *I have some apples.* \n- Use **any** in negative sentences and questions: *I do not have any apples. Do you have any apples?* \n\n| Type | Word | Example |\n| :--- | :--- | :--- |\n| Positive | Some | I want some water. |\n| Negative | Any | I do not want any water. |\n| Question | Any | Do you want any water? |\n\nSpanish speakers often make mistakes because they translate *algún* or *ningún* directly. Remember: if the sentence is negative or a question, usually choose **any** (but use *some* in offers and requests: *Would you like some tea?*). If it is a positive statement, choose **some**. Note that we use these with both countable (apples) and uncountable (water) nouns.",
+      "examples": [
+        {
+          "en": "I have some friends in London.",
+          "es": "Tengo algunos amigos en Londres."
+        },
+        {
+          "en": "Do you have any milk?",
+          "es": "¿Tienes algo de leche?"
+        },
+        {
+          "en": "There are not any chairs in the room.",
+          "es": "No hay ninguna silla en la habitación."
+        },
+        {
+          "en": "I need some help with my homework.",
+          "es": "Necesito algo de ayuda con mi tarea."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I don't have some money.",
+          "right": "I don't have any money.",
+          "why": "In negative sentences, you must use any instead of some."
+        },
+        {
+          "wrong": "Do you have some brothers?",
+          "right": "Do you have any brothers?",
+          "why": "In questions, we typically use any when asking about the existence of something."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I bought _____ oranges at the market. (some/any)",
+          "back": "I bought some oranges at the market."
+        },
+        {
+          "front": "Are there _____ students in the library? (some/any)",
+          "back": "Are there any students in the library?"
+        },
+        {
+          "front": "She doesn't have _____ time to talk right now. (some/any)",
+          "back": "She doesn't have any time to talk right now."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "exit-exito",
+  "level": "A2",
+  "title": "exit ≠ éxito",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "exit"
+  ],
+  "spanish": "éxito",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: exit verb also for buildings; 'solo salida física' softened; en summary 'out of a building' -> 'out of a place'; en mistake 2 'the exit of this building' (unnatural right) rewritten."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra exit significa salida, mientras que éxito se traduce al inglés como success.",
+      "explanation_md": "Muchos hispanohablantes confunden *exit* con éxito porque suenan parecido, pero son palabras totalmente diferentes. En inglés, *exit* es un sustantivo que significa la puerta o el lugar por donde sales de un sitio, como una salida de emergencia. También puede ser un verbo que significa salir (de un edificio o de un programa de computadora). Por otro lado, si quieres hablar de un triunfo o un logro, la palabra correcta es *success*. Recuerda: *exit* es una salida, mientras que *success* es el resultado positivo de un esfuerzo.",
+      "examples": [
+        {
+          "word": "exit",
+          "en": "Please follow the signs to the nearest exit.",
+          "es": "Por favor, sigue las señales hacia la salida más cercana."
+        },
+        {
+          "word": "exit",
+          "en": "Click here to exit the application.",
+          "es": "Haz clic aquí para salir de la aplicación."
+        },
+        {
+          "word": "success",
+          "en": "Hard work is the key to success.",
+          "es": "El trabajo duro es la clave del éxito."
+        },
+        {
+          "word": "success",
+          "en": "The concert was a great success.",
+          "es": "El concierto fue un gran éxito."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My new project was a big exit.",
+          "right": "My new project was a big success.",
+          "why": "La palabra exit se refiere a una salida, no a un logro personal o profesional."
+        }
+      ],
+      "practice": [
+        {
+          "front": "We need to find the emergency _____ because the fire alarm is ringing. (exit/success)",
+          "back": "We need to find the emergency exit because the fire alarm is ringing."
+        },
+        {
+          "front": "She studied very hard for the exam and achieved great _____. (exit/success)",
+          "back": "She studied very hard for the exam and achieved great success."
+        },
+        {
+          "front": "The movie was a total _____ and everyone loved it. (exit/success)",
+          "back": "The movie was a total success and everyone loved it."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Exit means a way out of a place, while éxito means success.",
+      "explanation_md": "The word **exit** is a classic false friend for Spanish speakers. In English, an *exit* is simply a door or a way to leave a place, like a building or a highway. It has nothing to do with winning or achieving goals. If you want to talk about the Spanish word *éxito*, you must use the English word **success**. Spanish speakers often confuse these because they look similar, but they have completely different meanings. Remember: you use an *exit* to leave a room, but you work hard to achieve *success* in your life.",
+      "examples": [
+        {
+          "word": "exit",
+          "en": "Please look for the emergency exit in case of fire.",
+          "es": "Por favor, busca la salida de emergencia en caso de incendio."
+        },
+        {
+          "word": "exit",
+          "en": "Take the next exit on the highway to reach the city.",
+          "es": "Toma la siguiente salida en la autopista para llegar a la ciudad."
+        },
+        {
+          "word": "success",
+          "en": "Hard work is the key to success.",
+          "es": "El trabajo duro es la clave del éxito."
+        },
+        {
+          "word": "success",
+          "en": "The new movie was a big success.",
+          "es": "La nueva película fue un gran éxito."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My new project was a big exit.",
+          "right": "My new project was a big success.",
+          "why": "Exit refers to a physical door or way out, not a positive result."
+        },
+        {
+          "wrong": "Where is the success? I want to leave the building.",
+          "right": "Where is the exit? I want to leave the building.",
+          "why": "You need a physical way to leave, so you must use exit."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The fire alarm rang, so everyone ran to the nearest _____ to get outside. (exit/success)",
+          "back": "The fire alarm rang, so everyone ran to the nearest exit to get outside."
+        },
+        {
+          "front": "She studied very hard for years and finally achieved great _____ in her career. (exit/success)",
+          "back": "She studied very hard for years and finally achieved great success in her career."
+        },
+        {
+          "front": "The concert was a total _____ because all the tickets were sold out. (exit/success)",
+          "back": "The concert was a total success because all the tickets were sold out."
+        }
+      ]
+    }
+  }
+}

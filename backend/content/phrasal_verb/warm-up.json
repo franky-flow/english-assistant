@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "warm-up",
+  "level": "B1",
+  "title": "warm up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "definitions given 'To ...' form; formal prepare -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "calentar",
+      "entrar en calor"
+    ],
+    "meanings": [
+      {
+        "definition": "To prepare your body for exercise by doing gentle physical activity.",
+        "spanish": "calentar (antes de hacer ejercicio)",
+        "pattern": "warm up",
+        "separable": false,
+        "example": "You should always warm up before you start running.",
+        "example_es": "Siempre deberías calentar antes de empezar a correr."
+      },
+      {
+        "definition": "To make something or someone warmer.",
+        "spanish": "calentar",
+        "pattern": "warm sth up",
+        "separable": true,
+        "example": "I will warm up the soup in the microwave.",
+        "example_es": "Voy a calentar la sopa en el microondas."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'warm up' con 'heat up'; 'warm up' se usa a menudo para preparar el cuerpo o calentar comida ligeramente."
+  }
+}

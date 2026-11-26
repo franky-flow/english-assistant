@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "since-for",
+  "level": "B1",
+  "title": "since / for",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "since",
+    "for"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES explanation: 'en español usamos desde hace para ambos casos' (inexact) -> both ideas use 'desde' (desde 2010, desde hace diez años)"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que 'for' indica una duración de tiempo, mientras que 'since' marca el punto de inicio de una acción.",
+      "examples": [
+        {
+          "en": "I have lived here for five years.",
+          "es": "He vivido aquí durante cinco años.",
+          "word": "for"
+        },
+        {
+          "en": "She studied for three hours yesterday.",
+          "es": "Ella estudió por tres horas ayer.",
+          "word": "for"
+        },
+        {
+          "en": "I have lived here since 2019.",
+          "es": "He vivido aquí desde 2019.",
+          "word": "since"
+        },
+        {
+          "en": "He has been tired since he woke up.",
+          "es": "Él ha estado cansado desde que se despertó.",
+          "word": "since"
+        }
+      ],
+      "practice": [
+        {
+          "front": "They have been married _____ ten years. (since/for)",
+          "back": "They have been married for ten years."
+        },
+        {
+          "front": "I have worked at this company _____ last January. (since/for)",
+          "back": "I have worked at this company since last January."
+        },
+        {
+          "front": "We have been waiting _____ a long time, but the bus hasn't arrived yet. (since/for)",
+          "back": "We have been waiting for a long time, but the bus hasn't arrived yet."
+        }
+      ],
+      "explanation_md": "Muchos estudiantes hispanohablantes confunden estas palabras porque en español ambas ideas se expresan con 'desde' (*desde 2010*, *desde hace diez años*). Sin embargo, en inglés son muy diferentes. Usamos **for** para hablar de una cantidad de tiempo (duración), como *for two hours* o *for ten years*. Por otro lado, usamos **since** para indicar el momento exacto en el pasado en el que algo comenzó, como *since 2010* o *since I was a child*. Una regla sencilla es pensar: si puedes contar el tiempo (dos horas, tres días), usa **for**. Si te refieres a una fecha o evento específico en el calendario, usa **since**.",
+      "common_mistakes": [
+        {
+          "why": "No puedes usar 'since' con una cantidad de tiempo, sino con un punto de inicio específico.",
+          "right": "I have been waiting for two hours.",
+          "wrong": "I have been waiting since two hours."
+        },
+        {
+          "why": "2015 es un año específico, por lo tanto se requiere 'since' y no una duración.",
+          "right": "I have known her since 2015.",
+          "wrong": "I have known her for 2015."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use since to mark the starting point of an action, and for to describe the total duration of time.",
+      "examples": [
+        {
+          "en": "I have been waiting here since 2:00 PM.",
+          "es": "He estado esperando aquí desde las 2:00 PM.",
+          "word": "since"
+        },
+        {
+          "en": "She has worked at this company since she graduated.",
+          "es": "Ella ha trabajado en esta empresa desde que se graduó.",
+          "word": "since"
+        },
+        {
+          "en": "We have known each other for five years.",
+          "es": "Nos conocemos desde hace cinco años.",
+          "word": "for"
+        },
+        {
+          "en": "He studied English for two hours yesterday.",
+          "es": "Él estudió inglés por dos horas ayer.",
+          "word": "for"
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have been a teacher _____ 2015, so I have plenty of experience. (since/for)",
+          "back": "I have been a teacher since 2015, so I have plenty of experience."
+        },
+        {
+          "front": "They have been married _____ ten years, but they still act like newlyweds. (since/for)",
+          "back": "They have been married for ten years, but they still act like newlyweds."
+        },
+        {
+          "front": "He has been feeling tired _____ he woke up this morning. (since/for)",
+          "back": "He has been feeling tired since he woke up this morning."
+        }
+      ],
+      "explanation_md": "Spanish speakers often confuse these words because both can be translated as 'desde' or 'por' depending on the context. Use **since** when you want to specify the exact moment in the past when an action began (e.g., a date, a time, or an event). For example, *I have lived here since 2010*. Use **for** when you want to express the total length or duration of time that an action has lasted. For example, *I have lived here for ten years*. A simple trick is to check if you can count the time: if you can say 'ten years' or 'three hours', use **for**. If you are naming a specific point on a calendar or clock, use **since**.",
+      "common_mistakes": [
+        {
+          "why": "Since is used for a starting point, but three years is a duration of time.",
+          "right": "I have lived in London for three years.",
+          "wrong": "I have lived in London since three years."
+        },
+        {
+          "why": "Monday is a specific starting point in time, so you must use since.",
+          "right": "She has been sick since Monday.",
+          "wrong": "She has been sick for Monday."
+        }
+      ]
+    }
+  }
+}

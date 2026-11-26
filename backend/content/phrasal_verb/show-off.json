@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "show-off",
+  "level": "B1",
+  "title": "show off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 1 (intransitive): example 'showing off about his new car' -> 'showing off in front of his friends' + es; spanish -> 'presumir, fanfarronear'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "presumir",
+      "alardear",
+      "lucirse"
+    ],
+    "meanings": [
+      {
+        "definition": "To try to impress others by showing your abilities or possessions.",
+        "spanish": "presumir, fanfarronear",
+        "pattern": "show off",
+        "separable": false,
+        "example": "He's always showing off in front of his friends.",
+        "example_es": "Siempre está presumiendo delante de sus amigos."
+      },
+      {
+        "definition": "To display something in a way that makes it look very attractive.",
+        "spanish": "lucir algo",
+        "pattern": "show sth off",
+        "separable": true,
+        "example": "She wore a dress that showed off her figure.",
+        "example_es": "Ella llevaba un vestido que lucía su figura."
+      }
+    ],
+    "formal": "boast",
+    "note_es": "No confundas 'show off' con 'show up'; 'show off' es presumir, mientras que 'show up' es aparecer o llegar a un lugar."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "make-out",
+  "level": "B1",
+  "title": "make out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entender",
+      "distinguir",
+      "besarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To manage to see, hear, or understand something with difficulty.",
+        "spanish": "entender o distinguir",
+        "pattern": "make sth out",
+        "separable": true,
+        "example": "I could barely make out the words on the sign.",
+        "example_es": "Apenas pude distinguir las palabras en el cartel."
+      },
+      {
+        "definition": "To kiss and touch someone in a sexual way.",
+        "spanish": "liarse o besarse",
+        "pattern": "make out",
+        "separable": false,
+        "example": "They were making out in the back of the car.",
+        "example_es": "Se estaban liando en la parte trasera del coche."
+      }
+    ],
+    "formal": "discern",
+    "note_es": "No confundas 'make out' con 'make up'; 'make out' se refiere a distinguir algo o besarse, mientras que 'make up' significa inventar o reconciliarse."
+  }
+}

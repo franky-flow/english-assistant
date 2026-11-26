@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "sympathetic-simpatico",
+  "level": "B1",
+  "title": "sympathetic ≠ simpático",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "sympathetic"
+  ],
+  "spanish": "simpático",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Cards where 'nice' also fit replaced: ES card 1 -> 'gave me a sympathetic look', ES card 3 -> 'sympathetic to her situation', EN card 1 -> 'sympathetic to my situation ... gave me a week off'; EN mistake comma splice -> semicolon"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Sympathetic significa sentir compasión por alguien, mientras que simpático se traduce como nice o friendly.",
+      "explanation_md": "El error más común es pensar que *sympathetic* significa *simpático*. En inglés, *sympathetic* describe a alguien que muestra comprensión o compasión ante el dolor o los problemas de otra persona. Por ejemplo, si alguien pierde su trabajo, un amigo *sympathetic* te escuchará y te apoyará. Por otro lado, si quieres decir que alguien es agradable, divertido o cae bien, debes usar *nice*, *friendly* o *pleasant*. Los hispanohablantes confunden estos términos porque la palabra española *simpático* suena igual, pero tiene un significado social muy distinto al sentido emocional de *sympathetic*.",
+      "examples": [
+        {
+          "word": "sympathetic",
+          "en": "She was very sympathetic when I told her about my accident.",
+          "es": "Ella fue muy comprensiva cuando le conté sobre mi accidente."
+        },
+        {
+          "word": "sympathetic",
+          "en": "I need a sympathetic listener to talk about my problems.",
+          "es": "Necesito a alguien que me escuche con compasión para hablar de mis problemas."
+        },
+        {
+          "word": "nice",
+          "en": "My new neighbor is very nice and always says hello.",
+          "es": "Mi nuevo vecino es muy simpático y siempre saluda."
+        },
+        {
+          "word": "friendly",
+          "en": "The staff at the hotel was very friendly.",
+          "es": "El personal del hotel fue muy simpático."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My teacher is very sympathetic because he always tells jokes.",
+          "right": "My teacher is very nice because he always tells jokes.",
+          "why": "Sympathetic se refiere a la compasión, no a ser una persona agradable o divertida."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My friend gave me a _____ look when I told her that my dog had died. (sympathetic/nice)",
+          "back": "My friend gave me a sympathetic look when I told her that my dog had died."
+        },
+        {
+          "front": "I love meeting new people at parties because everyone is so _____. (sympathetic/friendly)",
+          "back": "I love meeting new people at parties because everyone is so friendly."
+        },
+        {
+          "front": "Everyone was very _____ to her situation after the accident. (sympathetic/nice)",
+          "back": "Everyone was very sympathetic to her situation after the accident."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Sympathetic means showing understanding of someone's pain, while nice or friendly is the correct translation for the Spanish word simpático.",
+      "explanation_md": "The word **sympathetic** is a classic false friend. In Spanish, *simpático* means someone who is pleasant, nice, or friendly. However, in English, **sympathetic** describes someone who understands and cares about another person's suffering or problems. If you want to say someone is nice or easy to get along with, you should use **nice**, **friendly**, or **pleasant**. You use **sympathetic** when you are listening to a friend who is sad or going through a difficult time. For example, if your friend lost their job, you might be sympathetic to their situation. If you call a person sympathetic, you are saying they are compassionate, not necessarily that they are fun to be around.",
+      "examples": [
+        {
+          "word": "sympathetic",
+          "en": "She was very sympathetic when I told her about my grandfather's death.",
+          "es": "Ella fue muy comprensiva cuando le conté sobre la muerte de mi abuelo."
+        },
+        {
+          "word": "sympathetic",
+          "en": "The teacher was sympathetic to the student who missed the exam due to illness.",
+          "es": "El profesor fue comprensivo con el estudiante que faltó al examen por enfermedad."
+        },
+        {
+          "word": "nice",
+          "en": "My new neighbor is very nice and always says hello.",
+          "es": "Mi nuevo vecino es muy simpático y siempre saluda."
+        },
+        {
+          "word": "friendly",
+          "en": "The staff at the hotel were incredibly friendly during our stay.",
+          "es": "El personal del hotel fue increíblemente simpático durante nuestra estancia."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My brother is very sympathetic; he always makes me laugh.",
+          "right": "My brother is very nice; he always makes me laugh.",
+          "why": "Sympathetic refers to compassion for sadness, not to a person's pleasant personality."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My boss was very _____ to my situation when my mother died, so he gave me a week off. (sympathetic/nice)",
+          "back": "My boss was very sympathetic to my situation when my mother died, so he gave me a week off."
+        },
+        {
+          "front": "I really like your new friend; she is so _____ and easy to talk to at parties. (sympathetic/nice)",
+          "back": "I really like your new friend; she is so nice and easy to talk to at parties."
+        },
+        {
+          "front": "He is a very _____ person who always helps people when they are crying or upset. (sympathetic/friendly)",
+          "back": "He is a very sympathetic person who always helps people when they are crying or upset."
+        }
+      ]
+    }
+  }
+}

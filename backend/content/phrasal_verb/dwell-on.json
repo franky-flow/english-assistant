@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "dwell-on",
+  "level": "C1",
+  "title": "dwell on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "detenerse en",
+      "dar vueltas a",
+      "obsesionarse con"
+    ],
+    "meanings": [
+      {
+        "definition": "To think or talk about something for a long time, especially something unpleasant.",
+        "spanish": "dar vueltas a algo",
+        "pattern": "dwell on sth",
+        "separable": false,
+        "example": "Try not to dwell on your past mistakes.",
+        "example_es": "Intenta no darle vueltas a tus errores del pasado."
+      }
+    ],
+    "formal": "ruminate on",
+    "note_es": "No confundas 'dwell on' con 'dwell in', que significa vivir o residir en un lugar."
+  }
+}

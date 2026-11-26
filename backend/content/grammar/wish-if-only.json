@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "wish-if-only",
+  "level": "B2",
+  "title": "Wish and if only",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: Spanish comparison corrected (ojalá + subjuntivo, not 'condicional desearía'; removed 'no desearía saber'); es card 1 front/back were missing 'wish' ('I lived closer to my office') -> 'I wish I lived closer...'. en card 3 'would stop his music' (ungrammatical) -> 'would stop playing his music so loudly'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Utilizamos wish y if only para expresar deseos sobre situaciones que nos gustaría cambiar en el presente, el pasado o el futuro.",
+      "explanation_md": "Usamos *wish* y *if only* para hablar de situaciones que queremos que sean diferentes. *If only* es más enfático que *wish*.\n\n| Situación | Estructura | Ejemplo |\n| :--- | :--- | :--- |\n| Presente | wish + past simple | *I wish I lived in London.* |\n| Pasado | wish + past perfect | *I wish I had studied more.* |\n| Queja/Futuro | wish + would | *I wish it would stop raining.* |\n\nUn error común es intentar traducir literalmente desde el español. En español solemos usar *ojalá* + subjuntivo (*ojalá supiera*); en inglés, para deseos presentes, se usa el pasado simple: *I wish I knew* (\"ojalá supiera\"). Si te arrepientes de algo que ocurrió en el pasado, usa el *past perfect* (*had* + participio). Finalmente, recuerda que *would* solo se usa cuando quieres que otra persona o situación cambie, no para deseos sobre ti mismo (no digas *I wish I would be rich*).",
+      "examples": [
+        {
+          "en": "I wish I had more free time.",
+          "es": "Ojalá tuviera más tiempo libre."
+        },
+        {
+          "en": "If only I hadn't said that to her.",
+          "es": "Si tan solo no le hubiera dicho eso."
+        },
+        {
+          "en": "I wish you would listen to me.",
+          "es": "Ojalá me escucharas."
+        },
+        {
+          "en": "I wish I were taller.",
+          "es": "Ojalá fuera más alto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I wish I would be at the beach now.",
+          "right": "I wish I were at the beach now.",
+          "why": "No usamos would para estados presentes, sino el pasado simple del verbo to be."
+        },
+        {
+          "wrong": "I wish I have a car.",
+          "right": "I wish I had a car.",
+          "why": "Para deseos en el presente, siempre debemos usar el pasado simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I wish I _____ closer to my office. (live)",
+          "back": "I wish I lived closer to my office."
+        },
+        {
+          "front": "If only I _____ that mistake yesterday. (not make)",
+          "back": "If only I hadn't made that mistake yesterday."
+        },
+        {
+          "front": "I wish it _____ raining soon. (stop - use would)",
+          "back": "I wish it would stop raining soon."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to express regrets or desires for change using wish and if only.",
+      "explanation_md": "We use *wish* and *if only* to talk about things we want to be different. The structure depends on the time frame:\n\n| Situation | Structure | Example |\n| :--- | :--- | :--- |\n| Present regret | wish/if only + past simple | *I wish I lived closer.* |\n| Past regret | wish/if only + past perfect | *I wish I had studied more.* |\n| Annoyance | wish/if only + would + verb | *I wish you would stop shouting.* |\n\nSpanish speakers often confuse these with the conditional mood. In English, we must shift the tense back. For present situations, use the past simple (even though it refers to now). For past regrets, use the past perfect. A common error is using the conditional (*would*) for your own actions; remember that *would* is only for complaining about other people's behavior or annoying habits. *If only* is simply a more emphatic version of *wish*.",
+      "examples": [
+        {
+          "en": "I wish I knew how to play the piano.",
+          "es": "Ojalá supiera tocar el piano."
+        },
+        {
+          "en": "If only I had arrived on time for the meeting.",
+          "es": "Ojalá hubiera llegado a tiempo a la reunión."
+        },
+        {
+          "en": "I wish it would stop raining.",
+          "es": "Ojalá dejara de llover."
+        },
+        {
+          "en": "If only I hadn't said that to her.",
+          "es": "Ojalá no le hubiera dicho eso."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I wish I would be taller.",
+          "right": "I wish I were taller.",
+          "why": "You cannot use would for your own states or abilities; use the past simple instead."
+        },
+        {
+          "wrong": "I wish I went to the party yesterday.",
+          "right": "I wish I had gone to the party yesterday.",
+          "why": "For past regrets, you must use the past perfect tense."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I wish I _____ more time to read. (have)",
+          "back": "I wish I had more time to read."
+        },
+        {
+          "front": "If only I _____ that secret. (not tell)",
+          "back": "If only I hadn't told that secret."
+        },
+        {
+          "front": "I wish he _____ playing his music so loudly. (stop)",
+          "back": "I wish he would stop playing his music so loudly."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pass-on",
+  "level": "B2",
+  "title": "pass on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 (decline): separable true -> false (*pass it on = transmit); example_es 'dejaré pasar el postre' -> 'no tomaré postre'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "transmitir",
+      "pasar",
+      "ceder"
+    ],
+    "meanings": [
+      {
+        "definition": "To give something to someone else after receiving it yourself.",
+        "spanish": "transmitir",
+        "pattern": "pass sth on to sb",
+        "separable": true,
+        "example": "Please pass this message on to your manager.",
+        "example_es": "Por favor, transmite este mensaje a tu jefe."
+      },
+      {
+        "definition": "To decline an opportunity or offer.",
+        "spanish": "dejar pasar",
+        "pattern": "pass on sth",
+        "separable": false,
+        "example": "I think I will pass on the dessert tonight.",
+        "example_es": "Creo que esta noche no tomaré postre."
+      }
+    ],
+    "formal": "transmit",
+    "note_es": "No confundas 'pass on' con 'pass out', que significa desmayarse o repartir algo."
+  }
+}

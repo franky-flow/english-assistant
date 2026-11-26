@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "find-out",
+  "level": "A2",
+  "title": "find out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "pattern 'find out sth' -> 'find sth out'; meaning 2 used 'find out about' (separate page): rewrote as 'find out (that) ...' with new example; note_es replaced (odd 'inventar' contrast) with find out vs discover"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "averiguar",
+      "descubrir",
+      "enterarse de"
+    ],
+    "meanings": [
+      {
+        "definition": "To discover information or facts about something.",
+        "spanish": "averiguar o descubrir información",
+        "pattern": "find sth out",
+        "separable": true,
+        "example": "I need to find out what time the train leaves.",
+        "example_es": "Necesito averiguar a qué hora sale el tren."
+      },
+      {
+        "definition": "To learn a fact, often by accident or from other people.",
+        "spanish": "enterarse de algo",
+        "pattern": "find out (that) ...",
+        "separable": false,
+        "example": "She found out that her friends were planning a surprise party.",
+        "example_es": "Se enteró de que sus amigos estaban preparando una fiesta sorpresa."
+      }
+    ],
+    "formal": "discover",
+    "note_es": "Para descubrir algo físico o nuevo (un lugar, un planeta, una cura) se usa 'discover'; 'find out' es enterarse de información o datos."
+  }
+}

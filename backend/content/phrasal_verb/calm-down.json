@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "calm-down",
+  "level": "B1",
+  "title": "calm down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "calmarse",
+      "tranquilizarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To become quiet and relaxed after being angry or excited.",
+        "spanish": "calmarse",
+        "pattern": "calm down",
+        "separable": false,
+        "example": "Please calm down and tell me what happened.",
+        "example_es": "Por favor, cálmate y dime qué pasó."
+      },
+      {
+        "definition": "To make someone or something become quiet and relaxed.",
+        "spanish": "calmar a alguien o algo",
+        "pattern": "calm sb/sth down",
+        "separable": true,
+        "example": "The music helped to calm the baby down.",
+        "example_es": "La música ayudó a calmar al bebé."
+      }
+    ],
+    "formal": "pacify",
+    "note_es": "Recuerda que si el objeto es un pronombre (me, you, him, etc.), debe ir obligatoriamente entre 'calm' y 'down'."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "linking-words-contrast",
+  "level": "B1",
+  "title": "Although, however, despite",
+  "categories": [
+    "word_choice",
+    "punctuation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Estas palabras sirven para expresar contraste o ideas opuestas en una oración.",
+      "explanation_md": "Usamos *although*, *however* y *despite* para conectar ideas opuestas. \n\n- **Although**: Significa \"aunque\". Se usa al principio o en medio de una oración seguida de una cláusula (sujeto + verbo). Ejemplo: *Although it rained, we went out.*\n\n- **However**: Significa \"sin embargo\". Se usa para conectar dos oraciones separadas. Normalmente va al principio de la segunda oración seguido de una coma. Ejemplo: *It was cold. However, I didn't wear a coat.*\n\n- **Despite**: Significa \"a pesar de\". A diferencia de *although*, debe ir seguido de un sustantivo o un verbo terminado en -ing (gerundio), nunca de una cláusula completa. Ejemplo: *Despite the rain, we went out.*\n\n| Conector | Estructura | Significado |\n| :--- | :--- | :--- |\n| Although | + sujeto + verbo | Aunque |\n| However | . However, | Sin embargo |\n| Despite | + sustantivo / -ing | A pesar de |\n\nEl error más común es usar *despite* como si fuera *although*, añadiendo un sujeto y un verbo después. Recuerda: *despite* necesita un sustantivo o un gerundio.",
+      "examples": [
+        {
+          "en": "Although he was tired, he finished his work.",
+          "es": "Aunque estaba cansado, terminó su trabajo."
+        },
+        {
+          "en": "The car is expensive. However, it is very safe.",
+          "es": "El coche es caro. Sin embargo, es muy seguro."
+        },
+        {
+          "en": "Despite the traffic, we arrived on time.",
+          "es": "A pesar del tráfico, llegamos a tiempo."
+        },
+        {
+          "en": "Despite feeling sick, she went to the party.",
+          "es": "A pesar de sentirse enferma, ella fue a la fiesta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Despite it was raining, we played football.",
+          "right": "Although it was raining, we played football.",
+          "why": "No puedes usar un sujeto y un verbo después de despite."
+        },
+        {
+          "wrong": "I like pizza, however I don't like pasta.",
+          "right": "I like pizza. However, I don't like pasta.",
+          "why": "However no puede unir dos cláusulas en una sola oración sin un punto o punto y coma."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ the bad weather, we went for a walk. (despite/although)",
+          "back": "Despite the bad weather, we went for a walk."
+        },
+        {
+          "front": "He studied hard. _____, he failed the exam. (however/although)",
+          "back": "He studied hard. However, he failed the exam."
+        },
+        {
+          "front": "_____ she is young, she is very wise. (despite/although)",
+          "back": "Although she is young, she is very wise."
+        }
+      ]
+    },
+    "en": {
+      "summary": "These words are used to connect two contrasting ideas in a sentence.",
+      "explanation_md": "We use *although*, *however*, and *despite* to show contrast between two ideas. \n\n- **Although** is a conjunction. It connects two clauses. It is followed by a subject and a verb. Example: *Although it rained, we went out.*\n\n- **However** is an adverb used to connect two separate sentences or clauses. It usually comes at the beginning of a sentence followed by a comma. Example: *It rained. However, we went out.*\n\n- **Despite** is a preposition. It is followed by a noun, a pronoun, or an -ing verb. It is never followed by a subject + verb. Example: *Despite the rain, we went out.*\n\n| Word | Followed by | \n| :--- | :--- | \n| Although | Subject + Verb | \n| However | New sentence (usually) | \n| Despite | Noun / -ing verb | \n\nSpanish speakers often confuse these because they translate them similarly. Remember: never use a subject + verb directly after *despite*.",
+      "examples": [
+        {
+          "en": "Although he was tired, he finished his work.",
+          "es": "Aunque estaba cansado, terminó su trabajo."
+        },
+        {
+          "en": "The hotel was expensive. However, it was worth it.",
+          "es": "El hotel era caro. Sin embargo, valió la pena."
+        },
+        {
+          "en": "Despite the cold weather, they went for a walk.",
+          "es": "A pesar del clima frío, fueron a caminar."
+        },
+        {
+          "en": "Despite being late, she didn't rush.",
+          "es": "A pesar de llegar tarde, ella no se apresuró."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Despite it was raining, we went out.",
+          "right": "Although it was raining, we went out.",
+          "why": "You cannot use a subject and verb directly after despite."
+        },
+        {
+          "wrong": "I like pizza, however I don't like pasta.",
+          "right": "I like pizza; however, I don't like pasta.",
+          "why": "However needs a semicolon or a full stop before it because it starts a new thought."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ the traffic, we arrived on time. (despite/although)",
+          "back": "Despite the traffic, we arrived on time."
+        },
+        {
+          "front": "_____ she studied hard, she failed the exam. (despite/although)",
+          "back": "Although she studied hard, she failed the exam."
+        },
+        {
+          "front": "The food was great. _____, the service was slow. (however/although)",
+          "back": "The food was great. However, the service was slow."
+        }
+      ]
+    }
+  }
+}

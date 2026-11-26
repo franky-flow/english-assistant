@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "clean-up",
+  "level": "A2",
+  "title": "clean up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "limpiar",
+      "ordenar",
+      "recoger"
+    ],
+    "meanings": [
+      {
+        "definition": "To make a place or area tidy and free of dirt.",
+        "spanish": "limpiar o recoger un lugar",
+        "pattern": "clean sth up",
+        "separable": true,
+        "example": "Please clean up your room before you go out.",
+        "example_es": "Por favor, limpia tu habitación antes de salir."
+      },
+      {
+        "definition": "To remove dirt or a mess from a surface.",
+        "spanish": "limpiar un desastre o suciedad",
+        "pattern": "clean sth up",
+        "separable": true,
+        "example": "I need to clean up the spilled milk.",
+        "example_es": "Necesito limpiar la leche derramada."
+      }
+    ],
+    "formal": "tidy",
+    "note_es": "Recuerda que si usas un pronombre como 'it', debe ir en medio: 'clean it up', nunca 'clean up it'."
+  }
+}

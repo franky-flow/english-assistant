@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-on",
+  "level": "A2",
+  "title": "come on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Example 1 example_es made natural: '¡Venga, que vamos a llegar tarde al cine!'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "¡vamos!",
+      "¡venga!",
+      "¡date prisa!"
+    ],
+    "meanings": [
+      {
+        "definition": "Used to encourage someone to do something or to hurry up.",
+        "spanish": "¡vamos!, ¡venga!",
+        "pattern": "come on",
+        "separable": false,
+        "example": "Come on, we are going to be late for the movie.",
+        "example_es": "¡Venga, que vamos a llegar tarde al cine!"
+      },
+      {
+        "definition": "Used to show that you do not believe someone or are annoyed.",
+        "spanish": "¡venga ya!, ¡no me digas!",
+        "pattern": "come on",
+        "separable": false,
+        "example": "Come on, you know that is not true.",
+        "example_es": "¡Venga ya!, sabes que eso no es verdad."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'come on' con 'come in' (entrar). 'Come on' es una expresión de ánimo o incredulidad."
+  }
+}

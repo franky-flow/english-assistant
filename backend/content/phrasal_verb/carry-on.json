@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "carry-on",
+  "level": "B1",
+  "title": "carry on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "continuar",
+      "seguir",
+      "proseguir"
+    ],
+    "meanings": [
+      {
+        "definition": "To continue doing something or to keep going.",
+        "spanish": "continuar haciendo algo",
+        "pattern": "carry on with sth",
+        "separable": false,
+        "example": "Please carry on with your work while I am away.",
+        "example_es": "Por favor, continúa con tu trabajo mientras estoy fuera."
+      },
+      {
+        "definition": "To behave in an excited, uncontrolled, or annoying way.",
+        "spanish": "comportarse de forma alborotada o molesta",
+        "pattern": "carry on",
+        "separable": false,
+        "example": "The children were carrying on all through the flight.",
+        "example_es": "Los niños estuvieron dando guerra durante todo el vuelo."
+      }
+    ],
+    "formal": "continue",
+    "note_es": "No confundas 'carry on' con 'carry out', que significa realizar o llevar a cabo."
+  }
+}

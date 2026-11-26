@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "root-out",
+  "level": "C1",
+  "title": "root out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2 'documentos raros' -> 'documentos poco comunes'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "erradicar",
+      "eliminar",
+      "extirpar"
+    ],
+    "meanings": [
+      {
+        "definition": "To find and remove something or someone that is causing problems.",
+        "spanish": "erradicar",
+        "pattern": "root out sth/sb",
+        "separable": true,
+        "example": "The new manager is determined to root out corruption in the company.",
+        "example_es": "El nuevo gerente está decidido a erradicar la corrupción en la empresa."
+      },
+      {
+        "definition": "To discover or find something after a long or difficult search.",
+        "spanish": "descubrir",
+        "pattern": "root out sth",
+        "separable": true,
+        "example": "She managed to root out some rare documents in the archives.",
+        "example_es": "Logró descubrir algunos documentos poco comunes en los archivos."
+      }
+    ],
+    "formal": "eradicate",
+    "note_es": "No confundas 'root out' con 'root for', que significa apoyar a alguien en una competición."
+  }
+}

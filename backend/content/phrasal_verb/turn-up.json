@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-up",
+  "level": "A2",
+  "title": "turn up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was contradictory ('no confundas' two synonyms) -> says they are near-synonyms"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "subir",
+      "aparecer",
+      "llegar"
+    ],
+    "meanings": [
+      {
+        "definition": "To increase the volume, heat, or power of a device.",
+        "spanish": "subir (el volumen, la temperatura)",
+        "pattern": "turn sth up",
+        "separable": true,
+        "example": "Can you turn up the music?",
+        "example_es": "¿Puedes subir la música?"
+      },
+      {
+        "definition": "To arrive or appear, often unexpectedly.",
+        "spanish": "aparecer, llegar",
+        "pattern": "turn up",
+        "separable": false,
+        "example": "He didn't turn up for the meeting.",
+        "example_es": "Él no apareció en la reunión."
+      }
+    ],
+    "formal": "increase",
+    "note_es": "'Turn up' y 'show up' son casi sinónimos cuando significan 'aparecer' o 'llegar'."
+  }
+}

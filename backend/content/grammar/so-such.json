@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "so-such",
+  "level": "B1",
+  "title": "So and such",
+  "categories": [
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en card 1 'so hot to drink' (incorrect; too hot) -> 'so hot that I can't drink it'; en mistake 2 'such fun' (correct English) -> 'She has so beautiful eyes -> such beautiful eyes'; en ex 1 translation -> '¡Hoy hace tanto calor!'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos so y such para enfatizar adjetivos o sustantivos y expresar una consecuencia.",
+      "examples": [
+        {
+          "en": "The coffee is so hot.",
+          "es": "El café está tan caliente."
+        },
+        {
+          "en": "It was such a beautiful day.",
+          "es": "Fue un día tan hermoso."
+        },
+        {
+          "en": "They are so friendly.",
+          "es": "Ellos son tan amigables."
+        },
+        {
+          "en": "He has such interesting books.",
+          "es": "Él tiene libros tan interesantes."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The weather is _____ cold today. (so/such)",
+          "back": "The weather is so cold today."
+        },
+        {
+          "front": "They are _____ kind people. (so/such)",
+          "back": "They are such kind people."
+        },
+        {
+          "front": "It was _____ an amazing party! (so/such)",
+          "back": "It was such an amazing party!"
+        }
+      ],
+      "explanation_md": "Usamos *so* y *such* para dar énfasis a una idea, similar a decir \"tan\" o \"tanto\" en español. La diferencia principal depende de qué palabra sigue después.\n\n- **So** se usa antes de adjetivos o adverbios solos. Ejemplo: *He is so tall.*\n- **Such** se usa antes de un sustantivo (con o sin adjetivo). Si el sustantivo es contable y singular, añadimos *a/an*. Ejemplo: *It was such a long day.*\n\n| Palabra | Estructura | Ejemplo |\n| :--- | :--- | :--- |\n| So | so + adjetivo | *She is so happy* |\n| Such | such + (a/an) + adjetivo + sustantivo | *It is such a nice house* |\n\nUn error común es intentar traducir literalmente el \"tan\" del español. Recuerda que en inglés, si hay un sustantivo, casi siempre necesitaremos *such*. Además, a menudo añadimos una cláusula con *that* para explicar la consecuencia: *The movie was so boring that I fell asleep*.",
+      "common_mistakes": [
+        {
+          "why": "No puedes usar so antes de un sustantivo; debes usar such seguido de a/an.",
+          "right": "It was such a nice day.",
+          "wrong": "It was so nice day."
+        },
+        {
+          "why": "Such requiere un sustantivo después; si solo hay un adjetivo, debes usar so.",
+          "right": "She is so tall.",
+          "wrong": "She is such tall."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use so and such to emphasize adjectives and nouns.",
+      "examples": [
+        {
+          "en": "The weather is so hot today.",
+          "es": "¡Hoy hace tanto calor!"
+        },
+        {
+          "en": "It is such a beautiful day.",
+          "es": "Es un día tan hermoso."
+        },
+        {
+          "en": "They are so kind to everyone.",
+          "es": "Ellos son tan amables con todos."
+        },
+        {
+          "en": "She has such interesting ideas.",
+          "es": "Ella tiene ideas tan interesantes."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The coffee is _____ hot that I can't drink it. (so/such)",
+          "back": "The coffee is so hot that I can't drink it."
+        },
+        {
+          "front": "They are _____ friendly people. (so/such)",
+          "back": "They are such friendly people."
+        },
+        {
+          "front": "I have never seen _____ a big house. (so/such)",
+          "back": "I have never seen such a big house."
+        }
+      ],
+      "explanation_md": "We use *so* and *such* to add emphasis, similar to saying 'very' or 'really'. The main difference is what follows them. Use *so* before an adjective or an adverb: *The movie was so funny.* Use *such* before a noun phrase (an adjective plus a noun): *It was such a funny movie.* If the noun is plural or uncountable, we do not use 'a/an': *They are such nice people.* A common mistake for Spanish speakers is using *so* before a noun, like saying 'so beautiful house'. Remember: if you see a noun, use *such*. If you only have an adjective, use *so*.\n\n| Word | Followed by | Example |\n| :--- | :--- | :--- |\n| So | Adjective / Adverb | *So cold* |\n| Such | (a/an) + Adjective + Noun | *Such a cold day* |",
+      "common_mistakes": [
+        {
+          "why": "You must use such before a noun phrase, not so.",
+          "right": "It was such a good book.",
+          "wrong": "It was so good book."
+        },
+        {
+          "why": "Before an adjective + noun, use such, not so (no a/an because eyes is plural).",
+          "right": "She has such beautiful eyes.",
+          "wrong": "She has so beautiful eyes."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bow-out",
+  "level": "C1",
+  "title": "bow out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Removed 'darse de baja' from spanish list (not a translation of bow out)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "retirarse",
+      "abandonar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop participating in an activity or competition.",
+        "spanish": "retirarse de una actividad o competición",
+        "pattern": "bow out of sth",
+        "separable": false,
+        "example": "He decided to bow out of the race due to an injury.",
+        "example_es": "Decidió retirarse de la carrera debido a una lesión."
+      },
+      {
+        "definition": "To leave a job or position, often after a long period.",
+        "spanish": "dejar un puesto o cargo",
+        "pattern": "bow out",
+        "separable": false,
+        "example": "After thirty years, the CEO is finally bowing out.",
+        "example_es": "Después de treinta años, el director ejecutivo finalmente se retira."
+      }
+    ],
+    "formal": "withdraw",
+    "note_es": "No confundas 'bow out' con 'bow down'; el primero significa retirarse, mientras que el segundo significa inclinarse ante alguien."
+  }
+}

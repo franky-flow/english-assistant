@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pick-out",
+  "level": "B1",
+  "title": "pick out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "elegir",
+      "escoger",
+      "seleccionar"
+    ],
+    "meanings": [
+      {
+        "definition": "To choose one or more people or things from a group.",
+        "spanish": "elegir o seleccionar a alguien o algo de un grupo",
+        "pattern": "pick sb/sth out",
+        "separable": true,
+        "example": "She picked out a nice dress for the party.",
+        "example_es": "Ella eligió un vestido bonito para la fiesta."
+      },
+      {
+        "definition": "To be able to see or identify someone or something clearly.",
+        "spanish": "distinguir o identificar a alguien o algo",
+        "pattern": "pick sb/sth out",
+        "separable": true,
+        "example": "I could just pick out his face in the crowd.",
+        "example_es": "Apenas pude distinguir su cara entre la multitud."
+      }
+    ],
+    "formal": "select",
+    "note_es": "Recuerda que es un verbo separable; si usas un pronombre (it/them), debe ir siempre entre 'pick' y 'out'."
+  }
+}

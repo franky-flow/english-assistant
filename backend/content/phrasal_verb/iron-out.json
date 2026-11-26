@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "iron-out",
+  "level": "B2",
+  "title": "iron out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "resolver",
+      "solucionar",
+      "limar asperezas"
+    ],
+    "meanings": [
+      {
+        "definition": "To remove problems or difficulties in a plan or agreement.",
+        "spanish": "resolver problemas o dificultades",
+        "pattern": "iron sth out",
+        "separable": true,
+        "example": "We need to iron out the final details of the contract.",
+        "example_es": "Necesitamos resolver los detalles finales del contrato."
+      }
+    ],
+    "formal": "resolve",
+    "note_es": "No confundas este verbo con el uso literal de planchar ropa; se usa casi exclusivamente en contextos de negocios o acuerdos."
+  }
+}

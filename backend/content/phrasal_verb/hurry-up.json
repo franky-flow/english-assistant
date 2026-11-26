@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hurry-up",
+  "level": "A2",
+  "title": "hurry up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'accelerate' -> null; definition: removed 'make someone do something faster' (that is separable 'hurry sb up', contradicts pattern)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "darse prisa",
+      "apresurarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To do something more quickly.",
+        "spanish": "darse prisa",
+        "pattern": "hurry up",
+        "separable": false,
+        "example": "Please hurry up, we are going to be late for the movie.",
+        "example_es": "Por favor, date prisa, vamos a llegar tarde a la película."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'hurry up' con 'hurry'. 'Hurry up' es la forma más común para pedir a alguien que se apresure."
+  }
+}

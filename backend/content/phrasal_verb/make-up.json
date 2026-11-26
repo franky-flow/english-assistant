@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "make-up",
+  "level": "B1",
+  "title": "make up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 3 (cosmetics): intransitive 'to make up' is unidiomatic; pattern -> 'make yourself up', separable true, example -> 'make herself up', example_es without 'Ella'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "inventar",
+      "maquillarse",
+      "reconciliarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To invent an excuse, a story, or information that is not true.",
+        "spanish": "inventar",
+        "pattern": "make sth up",
+        "separable": true,
+        "example": "He made up an excuse for being late.",
+        "example_es": "Él se inventó una excusa por llegar tarde."
+      },
+      {
+        "definition": "To become friendly again after an argument or disagreement.",
+        "spanish": "reconciliarse",
+        "pattern": "make up (with sb)",
+        "separable": false,
+        "example": "They finally made up after their big fight.",
+        "example_es": "Finalmente se reconciliaron después de su gran pelea."
+      },
+      {
+        "definition": "To apply cosmetics to your face to look more attractive.",
+        "spanish": "maquillarse",
+        "pattern": "make yourself up",
+        "separable": true,
+        "example": "She takes a long time to make herself up before going out.",
+        "example_es": "Tarda mucho en maquillarse antes de salir."
+      }
+    ],
+    "formal": "fabricate",
+    "note_es": "No confundas 'make up' con 'make up for' (compensar); son verbos diferentes."
+  }
+}

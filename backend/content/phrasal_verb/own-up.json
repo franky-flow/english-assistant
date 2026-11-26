@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "own-up",
+  "level": "B2",
+  "title": "own up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es said 'to' always required; own up can be used alone. Rewritten"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "confesar",
+      "admitir"
+    ],
+    "meanings": [
+      {
+        "definition": "To admit that you have done something wrong or illegal.",
+        "spanish": "confesar algo",
+        "pattern": "own up to sth",
+        "separable": false,
+        "example": "He finally owned up to breaking the window.",
+        "example_es": "Finalmente confesó haber roto la ventana."
+      }
+    ],
+    "formal": "admit",
+    "note_es": "Para mencionar lo que admites se usa 'to' + sustantivo o -ing (own up to breaking the window); también puede ir solo: Nobody owned up."
+  }
+}

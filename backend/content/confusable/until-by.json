@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "until-by",
+  "level": "B1",
+  "title": "until / by",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "until",
+    "by"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Until indica una duración continua hasta un punto en el tiempo, mientras que by señala una fecha límite o un momento específico en el que algo debe estar terminado.",
+      "explanation_md": "La confusión ocurre porque en español usamos \"hasta\" para ambos casos. **Until** se usa para acciones que continúan durante un periodo de tiempo y terminan en un momento específico. Por ejemplo: *I will wait here until 5:00*. La acción de esperar es continua. En cambio, **by** se usa para indicar una fecha límite o un momento antes del cual algo debe ocurrir o finalizar. Es como decir \"no más tarde de\". Por ejemplo: *Please send the report by Friday*. Si usas *until*, significa que el reporte se está enviando durante todo el tiempo hasta el viernes, lo cual no tiene sentido. Recuerda: *until* es duración, *by* es un límite o fecha tope.",
+      "examples": [
+        {
+          "word": "until",
+          "en": "We stayed at the party until midnight.",
+          "es": "Nos quedamos en la fiesta hasta la medianoche."
+        },
+        {
+          "word": "until",
+          "en": "I will be busy until next week.",
+          "es": "Estaré ocupado hasta la próxima semana."
+        },
+        {
+          "word": "by",
+          "en": "You must finish the project by tomorrow.",
+          "es": "Debes terminar el proyecto para mañana."
+        },
+        {
+          "word": "by",
+          "en": "I will be home by 8:00 PM.",
+          "es": "Estaré en casa para las 8:00 PM."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have to finish this essay until Friday.",
+          "right": "I have to finish this essay by Friday.",
+          "why": "Se requiere una fecha límite, no una acción continua, por lo que se debe usar by."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The library is open _____ 9:00 PM, so you can study there all evening. (until/by)",
+          "back": "The library is open until 9:00 PM, so you can study there all evening."
+        },
+        {
+          "front": "Please submit your application _____ Friday, because the office closes for the weekend. (until/by)",
+          "back": "Please submit your application by Friday, because the office closes for the weekend."
+        },
+        {
+          "front": "I will be working _____ 6:00 PM, so please call me after that time. (until/by)",
+          "back": "I will be working until 6:00 PM, so please call me after that time."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Until describes a continuous action that stops at a certain time, while by describes a deadline or a single action completed at or before a specific moment.",
+      "explanation_md": "The confusion between **until** and **by** often happens because Spanish speakers use *hasta* for both. Use **until** to talk about a situation that continues up to a specific point in time. For example, *I will stay here until 5:00 PM* means you are staying during the whole time before 5:00. Use **by** to indicate a deadline or a specific moment when an action must be finished. For example, *I will finish this report by 5:00 PM* means the action will be completed at some point before or exactly at 5:00. Think of **until** as a duration and **by** as a limit or deadline.",
+      "examples": [
+        {
+          "word": "until",
+          "en": "We waited until the rain stopped.",
+          "es": "Esperamos hasta que paró de llover."
+        },
+        {
+          "word": "until",
+          "en": "She worked until midnight.",
+          "es": "Ella trabajó hasta medianoche."
+        },
+        {
+          "word": "by",
+          "en": "Please send the email by Friday.",
+          "es": "Por favor, envía el correo electrónico antes del viernes."
+        },
+        {
+          "word": "by",
+          "en": "I will be home by 8:00 PM.",
+          "es": "Estaré en casa para las 8:00 PM."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have to finish my project until tomorrow.",
+          "right": "I have to finish my project by tomorrow.",
+          "why": "You need to use by because tomorrow is a deadline, not a duration of time."
+        },
+        {
+          "wrong": "We stayed at the party by midnight.",
+          "right": "We stayed at the party until midnight.",
+          "why": "Staying is a continuous action, so you must use until."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The library is open _____ 9:00 PM, so you can study there all evening. (until/by)",
+          "back": "The library is open until 9:00 PM, so you can study there all evening."
+        },
+        {
+          "front": "Please submit your application _____ Friday; otherwise, the office will not accept it. (until/by)",
+          "back": "Please submit your application by Friday; otherwise, the office will not accept it."
+        },
+        {
+          "front": "I will be busy _____ 6:00 PM, but I am free after that. (until/by)",
+          "back": "I will be busy until 6:00 PM, but I am free after that."
+        }
+      ]
+    }
+  }
+}

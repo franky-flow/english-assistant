@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-down",
+  "level": "B1",
+  "title": "fall down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "caerse",
+      "derrumbarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To drop to the ground, usually by accident.",
+        "spanish": "caerse",
+        "pattern": "fall down",
+        "separable": false,
+        "example": "I slipped on the ice and fell down.",
+        "example_es": "Me resbalé en el hielo y me caí."
+      },
+      {
+        "definition": "To collapse or fall to the ground because of damage or age.",
+        "spanish": "derrumbarse",
+        "pattern": "fall down",
+        "separable": false,
+        "example": "The old wall fell down during the storm.",
+        "example_es": "El viejo muro se derrumbó durante la tormenta."
+      }
+    ],
+    "formal": "collapse",
+    "note_es": "No confundas 'fall down' con 'fall over'; 'fall down' implica caer al suelo desde una posición vertical, mientras que 'fall over' enfatiza perder el equilibrio."
+  }
+}

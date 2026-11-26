@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "lose-miss",
+  "level": "A2",
+  "title": "lose / miss",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "lose",
+    "miss"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES explanation: '(como tus llaves o un juego)' -> '(como tus llaves) o cuando no ganas un partido'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos lose para objetos que no encontramos y miss para eventos o personas que no alcanzamos o extrañamos.",
+      "explanation_md": "La confusión ocurre porque en español usamos el verbo \"perder\" para ambas situaciones. Sin embargo, en inglés son muy diferentes. Usamos **lose** cuando algo desaparece o no sabes dónde está (como tus llaves) o cuando no ganas un partido. Por ejemplo: *I lost my phone*. Por otro lado, usamos **miss** cuando no llegas a tiempo a un evento, como un autobús o una clase, o cuando sientes tristeza porque alguien no está cerca. Por ejemplo: *I missed the train*. Recuerda: si no encuentras un objeto, es *lose*; si llegas tarde a un transporte o extrañas a alguien, es *miss*.",
+      "examples": [
+        {
+          "word": "lose",
+          "en": "I always lose my keys in the morning.",
+          "es": "Siempre pierdo mis llaves por la mañana."
+        },
+        {
+          "word": "lose",
+          "en": "Don't lose your ticket for the concert.",
+          "es": "No pierdas tu boleto para el concierto."
+        },
+        {
+          "word": "miss",
+          "en": "I missed the bus because I woke up late.",
+          "es": "Perdí el autobús porque me desperté tarde."
+        },
+        {
+          "word": "miss",
+          "en": "I miss my family when I travel.",
+          "es": "Extraño a mi familia cuando viajo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I lost the bus this morning.",
+          "right": "I missed the bus this morning.",
+          "why": "No puedes perder un autobús en el sentido de extraviarlo, sino que no llegaste a tiempo para subir."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I cannot find my wallet anywhere; I think I _____ it. (lose/miss)",
+          "back": "I cannot find my wallet anywhere; I think I lost it."
+        },
+        {
+          "front": "The train left at 8:00 and I arrived at 8:05, so I _____ it. (lose/miss)",
+          "back": "The train left at 8:00 and I arrived at 8:05, so I missed it."
+        },
+        {
+          "front": "I am sad because I _____ my best friend who lives in another city. (lose/miss)",
+          "back": "I am sad because I miss my best friend who lives in another city."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use lose when you cannot find something or fail to win, and use miss when you are not present for an event or feel sad because someone is away.",
+      "explanation_md": "Spanish speakers often confuse these words because both can translate to 'perder'. Use **lose** when you misplace an object (like your keys) or when you do not win a game. Think of it as 'no longer having' something. Use **miss** when you are not at an event (like a bus or a class) or when you feel sad because a person is not near you. If you arrive late and the train has already left, you **missed** the train. If you cannot find your wallet, you **lost** your wallet. Remember: you lose things, but you miss events or people.",
+      "examples": [
+        {
+          "word": "lose",
+          "en": "I always lose my keys in the morning.",
+          "es": "Siempre pierdo mis llaves por la mañana."
+        },
+        {
+          "word": "lose",
+          "en": "They did not want to lose the soccer match.",
+          "es": "Ellos no querían perder el partido de fútbol."
+        },
+        {
+          "word": "miss",
+          "en": "I am late, so I will miss the bus.",
+          "es": "Llego tarde, así que perderé el autobús."
+        },
+        {
+          "word": "miss",
+          "en": "I miss my family when I travel.",
+          "es": "Extraño a mi familia cuando viajo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I missed my phone yesterday.",
+          "right": "I lost my phone yesterday.",
+          "why": "You use lose for objects you cannot find, not miss."
+        },
+        {
+          "wrong": "I lost the train this morning.",
+          "right": "I missed the train this morning.",
+          "why": "You use miss for transport or events you did not arrive at on time."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I arrived at the station at 9:05, but the train left at 9:00, so I _____ it. (lost/missed)",
+          "back": "I arrived at the station at 9:05, but the train left at 9:00, so I missed it."
+        },
+        {
+          "front": "I cannot find my wallet anywhere; I think I _____ it. (lost/missed)",
+          "back": "I cannot find my wallet anywhere; I think I lost it."
+        },
+        {
+          "front": "My best friend moved to another city, and I really _____ her. (lose/miss)",
+          "back": "My best friend moved to another city, and I really miss her."
+        }
+      ]
+    }
+  }
+}

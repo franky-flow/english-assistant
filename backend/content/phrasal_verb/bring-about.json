@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-about",
+  "level": "B2",
+  "title": "bring about",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "provocar",
+      "causar",
+      "ocasionar"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something happen, especially a change or a new situation.",
+        "spanish": "provocar o causar un cambio o situación",
+        "pattern": "bring sth about",
+        "separable": true,
+        "example": "The new government brought about many social changes.",
+        "example_es": "El nuevo gobierno provocó muchos cambios sociales."
+      }
+    ],
+    "formal": "cause",
+    "note_es": "No confundir con 'bring up', que significa mencionar un tema o criar a un niño."
+  }
+}

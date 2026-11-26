@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "speak-talk",
+  "level": "A2",
+  "title": "speak / talk",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "speak",
+    "talk"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistakes 'speak with my brother' (correct English) replaced: ES -> 'I talk/speak French a little', EN -> 'He talks/speaks four languages'; cards where both verbs fit replaced: ES card 1 (speak/talk to my boss) -> 'talk it over', ES card 3 (speaking/talking to the class) -> 'speaking English with the new student', EN card 2 (talk to my roommate) -> 'talk things over', EN card 3 (speak/talk at the conference) -> 'can speak Japanese'; EN explanation 'always choose talk' -> 'usually'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Speak se usa para idiomas o situaciones formales, mientras que talk se usa para conversaciones entre personas.",
+      "explanation_md": "La diferencia entre *speak* y *talk* es pequeña, pero importante. Usamos **speak** cuando hablamos de idiomas (*I speak Spanish*) o en situaciones muy formales, como dar un discurso (*The president will speak to the nation*). Por otro lado, **talk** se refiere a una conversación o intercambio de ideas entre dos o más personas (*I want to talk to you about the project*). Los hispanohablantes suelen confundirlos porque en español usamos el verbo 'hablar' para ambos casos. Recuerda: si es una charla o una conversación, prefiere *talk*. Si es un idioma o algo muy serio, prefiere *speak*.",
+      "examples": [
+        {
+          "word": "speak",
+          "en": "She can speak three languages fluently.",
+          "es": "Ella puede hablar tres idiomas con fluidez."
+        },
+        {
+          "word": "speak",
+          "en": "The CEO will speak at the conference tomorrow.",
+          "es": "El director general hablará en la conferencia mañana."
+        },
+        {
+          "word": "talk",
+          "en": "Can we talk about our plans for the weekend?",
+          "es": "¿Podemos hablar sobre nuestros planes para el fin de semana?"
+        },
+        {
+          "word": "talk",
+          "en": "I like to talk with my friends at lunch.",
+          "es": "Me gusta hablar con mis amigos durante el almuerzo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I talk French a little.",
+          "right": "I speak French a little.",
+          "why": "Con idiomas siempre se usa speak, nunca talk."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Can we _____ it over before you decide? (speak/talk)",
+          "back": "Can we talk it over before you decide?"
+        },
+        {
+          "front": "Do you _____ English at your new job? (speak/talk)",
+          "back": "Do you speak English at your new job?"
+        },
+        {
+          "front": "Please be quiet, the teacher is _____ English with the new student. (speaking/talking)",
+          "back": "Please be quiet, the teacher is speaking English with the new student."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Speak is usually for formal situations or languages, while talk is for informal conversations between people.",
+      "explanation_md": "The difference between *speak* and *talk* is often confusing because Spanish speakers use the verb 'hablar' for both. Generally, use **speak** when you refer to languages (*I speak English*) or in formal situations, like giving a presentation or addressing a group. Use **talk** for informal, two-way conversations between friends or family members. Think of *talk* as a social exchange of ideas, while *speak* is often more about the ability to produce language or a one-way communication. If you are having a casual chat with a friend, *talk* is usually the natural choice.",
+      "examples": [
+        {
+          "word": "speak",
+          "en": "She can speak three different languages fluently.",
+          "es": "Ella puede hablar tres idiomas diferentes con fluidez."
+        },
+        {
+          "word": "speak",
+          "en": "The director will speak to the employees tomorrow morning.",
+          "es": "El director hablará con los empleados mañana por la mañana."
+        },
+        {
+          "word": "talk",
+          "en": "I like to talk with my best friend for hours.",
+          "es": "Me gusta hablar con mi mejor amigo durante horas."
+        },
+        {
+          "word": "talk",
+          "en": "We need to talk about our plans for the weekend.",
+          "es": "Necesitamos hablar sobre nuestros planes para el fin de semana."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He talks four languages.",
+          "right": "He speaks four languages.",
+          "why": "With languages, we use speak, not talk."
+        },
+        {
+          "wrong": "Can you talk Spanish?",
+          "right": "Can you speak Spanish?",
+          "why": "We always use speak when referring to the ability to use a specific language."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My grandmother can _____ four languages, including French. (speak/talk)",
+          "back": "My grandmother can speak four languages, including French."
+        },
+        {
+          "front": "We need to _____ things over before we sign the contract. (speak/talk)",
+          "back": "We need to talk things over before we sign the contract."
+        },
+        {
+          "front": "The professor can _____ Japanese, so she will translate for us. (speak/talk)",
+          "back": "The professor can speak Japanese, so she will translate for us."
+        }
+      ]
+    }
+  }
+}

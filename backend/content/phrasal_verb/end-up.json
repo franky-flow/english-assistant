@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "end-up",
+  "level": "B1",
+  "title": "end up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'eventually arrive' -> null; note_es: -ing applies only when a verb follows (end up in a place is also valid)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "acabar",
+      "terminar",
+      "ir a parar"
+    ],
+    "meanings": [
+      {
+        "definition": "To finally reach a particular place or state after a series of events.",
+        "spanish": "Acabar en un lugar o situación",
+        "pattern": "end up",
+        "separable": false,
+        "example": "We got lost and ended up in a small village.",
+        "example_es": "Nos perdimos y acabamos en un pueblo pequeño."
+      },
+      {
+        "definition": "To eventually do something that you did not plan to do.",
+        "spanish": "Terminar haciendo algo",
+        "pattern": "end up doing sth",
+        "separable": false,
+        "example": "I ended up buying the most expensive car.",
+        "example_es": "Terminé comprando el coche más caro."
+      }
+    ],
+    "formal": null,
+    "note_es": "Cuando 'end up' va seguido de un verbo, este va en -ing (end up doing), nunca en infinitivo: 'I ended up buying', no 'I ended up to buy'."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "keep-away",
+  "level": "B1",
+  "title": "keep away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mantenerse alejado",
+      "evitar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stay at a distance from someone or something.",
+        "spanish": "mantenerse alejado",
+        "pattern": "keep away from sth/sb",
+        "separable": false,
+        "example": "Please keep away from the edge of the cliff.",
+        "example_es": "Por favor, mantente alejado del borde del acantilado."
+      },
+      {
+        "definition": "To prevent someone or something from coming near.",
+        "spanish": "mantener alejado",
+        "pattern": "keep sb/sth away",
+        "separable": true,
+        "example": "This spray helps to keep insects away.",
+        "example_es": "Este spray ayuda a mantener alejados a los insectos."
+      }
+    ],
+    "formal": "avoid",
+    "note_es": "Recuerda que 'keep away' suele requerir la preposición 'from' cuando mencionas de qué o quién te alejas."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-on-with",
+  "level": "B1",
+  "title": "get on with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es rewritten (dubious claim about literal translation); explains with + person/task vs plain 'get on'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llevarse bien con",
+      "continuar con"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a friendly relationship with someone.",
+        "spanish": "llevarse bien con alguien",
+        "pattern": "get on with sb",
+        "separable": false,
+        "example": "I get on well with my new colleagues.",
+        "example_es": "Me llevo bien con mis nuevos compañeros."
+      },
+      {
+        "definition": "To continue doing something, especially after an interruption.",
+        "spanish": "continuar con algo",
+        "pattern": "get on with sth",
+        "separable": false,
+        "example": "Please stop talking and get on with your work.",
+        "example_es": "Por favor, deja de hablar y continúa con tu trabajo."
+      }
+    ],
+    "formal": "have a good relationship with",
+    "note_es": "Con la persona o la tarea siempre lleva 'with': 'get on with sb', 'get on with your work'. Sin complemento se dice solo 'get on': 'We get on well'."
+  }
+}

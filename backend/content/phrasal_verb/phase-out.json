@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "phase-out",
+  "level": "B2",
+  "title": "phase out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "eliminar gradualmente",
+      "retirar progresivamente"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop using or producing something gradually over a period of time.",
+        "spanish": "eliminar gradualmente",
+        "pattern": "phase sth out",
+        "separable": true,
+        "example": "The company will phase out the old model by next year.",
+        "example_es": "La empresa eliminará gradualmente el modelo antiguo para el próximo año."
+      }
+    ],
+    "formal": "gradually discontinue",
+    "note_es": "No confundas 'phase out' con 'phase in', que significa introducir algo gradualmente."
+  }
+}

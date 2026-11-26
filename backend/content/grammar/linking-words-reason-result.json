@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "linking-words-reason-result",
+  "level": "B1",
+  "title": "Because, so, as a result",
+  "categories": [
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed false rule that because almost never starts a sentence (explanation in both languages corrected; es mistake 1 'Because I was sick, I stayed in bed' is correct English -> replaced with 'Because it was late, so I went to bed'); es mistake 2 (missing comma before so is style, not an error) -> 'It was raining, as a result I stayed home' -> '. As a result,'; es card 1 front comma to match back; removed stray space before commas in 2 cards."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo conectar ideas para expresar causa y consecuencia en inglés.",
+      "explanation_md": "Usamos estos conectores para explicar por qué sucede algo o qué ocurre después de una acción. **Because** se utiliza para introducir la causa o razón. Es muy común y equivale a 'porque'. Por otro lado, **so** y **as a result** sirven para introducir el resultado o la consecuencia. \n\n| Conector | Función | Ejemplo |\n| :--- | :--- | :--- |\n| Because | Causa | *I stayed home because it rained.* |\n| So | Consecuencia | *It rained, so I stayed home.* |\n| As a result | Consecuencia | *It rained. As a result, I stayed home.* |\n\nLa diferencia principal con el español es la posición. En español, podemos decir 'Como llovía, me quedé en casa', y en inglés también puedes empezar con **because** (con coma: *Because it was raining, I stayed home*), aunque es más frecuente en medio de la frase. Para el 'como' inicial también se usan *As* o *Since*. Además, **as a result** es más formal que **so** y suele ir seguido de una coma, funcionando como un conector de transición entre dos oraciones completas. Recuerda que **so** es una conjunción y une dos ideas dentro de la misma frase.",
+      "examples": [
+        {
+          "en": "I am tired because I worked all day.",
+          "es": "Estoy cansado porque trabajé todo el día."
+        },
+        {
+          "en": "The store was closed, so we went home.",
+          "es": "La tienda estaba cerrada, así que nos fuimos a casa."
+        },
+        {
+          "en": "He didn't study. As a result, he failed the exam.",
+          "es": "Él no estudió. Como resultado, reprobó el examen."
+        },
+        {
+          "en": "She is happy because she passed the test.",
+          "es": "Ella está feliz porque aprobó el examen."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Because it was late, so I went to bed.",
+          "right": "Because it was late, I went to bed.",
+          "why": "No se usan because y so a la vez para la misma causa y consecuencia: elige uno."
+        },
+        {
+          "wrong": "It was raining, as a result I stayed home.",
+          "right": "It was raining. As a result, I stayed home.",
+          "why": "As a result no une dos oraciones con una coma: va después de un punto (o punto y coma) y seguido de coma."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I missed the bus, _____ I walked to work. (so/because)",
+          "back": "I missed the bus, so I walked to work."
+        },
+        {
+          "front": "She bought a new car _____ she needed it for her job. (so/because)",
+          "back": "She bought a new car because she needed it for her job."
+        },
+        {
+          "front": "The road was icy. _____, the police closed it. (as a result/because)",
+          "back": "The road was icy. As a result, the police closed it."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to connect ideas to show cause and effect using because, so, and as a result.",
+      "explanation_md": "We use these connectors to explain why something happened. Use **because** to introduce a reason. It usually comes after the main idea. Use **so** to introduce a result; it connects two clauses and shows the consequence of an action. **As a result** is more formal and is often used at the beginning of a new sentence to show a consequence.\n\n| Connector | Function | Position |\n| :--- | :--- | :--- |\n| Because | Reason | Middle |\n| So | Result | Middle |\n| As a result | Result | Start/Middle |\n\nSpanish speakers often confuse the order of these words. In Spanish, you might say 'como' at the start of a sentence for a reason, and English can also start with 'because' (*Because it was late, I went home*), but it more often goes in the middle. *As* or *Since* are also common at the start. Also, remember that 'so' is a conjunction, while 'as a result' acts like a transition. Do not use 'because' and 'so' in the same sentence; choose one to show the relationship between the cause and the effect clearly.",
+      "examples": [
+        {
+          "en": "I stayed home because it was raining.",
+          "es": "Me quedé en casa porque estaba lloviendo."
+        },
+        {
+          "en": "It was raining, so I stayed home.",
+          "es": "Estaba lloviendo, así que me quedé en casa."
+        },
+        {
+          "en": "He studied hard. As a result, he passed the exam.",
+          "es": "Él estudió mucho. Como resultado, aprobó el examen."
+        },
+        {
+          "en": "The shop was closed because it was a holiday.",
+          "es": "La tienda estaba cerrada porque era festivo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Because it was late, so I went to bed.",
+          "right": "It was late, so I went to bed.",
+          "why": "You cannot use both because and so in the same sentence to connect the same cause and effect."
+        },
+        {
+          "wrong": "I was tired, because I went to sleep early.",
+          "right": "I was tired, so I went to sleep early.",
+          "why": "You used because to introduce a result instead of a reason."
+        }
+      ],
+      "practice": [
+        {
+          "front": "She missed the bus _____ she woke up late. (because/so)",
+          "back": "She missed the bus because she woke up late."
+        },
+        {
+          "front": "The road was icy, _____ the car slid. (because/so)",
+          "back": "The road was icy, so the car slid."
+        },
+        {
+          "front": "He didn't have a map. _____, he got lost. (as a result/because)",
+          "back": "He didn't have a map. As a result, he got lost."
+        }
+      ]
+    }
+  }
+}

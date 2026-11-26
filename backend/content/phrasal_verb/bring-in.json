@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-in",
+  "level": "B2",
+  "title": "bring in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 3: spanish 'incorporar' -> 'recurrir a alguien, llamar a alguien'; example_es updated to 'recurrir a un experto'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "introducir",
+      "generar",
+      "incorporar"
+    ],
+    "meanings": [
+      {
+        "definition": "To introduce a new law, system, or product.",
+        "spanish": "introducir",
+        "pattern": "bring sth in",
+        "separable": true,
+        "example": "The government plans to bring in new laws to reduce pollution.",
+        "example_es": "El gobierno planea introducir nuevas leyes para reducir la contaminación."
+      },
+      {
+        "definition": "To earn a specific amount of money.",
+        "spanish": "generar",
+        "pattern": "bring sth in",
+        "separable": true,
+        "example": "The company brings in millions of dollars every year.",
+        "example_es": "La empresa genera millones de dólares cada año."
+      },
+      {
+        "definition": "To ask someone to become involved in a situation.",
+        "spanish": "recurrir a alguien, llamar a alguien",
+        "pattern": "bring sb in",
+        "separable": true,
+        "example": "We need to bring in an expert to solve this problem.",
+        "example_es": "Necesitamos recurrir a un experto para resolver este problema."
+      }
+    ],
+    "formal": "introduce, earn, involve",
+    "note_es": "No confundas 'bring in' con 'bring up'; el primero se refiere a introducir o ganar dinero, mientras que el segundo significa mencionar un tema o criar a un niño."
+  }
+}

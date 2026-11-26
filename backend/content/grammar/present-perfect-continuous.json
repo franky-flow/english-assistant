@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "present-perfect-continuous",
+  "level": "B1",
+  "title": "The present perfect continuous",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'vivo aquí hace dos años' -> 'desde hace'; no longer claims PPC is the only option (present perfect simple also fine); ex 4 translation -> 'Llevamos mucho tiempo viviendo...'. Cards made single-answer (past simple/PP simple also fit): es card 2 'for two hours' -> 'since ten o'clock', es card 3 'all afternoon' -> 'since lunch', en card 1 'all day' -> 'since this morning'. en mistake 1 why: removed overbroad 'present continuous can't be used for actions that started in the past'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El presente perfecto continuo se utiliza para describir acciones que comenzaron en el pasado y continúan en el presente o que acaban de terminar y tienen un resultado visible.",
+      "explanation_md": "Usamos el *presente perfecto continuo* para enfatizar la duración de una actividad que empezó en el pasado y sigue ocurriendo ahora. Se forma con el sujeto + *have/has been* + el verbo terminado en *-ing*.\n\n| Sujeto | Auxiliar | Verbo + ing |\n| :--- | :--- | :--- |\n| I / You / We / They | have been | working |\n| He / She / It | has been | working |\n\nEs muy común usarlo con *for* (duración) o *since* (punto de inicio). A diferencia del español, donde a veces usamos el presente simple para acciones que continúan (ej. \"vivo aquí desde hace dos años\"), en inglés hay que usar un tiempo perfecto: *I have been living here for two years* (o *I have lived here for two years*). No confundas este tiempo con el presente continuo, ya que el *presente perfecto continuo* siempre conecta el pasado con el momento actual. Recuerda que no se suele usar con verbos de estado como *know*, *like* o *believe*.",
+      "examples": [
+        {
+          "en": "I have been studying English all morning.",
+          "es": "He estado estudiando inglés toda la mañana."
+        },
+        {
+          "en": "She has been waiting for the bus for twenty minutes.",
+          "es": "Ella ha estado esperando el autobús durante veinte minutos."
+        },
+        {
+          "en": "They have been playing football since three o'clock.",
+          "es": "Ellos han estado jugando al fútbol desde las tres."
+        },
+        {
+          "en": "We have been living in this city for a long time.",
+          "es": "Llevamos mucho tiempo viviendo en esta ciudad."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am living here for five years.",
+          "right": "I have been living here for five years.",
+          "why": "En inglés, si indicas una duración, debes usar el presente perfecto continuo en lugar del presente continuo."
+        },
+        {
+          "wrong": "She has been work all day.",
+          "right": "She has been working all day.",
+          "why": "Después de 'been' siempre debes añadir el verbo con la terminación -ing."
+        }
+      ],
+      "practice": [
+        {
+          "front": "They _____ for the exam since early morning. (study)",
+          "back": "They have been studying for the exam since early morning."
+        },
+        {
+          "front": "He _____ in the garden since ten o'clock. (work)",
+          "back": "He has been working in the garden since ten o'clock."
+        },
+        {
+          "front": "I _____ to fix this computer since lunch. (try)",
+          "back": "I have been trying to fix this computer since lunch."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The present perfect continuous is used to describe actions that started in the past and are still continuing or have just finished with a visible result.",
+      "explanation_md": "Use the present perfect continuous to talk about an action that started in the past and continues into the present. It emphasizes the duration of the activity. We form it using **have/has + been + verb-ing**.\n\n| Subject | Auxiliary | Verb-ing |\n| :--- | :--- | :--- |\n| I/You/We/They | have been | working |\n| He/She/It | has been | working |\n\nSpanish speakers often confuse this with the present tense because in Spanish, you use the present tense for actions that started in the past and are still happening (e.g., *Vivo aquí desde hace dos años*). In English, you must use the present perfect continuous: *I have been living here for two years*. If you use the simple present, it sounds like you are talking about a general fact, not the duration of the action. Use this tense with time expressions like *for*, *since*, *all day*, or *lately* to show how long the activity has been going on.",
+      "examples": [
+        {
+          "en": "I have been studying English for three years.",
+          "es": "Llevo tres años estudiando inglés."
+        },
+        {
+          "en": "She has been waiting for the bus all morning.",
+          "es": "Ella lleva toda la mañana esperando el autobús."
+        },
+        {
+          "en": "We have been living in this city since 2010.",
+          "es": "Vivimos en esta ciudad desde 2010."
+        },
+        {
+          "en": "They have been playing video games lately.",
+          "es": "Ellos han estado jugando videojuegos últimamente."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am working here for five years.",
+          "right": "I have been working here for five years.",
+          "why": "To say how long an action has been going on up to now (with for or since), use the present perfect continuous, not the present continuous."
+        },
+        {
+          "wrong": "She has been study for hours.",
+          "right": "She has been studying for hours.",
+          "why": "The main verb must always end in -ing after 'been'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It _____ since this morning. (rain)",
+          "back": "It has been raining since this morning."
+        },
+        {
+          "front": "They _____ for the exam since this morning. (study)",
+          "back": "They have been studying for the exam since this morning."
+        },
+        {
+          "front": "How long _____ you _____ here? (wait)",
+          "back": "How long have you been waiting here?"
+        }
+      ]
+    }
+  }
+}

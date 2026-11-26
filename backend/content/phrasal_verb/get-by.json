@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-by",
+  "level": "B2",
+  "title": "get by",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: removed confusing 'get by with' contrast; explains get by on/with"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "arreglárselas",
+      "apañárselas",
+      "sobrevivir"
+    ],
+    "meanings": [
+      {
+        "definition": "To have just enough money or resources to survive.",
+        "spanish": "sobrevivir con lo justo",
+        "pattern": "get by",
+        "separable": false,
+        "example": "It is hard to get by on such a low salary.",
+        "example_es": "Es difícil sobrevivir con un salario tan bajo."
+      },
+      {
+        "definition": "To manage to deal with a difficult situation.",
+        "spanish": "arreglárselas",
+        "pattern": "get by",
+        "separable": false,
+        "example": "I don't speak much French, but I can get by.",
+        "example_es": "No hablo mucho francés, pero puedo arreglármelas."
+      }
+    ],
+    "formal": "survive",
+    "note_es": "'Get by' no lleva objeto directo; para decir con qué te las arreglas usa 'on' o 'with': 'get by on 1,000 euros a month', 'get by with a little English'."
+  }
+}

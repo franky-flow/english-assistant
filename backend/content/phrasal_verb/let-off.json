@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "let-off",
+  "level": "B2",
+  "title": "let off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es more natural: 'me perdonó con una advertencia' -> 'me dejó ir con solo una advertencia'; 'Hicieron explotar fuegos artificiales' -> 'Tiraron fuegos artificiales'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "perdonar",
+      "dejar salir",
+      "hacer explotar"
+    ],
+    "meanings": [
+      {
+        "definition": "To not punish someone for a crime or mistake.",
+        "spanish": "perdonar",
+        "pattern": "let sb off",
+        "separable": true,
+        "example": "The police officer let me off with a warning.",
+        "example_es": "El policía me dejó ir con solo una advertencia."
+      },
+      {
+        "definition": "To cause a bomb or firework to explode.",
+        "spanish": "hacer explotar",
+        "pattern": "let sth off",
+        "separable": true,
+        "example": "They let off fireworks to celebrate the new year.",
+        "example_es": "Tiraron fuegos artificiales para celebrar el año nuevo."
+      }
+    ],
+    "formal": "excuse",
+    "note_es": "No confundir con 'let go', que significa soltar o dejar ir."
+  }
+}

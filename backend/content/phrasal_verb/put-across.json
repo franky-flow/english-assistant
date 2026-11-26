@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-across",
+  "level": "B2",
+  "title": "put across",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was nonsense ('put across' vs 'put across'); rewritten. example_es dropped 'Él'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "expresar",
+      "comunicar",
+      "dar a entender"
+    ],
+    "meanings": [
+      {
+        "definition": "To communicate ideas or feelings clearly to other people.",
+        "spanish": "expresar o comunicar ideas con claridad",
+        "pattern": "put sth across",
+        "separable": true,
+        "example": "He is very good at putting his ideas across in meetings.",
+        "example_es": "Es muy bueno expresando sus ideas en las reuniones."
+      }
+    ],
+    "formal": "convey",
+    "note_es": "Con un pronombre el objeto va en medio (put it across); se usa mucho con 'ideas', 'point' o 'message'."
+  }
+}

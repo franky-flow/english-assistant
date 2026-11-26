@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "lie-down",
+  "level": "A2",
+  "title": "lie down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tumbarse",
+      "acostarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To move into a horizontal position on a surface.",
+        "spanish": "tumbarse",
+        "pattern": "lie down",
+        "separable": false,
+        "example": "I am very tired and need to lie down for a while.",
+        "example_es": "Estoy muy cansado y necesito tumbarme un rato."
+      }
+    ],
+    "formal": "recline",
+    "note_es": "No confundas 'lie down' (tumbarse) con 'lay down' (colocar algo en una superficie)."
+  }
+}

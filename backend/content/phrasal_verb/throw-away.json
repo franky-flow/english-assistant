@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "throw-away",
+  "level": "A2",
+  "title": "throw away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tirar",
+      "desechar",
+      "tirar a la basura"
+    ],
+    "meanings": [
+      {
+        "definition": "To put something in the trash because you do not want it anymore.",
+        "spanish": "tirar algo a la basura",
+        "pattern": "throw sth away",
+        "separable": true,
+        "example": "Don't throw away those old newspapers.",
+        "example_es": "No tires esos periódicos viejos."
+      }
+    ],
+    "formal": "discard",
+    "note_es": "Recuerda que es un verbo separable: puedes decir 'throw away the paper' o 'throw the paper away'."
+  }
+}

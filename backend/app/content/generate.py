@@ -97,8 +97,12 @@ async def run(args: argparse.Namespace) -> int:
     langs = args.langs.split(",") if kind in PER_LANGUAGE else [None]
     print(f"{kind.value}: {len(todo)} to generate ({len(topics) - len(todo)} done or filtered out), langs={langs}")
     failed = 0
-    try:
-        for i, topic in enumerate(todo, 1):
+    done = 0
+    sem = asyncio.Semaphore(args.jobs)
+
+    async def one(topic: Topic) -> None:
+        nonlocal failed, done
+        async with sem:
             started = time.monotonic()
             data, model, problem, retries = {}, None, None, 0
             for lang in langs:
@@ -113,10 +117,11 @@ async def run(args: argparse.Namespace) -> int:
                 else:
                     data = res.data
             took = time.monotonic() - started
+            done += 1
             if problem:
                 failed += 1
-                print(f"[{i}/{len(todo)}] {topic.key}: FAILED ({problem}) {took:.0f}s", flush=True)
-                continue
+                print(f"[{done}/{len(todo)}] {topic.key}: FAILED ({problem}) {took:.0f}s", flush=True)
+                return
             generated = {
                 "model": model,
                 "profile": args.profile,
@@ -125,9 +130,11 @@ async def run(args: argparse.Namespace) -> int:
             }
             path = out_dir / f"{topic.key}.json"
             path.write_text(json.dumps(item_file(topic, data, generated), ensure_ascii=False, indent=2) + "\n")
-            print(
-                f"[{i}/{len(todo)}] {topic.key}: ok {took:.0f}s{f' ({retries} retry)' if retries else ''}", flush=True
-            )
+            retry_note = f" ({retries} retry)" if retries else ""
+            print(f"[{done}/{len(todo)}] {topic.key}: ok {took:.0f}s{retry_note}", flush=True)
+
+    try:
+        await asyncio.gather(*(one(t) for t in todo))
     finally:
         await db.dispose()
     return 1 if failed else 0
@@ -143,7 +150,10 @@ def main() -> None:
     p.add_argument("--level", action="append", help="only this CEFR level (repeatable)")
     p.add_argument("--only", action="append", help="only this key (repeatable)")
     p.add_argument("--force", action="store_true", help="regenerate files that already exist")
-    sys.exit(asyncio.run(run(p.parse_args())))
+    p.add_argument("--jobs", type=int, default=0, help="items in parallel (default: 1 local, 4 cloud)")
+    args = p.parse_args()
+    args.jobs = args.jobs or (4 if args.profile == "cloud" else 1)
+    sys.exit(asyncio.run(run(args)))
 
 
 if __name__ == "__main__":

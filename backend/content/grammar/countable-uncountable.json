@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "countable-uncountable",
+  "level": "A2",
+  "title": "Countable and uncountable nouns",
+  "categories": [
+    "plural_countable"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'a water / two breads' (both used colloquially) -> 'an advice / two informations'; 'dineros' -> informaciones/consejos/muebles; es mistake right 'some information' -> 'three pieces of information' (keeps meaning)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica la diferencia entre sustantivos contables e incontables en inglés.",
+      "explanation_md": "En inglés, los sustantivos se dividen en contables e incontables. Los **contables** son cosas que podemos contar individualmente (como *apple* o *car*). Tienen forma singular y plural, y usamos *a/an* o números con ellos. Por ejemplo: *one apple, two apples*.\n\nLos **incontables** son conceptos, sustancias o grupos que no podemos separar (como *water, money, information* o *bread*). Estos siempre se tratan como singulares y no llevan *a/an*. No puedes decir *an advice* o *two informations*.\n\n| Tipo | Características | Ejemplo |\n| :--- | :--- | :--- |\n| Contable | Se puede contar, tiene plural | *a book / books* |\n| Incontable | No se cuenta, siempre singular | *sugar / milk* |\n\nUn error común es intentar pluralizar palabras incontables. En español decimos \"informaciones\", \"consejos\" o \"muebles\", pero en inglés *information*, *advice* y *furniture* nunca llevan -s. Para contarlas, usamos cuantificadores como *a piece of* o *some*.",
+      "examples": [
+        {
+          "en": "I have an apple in my bag.",
+          "es": "Tengo una manzana en mi bolso."
+        },
+        {
+          "en": "There is some water in the glass.",
+          "es": "Hay algo de agua en el vaso."
+        },
+        {
+          "en": "I need two chairs for the kitchen.",
+          "es": "Necesito dos sillas para la cocina."
+        },
+        {
+          "en": "Can you give me some advice?",
+          "es": "¿Puedes darme algún consejo?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have three informations for you.",
+          "right": "I have three pieces of information for you.",
+          "why": "La palabra information es incontable en inglés y nunca se debe pluralizar con una s."
+        },
+        {
+          "wrong": "I need a bread.",
+          "right": "I need a loaf of bread.",
+          "why": "Bread es incontable, por lo que no puedes usar el artículo a directamente antes de la palabra."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I bought _____ orange at the market. (a/an)",
+          "back": "I bought an orange at the market."
+        },
+        {
+          "front": "How _____ money do you have? (much/many)",
+          "back": "How much money do you have?"
+        },
+        {
+          "front": "There are three _____ on the table. (apple/apples)",
+          "back": "There are three apples on the table."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains the difference between nouns that can be counted and those that cannot.",
+      "explanation_md": "In English, nouns are either countable or uncountable. Countable nouns represent things you can count individually, like *one apple, two apples*. They have both singular and plural forms. Uncountable nouns represent substances, concepts, or groups that cannot be counted, like *water, money, or information*. These nouns do not have a plural form and always take a singular verb.\n\n| Type | Rule | Example |\n| :--- | :--- | :--- |\n| Countable | Can use a/an or numbers | *a car, three cars* |\n| Uncountable | Use some or much | *some water, much time* |\n\nSpanish speakers often make mistakes because some words are countable in Spanish but uncountable in English. For example, *information* or *furniture* are uncountable in English, so you cannot say *an information* or *furnitures*. Always use *some* or *a piece of* for uncountable nouns instead of adding an 's'. Remember: if you cannot put a number in front of it, it is likely uncountable.",
+      "examples": [
+        {
+          "en": "I have two apples in my bag.",
+          "es": "Tengo dos manzanas en mi bolso."
+        },
+        {
+          "en": "There is some water in the glass.",
+          "es": "Hay algo de agua en el vaso."
+        },
+        {
+          "en": "She gave me some good advice.",
+          "es": "Ella me dio un buen consejo."
+        },
+        {
+          "en": "We need to buy some new furniture.",
+          "es": "Necesitamos comprar muebles nuevos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need two informations for my project.",
+          "right": "I need two pieces of information for my project.",
+          "why": "Information is an uncountable noun in English and cannot be pluralized."
+        },
+        {
+          "wrong": "Look at these furnitures in the shop.",
+          "right": "Look at this furniture in the shop.",
+          "why": "Furniture is uncountable and does not have a plural form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I would like _____ orange, please. (a/an)",
+          "back": "I would like an orange, please."
+        },
+        {
+          "front": "How _____ money do you have? (much/many)",
+          "back": "How much money do you have?"
+        },
+        {
+          "front": "There are three _____ on the table. (apple/apples)",
+          "back": "There are three apples on the table."
+        }
+      ]
+    }
+  }
+}

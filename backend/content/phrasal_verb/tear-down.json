@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "tear-down",
+  "level": "B2",
+  "title": "tear down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2 (criticize): 'tore his new book down in every newspaper' was unnatural -> person example ('tearing her down instead of encouraging her'), def/spanish/pattern adjusted"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "derribar",
+      "demoler"
+    ],
+    "meanings": [
+      {
+        "definition": "To destroy a building or structure completely.",
+        "spanish": "demoler o derribar un edificio",
+        "pattern": "tear sth down",
+        "separable": true,
+        "example": "They are going to tear down the old cinema to build apartments.",
+        "example_es": "Van a derribar el viejo cine para construir apartamentos."
+      },
+      {
+        "definition": "To criticize someone severely or make them feel worthless.",
+        "spanish": "criticar duramente, menospreciar",
+        "pattern": "tear sb down",
+        "separable": true,
+        "example": "Her coach was always tearing her down instead of encouraging her.",
+        "example_es": "Su entrenador siempre la estaba menospreciando en lugar de animarla."
+      }
+    ],
+    "formal": "demolish",
+    "note_es": "No confundir con 'tear up', que significa romper algo en pedazos pequeños, como un papel."
+  }
+}

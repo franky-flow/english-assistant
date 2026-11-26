@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pull-over",
+  "level": "B2",
+  "title": "pull over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 1 'El oficial de policía' -> 'El policía'; example_es 2 'Me hicieron orillar' -> 'La policía me hizo parar'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "orillarse",
+      "apartarse",
+      "parar el coche"
+    ],
+    "meanings": [
+      {
+        "definition": "To move a vehicle to the side of the road and stop.",
+        "spanish": "orillarse",
+        "pattern": "pull over",
+        "separable": false,
+        "example": "The police officer signaled for the driver to pull over.",
+        "example_es": "El policía le hizo señas al conductor para que se orillara."
+      },
+      {
+        "definition": "To force a driver to move their vehicle to the side of the road.",
+        "spanish": "hacer orillarse a alguien",
+        "pattern": "pull sb over",
+        "separable": true,
+        "example": "I got pulled over for speeding on the highway.",
+        "example_es": "La policía me hizo parar por exceso de velocidad en la autopista."
+      }
+    ],
+    "formal": "stop",
+    "note_es": "No confundas 'pull over' con 'pull up', que significa detenerse brevemente sin necesidad de moverse al arcén."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "adjectives-with-prepositions",
+  "level": "B1",
+  "title": "Adjectives with prepositions: good at, interested in",
+  "categories": [
+    "preposition"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en explanation: 'in English, we always use at' -> 'for skills English uses at' (good for exists with other meanings)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar adjetivos seguidos de preposiciones específicas en inglés.",
+      "explanation_md": "En inglés, muchos adjetivos van acompañados de una preposición fija. A diferencia del español, donde a menudo usamos \"en\" o \"de\", en inglés debemos memorizar la pareja correcta. Por ejemplo, usamos *good at* para habilidades y *interested in* para gustos. \n\n| Adjetivo | Preposición | Uso |\n| :--- | :--- | :--- |\n| Good | at | Habilidad |\n| Interested | in | Interés |\n| Tired | of | Cansancio |\n| Afraid | of | Miedo |\n\nUn error común es intentar traducir literalmente la preposición desde el español. Recuerda que después de estas preposiciones, si usas un verbo, este siempre debe terminar en *-ing* (gerundio). Por ejemplo: *I am good at playing tennis*. No decimos *I am good to play*. Esta estructura es fundamental para sonar más natural y evitar confusiones al hablar sobre tus capacidades o preferencias personales.",
+      "examples": [
+        {
+          "en": "She is very good at mathematics.",
+          "es": "Ella es muy buena en matemáticas."
+        },
+        {
+          "en": "I am interested in learning Italian.",
+          "es": "Estoy interesado en aprender italiano."
+        },
+        {
+          "en": "He is tired of waiting for the bus.",
+          "es": "Él está cansado de esperar el autobús."
+        },
+        {
+          "en": "They are afraid of spiders.",
+          "es": "Ellos tienen miedo a las arañas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am good in cooking.",
+          "right": "I am good at cooking.",
+          "why": "La expresión correcta para habilidades es good at, no good in."
+        },
+        {
+          "wrong": "She is interested to learn English.",
+          "right": "She is interested in learning English.",
+          "why": "Después de la preposición in, el verbo debe ir en gerundio (-ing)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He is really good _____ football. (at/in/of)",
+          "back": "He is really good at football."
+        },
+        {
+          "front": "Are you interested _____ joining the club? (at/in/of)",
+          "back": "Are you interested in joining the club?"
+        },
+        {
+          "front": "I am tired _____ doing the same thing every day. (at/in/of)",
+          "back": "I am tired of doing the same thing every day."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use specific prepositions after common adjectives to describe your skills and interests.",
+      "explanation_md": "In English, many adjectives are followed by a specific preposition. You cannot choose these randomly; you must learn them as a pair. For example, we use *good at* to talk about skills and *interested in* to talk about things we like. \n\n| Adjective | Preposition | Example |\n| :--- | :--- | :--- |\n| Good | at | *I am good at math.* |\n| Interested | in | *She is interested in art.* |\n\nSpanish speakers often make mistakes because they try to translate the preposition directly from Spanish. In Spanish, you might say *bueno para* (good for), but for skills English uses *at*. Similarly, for interests, Spanish uses *interesado en*, which matches English, but learners often forget the preposition entirely or use the wrong one. Remember: after these prepositions, if you use a verb, it must end in *-ing* (a gerund). For example: *I am good at swimming* (not *to swim*).",
+      "examples": [
+        {
+          "en": "He is very good at playing the guitar.",
+          "es": "Él es muy bueno tocando la guitarra."
+        },
+        {
+          "en": "Are you interested in learning a new language?",
+          "es": "¿Estás interesado en aprender un nuevo idioma?"
+        },
+        {
+          "en": "My sister is good at solving difficult problems.",
+          "es": "Mi hermana es buena resolviendo problemas difíciles."
+        },
+        {
+          "en": "They are not interested in watching that movie.",
+          "es": "Ellos no están interesados en ver esa película."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am good for cooking.",
+          "right": "I am good at cooking.",
+          "why": "The adjective good always takes the preposition at when talking about a skill."
+        },
+        {
+          "wrong": "She is interested to learn history.",
+          "right": "She is interested in learning history.",
+          "why": "The adjective interested requires the preposition in followed by the -ing form of the verb."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He is really good _____ tennis. (at/in)",
+          "back": "He is really good at tennis."
+        },
+        {
+          "front": "Are you interested _____ joining our club? (at/in)",
+          "back": "Are you interested in joining our club?"
+        },
+        {
+          "front": "I am not very good _____ singing. (at/in)",
+          "back": "I am not very good at singing."
+        }
+      ]
+    }
+  }
+}

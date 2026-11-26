@@ -1,0 +1,154 @@
+{
+  "kind": "confusable",
+  "key": "already-yet-still",
+  "level": "B1",
+  "title": "already / yet / still",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "already",
+    "yet",
+    "still"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: already also in questions, not only 'antes de lo esperado'; 'ya para todo' clarified; 'Todavía sigue lloviendo' -> 'Todavía está lloviendo'; card 3 reworded. es+en: mistake 2 ('I am already hungry' is correct English) replaced with 'I haven't still finished' -> 'I still haven't finished'; card 2 comma splice -> semicolon. en summary broadened."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal radica en si la acción ya ocurrió, si se espera que ocurra o si continúa sucediendo.",
+      "explanation_md": "Estos tres adverbios suelen confundir a los hispanohablantes porque todos se traducen a menudo como 'ya' o 'todavía'. \n\n- **Already** se usa para acciones que ya han ocurrido, a menudo antes de lo esperado. Se usa sobre todo en oraciones afirmativas y en preguntas que expresan sorpresa.\n- **Yet** se usa para acciones que esperamos que ocurran pero que aún no han pasado. Se usa en oraciones negativas o preguntas y suele ir al final.\n- **Still** indica que una situación continúa y no ha cambiado. Se usa en oraciones afirmativas para enfatizar la persistencia de una acción.\n\nEl error común ocurre porque en español usamos 'ya' tanto para already como para yet (en preguntas), y 'todavía' tanto para still como para not yet, pero en inglés la posición y el contexto son fundamentales para distinguir entre un evento terminado (already) y uno pendiente (yet).",
+      "examples": [
+        {
+          "word": "already",
+          "en": "I have already finished my work.",
+          "es": "Ya he terminado mi trabajo."
+        },
+        {
+          "word": "already",
+          "en": "Is it 8:00 already?",
+          "es": "¿Ya son las 8:00?"
+        },
+        {
+          "word": "yet",
+          "en": "I haven't eaten yet.",
+          "es": "Todavía no he comido."
+        },
+        {
+          "word": "yet",
+          "en": "Have you seen the movie yet?",
+          "es": "¿Ya has visto la película?"
+        },
+        {
+          "word": "still",
+          "en": "It is still raining outside.",
+          "es": "Todavía está lloviendo afuera."
+        },
+        {
+          "word": "still",
+          "en": "Are you still working here?",
+          "es": "¿Sigues trabajando aquí?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have finished my work yet.",
+          "right": "I have already finished my work.",
+          "why": "Yet solo se usa en oraciones negativas o preguntas, no en afirmativas."
+        },
+        {
+          "wrong": "I haven't still finished my work.",
+          "right": "I still haven't finished my work.",
+          "why": "Para decir 'todavía no', still va antes del auxiliar negativo (still haven't); también puedes decir I haven't finished my work yet."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ finished the report, so I can go home early. (already/yet)",
+          "back": "I have already finished the report, so I can go home early."
+        },
+        {
+          "front": "The bus hasn't arrived _____; we have been waiting for an hour. (already/yet)",
+          "back": "The bus hasn't arrived yet; we have been waiting for an hour."
+        },
+        {
+          "front": "He started studying at 9:00 AM, and at 5:00 PM he is _____ studying. (still/yet)",
+          "back": "He started studying at 9:00 AM, and at 5:00 PM he is still studying."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Already refers to something that has happened, often sooner than expected, yet refers to something expected but not finished, and still refers to something that continues to happen.",
+      "explanation_md": "These three words are often confused because Spanish speakers may translate them all as 'ya'. Use **already** for actions completed before now, often expressing surprise. Use **yet** in negative sentences or questions to talk about things that haven't happened but are expected to happen soon; it usually goes at the end of the sentence. Use **still** to describe an action or situation that is continuing and has not stopped yet. The main confusion arises because Spanish uses 'ya' for all three contexts, but English requires specific words to distinguish between completion, anticipation, and continuity.",
+      "examples": [
+        {
+          "word": "already",
+          "en": "I have already finished my lunch.",
+          "es": "Ya he terminado mi almuerzo."
+        },
+        {
+          "word": "already",
+          "en": "Is it 8:00 already?",
+          "es": "¿Ya son las 8:00?"
+        },
+        {
+          "word": "yet",
+          "en": "I haven't finished my homework yet.",
+          "es": "Todavía no he terminado mi tarea."
+        },
+        {
+          "word": "yet",
+          "en": "Have you seen the movie yet?",
+          "es": "¿Ya has visto la película?"
+        },
+        {
+          "word": "still",
+          "en": "It is still raining outside.",
+          "es": "Todavía está lloviendo afuera."
+        },
+        {
+          "word": "still",
+          "en": "Are you still working at the bank?",
+          "es": "¿Sigues trabajando en el banco?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have finished my work yet.",
+          "right": "I have already finished my work.",
+          "why": "Yet is used for negative sentences or questions, not for positive statements about completed actions."
+        },
+        {
+          "wrong": "I haven't still finished my work.",
+          "right": "I still haven't finished my work.",
+          "why": "In negative sentences, still goes before the negative auxiliary (still haven't). You can also say I haven't finished my work yet."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ eaten, so I am not hungry anymore. (already/yet)",
+          "back": "I have already eaten, so I am not hungry anymore."
+        },
+        {
+          "front": "The bus hasn't arrived _____; we have been waiting for an hour. (still/yet)",
+          "back": "The bus hasn't arrived yet; we have been waiting for an hour."
+        },
+        {
+          "front": "It is 10 PM and he is _____ studying for his exam tomorrow. (already/still)",
+          "back": "It is 10 PM and he is still studying for his exam tomorrow."
+        }
+      ]
+    }
+  }
+}

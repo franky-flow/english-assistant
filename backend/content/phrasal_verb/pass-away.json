@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pass-away",
+  "level": "B1",
+  "title": "pass away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'die' (not more formal than pass away) -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "fallecer",
+      "morir"
+    ],
+    "meanings": [
+      {
+        "definition": "To die, usually used to avoid saying the word die directly.",
+        "spanish": "fallecer",
+        "pattern": "pass away",
+        "separable": false,
+        "example": "His grandfather passed away peacefully in his sleep last night.",
+        "example_es": "Su abuelo falleció tranquilamente mientras dormía anoche."
+      }
+    ],
+    "formal": null,
+    "note_es": "Es un eufemismo; úsalo para sonar más educado o sensible al hablar de la muerte de alguien."
+  }
+}

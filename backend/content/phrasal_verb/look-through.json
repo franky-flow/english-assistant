@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-through",
+  "level": "B1",
+  "title": "look through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2 'Ella buscó en sus cajones sus llaves' -> 'Buscó sus llaves en los cajones'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "revisar",
+      "examinar",
+      "echar un vistazo"
+    ],
+    "meanings": [
+      {
+        "definition": "To read or examine something quickly.",
+        "spanish": "revisar rápidamente",
+        "pattern": "look through sth",
+        "separable": false,
+        "example": "I looked through the report before the meeting.",
+        "example_es": "Revisé el informe antes de la reunión."
+      },
+      {
+        "definition": "To search through a collection of things to find something.",
+        "spanish": "buscar entre",
+        "pattern": "look through sth",
+        "separable": false,
+        "example": "She looked through her drawers for her keys.",
+        "example_es": "Buscó sus llaves en los cajones."
+      }
+    ],
+    "formal": "examine",
+    "note_es": "No confundir con 'look for', que significa buscar algo que no encuentras."
+  }
+}

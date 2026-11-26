@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "talk-out-of",
+  "level": "B2",
+  "title": "talk out of",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "disuadir de",
+      "convencer de no hacer"
+    ],
+    "meanings": [
+      {
+        "definition": "To persuade someone not to do something.",
+        "spanish": "disuadir a alguien de hacer algo",
+        "pattern": "talk sb out of sth",
+        "separable": true,
+        "example": "I managed to talk him out of quitting his job.",
+        "example_es": "Logré disuadirlo de renunciar a su trabajo."
+      }
+    ],
+    "formal": "dissuade",
+    "note_es": "Recuerda que el objeto (la persona) siempre va entre 'talk' y 'out of'."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hold-up",
+  "level": "B2",
+  "title": "hold up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 pattern 'hold up sth/sb' -> 'hold sb/sth up'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "retrasar",
+      "atracar",
+      "sostener"
+    ],
+    "meanings": [
+      {
+        "definition": "To delay someone or something.",
+        "spanish": "retrasar",
+        "pattern": "hold sb/sth up",
+        "separable": true,
+        "example": "Traffic held us up for an hour.",
+        "example_es": "El tráfico nos retrasó una hora."
+      },
+      {
+        "definition": "To rob a place or person using a weapon.",
+        "spanish": "atracar",
+        "pattern": "hold sb/sth up",
+        "separable": true,
+        "example": "Two men held up the bank yesterday.",
+        "example_es": "Dos hombres atracaron el banco ayer."
+      },
+      {
+        "definition": "To support something so it does not fall.",
+        "spanish": "sostener",
+        "pattern": "hold sth up",
+        "separable": true,
+        "example": "Can you hold up this shelf while I screw it in?",
+        "example_es": "¿Puedes sostener esta estantería mientras la atornillo?"
+      }
+    ],
+    "formal": "delay",
+    "note_es": "No confundas 'hold up' (retrasar) con 'hold on' (esperar)."
+  }
+}

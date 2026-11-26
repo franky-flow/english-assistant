@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-away",
+  "level": "B1",
+  "title": "put away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "guardar",
+      "recoger"
+    ],
+    "meanings": [
+      {
+        "definition": "To place something in its usual storage place after using it.",
+        "spanish": "guardar",
+        "pattern": "put sth away",
+        "separable": true,
+        "example": "Please put your toys away before dinner.",
+        "example_es": "Por favor, guarda tus juguetes antes de cenar."
+      },
+      {
+        "definition": "To save money for a future purpose.",
+        "spanish": "ahorrar",
+        "pattern": "put sth away",
+        "separable": true,
+        "example": "I try to put away a little money every month.",
+        "example_es": "Intento ahorrar un poco de dinero cada mes."
+      }
+    ],
+    "formal": "store",
+    "note_es": "No confundas 'put away' con 'put back'; 'put away' es para guardar algo en su lugar habitual, mientras que 'put back' es devolver algo al lugar donde estaba antes."
+  }
+}

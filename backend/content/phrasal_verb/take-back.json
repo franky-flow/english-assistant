@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-back",
+  "level": "B1",
+  "title": "take back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "devolver",
+      "retractarse",
+      "retirar"
+    ],
+    "meanings": [
+      {
+        "definition": "To return something to the place or person you bought it from.",
+        "spanish": "devolver",
+        "pattern": "take sth back",
+        "separable": true,
+        "example": "I need to take these shoes back to the store.",
+        "example_es": "Necesito devolver estos zapatos a la tienda."
+      },
+      {
+        "definition": "To admit that something you said was wrong or offensive.",
+        "spanish": "retractarse",
+        "pattern": "take sth back",
+        "separable": true,
+        "example": "I am sorry, I take back what I said.",
+        "example_es": "Lo siento, me retracto de lo que dije."
+      }
+    ],
+    "formal": "return",
+    "note_es": "No confundas 'take back' (devolver un objeto) con 'bring back' (traer algo de vuelta)."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-up-to",
+  "level": "B2",
+  "title": "look up to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "admirar",
+      "respetar"
+    ],
+    "meanings": [
+      {
+        "definition": "To admire and respect someone, usually someone older or more experienced.",
+        "spanish": "admirar a alguien",
+        "pattern": "look up to sb",
+        "separable": false,
+        "example": "I have always looked up to my older brother.",
+        "example_es": "Siempre he admirado a mi hermano mayor."
+      }
+    ],
+    "formal": "admire",
+    "note_es": "No confundas este verbo con 'look up', que significa buscar información en un libro o diccionario."
+  }
+}

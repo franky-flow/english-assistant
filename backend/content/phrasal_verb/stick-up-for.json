@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stick-up-for",
+  "level": "B2",
+  "title": "stick up for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "defender",
+      "apoyar"
+    ],
+    "meanings": [
+      {
+        "definition": "To support or defend someone or something that is being criticized or attacked.",
+        "spanish": "defender a alguien o algo",
+        "pattern": "stick up for sb/sth",
+        "separable": false,
+        "example": "You should stick up for your brother when others tease him.",
+        "example_es": "Deberías defender a tu hermano cuando otros se burlan de él."
+      }
+    ],
+    "formal": "defend",
+    "note_es": "No confundas este verbo con 'stick to', que significa seguir o mantenerse fiel a algo."
+  }
+}

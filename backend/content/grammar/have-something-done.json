@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "have-something-done",
+  "level": "B2",
+  "title": "Have something done",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistakes 'I had repaired my car' / 'I had cut my hair' are valid past perfect -> added 'by a mechanic/hairdresser' so the wrong is really wrong; es mistake 2 'I cut my hair yesterday' (valid if done yourself) -> 'at the hairdresser's', why reworded; en mistake 1 why reworded (word order); es: claim that 'me corté el pelo' sounds like you used the scissors -> it covers both cases in Spanish; removed odd 'have been having'; translation 'Le lavan el coche todos los domingos'; en 'paid a mechanic' for car wash removed."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta estructura se utiliza para indicar que otra persona realiza una acción por nosotros, generalmente un servicio profesional.",
+      "explanation_md": "Usamos la estructura **have + objeto + participio pasado** cuando no realizamos una acción nosotros mismos, sino que pagamos o pedimos a alguien más que la haga. Es muy común para servicios como reparaciones, cortes de pelo o trámites.\n\n| Estructura | Ejemplo |\n| :--- | :--- |\n| Sujeto + have + objeto + participio | *I had my car repaired.* |\n\nEs fundamental notar que el objeto va siempre entre el verbo *have* y el participio. En español, \"me corté el pelo\" sirve tanto si fuiste a la peluquería como si lo hiciste tú, pero en inglés hay que usar esta estructura cuando lo hace otra persona. Si dices *I cut my hair*, un nativo entenderá que tú mismo te hiciste el corte. Recuerda que el verbo *have* debe conjugarse según el tiempo verbal necesario (*I have*, *I had*, *I will have*, *I am having*...).",
+      "examples": [
+        {
+          "en": "I had my house painted last week.",
+          "es": "Me pintaron la casa la semana pasada."
+        },
+        {
+          "en": "She is having her hair cut tomorrow.",
+          "es": "Ella se va a cortar el pelo mañana (alguien se lo cortará)."
+        },
+        {
+          "en": "We need to have our roof fixed.",
+          "es": "Necesitamos que nos arreglen el tejado."
+        },
+        {
+          "en": "He has his car washed every Sunday.",
+          "es": "Le lavan el coche todos los domingos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I had repaired my car by a mechanic.",
+          "right": "I had my car repaired by a mechanic.",
+          "why": "En la estructura causativa, el objeto debe ir obligatoriamente entre el verbo have y el participio."
+        },
+        {
+          "wrong": "I cut my hair at the hairdresser's yesterday.",
+          "right": "I had my hair cut at the hairdresser's yesterday.",
+          "why": "Si te lo cortó otra persona, usa have + objeto + participio; I cut my hair significa que te lo cortaste tú."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ my computer fixed at the shop yesterday. (have)",
+          "back": "I had my computer fixed at the shop yesterday."
+        },
+        {
+          "front": "She is _____ her nails painted right now. (have)",
+          "back": "She is having her nails painted right now."
+        },
+        {
+          "front": "We should _____ our photos printed for the album. (have)",
+          "back": "We should have our photos printed for the album."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use the causative structure have something done when you arrange for someone else to perform a service for you.",
+      "explanation_md": "The causative structure *have something done* is used when you do not perform an action yourself, but instead arrange for someone else (usually a professional) to do it for you. The structure is: **Subject + have (conjugated) + object + past participle**. \n\n| Tense | Structure |\n| :--- | :--- |\n| Present Simple | I have my car washed. |\n| Past Simple | I had my car washed. |\n| Future | I will have my car washed. |\n| Present Continuous | I am having my car washed. |\n\nSpanish speakers often confuse this with the reflexive or passive voice. In Spanish, you might say *Me lavaron el coche*, but in English, we emphasize the arrangement. A common mistake is to use the active voice when you mean the causative. If you say *I washed my car*, it means you did the physical work yourself. If you say *I had my car washed*, it implies you paid a car wash service to do it. Remember that the past participle always follows the object, regardless of the tense of the verb *have*.",
+      "examples": [
+        {
+          "en": "I had my hair cut yesterday.",
+          "es": "Me corté el pelo ayer."
+        },
+        {
+          "en": "She is having her house painted next week.",
+          "es": "Le van a pintar la casa la semana que viene."
+        },
+        {
+          "en": "We need to have the roof repaired.",
+          "es": "Necesitamos que nos reparen el tejado."
+        },
+        {
+          "en": "He has his suit cleaned every month.",
+          "es": "Lleva su traje a la tintorería todos los meses."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I had cut my hair by a hairdresser.",
+          "right": "I had my hair cut by a hairdresser.",
+          "why": "In the causative, the object goes between have and the past participle: have + my hair + cut."
+        },
+        {
+          "wrong": "She has painted her house by a professional.",
+          "right": "She had her house painted by a professional.",
+          "why": "You must use the causative structure with have and the past participle to show someone else did the work."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ my computer fixed yesterday. (have)",
+          "back": "I had my computer fixed yesterday."
+        },
+        {
+          "front": "She is _____ her nails done right now. (have)",
+          "back": "She is having her nails done right now."
+        },
+        {
+          "front": "We will _____ the windows cleaned tomorrow. (have)",
+          "back": "We will have the windows cleaned tomorrow."
+        }
+      ]
+    }
+  }
+}

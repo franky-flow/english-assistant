@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-on",
+  "level": "A2",
+  "title": "turn on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "encender",
+      "conectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start a machine or device by pressing a button or switch.",
+        "spanish": "encender",
+        "pattern": "turn sth on",
+        "separable": true,
+        "example": "Please turn on the light.",
+        "example_es": "Por favor, enciende la luz."
+      }
+    ],
+    "formal": "activate",
+    "note_es": "Recuerda que si usas un pronombre (it/them), este siempre debe ir en medio: turn it on, no turn on it."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "burst-into",
+  "level": "B2",
+  "title": "burst into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'erupt into' -> null; definition capitalised, dropped 'loudly'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "romper a",
+      "prorrumpir en"
+    ],
+    "meanings": [
+      {
+        "definition": "To suddenly begin to cry, laugh, or sing.",
+        "spanish": "romper a (llorar, reír, cantar)",
+        "pattern": "burst into sth",
+        "separable": false,
+        "example": "She burst into tears when she heard the bad news.",
+        "example_es": "Ella rompió a llorar cuando escuchó las malas noticias."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'burst into' con 'burst out', ya que 'burst out' suele ir seguido de un verbo en -ing."
+  }
+}

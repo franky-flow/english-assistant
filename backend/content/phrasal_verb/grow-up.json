@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "grow-up",
+  "level": "A2",
+  "title": "grow up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "crecer",
+      "hacerse mayor"
+    ],
+    "meanings": [
+      {
+        "definition": "To gradually become an adult.",
+        "spanish": "hacerse mayor",
+        "pattern": "grow up",
+        "separable": false,
+        "example": "She wants to be a doctor when she grows up.",
+        "example_es": "Ella quiere ser doctora cuando sea mayor."
+      },
+      {
+        "definition": "To spend your childhood in a particular place.",
+        "spanish": "criarse",
+        "pattern": "grow up in sth",
+        "separable": false,
+        "example": "I grew up in a small town near the coast.",
+        "example_es": "Me crié en un pueblo pequeño cerca de la costa."
+      }
+    ],
+    "formal": "mature",
+    "note_es": "No confundas 'grow up' con 'raise'. 'Grow up' es lo que hace el niño (crecer), mientras que 'raise' es lo que hacen los padres (criar)."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "carpet-carpeta",
+  "level": "A2",
+  "title": "carpet ≠ carpeta",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "carpet"
+  ],
+  "spanish": "carpeta",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'suena igual' -> 'se parece mucho'; card 1 'wash it' -> 'clean it', added comma."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Carpet significa alfombra, mientras que para decir carpeta debes usar folder.",
+      "explanation_md": "El error ocurre porque la palabra inglesa *carpet* se parece mucho a la palabra española *carpeta*, pero tienen significados totalmente distintos. En inglés, **carpet** se refiere a la tela gruesa que cubre el suelo de una habitación, es decir, una alfombra o moqueta. Por otro lado, si quieres referirte a un objeto para guardar documentos, la palabra correcta es **folder**. Los hablantes de español suelen confundirse porque sus formas son similares, pero en inglés *carpet* nunca se usa para documentos. Recuerda: si caminas sobre ello, es *carpet*; si guardas papeles en ello, es *folder*.",
+      "examples": [
+        {
+          "word": "carpet",
+          "en": "The cat is sleeping on the living room carpet.",
+          "es": "El gato está durmiendo en la alfombra de la sala."
+        },
+        {
+          "word": "carpet",
+          "en": "We need to clean the carpet because it is dirty.",
+          "es": "Necesitamos limpiar la alfombra porque está sucia."
+        },
+        {
+          "word": "folder",
+          "en": "Please put your homework in this blue folder.",
+          "es": "Por favor, pon tu tarea en esta carpeta azul."
+        },
+        {
+          "word": "folder",
+          "en": "I have many important documents in my office folder.",
+          "es": "Tengo muchos documentos importantes en mi carpeta de la oficina."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have my documents in a red carpet.",
+          "right": "I have my documents in a red folder.",
+          "why": "Carpet es una alfombra para el suelo, no un objeto para guardar papeles."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I spilled coffee on the _____, so I need to clean it. (carpet/folder)",
+          "back": "I spilled coffee on the carpet, so I need to clean it."
+        },
+        {
+          "front": "Put these papers in the _____ to keep them organized. (carpet/folder)",
+          "back": "Put these papers in the folder to keep them organized."
+        },
+        {
+          "front": "The new house has a soft grey _____ in every bedroom. (carpet/folder)",
+          "back": "The new house has a soft grey carpet in every bedroom."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Carpet refers to a floor covering, while folder is the correct word for a document holder.",
+      "explanation_md": "Many Spanish speakers confuse **carpet** with the Spanish word *carpeta*. In English, a **carpet** is a thick fabric used to cover the floor of a room. It is never used for documents. If you want to talk about a folder for your papers or a digital folder on your computer, you must use the word **folder**. This mistake happens because the words look similar, but they have completely different meanings. Remember: you walk on a *carpet*, but you put your homework inside a *folder*.",
+      "examples": [
+        {
+          "word": "carpet",
+          "en": "We need to clean the red carpet in the living room.",
+          "es": "Necesitamos limpiar la alfombra roja de la sala."
+        },
+        {
+          "word": "carpet",
+          "en": "The new carpet is very soft.",
+          "es": "La alfombra nueva es muy suave."
+        },
+        {
+          "word": "folder",
+          "en": "Please put your exam in this blue folder.",
+          "es": "Por favor, pon tu examen en esta carpeta azul."
+        },
+        {
+          "word": "folder",
+          "en": "I saved the photos in a new folder on my computer.",
+          "es": "Guardé las fotos en una carpeta nueva en mi computadora."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have many documents in my carpet.",
+          "right": "I have many documents in my folder.",
+          "why": "Carpet refers to floor covering, not a container for papers."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My feet feel cold because there is no _____ on the floor. (carpet/folder)",
+          "back": "My feet feel cold because there is no carpet on the floor."
+        },
+        {
+          "front": "I need a _____ to organize these important office papers. (carpet/folder)",
+          "back": "I need a folder to organize these important office papers."
+        },
+        {
+          "front": "The cat is sleeping on the living room _____. (carpet/folder)",
+          "back": "The cat is sleeping on the living room carpet."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "punctuation-commas",
+  "level": "B1",
+  "title": "Commas in English and Spanish",
+  "categories": [
+    "punctuation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed false claims (English commas 'más restrictivo'; Spanish allows subject-verb comma 'a diferencia del español' -> 'igual que en español'); Oxford comma rule made consistent with table (optional, commoner in AmE). en: same Oxford comma fix; number format attributed to Spain and many Spanish-speaking countries (not all); removed vague 'strictly for clarity and rhythm' sentence; mistake 1 why contradicted its own correction -> 'Never put a comma after and'. List cards (Oxford comma made two answers valid) replaced: es 'However, I don't agree with you', en 'Yes, I can help you'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica las diferencias principales entre el uso de la coma en inglés y en español.",
+      "explanation_md": "El inglés y el español usan la coma de forma parecida, pero hay diferencias importantes. En inglés, la coma se utiliza principalmente para separar elementos en una lista, conectar oraciones con conjunciones (como *and*, *but*) o separar cláusulas dependientes. Una diferencia clave está en las listas: en inglés se puede poner coma antes de *and* (la \"Oxford comma\": *A, B, and C*), algo que en español no se hace antes de *y*. Es opcional y más habitual en inglés americano. Además, igual que en español, nunca se coloca una coma entre el sujeto y el verbo, ni entre el verbo y su objeto directo, aunque la frase sea larga. \n\n| Situación | Regla en inglés |\n| :--- | :--- |\n| Listas | *A, B and C* o *A, B, and C* |\n| Sujeto-Verbo | Nunca usar coma |\n| Oraciones subordinadas | Coma si la subordinada va primero |\n\nMuchos hispanohablantes cometen el error de traducir la puntuación del español literalmente. Recuerda que, en inglés, la estructura es más rígida y la coma se usa menos para marcar pausas respiratorias y más para definir la estructura lógica de la oración.",
+      "examples": [
+        {
+          "en": "I bought apples, oranges, and bananas.",
+          "es": "Compré manzanas, naranjas y plátanos."
+        },
+        {
+          "en": "If it rains, we will stay home.",
+          "es": "Si llueve, nos quedaremos en casa."
+        },
+        {
+          "en": "She is smart, but she is shy.",
+          "es": "Ella es inteligente, pero es tímida."
+        },
+        {
+          "en": "My brother, who lives in London, is a doctor.",
+          "es": "Mi hermano, que vive en Londres, es médico."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The man, who is wearing a hat, is my father.",
+          "right": "The man who is wearing a hat is my father.",
+          "why": "No se debe separar el sujeto del verbo con comas si la información es esencial para identificar al sujeto."
+        },
+        {
+          "wrong": "I want to travel to Paris, and Rome.",
+          "right": "I want to travel to Paris and Rome.",
+          "why": "No se debe poner una coma antes de 'and' cuando solo hay dos elementos en la lista."
+        }
+      ],
+      "practice": [
+        {
+          "front": "However _____ I don't agree with you. (add comma)",
+          "back": "However, I don't agree with you."
+        },
+        {
+          "front": "The girl _____ who is sitting there _____ is my sister. (add commas if necessary)",
+          "back": "The girl who is sitting there is my sister."
+        },
+        {
+          "front": "Although it was cold _____ we went for a walk. (add comma)",
+          "back": "Although it was cold, we went for a walk."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains the main differences between using commas in English and Spanish.",
+      "explanation_md": "Commas are used to separate ideas, but English and Spanish have different rules. In English, we use commas to separate items in a list, and a comma before the final 'and' (the Oxford comma) is optional; it is more common in American English. In Spanish, you never put a comma before 'y' in a simple list. Another major difference is with numbers: English uses a comma to separate thousands (1,000) and a period for decimals (1.5), while Spain and many Spanish-speaking countries do the opposite (1.000 and 1,5). Furthermore, English often uses commas to set off introductory phrases or clauses, whereas Spanish is sometimes more flexible with this. Avoid using a comma between a subject and its verb, even if the subject is very long. Using commas correctly helps your writing look professional and prevents confusion for the reader.",
+      "examples": [
+        {
+          "en": "I bought apples, oranges, and bananas.",
+          "es": "Compré manzanas, naranjas y plátanos."
+        },
+        {
+          "en": "If you are ready, we can leave now.",
+          "es": "Si estás listo, podemos irnos ahora."
+        },
+        {
+          "en": "The population is over 5,000 people.",
+          "es": "La población es de más de 5.000 personas."
+        },
+        {
+          "en": "However, I do not agree with you.",
+          "es": "Sin embargo, no estoy de acuerdo contigo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I like coffee, tea, and, juice.",
+          "right": "I like coffee, tea, and juice.",
+          "why": "Never put a comma after 'and' in a list."
+        },
+        {
+          "wrong": "The price is 1.500 dollars.",
+          "right": "The price is 1,500 dollars.",
+          "why": "In English, we use a comma for thousands and a period for decimals."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Yes _____ I can help you. (comma)",
+          "back": "Yes, I can help you."
+        },
+        {
+          "front": "The total cost was 2 _____ 500 dollars. (comma/period)",
+          "back": "The total cost was 2,500 dollars."
+        },
+        {
+          "front": "Although it was raining _____ we went for a walk. (comma)",
+          "back": "Although it was raining, we went for a walk."
+        }
+      ]
+    }
+  }
+}

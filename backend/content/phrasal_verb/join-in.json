@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "join-in",
+  "level": "B1",
+  "title": "join in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "participar",
+      "unirse",
+      "sumarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To participate in an activity that other people are already doing.",
+        "spanish": "participar en una actividad",
+        "pattern": "join in (sth)",
+        "separable": false,
+        "example": "We are playing a game, why don't you join in?",
+        "example_es": "Estamos jugando, ¿por qué no te unes?"
+      }
+    ],
+    "formal": "participate",
+    "note_es": "No confundas 'join in' con 'join'. 'Join' se usa para pertenecer a un grupo, mientras que 'join in' implica participar en una acción."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "switch-on",
+  "level": "B1",
+  "title": "switch on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Example was illogical ('switch the light on before you leave') -> 'when you come in' + es"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "encender",
+      "conectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start a machine or device by pressing a button or switch.",
+        "spanish": "encender",
+        "pattern": "switch sth on",
+        "separable": true,
+        "example": "Please switch the light on when you come in.",
+        "example_es": "Por favor, enciende la luz cuando entres."
+      }
+    ],
+    "formal": "activate",
+    "note_es": "Recuerda que si usas un pronombre como 'it', debe ir en medio: 'switch it on', nunca 'switch on it'."
+  }
+}

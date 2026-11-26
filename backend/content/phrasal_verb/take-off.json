@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-off",
+  "level": "A2",
+  "title": "take off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "quitarse",
+      "despegar"
+    ],
+    "meanings": [
+      {
+        "definition": "To remove something, especially clothing, from your body.",
+        "spanish": "quitarse",
+        "pattern": "take sth off",
+        "separable": true,
+        "example": "Please take off your shoes before entering the house.",
+        "example_es": "Por favor, quítate los zapatos antes de entrar a la casa."
+      },
+      {
+        "definition": "When an aircraft leaves the ground and begins to fly.",
+        "spanish": "despegar",
+        "pattern": "take off",
+        "separable": false,
+        "example": "The plane will take off in ten minutes.",
+        "example_es": "El avión despegará en diez minutos."
+      }
+    ],
+    "formal": "remove / depart",
+    "note_es": "No confundas 'take off' con 'get off'; usamos 'take off' para ropa y 'get off' para bajar de un transporte."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-across",
+  "level": "B2",
+  "title": "get across",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es: 'dar a entender mi punto de vista' -> 'transmitir mi punto de vista'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dar a entender",
+      "comunicar",
+      "hacer comprender"
+    ],
+    "meanings": [
+      {
+        "definition": "To successfully communicate an idea or feeling to other people.",
+        "spanish": "dar a entender una idea o mensaje",
+        "pattern": "get sth across",
+        "separable": true,
+        "example": "I tried to get my point across, but they wouldn't listen.",
+        "example_es": "Intenté transmitir mi punto de vista, pero no quisieron escuchar."
+      }
+    ],
+    "formal": "convey",
+    "note_es": "No confundas 'get across' con 'cross' (cruzar); 'get across' se refiere siempre a la comunicación."
+  }
+}

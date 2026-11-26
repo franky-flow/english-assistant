@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "discuss-discutir",
+  "level": "B1",
+  "title": "discuss ≠ discutir",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "discuss"
+  ],
+  "spanish": "discutir",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es summary/explanation: 'discutir' only sometimes means fight (it also means debate); en ex 4 translation word order."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Discuss significa hablar sobre un tema para intercambiar ideas, mientras que discutir en el sentido de pelear se traduce como argue.",
+      "explanation_md": "El error más común es pensar que *discuss* significa pelear o tener una diferencia de opinión, como ocurre con el verbo español 'discutir'. En inglés, *discuss* es un verbo neutral que significa hablar sobre un tema, analizar opciones o intercambiar ideas de manera tranquila. Si quieres expresar que dos personas están teniendo una pelea verbal o un desacuerdo fuerte, debes usar el verbo *argue*. Los hispanohablantes suelen confundirlos porque la palabra española 'discutir' suele tener (aunque no siempre) un sentido de pelea que *discuss* no tiene. Recuerda: *discuss* es para conversar, *argue* es para pelear.",
+      "examples": [
+        {
+          "word": "discuss",
+          "en": "We need to discuss our plans for the weekend.",
+          "es": "Necesitamos hablar sobre nuestros planes para el fin de semana."
+        },
+        {
+          "word": "discuss",
+          "en": "The committee will discuss the new budget tomorrow.",
+          "es": "El comité discutirá (analizará) el nuevo presupuesto mañana."
+        },
+        {
+          "word": "argue",
+          "en": "My parents always argue about money.",
+          "es": "Mis padres siempre discuten sobre dinero."
+        },
+        {
+          "word": "argue",
+          "en": "It is useless to argue with him when he is angry.",
+          "es": "Es inútil discutir con él cuando está enojado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My neighbors are discussing loudly again.",
+          "right": "My neighbors are arguing loudly again.",
+          "why": "Si hay gritos y una pelea, se debe usar argue, no discuss."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The team met to _____ the project details before the deadline. (discuss/argue)",
+          "back": "The team met to discuss the project details before the deadline."
+        },
+        {
+          "front": "They started to _____ because they had completely different opinions on politics. (discuss/argue)",
+          "back": "They started to argue because they had completely different opinions on politics."
+        },
+        {
+          "front": "Let's sit down and _____ the best way to solve this problem calmly. (discuss/argue)",
+          "back": "Let's sit down and discuss the best way to solve this problem calmly."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Discuss means to talk about a topic to exchange ideas, while argue is the word for having a disagreement or fight.",
+      "explanation_md": "The English verb **discuss** means to talk about a subject in a calm, professional, or academic way to share opinions. It is a false friend because Spanish speakers often confuse it with *discutir*. In Spanish, *discutir* often implies fighting or having a heated argument. In English, if you are angry or having a conflict with someone, you should use the verb **argue**. Use *discuss* when you want to analyze a topic or make a plan together, and use *argue* when you are expressing disagreement or having a verbal fight.",
+      "examples": [
+        {
+          "word": "discuss",
+          "en": "We need to discuss our plans for the weekend.",
+          "es": "Necesitamos hablar sobre nuestros planes para el fin de semana."
+        },
+        {
+          "word": "discuss",
+          "en": "The committee will discuss the new budget tomorrow.",
+          "es": "El comité discutirá el nuevo presupuesto mañana."
+        },
+        {
+          "word": "argue",
+          "en": "They always argue about politics at dinner.",
+          "es": "Siempre discuten sobre política en la cena."
+        },
+        {
+          "word": "argue",
+          "en": "I do not want to argue with you anymore.",
+          "es": "No quiero discutir más contigo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My parents are discussing because they disagree on money.",
+          "right": "My parents are arguing because they disagree on money.",
+          "why": "Discussing implies a calm conversation, but disagreeing suggests an argument."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The teacher asked us to _____ the book in small groups. (discuss/argue)",
+          "back": "The teacher asked us to discuss the book in small groups."
+        },
+        {
+          "front": "Please stop shouting; I do not want to _____ about who broke the vase. (discuss/argue)",
+          "back": "Please stop shouting; I do not want to argue about who broke the vase."
+        },
+        {
+          "front": "We sat down to _____ the contract details peacefully. (discuss/argue)",
+          "back": "We sat down to discuss the contract details peacefully."
+        }
+      ]
+    }
+  }
+}

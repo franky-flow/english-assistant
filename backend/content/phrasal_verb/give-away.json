@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "give-away",
+  "level": "B1",
+  "title": "give away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "regalar",
+      "revelar",
+      "delatar"
+    ],
+    "meanings": [
+      {
+        "definition": "To give something to someone for free.",
+        "spanish": "regalar",
+        "pattern": "give sth away",
+        "separable": true,
+        "example": "They are giving away free samples at the store.",
+        "example_es": "Están regalando muestras gratis en la tienda."
+      },
+      {
+        "definition": "To reveal a secret or information by mistake.",
+        "spanish": "revelar",
+        "pattern": "give sth away",
+        "separable": true,
+        "example": "Don't give away the ending of the movie.",
+        "example_es": "No reveles el final de la película."
+      },
+      {
+        "definition": "To show someone's true feelings or identity unintentionally.",
+        "spanish": "delatar",
+        "pattern": "give sb away",
+        "separable": true,
+        "example": "His nervous smile gave him away.",
+        "example_es": "Su sonrisa nerviosa lo delató."
+      }
+    ],
+    "formal": "distribute, reveal, betray",
+    "note_es": "No confundas 'give away' (regalar/revelar) con 'give up' (rendirse/dejar de hacer algo)."
+  }
+}

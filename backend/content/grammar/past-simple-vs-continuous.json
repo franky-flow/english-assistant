@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "past-simple-vs-continuous",
+  "level": "A2",
+  "title": "Past simple or past continuous",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: rule 'larga -> continuo' corrected (complete actions use simple even if long); 'was walk' mistake why rewritten (it was a form error, not a usage one); es card 3 'while I was cooking' (watched also fits) -> 'when the power went out'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo usar el pasado simple para acciones terminadas y el pasado continuo para acciones en progreso.",
+      "explanation_md": "Usamos el **Past Simple** para acciones que empezaron y terminaron en el pasado (*I watched a movie yesterday*). Usamos el **Past Continuous** para describir una acción que estaba ocurriendo en un momento específico del pasado (*At 8 PM, I was watching a movie*).\n\n| Tiempo | Estructura | Uso |\n| :--- | :--- | :--- |\n| Past Simple | Sujeto + verbo en pasado | Acciones completadas |\n| Past Continuous | Sujeto + was/were + verbo-ing | Acciones en progreso |\n\nUn error común es olvidar que el pasado continuo necesita el verbo *to be* (was/were). Además, a menudo usamos ambos juntos: el pasado continuo marca el fondo de la historia y el pasado simple marca la interrupción. Por ejemplo: *I was sleeping when the phone rang*. En español, el pasado continuo equivale a \"estaba + gerundio\" (estaba durmiendo), mientras que el pasado simple equivale a nuestro pretérito perfecto simple (dormí). Recuerda: si la acción está completa (aunque durara mucho: *I lived there for two years*), usa el simple; si estaba en progreso en ese momento, usa el continuo.",
+      "examples": [
+        {
+          "en": "I walked to school yesterday.",
+          "es": "Caminé a la escuela ayer."
+        },
+        {
+          "en": "It was raining when I left.",
+          "es": "Estaba lloviendo cuando salí."
+        },
+        {
+          "en": "She cooked dinner at 7 PM.",
+          "es": "Ella cocinó la cena a las 7 PM."
+        },
+        {
+          "en": "They were playing soccer all afternoon.",
+          "es": "Ellos estuvieron jugando fútbol toda la tarde."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I eating pizza when he arrived.",
+          "right": "I was eating pizza when he arrived.",
+          "why": "El pasado continuo siempre requiere el verbo auxiliar was o were."
+        },
+        {
+          "wrong": "I was walk to the park.",
+          "right": "I walked to the park.",
+          "why": "Was walk no existe: usa el pasado simple (I walked) o el continuo con -ing (I was walking)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ a book when you called. (read)",
+          "back": "I was reading a book when you called."
+        },
+        {
+          "front": "She _____ to the cinema last night. (go)",
+          "back": "She went to the cinema last night."
+        },
+        {
+          "front": "They _____ TV when the power went out. (watch)",
+          "back": "They were watching TV when the power went out."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to use the past simple for completed actions and the past continuous for actions in progress.",
+      "explanation_md": "Use the **past simple** for actions that started and finished at a specific time in the past. Use the **past continuous** (was/were + verb-ing) for actions that were in progress at a specific moment in the past.\n\n| Tense | Usage | Example |\n| :--- | :--- | :--- |\n| Past Simple | Completed action | *I walked home.* |\n| Past Continuous | Action in progress | *I was walking home.* |\n\nSpanish speakers often confuse these because Spanish uses the *pretérito imperfecto* for both descriptions and ongoing actions. In English, if you want to say something was happening when another action interrupted it, use the past continuous for the long action and the past simple for the short one: *I was reading when the phone rang.* Remember that we do not use the past continuous for states like 'know' or 'like'. Always use the past simple for these verbs, even if they feel like they lasted a long time.",
+      "examples": [
+        {
+          "en": "I watched a movie last night.",
+          "es": "Vi una película anoche."
+        },
+        {
+          "en": "They were playing soccer at 5 PM.",
+          "es": "Ellos estaban jugando al fútbol a las 5 PM."
+        },
+        {
+          "en": "She arrived while I was cooking.",
+          "es": "Ella llegó mientras yo estaba cocinando."
+        },
+        {
+          "en": "We lived in Madrid for two years.",
+          "es": "Vivimos en Madrid durante dos años."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I was knowing him for a long time.",
+          "right": "I knew him for a long time.",
+          "why": "State verbs like know are not used in continuous tenses."
+        },
+        {
+          "wrong": "When I arrived, she cooked dinner.",
+          "right": "When I arrived, she was cooking dinner.",
+          "why": "Use the past continuous for an action that was already in progress when something else happened."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to the radio when you called. (listen)",
+          "back": "I was listening to the radio when you called."
+        },
+        {
+          "front": "She _____ her keys yesterday. (lose)",
+          "back": "She lost her keys yesterday."
+        },
+        {
+          "front": "While they _____ dinner, the lights went out. (eat)",
+          "back": "While they were eating dinner, the lights went out."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "relative-clauses",
+  "level": "B1",
+  "title": "Relative clauses: who, which, that, whose",
+  "categories": [
+    "pronoun"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: false claim 'a diferencia del español no podemos omitir el pronombre sujeto' rewritten (real contrast: English can drop object pronoun, Spanish never drops que); 'that = informal' -> 'sin comas' (both languages). en: invented Spanish 'El hombre que él vive aquí' removed; mistake described without false Spanish claim"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Las oraciones de relativo sirven para añadir información sobre un sustantivo sin empezar una frase nueva.",
+      "explanation_md": "Las oraciones de relativo nos permiten unir dos ideas sobre una misma persona o cosa. Usamos pronombres específicos según el antecedente:\n\n| Pronombre | Uso |\n| :--- | :--- |\n| **Who** | Personas |\n| **Which** | Cosas o animales |\n| **That** | Personas o cosas (sin comas) |\n| **Whose** | Posesión |\n\nEn inglés no podemos omitir el pronombre si es el sujeto de la oración de relativo: *The man who lives here* (El hombre que vive aquí). Si es el objeto, sí podemos omitirlo (*the house I want to buy*), algo que en español nunca se hace con 'que'. Un error común es intentar traducir el 'que' español siempre como 'what'. Recuerda: 'what' nunca se usa para introducir estas oraciones. Además, 'whose' se usa tanto para personas como para objetos, lo cual es muy útil para indicar pertenencia sin usar 'of the'.",
+      "examples": [
+        {
+          "en": "The girl who is wearing a red dress is my sister.",
+          "es": "La chica que lleva un vestido rojo es mi hermana."
+        },
+        {
+          "en": "I bought a car which is very fast.",
+          "es": "Compré un coche que es muy rápido."
+        },
+        {
+          "en": "That is the house that I want to buy.",
+          "es": "Esa es la casa que quiero comprar."
+        },
+        {
+          "en": "The boy whose bike was stolen is crying.",
+          "es": "El niño cuya bicicleta fue robada está llorando."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The person what I met yesterday was nice.",
+          "right": "The person who I met yesterday was nice.",
+          "why": "Nunca se usa 'what' para referirse a personas o cosas en oraciones de relativo."
+        },
+        {
+          "wrong": "The book who is on the table is mine.",
+          "right": "The book which is on the table is mine.",
+          "why": "Debes usar 'which' o 'that' para objetos, nunca 'who'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The man _____ works at the bank is my uncle. (who/which)",
+          "back": "The man who works at the bank is my uncle."
+        },
+        {
+          "front": "I have a friend _____ father is a doctor. (whose/who)",
+          "back": "I have a friend whose father is a doctor."
+        },
+        {
+          "front": "This is the movie _____ I saw last night. (that/who)",
+          "back": "This is the movie that I saw last night."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Relative clauses are used to add extra information about a noun by connecting two sentences.",
+      "explanation_md": "Relative clauses help us identify a person or thing without starting a new sentence. We use specific pronouns to connect the ideas: \n\n| Pronoun | Use |\n| :--- | :--- |\n| Who | People |\n| Which | Things or animals |\n| That | People or things (no commas) |\n| Whose | Possession |\n\nFor example, *The man who lives next door is a doctor*. \n\nA common mistake is adding an extra pronoun after the relative pronoun (*The man who he lives here*). In English, the relative pronoun is already the subject, so you say *The man who lives here*. Also, remember that 'whose' is used for possession, even for objects. If you are talking about a book, you say *The book whose cover is blue*, not *The book that its cover is blue*. Finally, 'that' is very common in spoken English, but we never use it after a comma in non-defining clauses.",
+      "examples": [
+        {
+          "en": "The girl who is wearing a red hat is my sister.",
+          "es": "La chica que lleva un sombrero rojo es mi hermana."
+        },
+        {
+          "en": "I bought a car which is very fast.",
+          "es": "Compré un coche que es muy rápido."
+        },
+        {
+          "en": "That is the boy whose father is a pilot.",
+          "es": "Ese es el chico cuyo padre es piloto."
+        },
+        {
+          "en": "The house that I live in is small.",
+          "es": "La casa en la que vivo es pequeña."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The woman who she works here is nice.",
+          "right": "The woman who works here is nice.",
+          "why": "You should not repeat the subject with a pronoun after the relative pronoun."
+        },
+        {
+          "wrong": "The table that its leg is broken is mine.",
+          "right": "The table whose leg is broken is mine.",
+          "why": "Use whose for possession, even when referring to inanimate objects."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The man _____ works at the bank is my uncle. (who/which)",
+          "back": "The man who works at the bank is my uncle."
+        },
+        {
+          "front": "I have a dog _____ loves to run in the park. (that/whose)",
+          "back": "I have a dog that loves to run in the park."
+        },
+        {
+          "front": "She is the student _____ grades are the best in class. (who/whose)",
+          "back": "She is the student whose grades are the best in class."
+        }
+      ]
+    }
+  }
+}

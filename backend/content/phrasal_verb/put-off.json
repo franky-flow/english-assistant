@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-off",
+  "level": "B1",
+  "title": "put off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "posponer",
+      "aplazar",
+      "desanimar"
+    ],
+    "meanings": [
+      {
+        "definition": "To delay an event or activity until a later time.",
+        "spanish": "posponer",
+        "pattern": "put sth off",
+        "separable": true,
+        "example": "We had to put off the meeting until next week.",
+        "example_es": "Tuvimos que posponer la reunión hasta la próxima semana."
+      },
+      {
+        "definition": "To make someone dislike something or lose interest in it.",
+        "spanish": "desanimar",
+        "pattern": "put sb off",
+        "separable": true,
+        "example": "The bad smell put me off my food.",
+        "example_es": "El mal olor me quitó las ganas de comer."
+      }
+    ],
+    "formal": "postpone",
+    "note_es": "No confundas 'put off' (posponer) con 'put on' (ponerse ropa o encender)."
+  }
+}

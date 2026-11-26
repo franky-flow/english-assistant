@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "call-off",
+  "level": "B1",
+  "title": "call off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Replaced nonsensical note_es ('call off from', 'call away') with pronoun-placement note"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "cancelar",
+      "suspender"
+    ],
+    "meanings": [
+      {
+        "definition": "To decide that a planned event will not happen.",
+        "spanish": "cancelar un evento o plan",
+        "pattern": "call sth off",
+        "separable": true,
+        "example": "They had to call off the picnic because of the rain.",
+        "example_es": "Tuvieron que cancelar el picnic debido a la lluvia."
+      }
+    ],
+    "formal": "cancel",
+    "note_es": "Si el objeto es un pronombre, va en medio: \"call it off\", no \"call off it\"."
+  }
+}

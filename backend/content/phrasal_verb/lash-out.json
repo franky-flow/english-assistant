@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "lash-out",
+  "level": "C1",
+  "title": "lash out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Rewrote note_es (was self-contradictory: 'lash out' vs 'lash out at'); meaning 2 example subject 'The report' -> 'The opposition leader' (+ example_es)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "arremeter contra",
+      "lanzar un ataque verbal",
+      "reaccionar violentamente"
+    ],
+    "meanings": [
+      {
+        "definition": "To suddenly attack someone verbally or physically.",
+        "spanish": "arremeter contra alguien",
+        "pattern": "lash out at sb",
+        "separable": false,
+        "example": "He lashed out at his critics during the press conference.",
+        "example_es": "Arremetió contra sus críticos durante la rueda de prensa."
+      },
+      {
+        "definition": "To express strong criticism or anger towards something.",
+        "spanish": "criticar duramente",
+        "pattern": "lash out at sth",
+        "separable": false,
+        "example": "The opposition leader lashed out at the government's failed policies.",
+        "example_es": "El líder de la oposición criticó duramente las políticas fallidas del gobierno."
+      }
+    ],
+    "formal": "criticize severely",
+    "note_es": "'Lash out' puede usarse solo (he lashed out, reaccionó con violencia), pero para indicar contra quién o qué se usa 'at': lash out at sb/sth."
+  }
+}

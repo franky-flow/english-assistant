@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "let-down",
+  "level": "B1",
+  "title": "let down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "decepcionar",
+      "fallar a alguien"
+    ],
+    "meanings": [
+      {
+        "definition": "To disappoint someone by failing to do what you promised or were expected to do.",
+        "spanish": "decepcionar a alguien",
+        "pattern": "let sb down",
+        "separable": true,
+        "example": "I promised to help her, and I don't want to let her down.",
+        "example_es": "Prometí ayudarla y no quiero decepcionarla."
+      }
+    ],
+    "formal": "disappoint",
+    "note_es": "Recuerda que el objeto siempre debe ir entre 'let' y 'down' si es un pronombre (let me down, no let down me)."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fizzle-out",
+  "level": "C1",
+  "title": "fizzle out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'peter out' -> null (synonym, not formal)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desvanecerse",
+      "terminar en nada",
+      "perder fuerza"
+    ],
+    "meanings": [
+      {
+        "definition": "To gradually end or disappear, often losing energy or excitement.",
+        "spanish": "desvanecerse gradualmente",
+        "pattern": "fizzle out",
+        "separable": false,
+        "example": "Their relationship started with passion but eventually fizzled out.",
+        "example_es": "Su relación empezó con pasión pero finalmente se desvaneció."
+      },
+      {
+        "definition": "To fail or stop being successful after a promising start.",
+        "spanish": "fracasar tras un buen comienzo",
+        "pattern": "fizzle out",
+        "separable": false,
+        "example": "The protest movement fizzled out after the government made concessions.",
+        "example_es": "El movimiento de protesta perdió fuerza después de que el gobierno hiciera concesiones."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas este verbo con 'fizz', que se refiere al sonido de las burbujas; 'fizzle out' implica una pérdida gradual de energía."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stand-by",
+  "level": "B2",
+  "title": "stand by",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apoyar",
+      "estar preparado",
+      "mantenerse fiel a"
+    ],
+    "meanings": [
+      {
+        "definition": "To support or remain loyal to someone during a difficult time.",
+        "spanish": "apoyar a alguien",
+        "pattern": "stand by sb",
+        "separable": false,
+        "example": "I will stand by you no matter what happens.",
+        "example_es": "Te apoyaré pase lo que pase."
+      },
+      {
+        "definition": "To be ready and waiting to act or help if needed.",
+        "spanish": "estar preparado",
+        "pattern": "stand by",
+        "separable": false,
+        "example": "The emergency team is standing by for further instructions.",
+        "example_es": "El equipo de emergencia está preparado para recibir más instrucciones."
+      },
+      {
+        "definition": "To continue to support or accept a previous decision or promise.",
+        "spanish": "mantenerse fiel a algo",
+        "pattern": "stand by sth",
+        "separable": false,
+        "example": "The company stands by its original statement.",
+        "example_es": "La empresa se mantiene fiel a su declaración original."
+      }
+    ],
+    "formal": "support",
+    "note_es": "No confundas 'stand by' con 'stand up for'; el primero implica lealtad constante, mientras que el segundo implica defender a alguien ante una crítica."
+  }
+}

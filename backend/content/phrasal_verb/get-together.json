@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-together",
+  "level": "B1",
+  "title": "get together",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reunirse",
+      "juntarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To meet with someone for social reasons or to do something.",
+        "spanish": "reunirse",
+        "pattern": "get together",
+        "separable": false,
+        "example": "Let's get together for coffee next week.",
+        "example_es": "Reunámonos para tomar un café la próxima semana."
+      },
+      {
+        "definition": "To organize or collect things into a group.",
+        "spanish": "juntar",
+        "pattern": "get sth together",
+        "separable": true,
+        "example": "I need to get my thoughts together before the meeting.",
+        "example_es": "Necesito organizar mis ideas antes de la reunión."
+      }
+    ],
+    "formal": "assemble",
+    "note_es": "No confundas 'get together' con 'meet'; 'get together' implica una intención social o de planificación."
+  }
+}

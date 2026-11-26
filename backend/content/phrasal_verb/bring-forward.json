@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-forward",
+  "level": "B2",
+  "title": "bring forward",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "adelantar",
+      "anticipar"
+    ],
+    "meanings": [
+      {
+        "definition": "To change the date or time of an event to an earlier one.",
+        "spanish": "adelantar una fecha o evento",
+        "pattern": "bring sth forward",
+        "separable": true,
+        "example": "They decided to bring the meeting forward to Monday.",
+        "example_es": "Decidieron adelantar la reunión al lunes."
+      }
+    ],
+    "formal": "advance",
+    "note_es": "No confundas 'bring forward' con 'postpone' (posponer), que significa retrasar."
+  }
+}

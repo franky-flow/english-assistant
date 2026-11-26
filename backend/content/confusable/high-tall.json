@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "high-tall",
+  "level": "A2",
+  "title": "high / tall",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "high",
+    "tall"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES explanation: removed 'montañas' from tall list (high mountain is standard); ES card 3 'tall mountain' (high also fits) -> 'tall giraffe at the zoo'; ES mistake 'The shelf is very tall' (valid for a tall bookcase) -> 'The plane is flying very tall/high'; EN mistake 'The tree is very high' (commonly accepted) -> 'A giraffe is a very high/tall animal'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos tall para personas y objetos delgados, mientras que high se usa para cosas que no tienen una base estrecha o que están lejos del suelo.",
+      "explanation_md": "La confusión ocurre porque en español usamos \"alto\" para todo. En inglés, la regla es sencilla: usamos **tall** para cosas que son altas y delgadas, como personas, árboles o edificios. Por otro lado, usamos **high** para cosas que están a una gran distancia del suelo o que tienen una posición elevada, como una nube, un avión, un estante o el precio de algo. Si puedes medir algo de abajo hacia arriba y es estrecho, usa *tall*. Si el objeto está lejos del suelo o no tiene una forma vertical clara, usa *high*.",
+      "examples": [
+        {
+          "word": "tall",
+          "en": "My brother is very tall.",
+          "es": "Mi hermano es muy alto."
+        },
+        {
+          "word": "tall",
+          "en": "That is a tall building.",
+          "es": "Ese es un edificio alto."
+        },
+        {
+          "word": "high",
+          "en": "The bird is flying high in the sky.",
+          "es": "El pájaro está volando alto en el cielo."
+        },
+        {
+          "word": "high",
+          "en": "The prices in this shop are very high.",
+          "es": "Los precios en esta tienda son muy altos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He is a high man.",
+          "right": "He is a tall man.",
+          "why": "Para personas siempre usamos tall, nunca high."
+        },
+        {
+          "wrong": "The plane is flying very tall.",
+          "right": "The plane is flying very high.",
+          "why": "El avión está lejos del suelo, por eso usamos high."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My father is _____ because he plays basketball. (tall/high)",
+          "back": "My father is tall because he plays basketball."
+        },
+        {
+          "front": "The cat is on a _____ shelf, so I cannot reach it. (tall/high)",
+          "back": "The cat is on a high shelf, so I cannot reach it."
+        },
+        {
+          "front": "Look at that _____ giraffe at the zoo! (tall/high)",
+          "back": "Look at that tall giraffe at the zoo!"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use tall for people and thin objects like buildings or trees, and use high for things that are far above the ground.",
+      "explanation_md": "In Spanish, the word 'alto' is used for both people and things, which makes it confusing to choose between 'tall' and 'high' in English. Use **tall** to describe the vertical height of people, animals, or narrow objects like trees, buildings, and ladders. Think of 'tall' as measuring from the bottom to the top. Use **high** to describe things that are a long distance from the ground or have a large vertical measurement, such as a mountain, a shelf, or a price. If you can touch the bottom of the object easily, it is usually 'tall'. If the object is far up in the air or represents a level, use 'high'.",
+      "examples": [
+        {
+          "word": "tall",
+          "en": "My brother is very tall.",
+          "es": "Mi hermano es muy alto."
+        },
+        {
+          "word": "tall",
+          "en": "That is a tall building.",
+          "es": "Ese es un edificio alto."
+        },
+        {
+          "word": "high",
+          "en": "The cat is on a high shelf.",
+          "es": "El gato está en un estante alto."
+        },
+        {
+          "word": "high",
+          "en": "The mountain is very high.",
+          "es": "La montaña es muy alta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He is a high man.",
+          "right": "He is a tall man.",
+          "why": "We use tall for people, not high."
+        },
+        {
+          "wrong": "A giraffe is a very high animal.",
+          "right": "A giraffe is a very tall animal.",
+          "why": "For the height of people and animals, we use tall."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My father is _____ because he plays basketball. (high/tall)",
+          "back": "My father is tall because he plays basketball."
+        },
+        {
+          "front": "The airplane is flying at a _____ altitude. (high/tall)",
+          "back": "The airplane is flying at a high altitude."
+        },
+        {
+          "front": "I cannot reach the book on the _____ shelf. (high/tall)",
+          "back": "I cannot reach the book on the high shelf."
+        }
+      ]
+    }
+  }
+}

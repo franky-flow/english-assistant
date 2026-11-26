@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stand-out",
+  "level": "B2",
+  "title": "stand out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es 'ropa brillante' -> 'ropa de colores llamativos'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "destacar",
+      "sobresalir",
+      "resaltar"
+    ],
+    "meanings": [
+      {
+        "definition": "To be much better or more noticeable than other people or things.",
+        "spanish": "destacar o sobresalir",
+        "pattern": "stand out",
+        "separable": false,
+        "example": "She always stands out in a crowd because of her bright clothes.",
+        "example_es": "Ella siempre destaca entre la multitud por su ropa de colores llamativos."
+      },
+      {
+        "definition": "To be very easy to see or notice.",
+        "spanish": "resaltar o ser evidente",
+        "pattern": "stand out",
+        "separable": false,
+        "example": "The red text stands out against the white background.",
+        "example_es": "El texto rojo resalta sobre el fondo blanco."
+      }
+    ],
+    "formal": "be prominent",
+    "note_es": "No confundas 'stand out' con 'stand up', que significa levantarse."
+  }
+}

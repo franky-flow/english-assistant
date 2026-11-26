@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "pretend-pretender",
+  "level": "B1",
+  "title": "pretend ≠ pretender",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "pretend"
+  ],
+  "spanish": "pretender",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES card 1: tense mismatch 'pretends ... didn't want' -> options pretended/intended, back 'He pretended to be asleep'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Pretend significa fingir o aparentar, mientras que para expresar la intención de hacer algo debes usar el verbo intend.",
+      "explanation_md": "El error ocurre porque *pretend* y *pretender* se parecen, pero tienen significados muy distintos. En inglés, **pretend** significa actuar como si algo fuera verdad cuando no lo es (fingir o aparentar). Por ejemplo, un niño puede *pretend to be a superhero*. En cambio, si quieres decir que tienes el propósito o la intención de hacer algo, el verbo correcto es **intend**. Los hispanohablantes suelen confundirlos porque en español *pretender* significa tener la intención de conseguir algo. Recuerda: si es una actuación, usa *pretend*; si es un plan o propósito, usa *intend*.",
+      "examples": [
+        {
+          "word": "pretend",
+          "en": "The children like to pretend they are pirates.",
+          "es": "A los niños les gusta fingir que son piratas."
+        },
+        {
+          "word": "pretend",
+          "en": "Don't pretend you didn't hear me!",
+          "es": "¡No finjas que no me escuchaste!"
+        },
+        {
+          "word": "intend",
+          "en": "I intend to finish this project by Friday.",
+          "es": "Tengo la intención de terminar este proyecto para el viernes."
+        },
+        {
+          "word": "intend",
+          "en": "She intends to study medicine next year.",
+          "es": "Ella tiene el propósito de estudiar medicina el próximo año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I pretend to travel to London next month.",
+          "right": "I intend to travel to London next month.",
+          "why": "Pretend implica fingir, pero aquí hablas de un plan real, por lo que debes usar intend."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He _____ to be asleep because he didn't want to talk to anyone. (pretended/intended)",
+          "back": "He pretended to be asleep because he didn't want to talk to anyone."
+        },
+        {
+          "front": "I _____ to call you later today to discuss the meeting. (pretend/intend)",
+          "back": "I intend to call you later today to discuss the meeting."
+        },
+        {
+          "front": "Stop _____ that you are sick just to stay home from school! (pretending/intending)",
+          "back": "Stop pretending that you are sick just to stay home from school!"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Pretend means to act as if something is true when it is not, while the Spanish word pretender usually means to intend or to claim.",
+      "explanation_md": "The English verb **pretend** means to behave in a way that is not real, often for fun or to deceive others. For example, a child might *pretend to be a superhero*. In contrast, the Spanish word *pretender* is a false friend; it usually translates to *intend*, *aim*, or *expect* in English. If you want to express that you have a plan or a goal, do not use pretend. Instead, use *intend* or *plan*. Spanish speakers often confuse these because the words look similar, but their meanings are completely different. Remember: if you are acting, use *pretend*. If you are talking about your goals or intentions, use *intend*.",
+      "examples": [
+        {
+          "word": "pretend",
+          "en": "The children like to pretend they are pirates.",
+          "es": "A los niños les gusta fingir que son piratas."
+        },
+        {
+          "word": "pretend",
+          "en": "Don't pretend you didn't hear me!",
+          "es": "¡No finjas que no me escuchaste!"
+        },
+        {
+          "word": "intend",
+          "en": "I intend to finish my project by Friday.",
+          "es": "Pretendo terminar mi proyecto para el viernes."
+        },
+        {
+          "word": "intend",
+          "en": "She intends to study medicine next year.",
+          "es": "Ella pretende estudiar medicina el próximo año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I pretend to buy a new car next month.",
+          "right": "I intend to buy a new car next month.",
+          "why": "Pretend implies acting or faking, but here you are talking about a future plan or intention."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The little girl likes to _____ she is a princess during playtime. (pretend/intend)",
+          "back": "The little girl likes to pretend she is a princess during playtime."
+        },
+        {
+          "front": "I _____ to move to London after I graduate from university. (pretend/intend)",
+          "back": "I intend to move to London after I graduate from university."
+        },
+        {
+          "front": "He did not really see the ghost; he was just _____ to be scared. (pretending/intending)",
+          "back": "He did not really see the ghost; he was just pretending to be scared."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "zero-article",
+  "level": "B1",
+  "title": "No article: talking about things in general",
+  "categories": [
+    "article"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistakes whose 'wrong' can be correct for specific things made clearly general: es 'I like the cats' -> 'In general, I like (the) cats', en 'I love the chocolate' -> 'The chocolate is bad for dogs -> Chocolate is...'; es card 2 'I love _____ flowers' (the also fits) -> add 'especially roses'; es hints 'nothing' -> 'no article'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo no debemos usar artículos (a, an, the) al hablar de conceptos generales en inglés.",
+      "explanation_md": "En inglés, cuando hablamos de cosas en sentido general, no usamos ningún artículo. Esto es diferente al español, donde casi siempre necesitamos el artículo definido (el, la, los, las). Por ejemplo, si quieres decir que te gusta la música, en inglés dirás *I like music*, no *I like the music*. \n\nUtilizamos esta regla con:\n- Sustantivos incontables: *Water is essential for life.*\n- Sustantivos plurales en general: *Dogs are friendly animals.*\n- Nombres de deportes, idiomas o materias escolares: *I play football* o *She studies history.*\n\n| Categoría | Ejemplo |\n| :--- | :--- |\n| General | *Love is beautiful* |\n| Específico | *The love I feel for you* |\n\nEl error más común es añadir 'the' por costumbre. Recuerda: si hablas de la categoría completa y no de un objeto o grupo específico que tienes delante, omite el artículo por completo.",
+      "examples": [
+        {
+          "en": "Children need love.",
+          "es": "Los niños necesitan amor."
+        },
+        {
+          "en": "I hate coffee.",
+          "es": "Odio el café."
+        },
+        {
+          "en": "Gold is expensive.",
+          "es": "El oro es caro."
+        },
+        {
+          "en": "Learning languages is fun.",
+          "es": "Aprender idiomas es divertido."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The life is short.",
+          "right": "Life is short.",
+          "why": "No usamos el artículo definido cuando hablamos de un concepto abstracto en general."
+        },
+        {
+          "wrong": "In general, I like the cats.",
+          "right": "In general, I like cats.",
+          "why": "Al hablar de una especie en general, el sustantivo plural no lleva artículo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ sugar is bad for your teeth. (a/the/no article)",
+          "back": "Sugar is bad for your teeth."
+        },
+        {
+          "front": "I love _____ flowers, especially roses. (the/no article)",
+          "back": "I love flowers, especially roses."
+        },
+        {
+          "front": "_____ water in this bottle is cold. (the/no article)",
+          "back": "The water in this bottle is cold."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to omit articles when talking about general concepts or plural nouns in English.",
+      "explanation_md": "In English, we use the zero article (no 'a', 'an', or 'the') when we talk about things in general. If you are referring to all members of a group or an abstract concept, do not use an article. This is common with plural nouns and uncountable nouns.\n\n| Context | Example |\n| :--- | :--- |\n| General Plurals | *Dogs are friendly.* |\n| Abstract Ideas | *Love is complicated.* |\n| School Subjects | *I study history.* |\n\nSpanish speakers often make the mistake of adding 'the' because Spanish grammar requires the definite article for general statements (e.g., 'Los perros son amigables'). In English, adding 'the' would mean you are talking about specific dogs, not dogs in general. Remember: if you are speaking about the whole category, keep it empty. If you are talking about specific items you can see or have mentioned before, use 'the'.",
+      "examples": [
+        {
+          "en": "Music makes me happy.",
+          "es": "La música me hace feliz."
+        },
+        {
+          "en": "Children need to play.",
+          "es": "Los niños necesitan jugar."
+        },
+        {
+          "en": "I hate coffee.",
+          "es": "Odio el café."
+        },
+        {
+          "en": "Life is beautiful.",
+          "es": "La vida es hermosa."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The cats are independent animals.",
+          "right": "Cats are independent animals.",
+          "why": "You do not need 'the' because you are talking about cats in general, not a specific group of cats."
+        },
+        {
+          "wrong": "The chocolate is bad for dogs.",
+          "right": "Chocolate is bad for dogs.",
+          "why": "Chocolate is an uncountable noun used in a general sense, so no article is needed."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ apples are healthy. (no article/the)",
+          "back": "Apples are healthy."
+        },
+        {
+          "front": "I really enjoy _____ science. (no article/the)",
+          "back": "I really enjoy science."
+        },
+        {
+          "front": "_____ water is essential for life. (no article/the)",
+          "back": "Water is essential for life."
+        }
+      ]
+    }
+  }
+}

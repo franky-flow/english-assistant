@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "success-suceso",
+  "level": "B1",
+  "title": "success ≠ suceso",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "success"
+  ],
+  "spanish": "suceso",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN example translations: concert 'un suceso importante' -> 'un acontecimiento importante'; 'planeando un suceso' (wrong Spanish) -> 'planeando un evento'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Success significa éxito, mientras que la palabra inglesa para suceso es event o incident.",
+      "explanation_md": "La palabra inglesa *success* es un falso amigo de la palabra española *suceso*. En inglés, *success* se refiere exclusivamente al logro de un objetivo o al triunfo en algo (*to succeed*). Por el contrario, si quieres hablar de un acontecimiento o algo que ocurre, debes usar *event* o *incident*. Los hispanohablantes suelen confundirse porque la forma de las palabras es similar, pero sus significados no tienen ninguna relación. Recuerda: si algo sale bien, es un *success*; si algo simplemente sucede, es un *event*.",
+      "examples": [
+        {
+          "word": "success",
+          "en": "The project was a great success.",
+          "es": "El proyecto fue un gran éxito."
+        },
+        {
+          "word": "success",
+          "en": "Hard work is the key to success.",
+          "es": "El trabajo duro es la clave del éxito."
+        },
+        {
+          "word": "event",
+          "en": "The concert was a major event in the city.",
+          "es": "El concierto fue un evento importante en la ciudad."
+        },
+        {
+          "word": "incident",
+          "en": "The police are investigating the incident.",
+          "es": "La policía está investigando el suceso."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The car accident was a terrible success.",
+          "right": "The car accident was a terrible incident.",
+          "why": "Success se usa para logros positivos, no para accidentes o eventos desafortunados."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Winning the gold medal was a huge _____ for the athlete. (success/event)",
+          "back": "Winning the gold medal was a huge success for the athlete."
+        },
+        {
+          "front": "The wedding was a beautiful _____ that everyone enjoyed. (success/event)",
+          "back": "The wedding was a beautiful event that everyone enjoyed."
+        },
+        {
+          "front": "He studied hard and his exam results were a total _____. (success/event)",
+          "back": "He studied hard and his exam results were a total success."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Success means achieving a goal, while the Spanish word suceso refers to an event or incident.",
+      "explanation_md": "The word **success** is a classic false friend for Spanish speakers. In English, *success* refers to the achievement of a goal, fame, or wealth. It is a positive outcome. Conversely, the Spanish word *suceso* means an event, incident, or occurrence, which can be neutral or negative. If you want to translate *suceso* into English, you should use the words **event**, **incident**, or **happening**. Spanish speakers often confuse these because they look similar, but they have completely different meanings. Remember: *success* is about winning or reaching a target, while an *event* is just something that happens in time.",
+      "examples": [
+        {
+          "word": "success",
+          "en": "Hard work is the key to success.",
+          "es": "El trabajo duro es la clave del éxito."
+        },
+        {
+          "word": "success",
+          "en": "The party was a great success.",
+          "es": "La fiesta fue un gran éxito."
+        },
+        {
+          "word": "event",
+          "en": "The concert is a major event in the city.",
+          "es": "El concierto es un acontecimiento importante en la ciudad."
+        },
+        {
+          "word": "event",
+          "en": "We are planning an event for next month.",
+          "es": "Estamos planeando un evento para el próximo mes."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Did you hear about the success that happened yesterday?",
+          "right": "Did you hear about the event that happened yesterday?",
+          "why": "Success refers to an achievement, not a random occurrence or incident."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After years of studying, she finally achieved great _____ in her career. (success/event)",
+          "back": "After years of studying, she finally achieved great success in her career."
+        },
+        {
+          "front": "The police are investigating the strange _____ that took place at the bank. (success/event)",
+          "back": "The police are investigating the strange event that took place at the bank."
+        },
+        {
+          "front": "Winning the championship was a huge _____ for the team. (success/event)",
+          "back": "Winning the championship was a huge success for the team."
+        }
+      ]
+    }
+  }
+}

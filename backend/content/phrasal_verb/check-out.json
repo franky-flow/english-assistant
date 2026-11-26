@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "check-out",
+  "level": "A2",
+  "title": "check out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "echar un vistazo",
+      "revisar",
+      "ver"
+    ],
+    "meanings": [
+      {
+        "definition": "To look at something to see if you like it or find it interesting.",
+        "spanish": "echar un vistazo a algo",
+        "pattern": "check sth out",
+        "separable": true,
+        "example": "You should check out this new restaurant downtown.",
+        "example_es": "Deberías echar un vistazo a este nuevo restaurante en el centro."
+      },
+      {
+        "definition": "To leave a hotel after paying your bill.",
+        "spanish": "pagar y salir de un hotel",
+        "pattern": "check out of sth",
+        "separable": false,
+        "example": "We need to check out of the hotel by noon.",
+        "example_es": "Tenemos que dejar el hotel antes del mediodía."
+      }
+    ],
+    "formal": "examine",
+    "note_es": "No confundas 'check out' con 'check in', que es el proceso de llegada a un hotel o vuelo."
+  }
+}

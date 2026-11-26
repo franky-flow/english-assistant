@@ -147,7 +147,7 @@ Phrasal verbs (319, A2–C1), grammar topics (64), and words Spanish speakers co
 - **Add to deck:** a phrasal verb gives one card (front: the verb; back: translations and the first definition); a grammar topic or confusable gives its practice cards (type `grammar`). Cards keep `content_item_id`, and duplicates (same type and front) are not created. Progress for content comes from those cards, not from a separate status.
 - **Links:** each focus area links to the closest-level grammar topic for its category (or a confusable for `false_friend`/`word_choice`). Ask searches the content as soon as a question is sent and shows matching pages while the model answers, and related topics link to a page when one matches.
 
-Using cloud for this one-off batch job is recommended: it's a small one-time cost and the quality matters because everyone reuses the content. Generation runs in a separate process with its own queue, so with the local model users wait behind at most one item (Ollama serializes requests).
+The content was generated on 2026-11-26 with `google/gemini-3.1-flash-lite` (444 items, $0.46) and reviewed item by item; see RESULTS.md. Using cloud for this one-off batch job is recommended: it's a small one-time cost and the quality matters because everyone reuses the content. Generation runs in a separate process with its own queue, so with the local model users wait behind at most one item (Ollama serializes requests).
 
 ### 5.6 Progress
 

@@ -1,0 +1,40 @@
+{
+  "kind": "phrasal_verb",
+  "key": "wait-for",
+  "level": "A2",
+  "title": "wait for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es rewritten: focus on the real mistake ('wait me' instead of 'wait for me')"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "esperar a"
+    ],
+    "meanings": [
+      {
+        "definition": "To stay in a place until someone or something arrives.",
+        "spanish": "esperar a alguien o algo",
+        "pattern": "wait for sb/sth",
+        "separable": false,
+        "example": "Please wait for me outside the station.",
+        "example_es": "Por favor, espérame fuera de la estación."
+      }
+    ],
+    "formal": "await",
+    "note_es": "En español decimos 'esperar a alguien' o 'esperar algo', sin preposición equivalente; en inglés hace falta 'for': 'wait for me', no 'wait me'."
+  }
+}

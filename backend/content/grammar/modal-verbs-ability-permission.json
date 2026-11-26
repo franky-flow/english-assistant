@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "modal-verbs-ability-permission",
+  "level": "A2",
+  "title": "Can, could and be able to",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: added that couldn't is fine for specific past occasions; en card 3 hint was the answer -> '___ you speak English now, or are you still learning? (can/could)'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos estos verbos para expresar habilidad, capacidad o posibilidad en diferentes momentos del tiempo.",
+      "explanation_md": "Usamos **can** para hablar de habilidades en el presente o pedir permiso de forma informal. Para el pasado, usamos **could**. Sin embargo, **could** solo sirve para habilidades generales; si hablamos de un logro específico en un momento puntual del pasado, debemos usar **was/were able to** (en negativa, *couldn't* sí vale: *I couldn't finish it*).\n\n| Tiempo | Verbo |\n| :--- | :--- |\n| Presente | can |\n| Pasado (habilidad general) | could |\n| Pasado (logro específico) | was/were able to |\n\nUn error común es intentar usar *can* en futuro. En inglés no existe *will can*; en su lugar, usamos **will be able to**. Recuerda que *be able to* es más formal y se puede usar en todos los tiempos verbales. A diferencia del español, donde usamos \"poder\" para todo, en inglés debes prestar atención a si la acción es una capacidad general o un evento único en el pasado.",
+      "examples": [
+        {
+          "en": "I can speak three languages.",
+          "es": "Puedo hablar tres idiomas."
+        },
+        {
+          "en": "When I was young, I could run very fast.",
+          "es": "Cuando era joven, podía correr muy rápido."
+        },
+        {
+          "en": "I was able to finish the report yesterday.",
+          "es": "Pude terminar el informe ayer."
+        },
+        {
+          "en": "They will be able to help you tomorrow.",
+          "es": "Ellos podrán ayudarte mañana."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will can go to the party.",
+          "right": "I will be able to go to the party.",
+          "why": "No se puede usar will junto con can; siempre debes usar la estructura be able to para el futuro."
+        },
+        {
+          "wrong": "I could fix my car yesterday.",
+          "right": "I was able to fix my car yesterday.",
+          "why": "Para un evento puntual y exitoso en el pasado, usamos was able to en lugar de could."
+        }
+      ],
+      "practice": [
+        {
+          "front": "She _____ swim when she was five. (can/could)",
+          "back": "She could swim when she was five."
+        },
+        {
+          "front": "I _____ finish the exam on time yesterday. (be able to)",
+          "back": "I was able to finish the exam on time yesterday."
+        },
+        {
+          "front": "Next year, we _____ travel to Japan. (be able to)",
+          "back": "Next year, we will be able to travel to Japan."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to express ability in English using can, could, and be able to.",
+      "explanation_md": "We use *can* to talk about general ability in the present. For the past, we use *could*. When we need to use other tenses, like the future or perfect tenses, we use *be able to*.\n\n| Tense | Verb form |\n| :--- | :--- |\n| Present | can / am, is, are able to |\n| Past | could / was, were able to |\n| Future | will be able to |\n\nSpanish speakers often confuse these because Spanish uses the verb *poder* for almost everything. Remember that *can* and *could* do not change form for different subjects (he, she, it). Also, *be able to* is very useful because it can be used with *will* or *have*. For example, you cannot say *will can*; you must say *will be able to*. Use *be able to* when you want to emphasize that you managed to do something difficult in a specific situation in the past, rather than just having the general ability.",
+      "examples": [
+        {
+          "en": "I can swim very well.",
+          "es": "Sé nadar muy bien."
+        },
+        {
+          "en": "She could run fast when she was young.",
+          "es": "Ella podía correr rápido cuando era joven."
+        },
+        {
+          "en": "I will be able to help you tomorrow.",
+          "es": "Podré ayudarte mañana."
+        },
+        {
+          "en": "They have been able to finish the project.",
+          "es": "Ellos han podido terminar el proyecto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will can go to the party.",
+          "right": "I will be able to go to the party.",
+          "why": "You cannot use two modal verbs like will and can together."
+        },
+        {
+          "wrong": "He cans speak three languages.",
+          "right": "He can speak three languages.",
+          "why": "Modal verbs like can do not take an s in the third person singular."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ play the piano when I was a child. (can)",
+          "back": "I could play the piano when I was a child."
+        },
+        {
+          "front": "Next year, she _____ travel to Japan. (be able to)",
+          "back": "Next year, she will be able to travel to Japan."
+        },
+        {
+          "front": "_____ you speak English now, or are you still learning? (can/could)",
+          "back": "Can you speak English now, or are you still learning?"
+        }
+      ]
+    }
+  }
+}

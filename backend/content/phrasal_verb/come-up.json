@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-up",
+  "level": "B2",
+  "title": "come up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "spanish list 'mencionar' -> 'salir (un tema)' (come up = be mentioned, not to mention)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "surgir",
+      "aparecer",
+      "salir (un tema)"
+    ],
+    "meanings": [
+      {
+        "definition": "To happen or appear unexpectedly.",
+        "spanish": "surgir o aparecer de repente",
+        "pattern": "come up",
+        "separable": false,
+        "example": "Something urgent came up at work so I have to leave.",
+        "example_es": "Surgió algo urgente en el trabajo, así que tengo que irme."
+      },
+      {
+        "definition": "To be mentioned or discussed during a conversation.",
+        "spanish": "ser mencionado o salir a colación",
+        "pattern": "come up",
+        "separable": false,
+        "example": "Your name came up during our meeting this morning.",
+        "example_es": "Tu nombre salió a colación durante nuestra reunión de esta mañana."
+      }
+    ],
+    "formal": "arise",
+    "note_es": "No confundas 'come up' con 'come up with'; el primero es intransitivo y el segundo significa inventar o encontrar una solución."
+  }
+}

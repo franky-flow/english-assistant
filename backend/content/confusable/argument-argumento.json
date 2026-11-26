@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "argument-argumento",
+  "level": "B1",
+  "title": "argument ≠ argumento",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "argument"
+  ],
+  "spanish": "argumento",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "needs_human",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Core claim is misleading: page says 'argument' almost always means a fight and recommends 'argumentation', but 'argument' = reasoned case is common, correct English (a strong argument for X); the real false friend is argumento = plot. es mistake 'He gave a good argument to support his theory' is correct English. Cards with ambiguity: es card 2 and en card 3 (argument/point both fit 'made a logical/valid ___'). es translations 'buen argumento en tu ensayo' for 'point' and 'El principal argumento de su éxito' for 'reason' are poor. Needs a rewrite of explanation, mistake and cards."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra argument significa una discusión o pelea, mientras que argumento se traduce como point o reason.",
+      "explanation_md": "El error más común es pensar que *argument* significa lo mismo que *argumento* en español. En inglés, *argument* se refiere casi siempre a una **discusión acalorada, una pelea verbal o un desacuerdo** entre personas. Si quieres expresar la idea de un argumento lógico, una razón o un punto de vista en un debate, debes usar las palabras *point*, *reason* o *argumentation*. Los hispanohablantes suelen confundirse porque en español usamos 'argumento' para referirnos a la lógica de una idea, pero en inglés, si dices *I have an argument*, la gente entenderá que estás enfadado con alguien.",
+      "examples": [
+        {
+          "word": "argument",
+          "en": "They had a loud argument about the bill.",
+          "es": "Tuvieron una discusión ruidosa sobre la cuenta."
+        },
+        {
+          "word": "argument",
+          "en": "I don't want to get into an argument with you.",
+          "es": "No quiero entrar en una discusión contigo."
+        },
+        {
+          "word": "point",
+          "en": "That is a very good point in your essay.",
+          "es": "Ese es un muy buen argumento en tu ensayo."
+        },
+        {
+          "word": "reason",
+          "en": "The main reason for his success is hard work.",
+          "es": "El principal argumento de su éxito es el trabajo duro."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He gave a good argument to support his theory.",
+          "right": "He gave a good point to support his theory.",
+          "why": "En inglés, argument implica conflicto, mientras que point se refiere a una idea lógica."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My parents had a terrible _____ last night and didn't speak for hours. (argument/point)",
+          "back": "My parents had a terrible argument last night and didn't speak for hours."
+        },
+        {
+          "front": "She made a very logical _____ during the meeting to convince the boss. (argument/point)",
+          "back": "She made a very logical point during the meeting to convince the boss."
+        },
+        {
+          "front": "Stop shouting! I don't want to have an _____ with you right now. (argument/reason)",
+          "back": "Stop shouting! I don't want to have an argument with you right now."
+        }
+      ]
+    },
+    "en": {
+      "summary": "In English, an argument is a disagreement or fight, while the Spanish word argumento is usually translated as point, reason, or plot.",
+      "explanation_md": "The word **argument** is a classic false friend for Spanish speakers. In Spanish, *argumento* often refers to a logical point or the plot of a movie. However, in English, an **argument** almost always refers to a verbal disagreement or a heated fight between people. If you want to express a logical reason or a point in a discussion, you should use the words **point**, **reason**, or **argumentation**. If you are talking about the story of a book or film, use the word **plot**. Spanish speakers often say 'argument' when they mean 'reason', which can make them sound like they are angry when they are actually just trying to explain their opinion.",
+      "examples": [
+        {
+          "word": "argument",
+          "en": "My parents had a big argument about money last night.",
+          "es": "Mis padres tuvieron una gran discusión sobre dinero anoche."
+        },
+        {
+          "word": "argument",
+          "en": "Please stop shouting; I do not want to have an argument.",
+          "es": "Por favor deja de gritar; no quiero tener una pelea."
+        },
+        {
+          "word": "point",
+          "en": "That is a very good point, I agree with you.",
+          "es": "Ese es un muy buen argumento (punto)."
+        },
+        {
+          "word": "plot",
+          "en": "The plot of this movie is very complicated.",
+          "es": "El argumento (trama) de esta película es muy complicado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He gave me a good argument for why he was late.",
+          "right": "He gave me a good reason for why he was late.",
+          "why": "In English, an argument implies a fight, so you should use reason to explain a justification."
+        }
+      ],
+      "practice": [
+        {
+          "front": "They were shouting at each other in the street because they were having a loud _____. (argument/plot)",
+          "back": "They were shouting at each other in the street because they were having a loud argument."
+        },
+        {
+          "front": "I did not understand the _____ of the novel because the story was too confusing. (argument/plot)",
+          "back": "I did not understand the plot of the novel because the story was too confusing."
+        },
+        {
+          "front": "You made a valid _____ during the meeting, so I will support your idea. (argument/point)",
+          "back": "You made a valid point during the meeting, so I will support your idea."
+        }
+      ]
+    }
+  }
+}

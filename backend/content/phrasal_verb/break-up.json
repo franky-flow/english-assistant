@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "break-up",
+  "level": "B1",
+  "title": "break up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "romper",
+      "terminar",
+      "separarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To end a romantic relationship.",
+        "spanish": "romper (una relación)",
+        "pattern": "break up",
+        "separable": false,
+        "example": "They decided to break up after two years together.",
+        "example_es": "Decidieron romper después de dos años juntos."
+      },
+      {
+        "definition": "To divide something into smaller pieces.",
+        "spanish": "dividir en trozos",
+        "pattern": "break sth up",
+        "separable": true,
+        "example": "Please break up the chocolate into smaller pieces.",
+        "example_es": "Por favor, divide el chocolate en trozos más pequeños."
+      }
+    ],
+    "formal": "separate",
+    "note_es": "No confundas 'break up' con 'break down'; el primero se refiere a relaciones o dividir cosas, el segundo a fallos mecánicos o colapsos emocionales."
+  }
+}

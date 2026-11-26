@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "live-up-to",
+  "level": "B2",
+  "title": "live up to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "estar a la altura de",
+      "cumplir con"
+    ],
+    "meanings": [
+      {
+        "definition": "To be as good as someone expected or hoped.",
+        "spanish": "estar a la altura de",
+        "pattern": "live up to sth",
+        "separable": false,
+        "example": "The movie did not live up to my expectations.",
+        "example_es": "La película no estuvo a la altura de mis expectativas."
+      }
+    ],
+    "formal": "fulfill",
+    "note_es": "Es un verbo inseparable; no puedes decir 'live the expectations up to'."
+  }
+}

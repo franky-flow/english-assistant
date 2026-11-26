@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "for-since-ago",
+  "level": "B1",
+  "title": "For, since and ago",
+  "categories": [
+    "verb_tense",
+    "preposition"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Translations (both): 'He vivido aquí durante cinco años' -> 'Vivo aquí desde hace cinco años'; '9:00 AM' -> '9:00 de la mañana'; en: 'ago only with past simple' -> past tenses (usually past simple), never present perfect."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar for, since y ago para hablar sobre el tiempo en inglés.",
+      "explanation_md": "Usamos **for**, **since** y **ago** para expresar duraciones o momentos en el pasado. \n\n- **For**: Se usa para una duración de tiempo (ej. *for two hours*). En español equivale a \"durante\" o \"por\".\n- **Since**: Se usa para indicar el punto de inicio de una acción que continúa en el presente (ej. *since 2010*). En español equivale a \"desde\".\n- **Ago**: Se usa para contar hacia atrás desde el presente (ej. *two years ago*). Siempre va después del tiempo y equivale a \"hace\".\n\n| Palabra | Uso | Ejemplo |\n| :--- | :--- | :--- |\n| For | Duración | *For three days* |\n| Since | Punto de inicio | *Since Monday* |\n| Ago | Tiempo pasado | *Five minutes ago* |\n\nUn error común es confundir *ago* con *for*. Recuerda que *ago* siempre se coloca al final de la expresión temporal, mientras que en español \"hace\" va al principio. Además, *since* se usa casi siempre con el Present Perfect, mientras que *ago* se usa con el Past Simple.",
+      "examples": [
+        {
+          "en": "I have lived here for five years.",
+          "es": "Vivo aquí desde hace cinco años."
+        },
+        {
+          "en": "She has been working since 9:00 AM.",
+          "es": "Ella lleva trabajando desde las 9:00 de la mañana."
+        },
+        {
+          "en": "They arrived two hours ago.",
+          "es": "Ellos llegaron hace dos horas."
+        },
+        {
+          "en": "We have known each other for a long time.",
+          "es": "Nos conocemos desde hace mucho tiempo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I saw him since two days.",
+          "right": "I saw him two days ago.",
+          "why": "Since se usa para puntos de inicio, no para duraciones, y requiere el Present Perfect."
+        },
+        {
+          "wrong": "It happened ago two years.",
+          "right": "It happened two years ago.",
+          "why": "En inglés, la palabra ago siempre debe ir después de la cantidad de tiempo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have been a teacher _____ ten years. (for/since)",
+          "back": "I have been a teacher for ten years."
+        },
+        {
+          "front": "They moved to London three months _____. (ago/since)",
+          "back": "They moved to London three months ago."
+        },
+        {
+          "front": "He has been waiting _____ 8:00 AM. (for/since)",
+          "back": "He has been waiting since 8:00 AM."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use for, since, and ago to talk about time in English.",
+      "explanation_md": "We use **for**, **since**, and **ago** to describe when things happen. \n\n- **For** describes a duration or period of time (e.g., *for two hours*, *for a long time*). \n- **Since** marks the starting point of an action that continues to the present (e.g., *since 2010*, *since Monday*). \n- **Ago** refers to a specific time in the past, counting back from now (e.g., *five minutes ago*, *two years ago*). \n\n| Word | Use | Example |\n| :--- | :--- | :--- |\n| For | Duration | *For three days* |\n| Since | Start point | *Since January* |\n| Ago | Past time | *Ten years ago* |\n\nSpanish speakers often confuse these because they use 'desde' for both duration and starting points. In English, you cannot use 'since' with a duration. Also, remember that 'ago' always goes after the time expression, unlike 'hace' in Spanish, which goes before. Use 'ago' with past tenses (usually the past simple), never with the present perfect, while 'for' and 'since' are typically used with perfect tenses.",
+      "examples": [
+        {
+          "en": "I have lived here for five years.",
+          "es": "Vivo aquí desde hace cinco años."
+        },
+        {
+          "en": "She has been working since 9:00 AM.",
+          "es": "Ella lleva trabajando desde las 9:00 de la mañana."
+        },
+        {
+          "en": "They arrived two hours ago.",
+          "es": "Ellos llegaron hace dos horas."
+        },
+        {
+          "en": "We have known each other for a long time.",
+          "es": "Nos conocemos desde hace mucho tiempo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have been here since three hours.",
+          "right": "I have been here for three hours.",
+          "why": "Since is used for a starting point, while for is used for a duration of time."
+        },
+        {
+          "wrong": "Ago two days I saw him.",
+          "right": "I saw him two days ago.",
+          "why": "In English, the word ago must always be placed after the time expression."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have studied English _____ three years. (for/since)",
+          "back": "I have studied English for three years."
+        },
+        {
+          "front": "He moved to London five months _____. (ago/since)",
+          "back": "He moved to London five months ago."
+        },
+        {
+          "front": "They have been friends _____ they were children. (for/since)",
+          "back": "They have been friends since they were children."
+        }
+      ]
+    }
+  }
+}

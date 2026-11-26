@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "first-conditional",
+  "level": "B1",
+  "title": "The first conditional",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: wrong claim that Spanish uses future in the si-clause -> Spanish also says 'si llueve'; en: 'never use will after if' limited to first-conditional if-clause; comma 'must' -> 'usually'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El primer condicional se utiliza para hablar de situaciones reales o posibles en el futuro y sus consecuencias.",
+      "explanation_md": "El primer condicional se usa para expresar situaciones que tienen una alta probabilidad de ocurrir si se cumple una condición específica. La estructura se divide en dos partes: la condición (con *if*) y el resultado. \n\n| Parte | Estructura | Tiempo verbal |\n| :--- | :--- | :--- |\n| Condición | If + sujeto | Present Simple |\n| Resultado | Sujeto + will | Verb (infinitivo) |\n\nEs fundamental notar que, aunque hablamos de un resultado futuro, en la parte del *if* siempre usamos el presente simple, nunca el futuro (*will*). En español pasa lo mismo (decimos *si llueve*, no *si lloverá*), así que guíate por tu idioma: *if it rains*, no *if it will rain*. Puedes invertir el orden de las frases sin cambiar el significado; si empiezas con la condición, recuerda separar ambas partes con una coma. Si el resultado va primero, no necesitas la coma.",
+      "examples": [
+        {
+          "en": "If it rains tomorrow, I will stay at home.",
+          "es": "Si llueve mañana, me quedaré en casa."
+        },
+        {
+          "en": "She will pass the exam if she studies hard.",
+          "es": "Ella aprobará el examen si estudia mucho."
+        },
+        {
+          "en": "If you don't hurry, you will miss the bus.",
+          "es": "Si no te das prisa, perderás el autobús."
+        },
+        {
+          "en": "We will go to the beach if the weather is nice.",
+          "es": "Iremos a la playa si hace buen tiempo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I will go to London, I will visit the museum.",
+          "right": "If I go to London, I will visit the museum.",
+          "why": "No se debe usar will en la parte de la oración que contiene el if."
+        },
+        {
+          "wrong": "If he study, he will pass.",
+          "right": "If he studies, he will pass.",
+          "why": "En el presente simple, la tercera persona del singular requiere añadir -s o -es al verbo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If you _____ (eat) too much, you will feel sick.",
+          "back": "If you eat too much, you will feel sick."
+        },
+        {
+          "front": "She will be happy if she _____ (win) the competition.",
+          "back": "She will be happy if she wins the competition."
+        },
+        {
+          "front": "If they _____ (not/come) on time, we will leave without them.",
+          "back": "If they do not come on time, we will leave without them."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The first conditional is used to talk about real or possible situations in the future.",
+      "explanation_md": "We use the first conditional to talk about a specific condition and its likely result in the future. The structure is: **If + present simple, will + infinitive**. \n\n| Part | Grammar |\n| :--- | :--- |\n| Condition | If + subject + present simple |\n| Result | subject + will + verb |\n\nFor example: *If it rains, I will stay home.* \n\nSpanish speakers often make mistakes by using the future tense (*will*) inside the 'if' clause. In a first conditional, we don't use 'will' in the 'if' clause. Think of the 'if' clause as a present fact that leads to a future consequence. You can also swap the order: *I will stay home if it rains.* Remember that if you start with the 'if' clause, you usually put a comma before the result. If you start with the result, you do not need a comma.",
+      "examples": [
+        {
+          "en": "If you study hard, you will pass the exam.",
+          "es": "Si estudias mucho, aprobarás el examen."
+        },
+        {
+          "en": "She will be late if she misses the bus.",
+          "es": "Ella llegará tarde si pierde el autobús."
+        },
+        {
+          "en": "If we have time, we will visit the museum.",
+          "es": "Si tenemos tiempo, visitaremos el museo."
+        },
+        {
+          "en": "They will not go to the beach if it is cold.",
+          "es": "Ellos no irán a la playa si hace frío."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I will see him, I will tell him.",
+          "right": "If I see him, I will tell him.",
+          "why": "You must use the present simple, not the future tense, in the if-clause."
+        },
+        {
+          "wrong": "If it will rain, we stay home.",
+          "right": "If it rains, we will stay home.",
+          "why": "The result clause needs the future form (will) and the condition clause needs the present simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If you _____ (eat) too much, you will feel sick.",
+          "back": "If you eat too much, you will feel sick."
+        },
+        {
+          "front": "I will call you if I _____ (find) your keys.",
+          "back": "I will call you if I find your keys."
+        },
+        {
+          "front": "If she _____ (not/hurry), she will miss the train.",
+          "back": "If she does not hurry, she will miss the train."
+        }
+      ]
+    }
+  }
+}

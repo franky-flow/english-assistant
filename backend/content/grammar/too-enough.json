@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "too-enough",
+  "level": "B1",
+  "title": "Too and enough",
+  "categories": [
+    "word_order",
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en: 'suficiente grande' (not correct Spanish) -> 'lo suficientemente grande'; en card 1 'The soup is _____ to eat' (too hot / hot enough both fit) -> added 'so let's wait a few minutes'; en card 2 hint was the answer ('enough') -> '(too/enough)'; en cards 1 and 3 hints now '(too/enough + adj)'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar 'too' y 'enough' para expresar grados y cantidades en inglés.",
+      "explanation_md": "Usamos **too** y **enough** para hablar sobre cantidades o grados. \n\n* **Too** significa 'demasiado'. Se coloca **antes** de adjetivos o adverbios para indicar que algo excede el límite necesario. Ejemplo: *It is too hot* (Hace demasiado calor).\n\n* **Enough** significa 'suficiente'. Se coloca **después** de adjetivos o adverbios, pero **antes** de sustantivos. Ejemplo: *He is not fast enough* (No es lo suficientemente rápido) o *I have enough money* (Tengo suficiente dinero).\n\n| Palabra | Posición | Significado |\n| :--- | :--- | :--- |\n| Too | Antes de adjetivo/adverbio | Exceso |\n| Enough | Después de adjetivo/adverbio | Suficiente |\n| Enough | Antes de sustantivo | Suficiente |\n\nEl error más común para los hispanohablantes es el orden. En español decimos 'suficientemente rápido' (adverbio antes), pero en inglés el adjetivo siempre va primero: *fast enough*. Recuerda: 'too' es negativo (exceso), mientras que 'enough' es neutro o positivo (lo necesario).",
+      "examples": [
+        {
+          "en": "This coffee is too cold.",
+          "es": "Este café está demasiado frío."
+        },
+        {
+          "en": "I don't have enough time to finish.",
+          "es": "No tengo suficiente tiempo para terminar."
+        },
+        {
+          "en": "The box is big enough for my books.",
+          "es": "La caja es lo suficientemente grande para mis libros."
+        },
+        {
+          "en": "You are driving too fast.",
+          "es": "Estás conduciendo demasiado rápido."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He is enough tall.",
+          "right": "He is tall enough.",
+          "why": "Enough siempre debe ir después del adjetivo, no antes."
+        },
+        {
+          "wrong": "I have too money.",
+          "right": "I have too much money.",
+          "why": "Too por sí solo no acompaña a sustantivos; necesitas 'too much' o 'too many'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The soup is _____ hot to eat. (too/enough)",
+          "back": "The soup is too hot to eat."
+        },
+        {
+          "front": "We don't have _____ chairs for everyone. (too/enough)",
+          "back": "We don't have enough chairs for everyone."
+        },
+        {
+          "front": "Is this jacket warm _____ for winter? (too/enough)",
+          "back": "Is this jacket warm enough for winter?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use 'too' and 'enough' to describe quantities and degrees.",
+      "explanation_md": "We use **too** and **enough** to talk about quantities or degrees. \n\n*   **Too** means 'more than necessary' or 'more than we want'. It comes *before* adjectives and adverbs. \n    *   *Example: The coffee is too hot.* \n*   **Enough** means 'as much as necessary'. It comes *after* adjectives and adverbs, but *before* nouns. \n\n| Word | Position | Meaning |\n| :--- | :--- | :--- |\n| Too | Before adjective/adverb | Excessive |\n| Enough | After adjective/adverb | Sufficient |\n| Enough | Before noun | Sufficient |\n\nSpanish speakers often confuse the order. In Spanish, *suficientemente* comes before the adjective (*lo suficientemente grande*), but in English you must say *big enough*. Remember: 'too' is for excess, and 'enough' is for sufficiency. If you use 'too' with a noun, you must add 'much' or 'many' (e.g., 'too much sugar').",
+      "examples": [
+        {
+          "en": "The box is too heavy to carry.",
+          "es": "La caja es demasiado pesada para cargarla."
+        },
+        {
+          "en": "Is the water warm enough for you?",
+          "es": "¿Está el agua lo suficientemente caliente para ti?"
+        },
+        {
+          "en": "I don't have enough money to buy this.",
+          "es": "No tengo suficiente dinero para comprar esto."
+        },
+        {
+          "en": "He drives too fast.",
+          "es": "Él conduce demasiado rápido."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She is enough tall.",
+          "right": "She is tall enough.",
+          "why": "Enough must come after the adjective, not before it."
+        },
+        {
+          "wrong": "It is too much cold today.",
+          "right": "It is too cold today.",
+          "why": "Use too before adjectives; only use too much before nouns."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The soup is _____ to eat, so let's wait a few minutes. (too/enough + hot)",
+          "back": "The soup is too hot to eat, so let's wait a few minutes."
+        },
+        {
+          "front": "We don't have _____ chairs for everyone. (too/enough)",
+          "back": "We don't have enough chairs for everyone."
+        },
+        {
+          "front": "This jacket isn't _____ for the winter. (too/enough + warm)",
+          "back": "This jacket isn't warm enough for the winter."
+        }
+      ]
+    }
+  }
+}

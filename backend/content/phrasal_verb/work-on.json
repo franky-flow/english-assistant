@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "work-on",
+  "level": "B1",
+  "title": "work on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "trabajar en",
+      "dedicarse a"
+    ],
+    "meanings": [
+      {
+        "definition": "To spend time producing or improving something.",
+        "spanish": "trabajar en algo",
+        "pattern": "work on sth",
+        "separable": false,
+        "example": "I am working on a new project at the office.",
+        "example_es": "Estoy trabajando en un nuevo proyecto en la oficina."
+      },
+      {
+        "definition": "To try to influence or persuade someone to do something.",
+        "spanish": "intentar convencer a alguien",
+        "pattern": "work on sb",
+        "separable": false,
+        "example": "I am working on my boss to give me a raise.",
+        "example_es": "Estoy intentando convencer a mi jefe para que me dé un aumento."
+      }
+    ],
+    "formal": "develop",
+    "note_es": "No se puede separar el verbo de la preposición; nunca digas 'work the project on'."
+  }
+}

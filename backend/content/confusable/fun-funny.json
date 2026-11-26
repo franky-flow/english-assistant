@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "fun-funny",
+  "level": "A2",
+  "title": "fun / funny",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "fun",
+    "funny"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Fun describe algo que disfrutas hacer, mientras que funny describe algo que te hace reír.",
+      "explanation_md": "Es muy común confundir estas palabras porque en español usamos 'divertido' para ambas situaciones. Sin embargo, en inglés son diferentes. Usamos **fun** para describir actividades, experiencias o cosas que nos hacen pasar un buen rato o que nos entretienen. Por ejemplo, una fiesta o un juego. Por otro lado, usamos **funny** para describir algo que provoca risa, como un chiste, un comediante o una situación cómica. Recuerda: si te ríes, es *funny*; si lo pasas bien, es *fun*.",
+      "examples": [
+        {
+          "word": "fun",
+          "en": "The party last night was really fun.",
+          "es": "La fiesta de anoche fue muy divertida."
+        },
+        {
+          "word": "fun",
+          "en": "It is fun to play soccer with my friends.",
+          "es": "Es divertido jugar al fútbol con mis amigos."
+        },
+        {
+          "word": "funny",
+          "en": "That movie was so funny, I laughed a lot.",
+          "es": "Esa película fue muy graciosa, me reí mucho."
+        },
+        {
+          "word": "funny",
+          "en": "My brother tells very funny jokes.",
+          "es": "Mi hermano cuenta chistes muy graciosos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "That clown is very fun.",
+          "right": "That clown is very funny.",
+          "why": "Un payaso busca hacerte reír, por lo tanto es funny, no fun."
+        },
+        {
+          "wrong": "The rollercoaster was so funny!",
+          "right": "The rollercoaster was so fun!",
+          "why": "Una montaña rusa es una actividad que disfrutas, por eso es fun."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The comedian told a _____ story that made everyone laugh. (fun/funny)",
+          "back": "The comedian told a funny story that made everyone laugh."
+        },
+        {
+          "front": "We went to the beach all day and it was very _____. (fun/funny)",
+          "back": "We went to the beach all day and it was very fun."
+        },
+        {
+          "front": "I love this game, it is so _____ to play with my family. (fun/funny)",
+          "back": "I love this game, it is so fun to play with my family."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Fun describes an enjoyable experience, while funny describes something that makes you laugh.",
+      "explanation_md": "Many Spanish speakers confuse these words because they both relate to positive feelings. Use **fun** to describe an activity, event, or person that you enjoy or find entertaining. For example, a party or a game is fun. Use **funny** to describe something that makes you laugh, like a joke, a comedian, or a silly situation. The confusion happens because in Spanish, the word 'divertido' can sometimes cover both meanings. Remember: if it makes you smile or laugh, it is *funny*. If it makes you feel happy and entertained, it is *fun*.",
+      "examples": [
+        {
+          "word": "fun",
+          "en": "The party last night was so much fun.",
+          "es": "La fiesta de anoche fue muy divertida."
+        },
+        {
+          "word": "fun",
+          "en": "It is fun to play soccer with my friends.",
+          "es": "Es divertido jugar al fútbol con mis amigos."
+        },
+        {
+          "word": "funny",
+          "en": "That movie was very funny; I laughed a lot.",
+          "es": "Esa película fue muy graciosa; me reí mucho."
+        },
+        {
+          "word": "funny",
+          "en": "My brother tells funny stories.",
+          "es": "Mi hermano cuenta historias graciosas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "That clown is very fun.",
+          "right": "That clown is very funny.",
+          "why": "You use funny because the clown makes people laugh, not just because he is an enjoyable activity."
+        },
+        {
+          "wrong": "The rollercoaster was funny.",
+          "right": "The rollercoaster was fun.",
+          "why": "A rollercoaster is an enjoyable experience, but it does not usually tell jokes or make you laugh."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I laughed for ten minutes because the comedian was so _____. (fun/funny)",
+          "back": "I laughed for ten minutes because the comedian was so funny."
+        },
+        {
+          "front": "We went to the beach all day and had a _____ time. (fun/funny)",
+          "back": "We went to the beach all day and had a fun time."
+        },
+        {
+          "front": "My teacher is very _____ because he always tells jokes that make the class laugh. (fun/funny)",
+          "back": "My teacher is very funny because he always tells jokes that make the class laugh."
+        }
+      ]
+    }
+  }
+}

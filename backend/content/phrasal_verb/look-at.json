@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-at",
+  "level": "A2",
+  "title": "look at",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mirar",
+      "observar"
+    ],
+    "meanings": [
+      {
+        "definition": "To direct your eyes towards someone or something to see them.",
+        "spanish": "mirar",
+        "pattern": "look at sb/sth",
+        "separable": false,
+        "example": "Please look at the board.",
+        "example_es": "Por favor, mira la pizarra."
+      },
+      {
+        "definition": "To examine or consider a problem or situation.",
+        "spanish": "examinar, considerar",
+        "pattern": "look at sth",
+        "separable": false,
+        "example": "We need to look at the budget again.",
+        "example_es": "Necesitamos examinar el presupuesto de nuevo."
+      }
+    ],
+    "formal": "examine",
+    "note_es": "No olvides incluir la preposición 'at' siempre que menciones el objeto que estás mirando."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sign-up",
+  "level": "B1",
+  "title": "sign up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es 'inscribirme a' -> 'inscribirme en'; note_es no longer says 'for' is always required"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "inscribirse",
+      "registrarse",
+      "apuntarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To agree to become involved in an organized activity or course.",
+        "spanish": "inscribirse o apuntarse a una actividad",
+        "pattern": "sign up for sth",
+        "separable": false,
+        "example": "I decided to sign up for a yoga class.",
+        "example_es": "Decidí inscribirme en una clase de yoga."
+      },
+      {
+        "definition": "To sign a document to agree to do a job or join an organization.",
+        "spanish": "firmar un contrato o registrarse en una organización",
+        "pattern": "sign up for sth",
+        "separable": false,
+        "example": "She signed up for the army last week.",
+        "example_es": "Ella se alistó en el ejército la semana pasada."
+      }
+    ],
+    "formal": "register",
+    "note_es": "Para indicar la actividad se usa normalmente 'sign up for' ('sign up for a course'); también existe 'sign up to do sth'."
+  }
+}

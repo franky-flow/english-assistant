@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fill-in",
+  "level": "A2",
+  "title": "fill in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "rellenar",
+      "completar"
+    ],
+    "meanings": [
+      {
+        "definition": "To add information to a document or form.",
+        "spanish": "rellenar",
+        "pattern": "fill sth in",
+        "separable": true,
+        "example": "Please fill in this form with your personal details.",
+        "example_es": "Por favor, rellena este formulario con tus datos personales."
+      }
+    ],
+    "formal": "complete",
+    "note_es": "En inglés británico se usa 'fill in', mientras que en inglés americano es muy común 'fill out'."
+  }
+}

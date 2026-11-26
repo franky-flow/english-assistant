@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "adjective-order",
+  "level": "B1",
+  "title": "Adjectives before the noun, and their order",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Fixed es example 'a beautiful long black hair' -> 'beautiful long black hair' (hair uncountable) and its translation; improved Spanish translations of 4 en examples (word order/naturalness)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo colocar correctamente los adjetivos antes de los sustantivos y el orden que deben seguir cuando usamos varios a la vez.",
+      "explanation_md": "En inglés, los adjetivos siempre van **antes** del sustantivo, a diferencia del español donde suelen ir después. Por ejemplo, decimos *a big house* y no *a house big*. Cuando quieres usar varios adjetivos para describir un objeto, existe un orden natural que los hablantes nativos siguen:\n\n| Orden | Categoría | Ejemplo |\n| :--- | :--- | :--- |\n| 1 | Opinión | beautiful |\n| 2 | Tamaño | small |\n| 3 | Edad | old |\n| 4 | Forma | round |\n| 5 | Color | red |\n| 6 | Origen | Italian |\n| 7 | Material | wooden |\n\nSi usas varios adjetivos, simplemente sigue esta secuencia. No es necesario poner comas entre ellos si pertenecen a categorías diferentes. Recuerda que los adjetivos en inglés son invariables: nunca añadas una 's' al plural, aunque el sustantivo sea plural. Decimos *two red cars*, nunca *two reds cars*. Mantener este orden hará que tu inglés suene mucho más natural y fluido.",
+      "examples": [
+        {
+          "en": "She has beautiful long black hair.",
+          "es": "Tiene un pelo largo, negro y precioso."
+        },
+        {
+          "en": "I bought a small round wooden table.",
+          "es": "Compré una mesa pequeña, redonda y de madera."
+        },
+        {
+          "en": "He is a funny young American man.",
+          "es": "Él es un hombre joven, divertido y estadounidense."
+        },
+        {
+          "en": "They live in a big old house.",
+          "es": "Ellos viven en una casa grande y vieja."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a car red.",
+          "right": "I have a red car.",
+          "why": "En inglés, el adjetivo siempre debe colocarse antes del sustantivo, nunca después."
+        },
+        {
+          "wrong": "She has two beautifuls dogs.",
+          "right": "She has two beautiful dogs.",
+          "why": "Los adjetivos en inglés no tienen plural; nunca añadas una s al adjetivo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I saw a _____ car yesterday. (red/big)",
+          "back": "I saw a big red car yesterday."
+        },
+        {
+          "front": "She is a _____ woman. (tall/beautiful)",
+          "back": "She is a beautiful tall woman."
+        },
+        {
+          "front": "He bought a _____ table. (wooden/round)",
+          "back": "He bought a round wooden table."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to place adjectives before nouns and the correct order to follow when using multiple adjectives.",
+      "explanation_md": "In English, adjectives almost always come before the noun they describe. Unlike Spanish, where adjectives usually follow the noun, English adjectives are placed in a specific order when you use more than one. The standard order is: Opinion, Size, Age, Shape, Color, Origin, Material, Purpose. For example, you would say *a beautiful old wooden chair* rather than *a wooden old beautiful chair*. \n\n| Order | Category | Example |\n| :--- | :--- | :--- |\n| 1 | Opinion | lovely |\n| 2 | Size | big |\n| 3 | Age | new |\n| 4 | Shape | round |\n| 5 | Color | blue |\n| 6 | Origin | Italian |\n| 7 | Material | silk |\n| 8 | Purpose | sleeping |\n\nRemember that English adjectives do not change for plural nouns or gender. You never add an 's' to an adjective. If you have many adjectives, it is better to use only two or three to avoid sounding unnatural. If you need to describe something with more detail, use a relative clause with 'that' or 'which' instead of a long string of adjectives.",
+      "examples": [
+        {
+          "en": "She bought a beautiful red dress.",
+          "es": "Ella compró un precioso vestido rojo."
+        },
+        {
+          "en": "He lives in a small modern apartment.",
+          "es": "Él vive en un pequeño apartamento moderno."
+        },
+        {
+          "en": "They have two big black dogs.",
+          "es": "Ellos tienen dos perros grandes y negros."
+        },
+        {
+          "en": "It is an interesting old book.",
+          "es": "Es un libro antiguo e interesante."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a car red.",
+          "right": "I have a red car.",
+          "why": "In English, the adjective must come before the noun, not after it."
+        },
+        {
+          "wrong": "She has beautifuls eyes.",
+          "right": "She has beautiful eyes.",
+          "why": "Adjectives in English do not have plural forms; they never take an s."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I saw a _____ house yesterday. (big/old)",
+          "back": "I saw a big old house yesterday."
+        },
+        {
+          "front": "She is wearing a _____ shirt. (blue/silk)",
+          "back": "She is wearing a blue silk shirt."
+        },
+        {
+          "front": "He drives a _____ car. (fast/red)",
+          "back": "He drives a fast red car."
+        }
+      ]
+    }
+  }
+}

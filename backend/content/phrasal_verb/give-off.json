@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "give-off",
+  "level": "B2",
+  "title": "give off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "emitir",
+      "desprender",
+      "despedir"
+    ],
+    "meanings": [
+      {
+        "definition": "To produce a smell, light, heat, or gas.",
+        "spanish": "emitir o desprender (olor, luz, calor)",
+        "pattern": "give sth off",
+        "separable": true,
+        "example": "The flowers give off a lovely scent.",
+        "example_es": "Las flores desprenden un aroma encantador."
+      }
+    ],
+    "formal": "emit",
+    "note_es": "No confundir con 'give up', que significa rendirse o dejar un hábito."
+  }
+}

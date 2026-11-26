@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bank-on",
+  "level": "C1",
+  "title": "bank on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "contar con",
+      "confiar en"
+    ],
+    "meanings": [
+      {
+        "definition": "To depend on something happening or someone doing something.",
+        "spanish": "contar con algo o alguien",
+        "pattern": "bank on sth/sb",
+        "separable": false,
+        "example": "I am banking on your support to win the election.",
+        "example_es": "Cuento con tu apoyo para ganar las elecciones."
+      }
+    ],
+    "formal": "rely on",
+    "note_es": "No confundas 'bank on' con 'bank' (depositar dinero en un banco); son verbos totalmente distintos."
+  }
+}

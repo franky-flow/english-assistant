@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "think-up",
+  "level": "B2",
+  "title": "think up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "inventar",
+      "idear",
+      "imaginar"
+    ],
+    "meanings": [
+      {
+        "definition": "To invent or create an idea, plan, or excuse.",
+        "spanish": "inventar o idear algo",
+        "pattern": "think sth up",
+        "separable": true,
+        "example": "I need to think up a good excuse for being late.",
+        "example_es": "Necesito inventar una buena excusa por llegar tarde."
+      }
+    ],
+    "formal": "devise",
+    "note_es": "A diferencia de 'think of', 'think up' implica un proceso creativo o de invención deliberada."
+  }
+}

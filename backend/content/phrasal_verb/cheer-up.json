@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cheer-up",
+  "level": "B1",
+  "title": "cheer up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'encourage' -> null (not an equivalent)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "animar",
+      "alegrarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To make someone feel happier or more cheerful.",
+        "spanish": "animar a alguien",
+        "pattern": "cheer sb up",
+        "separable": true,
+        "example": "I bought her some flowers to cheer her up.",
+        "example_es": "Le compré flores para animarla."
+      },
+      {
+        "definition": "To start to feel happier or more cheerful.",
+        "spanish": "animarse",
+        "pattern": "cheer up",
+        "separable": false,
+        "example": "He started to cheer up after hearing the good news.",
+        "example_es": "Él empezó a animarse después de escuchar las buenas noticias."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'cheer up' con 'cheer on', que significa animar a alguien en una competición deportiva."
+  }
+}

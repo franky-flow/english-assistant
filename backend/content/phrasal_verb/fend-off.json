@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fend-off",
+  "level": "C1",
+  "title": "fend off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Both meanings: pattern 'fend sb/sth off' / 'fend sth off', separable true (fend them off)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repeler",
+      "defenderse de",
+      "apartar"
+    ],
+    "meanings": [
+      {
+        "definition": "To defend yourself against an attack or a physical threat.",
+        "spanish": "repeler un ataque o amenaza",
+        "pattern": "fend sb/sth off",
+        "separable": true,
+        "example": "He managed to fend off his attacker with a heavy stick.",
+        "example_es": "Logró repeler a su atacante con un palo pesado."
+      },
+      {
+        "definition": "To avoid or resist difficult questions, criticism, or unwanted attention.",
+        "spanish": "evitar o resistir preguntas o críticas",
+        "pattern": "fend sth off",
+        "separable": true,
+        "example": "The politician tried to fend off questions about the scandal.",
+        "example_es": "El político intentó evitar las preguntas sobre el escándalo."
+      }
+    ],
+    "formal": "repel",
+    "note_es": "No confundas 'fend off' con 'defend'; 'fend off' implica una acción activa para alejar algo o alguien."
+  }
+}

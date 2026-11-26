@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stave-off",
+  "level": "C1",
+  "title": "stave off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: removed odd 'No confundir con save', kept etymology, added typical objects"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "evitar",
+      "prevenir",
+      "posponer"
+    ],
+    "meanings": [
+      {
+        "definition": "To prevent or delay something bad from happening for a short time.",
+        "spanish": "evitar o retrasar algo negativo",
+        "pattern": "stave sth off",
+        "separable": true,
+        "example": "They drank coffee to stave off sleep during the long night shift.",
+        "example_es": "Bebieron café para evitar quedarse dormidos durante el largo turno de noche."
+      }
+    ],
+    "formal": "avert",
+    "note_es": "'Stave' viene de 'staff' (bastón): la idea original es mantener algo a raya con un palo. Suele usarse con cosas como hunger, illness, defeat o crisis."
+  }
+}

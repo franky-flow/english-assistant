@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "interested-interesting",
+  "level": "A2",
+  "title": "interested / interesting",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "interested",
+    "interesting"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES explanation: removed false claim that Spanish uses one form for both (it has interesado/interesante)"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos interested para describir cómo se siente una persona y interesting para describir las características de algo o alguien.",
+      "explanation_md": "Igual que en español distinguimos entre *interesado* e *interesante*, en inglés hay dos formas, pero es fácil confundir las terminaciones -ed e -ing. Usamos **interested** (terminado en -ed) para hablar de sentimientos o emociones personales: *I am interested in art*. Por otro lado, usamos **interesting** (terminado en -ing) para describir la causa de ese sentimiento, es decir, algo que provoca interés: *This book is interesting*. Recuerda: si tú sientes la emoción, usa -ed; si la cosa o persona causa la emoción, usa -ing.",
+      "examples": [
+        {
+          "word": "interested",
+          "en": "I am interested in learning French.",
+          "es": "Estoy interesado en aprender francés."
+        },
+        {
+          "word": "interested",
+          "en": "Are you interested in this movie?",
+          "es": "¿Estás interesado en esta película?"
+        },
+        {
+          "word": "interesting",
+          "en": "That is a very interesting story.",
+          "es": "Esa es una historia muy interesante."
+        },
+        {
+          "word": "interesting",
+          "en": "My job is very interesting.",
+          "es": "Mi trabajo es muy interesante."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am interesting in science.",
+          "right": "I am interested in science.",
+          "why": "Dices interesting cuando tú eres la persona que causa interés, pero aquí quieres expresar tu sentimiento personal."
+        },
+        {
+          "wrong": "The book is interested.",
+          "right": "The book is interesting.",
+          "why": "Un libro no tiene sentimientos, por lo tanto no puede estar interesado; el libro causa interés en otros."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The museum was so _____ that I stayed for three hours. (interested/interesting)",
+          "back": "The museum was so interesting that I stayed for three hours."
+        },
+        {
+          "front": "I am very _____ in history, so I read many books about it. (interested/interesting)",
+          "back": "I am very interested in history, so I read many books about it."
+        },
+        {
+          "front": "She told me an _____ story about her trip to Japan. (interested/interesting)",
+          "back": "She told me an interesting story about her trip to Japan."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use interested to describe how a person feels, and interesting to describe the thing or person that causes that feeling.",
+      "explanation_md": "In English, we use different suffixes to describe feelings versus the cause of those feelings. We use **-ed** for feelings and **-ing** for the source of the feeling. Spanish speakers often confuse these because they might translate both as 'interesado' or 'interesante' incorrectly. Remember: if you are talking about your own emotion, use *interested*. For example, *I am interested in history*. If you are talking about a book, a movie, or a person that makes you feel curious, use *interesting*. For example, *That book is very interesting*. If you say *I am interesting*, you are saying that you are a person who is fun or exciting to others, not that you feel curious about something.",
+      "examples": [
+        {
+          "word": "interested",
+          "en": "I am interested in learning how to play the guitar.",
+          "es": "Estoy interesado en aprender a tocar la guitarra."
+        },
+        {
+          "word": "interested",
+          "en": "Are you interested in going to the cinema tonight?",
+          "es": "¿Estás interesado en ir al cine esta noche?"
+        },
+        {
+          "word": "interesting",
+          "en": "This is a very interesting documentary about space.",
+          "es": "Este es un documental muy interesante sobre el espacio."
+        },
+        {
+          "word": "interesting",
+          "en": "She has an interesting job at the museum.",
+          "es": "Ella tiene un trabajo interesante en el museo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The movie was so interested.",
+          "right": "The movie was so interesting.",
+          "why": "Movies cannot have feelings, so you must use the -ing form to describe the movie itself."
+        },
+        {
+          "wrong": "I am interesting in this topic.",
+          "right": "I am interested in this topic.",
+          "why": "You are describing your own feeling, so you must use the -ed form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The book was so _____ that I finished it in one day. (interested/interesting)",
+          "back": "The book was so interesting that I finished it in one day."
+        },
+        {
+          "front": "I am very _____ in science, so I want to study it at university. (interested/interesting)",
+          "back": "I am very interested in science, so I want to study it at university."
+        },
+        {
+          "front": "He told us an _____ story about his travels in Asia. (interested/interesting)",
+          "back": "He told us an interesting story about his travels in Asia."
+        }
+      ]
+    }
+  }
+}

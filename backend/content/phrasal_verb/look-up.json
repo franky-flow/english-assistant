@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-up",
+  "level": "B1",
+  "title": "look up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'research' -> 'consult'; example_es 2 -> 'Por fin las cosas nos empiezan a ir mejor'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "buscar",
+      "consultar"
+    ],
+    "meanings": [
+      {
+        "definition": "To search for information in a book, dictionary, or on a computer.",
+        "spanish": "buscar información",
+        "pattern": "look sth up",
+        "separable": true,
+        "example": "I need to look up the meaning of this word.",
+        "example_es": "Necesito buscar el significado de esta palabra."
+      },
+      {
+        "definition": "To improve or become better.",
+        "spanish": "mejorar",
+        "pattern": "look up",
+        "separable": false,
+        "example": "Things are finally starting to look up for us.",
+        "example_es": "Por fin las cosas nos empiezan a ir mejor."
+      }
+    ],
+    "formal": "consult",
+    "note_es": "Recuerda que si el objeto es un pronombre (it, them), debe ir obligatoriamente entre 'look' y 'up'."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-out",
+  "level": "B2",
+  "title": "come out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "salir",
+      "publicarse",
+      "revelarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To be published or made available to the public.",
+        "spanish": "publicarse",
+        "pattern": "sth comes out",
+        "separable": false,
+        "example": "Her new novel comes out next month.",
+        "example_es": "Su nueva novela sale el mes que viene."
+      },
+      {
+        "definition": "To become known or revealed after being secret.",
+        "spanish": "revelarse",
+        "pattern": "sth comes out",
+        "separable": false,
+        "example": "The truth finally came out after years of silence.",
+        "example_es": "La verdad finalmente salió a la luz tras años de silencio."
+      },
+      {
+        "definition": "To leave a place, especially a building or room.",
+        "spanish": "salir",
+        "pattern": "sb comes out of sth",
+        "separable": false,
+        "example": "She came out of the office looking very tired.",
+        "example_es": "Ella salió de la oficina con aspecto muy cansado."
+      }
+    ],
+    "formal": "be published",
+    "note_es": "No confundas 'come out' con 'go out'; 'come out' implica movimiento hacia donde está el hablante o hacia el exterior."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "break-down",
+  "level": "B1",
+  "title": "break down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "averiarse",
+      "descomponerse",
+      "analizar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop working because of a mechanical or electrical fault.",
+        "spanish": "averiarse o estropearse",
+        "pattern": "break down",
+        "separable": false,
+        "example": "My car broke down on the way to work.",
+        "example_es": "Mi coche se averió de camino al trabajo."
+      },
+      {
+        "definition": "To divide something into smaller parts to make it easier to understand.",
+        "spanish": "desglosar o analizar",
+        "pattern": "break sth down",
+        "separable": true,
+        "example": "Can you break down the costs for this project?",
+        "example_es": "¿Puedes desglosar los costes de este proyecto?"
+      }
+    ],
+    "formal": "malfunction",
+    "note_es": "Recuerda que 'break down' es intransitivo cuando significa averiarse, por lo que no lleva objeto."
+  }
+}

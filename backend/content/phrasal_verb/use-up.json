@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "use-up",
+  "level": "B1",
+  "title": "use up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'Hemos agotado toda la leche' -> 'Nos hemos terminado toda la leche'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "agotar",
+      "consumir",
+      "gastar"
+    ],
+    "meanings": [
+      {
+        "definition": "To finish a supply of something so that nothing is left.",
+        "spanish": "agotar o consumir por completo",
+        "pattern": "use sth up",
+        "separable": true,
+        "example": "We have used up all the milk.",
+        "example_es": "Nos hemos terminado toda la leche."
+      }
+    ],
+    "formal": "exhaust",
+    "note_es": "No confundas 'use up' con 'use'. 'Use up' implica que no queda nada después de haberlo utilizado."
+  }
+}

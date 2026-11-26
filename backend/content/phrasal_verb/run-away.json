@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "run-away",
+  "level": "B1",
+  "title": "run away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "escapar",
+      "huir"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave a place or person secretly and suddenly to escape.",
+        "spanish": "escapar de un lugar o persona",
+        "pattern": "run away from sb/sth",
+        "separable": false,
+        "example": "The boy decided to run away from home.",
+        "example_es": "El niño decidió escaparse de casa."
+      }
+    ],
+    "formal": "escape",
+    "note_es": "No confundas 'run away' con 'run out of'; el primero implica huida, el segundo significa que algo se ha terminado."
+  }
+}

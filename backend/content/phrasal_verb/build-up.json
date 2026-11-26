@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "build-up",
+  "level": "B2",
+  "title": "build up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "acumular",
+      "desarrollar",
+      "aumentar"
+    ],
+    "meanings": [
+      {
+        "definition": "To increase in amount, size, or intensity over a period of time.",
+        "spanish": "acumularse",
+        "pattern": "build up",
+        "separable": false,
+        "example": "Stress can build up if you do not take breaks.",
+        "example_es": "El estrés puede acumularse si no tomas descansos."
+      },
+      {
+        "definition": "To develop or strengthen something, such as a business or a skill.",
+        "spanish": "desarrollar",
+        "pattern": "build sth up",
+        "separable": true,
+        "example": "He worked hard to build up his own company.",
+        "example_es": "Trabajó duro para desarrollar su propia empresa."
+      }
+    ],
+    "formal": "accumulate",
+    "note_es": "Recuerda que 'build up' es un verbo intransitivo cuando se refiere a algo que crece por sí solo, pero transitivo cuando tú haces que algo crezca."
+  }
+}

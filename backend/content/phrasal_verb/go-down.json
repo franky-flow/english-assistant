@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-down",
+  "level": "B1",
+  "title": "go down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "bajar",
+      "disminuir",
+      "caer"
+    ],
+    "meanings": [
+      {
+        "definition": "To move from a higher level to a lower level.",
+        "spanish": "bajar",
+        "pattern": "go down",
+        "separable": false,
+        "example": "The elevator is going down to the lobby.",
+        "example_es": "El ascensor está bajando al vestíbulo."
+      },
+      {
+        "definition": "To become lower in price, value, or amount.",
+        "spanish": "disminuir",
+        "pattern": "go down",
+        "separable": false,
+        "example": "Gas prices finally went down this week.",
+        "example_es": "Los precios de la gasolina finalmente bajaron esta semana."
+      }
+    ],
+    "formal": "decrease",
+    "note_es": "No confundas 'go down' con 'get down'; 'go down' es para movimiento general, mientras que 'get down' suele implicar agacharse."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "give-out",
+  "level": "B2",
+  "title": "give out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2: spanish 'agotarse, estropearse' -> 'fallar, dejar de funcionar'; example_es 'se agotaron' -> 'me fallaron las piernas'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repartir",
+      "distribuir",
+      "agotarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To distribute things to a group of people.",
+        "spanish": "repartir",
+        "pattern": "give sth out",
+        "separable": true,
+        "example": "The teacher gave out the exam papers to the students.",
+        "example_es": "El profesor repartió los exámenes a los estudiantes."
+      },
+      {
+        "definition": "To stop working because of age or heavy use.",
+        "spanish": "fallar, dejar de funcionar",
+        "pattern": "give out",
+        "separable": false,
+        "example": "My legs finally gave out after running for three hours.",
+        "example_es": "Al final me fallaron las piernas después de correr tres horas."
+      }
+    ],
+    "formal": "distribute",
+    "note_es": "No confundas 'give out' (repartir) con 'give up' (rendirse)."
+  }
+}

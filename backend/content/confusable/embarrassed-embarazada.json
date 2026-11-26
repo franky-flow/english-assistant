@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "embarrassed-embarazada",
+  "level": "A2",
+  "title": "embarrassed ≠ embarazada",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "embarrassed"
+  ],
+  "spanish": "embarazada",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'parecido físico' -> 'parecido'; translations 'y ella está' and 'ha estado embarazada por seis meses' fixed; card 1 tautology and card 3 (nonsensical 'not pregnant yet') replaced. en: 'shy' removed from definition; ex 2 cause/effect reversed fixed; mistake comma splice."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Embarrassed significa sentir vergüenza, mientras que embarazada se traduce como pregnant.",
+      "explanation_md": "Muchos hispanohablantes confunden *embarrassed* con *embarazada* por su parecido, pero son palabras totalmente diferentes. *Embarrassed* es un adjetivo que describe el sentimiento de vergüenza o incomodidad ante una situación social. Por ejemplo, si te caes en público, te sientes *embarrassed*. En cambio, si una mujer espera un bebé, la palabra correcta en inglés es *pregnant*. Nunca digas *I am embarrassed* para decir que esperas un bebé, porque los nativos entenderán que sientes vergüenza. Recuerda: *embarrassed* es una emoción de pena, y *pregnant* es un estado físico.",
+      "examples": [
+        {
+          "word": "embarrassed",
+          "en": "I felt embarrassed when I forgot my friend's name.",
+          "es": "Me sentí avergonzado cuando olvidé el nombre de mi amigo."
+        },
+        {
+          "word": "embarrassed",
+          "en": "He was embarrassed because he had a stain on his shirt.",
+          "es": "Él estaba avergonzado porque tenía una mancha en su camisa."
+        },
+        {
+          "word": "pregnant",
+          "en": "My sister is pregnant and she is very happy.",
+          "es": "Mi hermana está embarazada y está muy feliz."
+        },
+        {
+          "word": "pregnant",
+          "en": "She has been pregnant for six months.",
+          "es": "Está embarazada de seis meses."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am embarrassed of my first baby.",
+          "right": "I am pregnant with my first baby.",
+          "why": "La palabra embarrassed no tiene relación con el embarazo, sino con la vergüenza."
+        }
+      ],
+      "practice": [
+        {
+          "front": "She is _____, and the baby is due in May. (embarrassed/pregnant)",
+          "back": "She is pregnant, and the baby is due in May."
+        },
+        {
+          "front": "I felt so _____ when I tripped in front of the whole class. (embarrassed/pregnant)",
+          "back": "I felt so embarrassed when I tripped in front of the whole class."
+        },
+        {
+          "front": "My face turned red. I was so _____ when everyone laughed at me. (embarrassed/pregnant)",
+          "back": "My face turned red. I was so embarrassed when everyone laughed at me."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Embarrassed means feeling uncomfortable or ashamed, while pregnant describes a woman expecting a baby.",
+      "explanation_md": "The word **embarrassed** is a classic false friend for Spanish speakers. In English, it means feeling uncomfortable or ashamed because of a mistake or a social situation. For example, if you trip in front of your friends, you feel *embarrassed*. \n\nSpanish speakers often confuse this with the word *embarazada*. However, *embarazada* means **pregnant** in English. If you say \"I am embarrassed\" when you are expecting a baby, people will think you are ashamed of something, not that you are having a child. Always remember: *embarrassed* is for feelings, and *pregnant* is for a physical state.",
+      "examples": [
+        {
+          "word": "embarrassed",
+          "en": "I felt so embarrassed when I forgot his name.",
+          "es": "Me sentí muy avergonzado cuando olvidé su nombre."
+        },
+        {
+          "word": "embarrassed",
+          "en": "Her face turned red because she was embarrassed.",
+          "es": "Se le puso la cara roja porque estaba avergonzada."
+        },
+        {
+          "word": "pregnant",
+          "en": "My sister is pregnant and will have a baby in May.",
+          "es": "Mi hermana está embarazada y tendrá un bebé en mayo."
+        },
+        {
+          "word": "pregnant",
+          "en": "It is difficult to walk quickly when you are pregnant.",
+          "es": "Es difícil caminar rápido cuando estás embarazada."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am embarrassed. I am going to have a baby.",
+          "right": "I am pregnant. I am going to have a baby.",
+          "why": "Embarrassed refers to a feeling of shame, not the state of expecting a child."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I felt _____ when I realized I had my shirt on backwards. (embarrassed/pregnant)",
+          "back": "I felt embarrassed when I realized I had my shirt on backwards."
+        },
+        {
+          "front": "She is six months _____ and is buying clothes for the baby. (embarrassed/pregnant)",
+          "back": "She is six months pregnant and is buying clothes for the baby."
+        },
+        {
+          "front": "He was _____ because he made a mistake during his presentation. (embarrassed/pregnant)",
+          "back": "He was embarrassed because he made a mistake during his presentation."
+        }
+      ]
+    }
+  }
+}

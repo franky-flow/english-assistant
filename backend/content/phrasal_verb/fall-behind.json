@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-behind",
+  "level": "B2",
+  "title": "fall behind",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "quedarse atrás",
+      "retrasarse"
+    ],
+    "meanings": [
+      {
+        "definition": "fail to make as much progress as others or as planned.",
+        "spanish": "quedarse atrás",
+        "pattern": "fall behind",
+        "separable": false,
+        "example": "If you miss too many classes, you will fall behind.",
+        "example_es": "Si faltas a demasiadas clases, te quedarás atrás."
+      },
+      {
+        "definition": "fail to pay money that is owed by a certain date.",
+        "spanish": "retrasarse en los pagos",
+        "pattern": "fall behind with sth",
+        "separable": false,
+        "example": "He fell behind with his rent payments last month.",
+        "example_es": "Se retrasó con los pagos del alquiler el mes pasado."
+      }
+    ],
+    "formal": "lag",
+    "note_es": "No confundas 'fall behind' con 'fall back', que significa retroceder o retirarse."
+  }
+}

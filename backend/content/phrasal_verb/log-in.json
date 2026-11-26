@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "log-in",
+  "level": "B1",
+  "title": "log in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "iniciar sesión",
+      "entrar"
+    ],
+    "meanings": [
+      {
+        "definition": "To perform the actions necessary to start using a computer system or website.",
+        "spanish": "iniciar sesión",
+        "pattern": "log in",
+        "separable": false,
+        "example": "You need to log in to access your account.",
+        "example_es": "Necesitas iniciar sesión para acceder a tu cuenta."
+      }
+    ],
+    "formal": "sign in",
+    "note_es": "No confundas 'log in' (verbo) con 'login' (sustantivo o adjetivo). Por ejemplo: 'I need to log in' frente a 'Enter your login details'."
+  }
+}

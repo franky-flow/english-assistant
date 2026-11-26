@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "call-back",
+  "level": "A2",
+  "title": "call back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Rewrote garbled note_es (pronoun placement + intransitive use)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "devolver la llamada",
+      "llamar de vuelta"
+    ],
+    "meanings": [
+      {
+        "definition": "To telephone someone again or return a phone call.",
+        "spanish": "devolver una llamada telefónica",
+        "pattern": "call sb back",
+        "separable": true,
+        "example": "I am busy now, can I call you back later?",
+        "example_es": "Estoy ocupado ahora, ¿te puedo devolver la llamada más tarde?"
+      }
+    ],
+    "formal": "return a call",
+    "note_es": "Si usas un pronombre, va en medio: \"call you back\", no \"call back you\". También se usa sin objeto: \"I will call back later\"."
+  }
+}

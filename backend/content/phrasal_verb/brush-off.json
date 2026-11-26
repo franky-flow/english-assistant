@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "brush-off",
+  "level": "C1",
+  "title": "brush off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ignorar",
+      "desestimar",
+      "quitar importancia"
+    ],
+    "meanings": [
+      {
+        "definition": "To ignore someone or treat them as unimportant.",
+        "spanish": "ignorar a alguien",
+        "pattern": "brush sb off",
+        "separable": true,
+        "example": "He tried to talk to her, but she just brushed him off.",
+        "example_es": "Él intentó hablar con ella, pero ella simplemente lo ignoró."
+      },
+      {
+        "definition": "To refuse to accept that something is important or true.",
+        "spanish": "desestimar algo",
+        "pattern": "brush sth off",
+        "separable": true,
+        "example": "She brushed off his concerns about the project's future.",
+        "example_es": "Ella desestimó sus preocupaciones sobre el futuro del proyecto."
+      }
+    ],
+    "formal": "dismiss",
+    "note_es": "No confundas este verbo con 'brush up on', que significa repasar o mejorar una habilidad."
+  }
+}

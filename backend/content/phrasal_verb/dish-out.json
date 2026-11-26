@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "dish-out",
+  "level": "C1",
+  "title": "dish out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 definition said it criticises/punishes someone (but pattern is dish sth out): now 'give criticism, advice or punishment freely'; spanish and example_es made natural; rewrote vague dish up note"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repartir",
+      "distribuir",
+      "soltar"
+    ],
+    "meanings": [
+      {
+        "definition": "To distribute something, especially food or information, to a group of people.",
+        "spanish": "repartir",
+        "pattern": "dish sth out",
+        "separable": true,
+        "example": "The volunteers dished out hot meals to the homeless.",
+        "example_es": "Los voluntarios repartieron comidas calientes a las personas sin hogar."
+      },
+      {
+        "definition": "To give criticism, advice or punishment freely, often unfairly.",
+        "spanish": "soltar (críticas, consejos)",
+        "pattern": "dish sth out",
+        "separable": true,
+        "example": "He is always ready to dish out criticism but hates receiving it.",
+        "example_es": "Siempre está dispuesto a criticar a los demás, pero odia que lo critiquen."
+      }
+    ],
+    "formal": "distribute",
+    "note_es": "\"Dish up\" significa servir la comida en los platos; \"dish out\" también se usa así, pero además para críticas, consejos o castigos."
+  }
+}

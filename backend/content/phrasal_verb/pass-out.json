@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pass-out",
+  "level": "B2",
+  "title": "pass out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desmayarse",
+      "perder el conocimiento"
+    ],
+    "meanings": [
+      {
+        "definition": "To become unconscious for a short time.",
+        "spanish": "desmayarse",
+        "pattern": "pass out",
+        "separable": false,
+        "example": "He passed out from the heat during the parade.",
+        "example_es": "Se desmayó por el calor durante el desfile."
+      }
+    ],
+    "formal": "faint",
+    "note_es": "No confundas 'pass out' con 'pass away', que significa fallecer."
+  }
+}

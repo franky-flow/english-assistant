@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "opt-for",
+  "level": "C1",
+  "title": "opt for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "optar por",
+      "elegir",
+      "decidirse por"
+    ],
+    "meanings": [
+      {
+        "definition": "To make a choice from a range of possibilities.",
+        "spanish": "optar por",
+        "pattern": "opt for sth",
+        "separable": false,
+        "example": "Many people opt for a hybrid car to save on fuel costs.",
+        "example_es": "Muchas personas optan por un coche híbrido para ahorrar en combustible."
+      }
+    ],
+    "formal": "choose",
+    "note_es": "No confundas 'opt for' con 'opt to'; ambos son correctos, pero 'opt for' requiere un sustantivo o gerundio, mientras que 'opt to' requiere un infinitivo."
+  }
+}

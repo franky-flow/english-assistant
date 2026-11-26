@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-up",
+  "level": "B1",
+  "title": "go up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "subir",
+      "aumentar",
+      "incrementar"
+    ],
+    "meanings": [
+      {
+        "definition": "To move to a higher position or level.",
+        "spanish": "subir",
+        "pattern": "go up",
+        "separable": false,
+        "example": "The price of gas continues to go up.",
+        "example_es": "El precio de la gasolina sigue subiendo."
+      },
+      {
+        "definition": "To be built or constructed.",
+        "spanish": "construirse",
+        "pattern": "go up",
+        "separable": false,
+        "example": "New apartments are going up in the city center.",
+        "example_es": "Están construyendo apartamentos nuevos en el centro de la ciudad."
+      }
+    ],
+    "formal": "increase",
+    "note_es": "No confundas 'go up' con 'raise'; 'go up' es intransitivo y no lleva objeto directo."
+  }
+}

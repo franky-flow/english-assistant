@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "narrow-down",
+  "level": "B2",
+  "title": "narrow down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reducir",
+      "limitar",
+      "acotar"
+    ],
+    "meanings": [
+      {
+        "definition": "To reduce the number of possibilities to a smaller, more manageable group.",
+        "spanish": "reducir las opciones",
+        "pattern": "narrow down sth",
+        "separable": true,
+        "example": "We have narrowed down the list of candidates to three people.",
+        "example_es": "Hemos reducido la lista de candidatos a tres personas."
+      }
+    ],
+    "formal": "limit",
+    "note_es": "No confundas 'narrow down' con 'reduce'; 'narrow down' implica específicamente eliminar opciones de una lista o selección."
+  }
+}

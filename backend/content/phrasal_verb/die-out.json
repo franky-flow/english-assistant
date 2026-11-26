@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "die-out",
+  "level": "B2",
+  "title": "die out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "extinguirse",
+      "desaparecer"
+    ],
+    "meanings": [
+      {
+        "definition": "To become less common and eventually disappear completely.",
+        "spanish": "extinguirse",
+        "pattern": "die out",
+        "separable": false,
+        "example": "Dinosaurs died out millions of years ago.",
+        "example_es": "Los dinosaurios se extinguieron hace millones de años."
+      },
+      {
+        "definition": "To stop existing or being practiced over a long period of time.",
+        "spanish": "desaparecer",
+        "pattern": "die out",
+        "separable": false,
+        "example": "That old tradition is slowly dying out.",
+        "example_es": "Esa vieja tradición está desapareciendo lentamente."
+      }
+    ],
+    "formal": "become extinct",
+    "note_es": "No confundas 'die out' con 'die away', que se refiere a un sonido o sensación que se desvanece gradualmente."
+  }
+}

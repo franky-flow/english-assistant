@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "account-for",
+  "level": "B2",
+  "title": "account for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "explicar",
+      "justificar",
+      "representar"
+    ],
+    "meanings": [
+      {
+        "definition": "To explain the reason for something or the cause of something.",
+        "spanish": "explicar la causa de algo",
+        "pattern": "account for sth",
+        "separable": false,
+        "example": "How do you account for the sudden drop in sales?",
+        "example_es": "¿Cómo explicas la caída repentina en las ventas?"
+      },
+      {
+        "definition": "To form a particular amount or part of something.",
+        "spanish": "representar una parte de algo",
+        "pattern": "account for sth",
+        "separable": false,
+        "example": "Students account for the majority of our customers.",
+        "example_es": "Los estudiantes representan la mayoría de nuestros clientes."
+      }
+    ],
+    "formal": "explain",
+    "note_es": "No confundas 'account for' con 'count on'; 'account for' es explicar o representar, mientras que 'count on' es confiar en alguien."
+  }
+}

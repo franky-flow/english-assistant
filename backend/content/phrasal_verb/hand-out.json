@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hand-out",
+  "level": "B1",
+  "title": "hand out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repartir",
+      "distribuir",
+      "entregar"
+    ],
+    "meanings": [
+      {
+        "definition": "To give something to each person in a group.",
+        "spanish": "repartir",
+        "pattern": "hand sth out",
+        "separable": true,
+        "example": "The teacher handed out the exam papers to the students.",
+        "example_es": "El profesor repartió los exámenes a los estudiantes."
+      }
+    ],
+    "formal": "distribute",
+    "note_es": "No confundas 'hand out' con 'hand in'; 'hand in' significa entregar algo a una autoridad, como una tarea."
+  }
+}

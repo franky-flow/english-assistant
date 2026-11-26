@@ -1,0 +1,57 @@
+{
+  "kind": "phrasal_verb",
+  "key": "catch-up",
+  "level": "B1",
+  "title": "catch up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 1 definition now matches the physical example (reach someone who is ahead of you); note_es said catch up always needs with/on, contradicting example 2; rewritten"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse al día",
+      "alcanzar"
+    ],
+    "meanings": [
+      {
+        "definition": "To reach someone who is ahead of you by going faster.",
+        "spanish": "alcanzar a alguien",
+        "pattern": "catch up with sb",
+        "separable": false,
+        "example": "I ran fast to catch up with my friends.",
+        "example_es": "Corrí rápido para alcanzar a mis amigos."
+      },
+      {
+        "definition": "To talk to someone you have not seen for a while.",
+        "spanish": "ponerse al día",
+        "pattern": "catch up with sb",
+        "separable": false,
+        "example": "We met for coffee to catch up.",
+        "example_es": "Nos reunimos para tomar un café y ponernos al día."
+      },
+      {
+        "definition": "To do work or tasks that you did not finish earlier.",
+        "spanish": "ponerse al día",
+        "pattern": "catch up on sth",
+        "separable": false,
+        "example": "I need to catch up on my emails.",
+        "example_es": "Necesito ponerme al día con mis correos electrónicos."
+      }
+    ],
+    "formal": "reach",
+    "note_es": "Para mencionar a la persona se usa \"with\" (\"catch up with Ana\") y para la tarea, \"on\" (\"catch up on my emails\"). Sin objeto también es correcto: \"Let's meet for coffee and catch up\"."
+  }
+}

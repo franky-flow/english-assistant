@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-forward",
+  "level": "B2",
+  "title": "come forward",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "presentarse",
+      "ofrecerse",
+      "dar un paso al frente"
+    ],
+    "meanings": [
+      {
+        "definition": "To offer help or information, especially to the police.",
+        "spanish": "presentarse voluntariamente",
+        "pattern": "come forward",
+        "separable": false,
+        "example": "Several witnesses came forward to help the police with the investigation.",
+        "example_es": "Varios testigos se presentaron para ayudar a la policía con la investigación."
+      }
+    ],
+    "formal": "volunteer",
+    "note_es": "No confundir con 'come out', ya que 'come forward' implica una acción voluntaria para ayudar o declarar."
+  }
+}

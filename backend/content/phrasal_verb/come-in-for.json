@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-in-for",
+  "level": "C1",
+  "title": "come in for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recibir (críticas, ataques)",
+      "ser objeto de"
+    ],
+    "meanings": [
+      {
+        "definition": "To receive criticism, blame, or disapproval from others.",
+        "spanish": "recibir críticas o reproches",
+        "pattern": "come in for sth",
+        "separable": false,
+        "example": "The government has come in for a lot of criticism recently.",
+        "example_es": "El gobierno ha recibido muchas críticas recientemente."
+      }
+    ],
+    "formal": "incur",
+    "note_es": "No confundir con 'come in', que significa entrar; 'come in for' siempre implica recibir una reacción negativa."
+  }
+}

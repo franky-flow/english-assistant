@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-off",
+  "level": "B1",
+  "title": "go off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "explotar",
+      "sonar",
+      "estropearse"
+    ],
+    "meanings": [
+      {
+        "definition": "To explode or fire suddenly.",
+        "spanish": "explotar o dispararse",
+        "pattern": "go off",
+        "separable": false,
+        "example": "The bomb went off in the middle of the night.",
+        "example_es": "La bomba explotó en mitad de la noche."
+      },
+      {
+        "definition": "To start making a loud noise, like an alarm.",
+        "spanish": "sonar",
+        "pattern": "go off",
+        "separable": false,
+        "example": "My alarm clock went off at six o'clock.",
+        "example_es": "Mi despertador sonó a las seis en punto."
+      },
+      {
+        "definition": "To become bad to eat because it is old.",
+        "spanish": "estropearse o ponerse malo",
+        "pattern": "go off",
+        "separable": false,
+        "example": "This milk has gone off.",
+        "example_es": "Esta leche se ha puesto mala."
+      }
+    ],
+    "formal": "detonate",
+    "note_es": "No confundas 'go off' con 'turn off'; 'go off' se usa para alarmas que suenan solas, no para apagar aparatos."
+  }
+}

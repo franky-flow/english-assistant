@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "question-tags",
+  "level": "B1",
+  "title": "Question tags: \"It's nice, isn't it?\"",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es ex 4 translation '¿no podemos?' -> '¿no?'; en: rule 'to be -> to be, other verbs -> do/does/did' ignored have/can/will, rewritten to 'repeat be/auxiliary/modal, else do/does/did'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Las question tags son pequeñas preguntas al final de una frase para confirmar información o pedir acuerdo.",
+      "explanation_md": "Las *question tags* se añaden al final de una oración para verificar si algo es cierto. La regla de oro es: si la oración principal es afirmativa, la *tag* debe ser negativa, y viceversa. Se forman usando el verbo auxiliar (do, be, have, can) seguido del pronombre personal.\n\n| Oración | Question Tag |\n| :--- | :--- |\n| Afirmativa | Negativa |\n| Negativa | Afirmativa |\n\nEjemplos: *You are tired, aren't you?* o *She doesn't like fish, does she?*. \n\nUn error común para los hispanohablantes es intentar traducir literalmente el \"¿verdad?\" o \"¿no?\" del español. En inglés, debes repetir el auxiliar que aparece en la frase principal. Si no hay auxiliar (como en el presente simple), usamos *do* o *does*. Recuerda que siempre usamos el pronombre (he, she, it, they) y nunca el nombre propio en la *tag*. ¡Practica la entonación! Si subes el tono al final, es una pregunta real; si lo bajas, solo buscas que la otra persona esté de acuerdo contigo.",
+      "examples": [
+        {
+          "en": "It is a beautiful day, isn't it?",
+          "es": "Es un día hermoso, ¿verdad?"
+        },
+        {
+          "en": "You don't live here, do you?",
+          "es": "Tú no vives aquí, ¿verdad?"
+        },
+        {
+          "en": "They have finished, haven't they?",
+          "es": "Ellos han terminado, ¿no?"
+        },
+        {
+          "en": "We can go later, can't we?",
+          "es": "Podemos ir más tarde, ¿no?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You are happy, no?",
+          "right": "You are happy, aren't you?",
+          "why": "En inglés no se usa no al final, se debe repetir el auxiliar con el pronombre correspondiente."
+        },
+        {
+          "wrong": "John likes pizza, likesn't he?",
+          "right": "John likes pizza, doesn't he?",
+          "why": "No se repite el verbo principal, se debe usar el auxiliar do o does para el presente simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "You are coming to the party, _____? (be)",
+          "back": "You are coming to the party, aren't you?"
+        },
+        {
+          "front": "She speaks French, _____? (do)",
+          "back": "She speaks French, doesn't she?"
+        },
+        {
+          "front": "They didn't see the movie, _____? (do)",
+          "back": "They didn't see the movie, did they?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Question tags are short questions added to the end of a statement to ask for agreement or confirmation.",
+      "explanation_md": "We use question tags to check if something is true or to ask for agreement. To form them, use the auxiliary verb (like *is*, *do*, or *have*) and the subject pronoun (like *he*, *they*, or *it*). The rule is simple: if the sentence is positive, the tag is negative. If the sentence is negative, the tag is positive.\n\n| Statement | Question Tag |\n| :--- | :--- |\n| Positive | Negative |\n| Negative | Positive |\n\n*It is cold, isn't it?*\n*You don't like fish, do you?*\n\nSpanish speakers often use the fixed phrase *¿no?* or *¿verdad?* for everything. In English, you must match the auxiliary verb and tense of the main sentence. If you use the wrong auxiliary or forget to change the polarity (positive to negative), the sentence will sound unnatural. Remember: if the sentence has *to be*, an auxiliary or a modal (*is*, *have*, *can*, *will*), repeat it in the tag. If not, use *do/does/did*.",
+      "examples": [
+        {
+          "en": "She is a doctor, isn't she?",
+          "es": "Ella es doctora, ¿verdad?"
+        },
+        {
+          "en": "They live in London, don't they?",
+          "es": "Ellos viven en Londres, ¿no?"
+        },
+        {
+          "en": "You weren't at the party, were you?",
+          "es": "Tú no estuviste en la fiesta, ¿verdad?"
+        },
+        {
+          "en": "He hasn't finished yet, has he?",
+          "es": "Él no ha terminado todavía, ¿no?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You are happy, no?",
+          "right": "You are happy, aren't you?",
+          "why": "In English, you must use the correct auxiliary verb instead of just saying no."
+        },
+        {
+          "wrong": "They like pizza, like they not?",
+          "right": "They like pizza, don't they?",
+          "why": "You must use the auxiliary verb do/does for present simple verbs."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It is a beautiful day, _____? (to be)",
+          "back": "It is a beautiful day, isn't it?"
+        },
+        {
+          "front": "You speak French, _____? (do)",
+          "back": "You speak French, don't you?"
+        },
+        {
+          "front": "He didn't call you, _____? (do)",
+          "back": "He didn't call you, did he?"
+        }
+      ]
+    }
+  }
+}

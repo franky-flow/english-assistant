@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "move-in",
+  "level": "B1",
+  "title": "move in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mudarse",
+      "instalarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To start living in a new house or apartment.",
+        "spanish": "mudarse a una casa nueva",
+        "pattern": "move in",
+        "separable": false,
+        "example": "We are moving in next Saturday.",
+        "example_es": "Nos mudamos el próximo sábado."
+      },
+      {
+        "definition": "To start living with someone else in their home.",
+        "spanish": "irse a vivir con alguien",
+        "pattern": "move in with sb",
+        "separable": false,
+        "example": "He is moving in with his girlfriend.",
+        "example_es": "Él se va a vivir con su novia."
+      }
+    ],
+    "formal": "relocate",
+    "note_es": "No confundas 'move in' (entrar a vivir) con 'move out' (irse de una casa)."
+  }
+}

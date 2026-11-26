@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "job-work",
+  "level": "A2",
+  "title": "job / work",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "job",
+    "work"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Job es un sustantivo contable para un empleo específico, mientras que work es un concepto general o un verbo.",
+      "explanation_md": "La confusión ocurre porque en español usamos la palabra \"trabajo\" para todo. En inglés, **job** es un sustantivo contable que se refiere a una posición específica o una profesión (por ejemplo, *teacher* o *doctor*). Siempre puedes decir \"a job\" o \"jobs\". Por otro lado, **work** es un concepto general, una actividad o un esfuerzo. Es incontable, por lo que nunca decimos \"a work\" o \"works\" (a menos que hablemos de arte). Además, **work** también funciona como verbo para describir la acción de realizar una tarea. Recuerda: si puedes contar cuántos tienes, usa *job*. Si hablas de la actividad en general o de la acción, usa *work*.",
+      "examples": [
+        {
+          "word": "job",
+          "en": "She is looking for a new job.",
+          "es": "Ella está buscando un nuevo empleo."
+        },
+        {
+          "word": "job",
+          "en": "My brother has two jobs.",
+          "es": "Mi hermano tiene dos trabajos."
+        },
+        {
+          "word": "work",
+          "en": "I have a lot of work to do today.",
+          "es": "Tengo mucho trabajo que hacer hoy."
+        },
+        {
+          "word": "work",
+          "en": "I work in an office near the park.",
+          "es": "Yo trabajo en una oficina cerca del parque."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a lot of works to do.",
+          "right": "I have a lot of work to do.",
+          "why": "Work es incontable en inglés, por lo que no se puede usar en plural."
+        },
+        {
+          "wrong": "What is your work?",
+          "right": "What is your job?",
+          "why": "Para preguntar por la profesión de alguien, se debe usar job."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am very tired because I have a lot of _____ today. (job/work)",
+          "back": "I am very tired because I have a lot of work today."
+        },
+        {
+          "front": "She is happy because she finally found a new _____ at the bank. (job/work)",
+          "back": "She is happy because she finally found a new job at the bank."
+        },
+        {
+          "front": "My father needs to _____ every day from 9 to 5. (job/work)",
+          "back": "My father needs to work every day from 9 to 5."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Job is a countable noun for a specific role, while work is an uncountable noun for general tasks or effort.",
+      "explanation_md": "In Spanish, both words are often translated as 'trabajo', which causes confusion. Use **job** when you talk about a specific position or role that you get paid for; it is a countable noun, so you can say 'a job' or 'two jobs'. Use **work** as an uncountable noun to describe the general activity of doing tasks, effort, or the place where you perform your duties. You cannot say 'a work' or 'works' when referring to your daily tasks. Think of 'job' as the title of your position and 'work' as the energy or time you spend doing it.",
+      "examples": [
+        {
+          "word": "job",
+          "en": "She is looking for a new job.",
+          "es": "Ella está buscando un nuevo trabajo."
+        },
+        {
+          "word": "job",
+          "en": "His job is very stressful.",
+          "es": "Su trabajo es muy estresante."
+        },
+        {
+          "word": "work",
+          "en": "I have a lot of work to do today.",
+          "es": "Tengo mucho trabajo que hacer hoy."
+        },
+        {
+          "word": "work",
+          "en": "I start work at eight o'clock.",
+          "es": "Empiezo a trabajar a las ocho."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have many works to do.",
+          "right": "I have a lot of work to do.",
+          "why": "Work is an uncountable noun and cannot be pluralized with an 's'."
+        },
+        {
+          "wrong": "She is looking for a work.",
+          "right": "She is looking for a job.",
+          "why": "You need the article 'a' with the countable noun 'job', but not with the uncountable noun 'work'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am very tired because I have a lot of _____ to finish before Friday. (job/work)",
+          "back": "I am very tired because I have a lot of work to finish before Friday."
+        },
+        {
+          "front": "My brother just got a new _____ at the bank. (job/work)",
+          "back": "My brother just got a new job at the bank."
+        },
+        {
+          "front": "She has two _____ because she wants to save money for a car. (jobs/works)",
+          "back": "She has two jobs because she wants to save money for a car."
+        }
+      ]
+    }
+  }
+}

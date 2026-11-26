@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-back",
+  "level": "A2",
+  "title": "get back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2: 'recuperar mi libro de él' -> 'que me devuelva mi libro'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "volver",
+      "regresar",
+      "recuperar"
+    ],
+    "meanings": [
+      {
+        "definition": "To return to a place where you were before.",
+        "spanish": "volver",
+        "pattern": "get back",
+        "separable": false,
+        "example": "What time will you get back from work?",
+        "example_es": "¿A qué hora volverás del trabajo?"
+      },
+      {
+        "definition": "To have something again that you lost or gave away.",
+        "spanish": "recuperar",
+        "pattern": "get sth back",
+        "separable": true,
+        "example": "I need to get my book back from him.",
+        "example_es": "Necesito que me devuelva mi libro."
+      }
+    ],
+    "formal": "return",
+    "note_es": "No confundas 'get back' con 'go back'; ambos significan volver, pero 'get back' enfatiza la llegada al destino."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-back",
+  "level": "B1",
+  "title": "look back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: 'siempre necesita on' -> 'normalmente on (o at)'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recordar",
+      "echar la vista atrás"
+    ],
+    "meanings": [
+      {
+        "definition": "To think about something that happened in the past.",
+        "spanish": "recordar el pasado",
+        "pattern": "look back on sth",
+        "separable": false,
+        "example": "When I look back on my childhood, I feel very happy.",
+        "example_es": "Cuando recuerdo mi infancia, me siento muy feliz."
+      }
+    ],
+    "formal": "reminisce",
+    "note_es": "Para mencionar lo que recuerdas se usa normalmente 'on' (o 'at'): look back on my childhood."
+  }
+}

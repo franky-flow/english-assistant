@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "work-out",
+  "level": "A2",
+  "title": "work out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex2 'I cannot work out this math problem' -> 'I can't work out this maths problem'; meaning 3 spanish 'funcionar' -> 'salir bien, resolverse', es calque 'funcione bien para ti' -> 'te salga bien'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "hacer ejercicio",
+      "resolver",
+      "funcionar"
+    ],
+    "meanings": [
+      {
+        "definition": "To do physical exercise to stay healthy.",
+        "spanish": "hacer ejercicio",
+        "pattern": "work out",
+        "separable": false,
+        "example": "I work out at the gym every morning.",
+        "example_es": "Hago ejercicio en el gimnasio cada mañana."
+      },
+      {
+        "definition": "To find the answer to a problem or calculation.",
+        "spanish": "resolver",
+        "pattern": "work sth out",
+        "separable": true,
+        "example": "I can't work out this maths problem.",
+        "example_es": "No puedo resolver este problema de matemáticas."
+      },
+      {
+        "definition": "To happen or develop in a particular way.",
+        "spanish": "salir bien, resolverse",
+        "pattern": "work out",
+        "separable": false,
+        "example": "I hope everything works out for you.",
+        "example_es": "Espero que todo te salga bien."
+      }
+    ],
+    "formal": "exercise",
+    "note_es": "No confundas 'work out' (hacer ejercicio) con 'work on' (trabajar en algo)."
+  }
+}

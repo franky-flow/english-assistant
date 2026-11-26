@@ -1,0 +1,126 @@
+{
+  "kind": "grammar",
+  "key": "prepositions-of-time",
+  "level": "A2",
+  "title": "In, on and at for time",
+  "categories": [
+    "preposition"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: broken example ('en la mañana' maps fine to 'in the morning') -> 'por la mañana/por la noche' vs in the morning/at night; es mistake 2 'on the night' (can be correct) -> 'I work in the night -> at night'. en: removed mistake 'at the weekend' (correct BrE) -> 'in Christmas Day -> on Christmas Day'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos las preposiciones in, on y at para indicar cuándo ocurre una acción en el tiempo.",
+      "explanation_md": "En inglés, usamos tres preposiciones principales para hablar de tiempo. Es importante no confundirlas porque funcionan diferente al español.\n\n* **At**: Se usa para horas exactas y momentos específicos. Ejemplo: *at 5:00 PM*, *at night*.\n* **On**: Se usa para días de la semana y fechas específicas. Ejemplo: *on Monday*, *on my birthday*, *on July 4th*.\n* **In**: Se usa para periodos de tiempo más largos como meses, años, estaciones o partes del día. Ejemplo: *in July*, *in 2024*, *in the morning*.\n\n| Preposición | Uso | Ejemplo |\n| :--- | :--- | :--- |\n| At | Horas | At 8:00 |\n| On | Días/Fechas | On Friday |\n| In | Meses/Años | In May |\n\nUn error común es traducir literalmente desde el español. Por ejemplo, decimos \"por la mañana\" y \"por la noche\", pero en inglés es *in the morning* y *at night*. Recuerda: *at* es para puntos precisos, *on* para días y *in* para periodos más amplios.",
+      "examples": [
+        {
+          "en": "I have a meeting at 10:00 AM.",
+          "es": "Tengo una reunión a las 10:00 AM."
+        },
+        {
+          "en": "We play soccer on Saturdays.",
+          "es": "Jugamos fútbol los sábados."
+        },
+        {
+          "en": "My birthday is in October.",
+          "es": "Mi cumpleaños es en octubre."
+        },
+        {
+          "en": "They arrived in 2022.",
+          "es": "Ellos llegaron en 2022."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will see you in Monday.",
+          "right": "I will see you on Monday.",
+          "why": "Para los días de la semana siempre debemos usar la preposición on."
+        },
+        {
+          "wrong": "I work in the night.",
+          "right": "I work at night.",
+          "why": "Para hablar de la noche en general se dice at night."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The store closes _____ 9:00 PM. (at/on/in)",
+          "back": "The store closes at 9:00 PM."
+        },
+        {
+          "front": "We are going to the beach _____ Sunday. (at/on/in)",
+          "back": "We are going to the beach on Sunday."
+        },
+        {
+          "front": "My sister was born _____ 2010. (at/on/in)",
+          "back": "My sister was born in 2010."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use the prepositions in, on, and at to talk about time in English.",
+      "explanation_md": "We use prepositions of time to say when something happens. Use **at** for specific clock times and short periods. Use **on** for days and dates. Use **in** for longer periods like months, years, and seasons.\n\n| Preposition | Use | Example |\n| :--- | :--- | :--- |\n| **At** | Clock time | *At 5:00 PM* |\n| **On** | Days/Dates | *On Monday* |\n| **In** | Months/Years | *In July* |\n\nSpanish speakers often confuse these because Spanish uses 'a' or 'en' for many situations. Remember: **at** is for the exact point on the clock, **on** is for the calendar day, and **in** is for the 'container' of time (the month or year). Note that we say *at night*, but *in the morning*, *in the afternoon*, and *in the evening*. Also, do not use a preposition before words like 'last', 'next', or 'every' (e.g., *I saw him last Monday*, not *on last Monday*).",
+      "examples": [
+        {
+          "en": "The meeting is at 9:00 AM.",
+          "es": "La reunión es a las 9:00 AM."
+        },
+        {
+          "en": "My birthday is on July 12th.",
+          "es": "Mi cumpleaños es el 12 de julio."
+        },
+        {
+          "en": "We go on vacation in August.",
+          "es": "Nos vamos de vacaciones en agosto."
+        },
+        {
+          "en": "I usually study in the afternoon.",
+          "es": "Normalmente estudio por la tarde."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will see you in Monday.",
+          "right": "I will see you on Monday.",
+          "why": "Use on for days of the week, not in."
+        },
+        {
+          "wrong": "We go skiing in Christmas Day.",
+          "right": "We go skiing on Christmas Day.",
+          "why": "Christmas Day is a specific day, so we use on (but at Christmas for the holiday period)."
+        },
+        {
+          "wrong": "I was born in 12 May.",
+          "right": "I was born on 12 May.",
+          "why": "When you include the day of the month, you must use on."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The train leaves _____ 6:30 PM. (at/on/in)",
+          "back": "The train leaves at 6:30 PM."
+        },
+        {
+          "front": "We are going to the beach _____ Saturday. (at/on/in)",
+          "back": "We are going to the beach on Saturday."
+        },
+        {
+          "front": "She started her new job _____ 2022. (at/on/in)",
+          "back": "She started her new job in 2022."
+        }
+      ]
+    }
+  }
+}

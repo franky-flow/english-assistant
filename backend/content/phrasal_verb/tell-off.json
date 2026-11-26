@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "tell-off",
+  "level": "B1",
+  "title": "tell off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reñir",
+      "regañar",
+      "echar la bronca"
+    ],
+    "meanings": [
+      {
+        "definition": "To speak angrily to someone because they have done something wrong.",
+        "spanish": "regañar a alguien",
+        "pattern": "tell sb off",
+        "separable": true,
+        "example": "The teacher told him off for talking in class.",
+        "example_es": "El profesor le riñó por hablar en clase."
+      }
+    ],
+    "formal": "reprimand",
+    "note_es": "Recuerda que el objeto (la persona) debe ir entre 'tell' y 'off' si usas un pronombre: 'tell him off', no 'tell off him'."
+  }
+}

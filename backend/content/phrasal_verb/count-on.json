@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "count-on",
+  "level": "B1",
+  "title": "count on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "contar con",
+      "confiar en"
+    ],
+    "meanings": [
+      {
+        "definition": "To trust someone or expect them to help you.",
+        "spanish": "confiar en alguien o esperar su ayuda",
+        "pattern": "count on sb",
+        "separable": false,
+        "example": "You can always count on your best friend.",
+        "example_es": "Siempre puedes contar con tu mejor amigo."
+      },
+      {
+        "definition": "To be confident that something will happen.",
+        "spanish": "dar por hecho algo",
+        "pattern": "count on sth",
+        "separable": false,
+        "example": "Don't count on good weather for the picnic.",
+        "example_es": "No des por hecho que hará buen tiempo para el picnic."
+      }
+    ],
+    "formal": "rely on",
+    "note_es": "No confundas 'count on' con 'count in'; 'count on' significa confiar, mientras que 'count me in' significa incluirme en un plan."
+  }
+}

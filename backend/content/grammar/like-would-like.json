@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "like-would-like",
+  "level": "A2",
+  "title": "Like and would like",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 1 ('I'd like to play tennis every weekend' also fits) -> 'I ___ to play tennis. I play every weekend.'; en card 2 comma splice -> two sentences."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica la diferencia entre expresar gustos generales con like y deseos específicos con would like.",
+      "explanation_md": "Usamos **like** para hablar de gustos generales o cosas que disfrutamos habitualmente. Por ejemplo: *I like pizza*. En cambio, usamos **would like** (o su contracción **'d like**) para expresar un deseo o una petición educada en el momento actual. Es similar a decir \"me gustaría\".\n\n| Forma | Uso |\n| :--- | :--- |\n| Like | Gustos permanentes |\n| Would like | Deseos o peticiones |\n\nLa confusión más común ocurre porque en español usamos \"gustar\" para ambos casos. Recuerda que *I like* significa \"me gusta\" (en general), mientras que *I would like* significa \"querría\" o \"me gustaría\" (ahora). \n\nPara formar oraciones, recuerda que *would* no cambia con las personas (he, she, it). Además, después de *would like* solemos usar un verbo con *to* (ej. *I would like to eat*). Nunca digas *I like to eat* si te refieres a un deseo puntual, ya que eso indicaría que te gusta la acción en general.",
+      "examples": [
+        {
+          "en": "I like chocolate.",
+          "es": "Me gusta el chocolate."
+        },
+        {
+          "en": "I would like a coffee, please.",
+          "es": "Me gustaría un café, por favor."
+        },
+        {
+          "en": "She likes reading books.",
+          "es": "A ella le gusta leer libros."
+        },
+        {
+          "en": "They would like to visit London.",
+          "es": "A ellos les gustaría visitar Londres."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I like a glass of water.",
+          "right": "I would like a glass of water.",
+          "why": "Usas like para gustos generales, pero para pedir algo específico debes usar would like."
+        },
+        {
+          "wrong": "She would likes to go out.",
+          "right": "She would like to go out.",
+          "why": "Después de would, el verbo siempre va en infinitivo sin s, incluso con he, she o it."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to play tennis. I play every weekend. (like/would like)",
+          "back": "I like to play tennis. I play every weekend."
+        },
+        {
+          "front": "_____ you like a sandwich? (do/would)",
+          "back": "Would you like a sandwich?"
+        },
+        {
+          "front": "He _____ to buy a new car today. (like/would like)",
+          "back": "He would like to buy a new car today."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains the difference between expressing general preferences with like and polite requests with would like.",
+      "explanation_md": "We use **like** to talk about general preferences or things we enjoy in our daily life. For example, *I like pizza* means you enjoy it in general. We use **would like** (often shortened to *'d like*) to make polite requests or to say what we want at a specific moment. It is similar to saying *I want*, but it is much more polite.\n\n| Form | Usage |\n| :--- | :--- |\n| I like | General preference |\n| I would like | Polite request or specific desire |\n\nSpanish speakers often confuse these because both can translate to *gustar* or *querer*. A common mistake is using *like* when you are at a restaurant. If you say *I like a coffee*, a native speaker thinks you are stating a general fact about your taste, not that you want one right now. Always use *would like* for requests to sound natural and polite.",
+      "examples": [
+        {
+          "en": "I like playing tennis on Sundays.",
+          "es": "Me gusta jugar al tenis los domingos."
+        },
+        {
+          "en": "I would like a glass of water, please.",
+          "es": "Quisiera un vaso de agua, por favor."
+        },
+        {
+          "en": "Do you like spicy food?",
+          "es": "¿Te gusta la comida picante?"
+        },
+        {
+          "en": "Would you like to go to the cinema tonight?",
+          "es": "¿Te gustaría ir al cine esta noche?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I like a sandwich, please.",
+          "right": "I would like a sandwich, please.",
+          "why": "Use would like for requests, not like."
+        },
+        {
+          "wrong": "Do you would like some tea?",
+          "right": "Would you like some tea?",
+          "why": "Do not use the auxiliary verb do with would."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to visit London one day. (would like/like)",
+          "back": "I would like to visit London one day."
+        },
+        {
+          "front": "She _____ chocolate. She eats it every day. (like/likes)",
+          "back": "She likes chocolate. She eats it every day."
+        },
+        {
+          "front": "_____ you like to dance with me? (Do/Would)",
+          "back": "Would you like to dance with me?"
+        }
+      ]
+    }
+  }
+}

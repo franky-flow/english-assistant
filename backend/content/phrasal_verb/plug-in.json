@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "plug-in",
+  "level": "B1",
+  "title": "plug in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "enchufar",
+      "conectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To connect a piece of electrical equipment to an electricity supply.",
+        "spanish": "enchufar un aparato a la corriente",
+        "pattern": "plug sth in",
+        "separable": true,
+        "example": "Don't forget to plug in the lamp.",
+        "example_es": "No olvides enchufar la lámpara."
+      }
+    ],
+    "formal": "connect",
+    "note_es": "Recuerda que es un verbo separable: puedes decir 'plug in the TV' o 'plug the TV in'."
+  }
+}

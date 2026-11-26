@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "mix-up",
+  "level": "B1",
+  "title": "mix up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "confundir",
+      "mezclar"
+    ],
+    "meanings": [
+      {
+        "definition": "To confuse two or more people or things with each other.",
+        "spanish": "confundir",
+        "pattern": "mix sb/sth up",
+        "separable": true,
+        "example": "I always mix up their names because they sound so similar.",
+        "example_es": "Siempre confundo sus nombres porque suenan muy parecidos."
+      },
+      {
+        "definition": "To put different things together in a disorganized way.",
+        "spanish": "mezclar",
+        "pattern": "mix sth up",
+        "separable": true,
+        "example": "Please do not mix up the files on my desk.",
+        "example_es": "Por favor, no mezcles los archivos de mi escritorio."
+      }
+    ],
+    "formal": "confuse",
+    "note_es": "Recuerda que 'mix up' es separable; puedes decir 'mix up the papers' o 'mix the papers up'."
+  }
+}

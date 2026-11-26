@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hold-on",
+  "level": "B1",
+  "title": "hold on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 used 'hold on to' (longer verb): pattern -> 'hold on (to sth)', example -> 'Hold on tight! The road is very bumpy.'; note_es corrected (hold on alone also means grip)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "esperar",
+      "aguantar",
+      "sujetarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To wait for a short time.",
+        "spanish": "esperar un momento",
+        "pattern": "hold on",
+        "separable": false,
+        "example": "Could you hold on for a minute while I find my keys?",
+        "example_es": "¿Podrías esperar un minuto mientras busco mis llaves?"
+      },
+      {
+        "definition": "To hold something tightly with your hands.",
+        "spanish": "agarrarse fuerte",
+        "pattern": "hold on (to sth)",
+        "separable": false,
+        "example": "Hold on tight! The road is very bumpy.",
+        "example_es": "¡Agárrate fuerte! La carretera tiene muchos baches."
+      }
+    ],
+    "formal": "wait",
+    "note_es": "Para decir a qué te agarras, añade 'to': 'hold on to the railing'. 'Hold on to' también significa conservar algo: 'Hold on to your ticket'."
+  }
+}

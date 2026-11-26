@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "find-out-about",
+  "level": "B1",
+  "title": "find out about",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es: 'averiguar sobre' -> 'informarme sobre' (more natural)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "averiguar sobre",
+      "informarse de",
+      "enterarse de"
+    ],
+    "meanings": [
+      {
+        "definition": "To get information or facts about a specific topic or situation.",
+        "spanish": "Obtener información sobre algo",
+        "pattern": "find out about sth",
+        "separable": false,
+        "example": "I need to find out about the new company policy.",
+        "example_es": "Necesito informarme sobre la nueva política de la empresa."
+      }
+    ],
+    "formal": "inquire about",
+    "note_es": "Recuerda que este verbo siempre requiere la preposición 'about' para conectar con el tema."
+  }
+}

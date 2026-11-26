@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "affect-effect",
+  "level": "B2",
+  "title": "affect / effect",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "affect",
+    "effect"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: replaced incorrect reason (Spanish also separates afectar/efecto) with mnemonic affect~afectar, effect~efecto."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Affect es generalmente un verbo que significa influir, mientras que effect es generalmente un sustantivo que significa resultado.",
+      "explanation_md": "La confusión entre *affect* y *effect* es muy común porque suenan casi igual. La regla general es: **Affect** es un verbo (acción) que significa producir un cambio o influir en algo. Por ejemplo: *The weather affected our plans*. Por otro lado, **Effect** es un sustantivo (cosa) que se refiere al resultado o consecuencia de un cambio. Por ejemplo: *The new law had a positive effect*. Un truco fácil para hispanohablantes: *affect* es el verbo, como 'afectar', y *effect* es el sustantivo, como 'efecto'. Recuerda: si puedes poner 'the' delante, probablemente necesites *effect*. Si estás describiendo una acción, usa *affect*.",
+      "examples": [
+        {
+          "word": "affect",
+          "en": "The loud music will affect your ability to concentrate.",
+          "es": "La música alta afectará tu capacidad para concentrarte."
+        },
+        {
+          "word": "affect",
+          "en": "Does the cold weather affect your joints?",
+          "es": "¿El clima frío afecta tus articulaciones?"
+        },
+        {
+          "word": "effect",
+          "en": "The medicine had an immediate effect on his headache.",
+          "es": "La medicina tuvo un efecto inmediato en su dolor de cabeza."
+        },
+        {
+          "word": "effect",
+          "en": "We are studying the greenhouse effect in science class.",
+          "es": "Estamos estudiando el efecto invernadero en la clase de ciencias."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The new rules will have a bad affect on the team.",
+          "right": "The new rules will have a bad effect on the team.",
+          "why": "Después del artículo 'a', necesitamos un sustantivo, no un verbo."
+        },
+        {
+          "wrong": "How does the pollution effect the environment?",
+          "right": "How does the pollution affect the environment?",
+          "why": "Aquí necesitamos un verbo para describir la acción de la contaminación sobre el medio ambiente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The constant noise began to _____ my sleep, so I bought earplugs. (affect/effect)",
+          "back": "The constant noise began to affect my sleep, so I bought earplugs."
+        },
+        {
+          "front": "The medication had a strange side _____, but I felt better eventually. (affect/effect)",
+          "back": "The medication had a strange side effect, but I felt better eventually."
+        },
+        {
+          "front": "Climate change continues to _____ global agriculture patterns every year. (affect/effect)",
+          "back": "Climate change continues to affect global agriculture patterns every year."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Affect is usually a verb meaning to influence something, while effect is usually a noun meaning the result of a change.",
+      "explanation_md": "The confusion between **affect** and **effect** is common because they sound similar and are often translated as *afectar* or *efecto* in Spanish. The key difference is their grammatical function: **affect** is almost always a verb, meaning to produce a change or influence something. For example, *The rain will affect our plans.* On the other hand, **effect** is typically a noun, referring to the result or consequence of an action. For example, *The medicine had a positive effect on his health.* A helpful trick is the acronym RAVEN: Remember **A**ffect = **V**erb, **E**ffect = **N**oun. While there are rare exceptions in technical English, sticking to this rule will keep your writing accurate and clear.",
+      "examples": [
+        {
+          "word": "affect",
+          "en": "The loud music will affect my ability to concentrate.",
+          "es": "La música alta afectará mi capacidad para concentrarme."
+        },
+        {
+          "word": "affect",
+          "en": "Does the weather affect your mood?",
+          "es": "¿El clima afecta tu estado de ánimo?"
+        },
+        {
+          "word": "effect",
+          "en": "The new law had a significant effect on the economy.",
+          "es": "La nueva ley tuvo un efecto significativo en la economía."
+        },
+        {
+          "word": "effect",
+          "en": "The side effect of this pill is drowsiness.",
+          "es": "El efecto secundario de esta pastilla es somnolencia."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The new rules will have a bad affect on the staff.",
+          "right": "The new rules will have a bad effect on the staff.",
+          "why": "You need the noun form here because it follows the article 'a' and the adjective 'bad'."
+        },
+        {
+          "wrong": "How does the pollution effect the environment?",
+          "right": "How does the pollution affect the environment?",
+          "why": "You need the verb form here to describe the action of influencing the environment."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The cold weather really _____ my joints, so I prefer staying inside. (affect/effect)",
+          "back": "The cold weather really affects my joints, so I prefer staying inside."
+        },
+        {
+          "front": "The scientist studied the long-term _____ of the chemical on the plants. (affect/effect)",
+          "back": "The scientist studied the long-term effect of the chemical on the plants."
+        },
+        {
+          "front": "I hope the changes to the schedule do not _____ your travel plans for tomorrow. (affect/effect)",
+          "back": "I hope the changes to the schedule do not affect your travel plans for tomorrow."
+        }
+      ]
+    }
+  }
+}

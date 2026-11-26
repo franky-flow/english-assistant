@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "drop-out",
+  "level": "B1",
+  "title": "drop out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "abandonar",
+      "dejar los estudios",
+      "retirarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop attending a school, university, or course before finishing it.",
+        "spanish": "dejar los estudios",
+        "pattern": "drop out of sth",
+        "separable": false,
+        "example": "He decided to drop out of university to start his own business.",
+        "example_es": "Decidió dejar la universidad para empezar su propio negocio."
+      },
+      {
+        "definition": "To stop participating in a competition or activity before it ends.",
+        "spanish": "retirarse",
+        "pattern": "drop out of sth",
+        "separable": false,
+        "example": "She had to drop out of the race because of an injury.",
+        "example_es": "Tuvo que retirarse de la carrera debido a una lesión."
+      }
+    ],
+    "formal": "withdraw",
+    "note_es": "Recuerda que siempre debes usar la preposición 'of' después de 'drop out' si mencionas la actividad o lugar que abandonas."
+  }
+}

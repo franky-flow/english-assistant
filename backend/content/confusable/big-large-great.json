@@ -1,0 +1,149 @@
+{
+  "kind": "confusable",
+  "key": "big-large-great",
+  "level": "B1",
+  "title": "big / large / great",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "big",
+    "large",
+    "great"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'Nunca uses great' -> 'Evita usar'; example 'large office for the meeting' -> 'large room'; mistake 'a great elephant' (correct English) -> 'These shoes are too great for me'; card 1 comma splice. en: mistake 1 -> 'Gandhi was a big/great man'; mistake 2 'a great pizza' (correct English) -> shoes; 'Pasamos un gran momento' -> 'Lo pasamos genial'; card 3 comma splice."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Big y large se usan para el tamaño físico, mientras que great se refiere a calidad, importancia o intensidad.",
+      "explanation_md": "Los estudiantes hispanohablantes suelen confundir estas palabras porque en español usamos 'grande' para casi todo. **Big** y **large** son sinónimos y describen dimensiones físicas (tamaño). *Big* es más común en el lenguaje cotidiano, mientras que *large* suena un poco más formal o técnico. Por otro lado, **great** no se refiere al tamaño físico, sino a la calidad, la importancia o la intensidad de algo. Por ejemplo, decimos *a great idea* (una gran idea) o *a great person* (una gran persona). Si dices *a great house*, no significa que la casa sea enorme, sino que es una casa excelente o maravillosa. Evita usar *great* para hablar del tamaño físico de un objeto.",
+      "examples": [
+        {
+          "word": "big",
+          "en": "I live in a big house.",
+          "es": "Vivo en una casa grande."
+        },
+        {
+          "word": "big",
+          "en": "He has a big dog.",
+          "es": "Él tiene un perro grande."
+        },
+        {
+          "word": "large",
+          "en": "They need a large room for the meeting.",
+          "es": "Necesitan una sala grande para la reunión."
+        },
+        {
+          "word": "large",
+          "en": "This shirt is too large for me.",
+          "es": "Esta camisa es demasiado grande para mí."
+        },
+        {
+          "word": "great",
+          "en": "She is a great teacher.",
+          "es": "Ella es una gran profesora."
+        },
+        {
+          "word": "great",
+          "en": "We had a great time at the party.",
+          "es": "Lo pasamos genial en la fiesta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "These shoes are too great for me.",
+          "right": "These shoes are too big for me.",
+          "why": "Great se refiere a la calidad o importancia, no al tamaño físico; para el tamaño usa big o large."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The elephant is very _____; it weighs over five tons. (big/great)",
+          "back": "The elephant is very big; it weighs over five tons."
+        },
+        {
+          "front": "She is a _____ musician because she plays the piano perfectly. (large/great)",
+          "back": "She is a great musician because she plays the piano perfectly."
+        },
+        {
+          "front": "We need a _____ table for the dinner because we have ten guests. (large/great)",
+          "back": "We need a large table for the dinner because we have ten guests."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Big and large describe physical size, while great refers to quality, importance, or intensity.",
+      "explanation_md": "In English, **big** and **large** are synonyms used to describe physical dimensions like height, width, or volume. They are interchangeable in most contexts, though *big* is more common in casual conversation, while *large* sounds slightly more formal. Spanish speakers often confuse these with **great** because the Spanish word 'grande' can mean both 'big' and 'great'. However, in English, *great* is rarely used for physical size. Instead, it describes something excellent, important, or of a high degree. For example, you can have a *great* time at a party, or meet a *great* leader, but you should not say a person is 'great' just because they are tall.",
+      "examples": [
+        {
+          "word": "big",
+          "en": "That is a big house.",
+          "es": "Esa es una casa grande."
+        },
+        {
+          "word": "big",
+          "en": "I have a big problem.",
+          "es": "Tengo un gran problema."
+        },
+        {
+          "word": "large",
+          "en": "They live in a large city.",
+          "es": "Ellos viven en una ciudad grande."
+        },
+        {
+          "word": "large",
+          "en": "I need a large coffee, please.",
+          "es": "Necesito un café grande, por favor."
+        },
+        {
+          "word": "great",
+          "en": "She is a great musician.",
+          "es": "Ella es una gran música."
+        },
+        {
+          "word": "great",
+          "en": "We had a great time yesterday.",
+          "es": "Lo pasamos genial ayer."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Gandhi was a big man.",
+          "right": "Gandhi was a great man.",
+          "why": "Big refers to physical size, but great refers to importance or fame."
+        },
+        {
+          "wrong": "These shoes are too great for me.",
+          "right": "These shoes are too big for me.",
+          "why": "You are describing physical size, so you should use big or large."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The elephant is a _____ animal, much taller than me. (big/great)",
+          "back": "The elephant is a big animal, much taller than me."
+        },
+        {
+          "front": "It was a _____ movie; the acting was excellent and I loved the story. (large/great)",
+          "back": "It was a great movie; the acting was excellent and I loved the story."
+        },
+        {
+          "front": "This shirt is too _____ for me; I need a smaller size. (large/great)",
+          "back": "This shirt is too large for me; I need a smaller size."
+        }
+      ]
+    }
+  }
+}

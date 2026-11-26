@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hang-out",
+  "level": "B1",
+  "title": "hang out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2: 'estar por el parque local' -> 'quedarnos por el parque del barrio'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pasar el rato",
+      "quedar",
+      "estar por ahí"
+    ],
+    "meanings": [
+      {
+        "definition": "To spend time relaxing or socializing with someone.",
+        "spanish": "pasar el rato con alguien",
+        "pattern": "hang out with sb",
+        "separable": false,
+        "example": "I like to hang out with my friends on weekends.",
+        "example_es": "Me gusta pasar el rato con mis amigos los fines de semana."
+      },
+      {
+        "definition": "To spend time in a particular place without doing anything special.",
+        "spanish": "estar por ahí",
+        "pattern": "hang out in/at sth",
+        "separable": false,
+        "example": "We used to hang out at the local park after school.",
+        "example_es": "Después de clase solíamos quedarnos por el parque del barrio."
+      }
+    ],
+    "formal": "socialize",
+    "note_es": "No confundas 'hang out' con 'go out'; 'hang out' es relajado y no implica necesariamente salir de casa."
+  }
+}

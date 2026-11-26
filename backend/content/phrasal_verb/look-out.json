@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-out",
+  "level": "A2",
+  "title": "look out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tener cuidado",
+      "estar atento"
+    ],
+    "meanings": [
+      {
+        "definition": "To be careful and watch for danger.",
+        "spanish": "tener cuidado",
+        "pattern": "look out",
+        "separable": false,
+        "example": "Look out! A car is coming.",
+        "example_es": "¡Cuidado! Viene un coche."
+      }
+    ],
+    "formal": "be careful",
+    "note_es": "No confundas 'look out' con 'look for'; 'look out' es para advertir peligro, mientras que 'look for' significa buscar algo."
+  }
+}

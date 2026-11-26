@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "sensible-sensitive",
+  "level": "B1",
+  "title": "sensible / sensitive",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "sensible",
+    "sensitive"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN explanation: 'compliment about their intelligence' -> 'good judgment'; 'sensible = smart/logical' -> 'practical/logical'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que sensible significa sensato o razonable, mientras que sensitive se refiere a alguien que tiene sentimientos delicados o se ofende fácilmente.",
+      "explanation_md": "Muchos estudiantes hispanohablantes confunden estos términos porque *sensible* en español suena igual que *sensible* en inglés, pero son falsos amigos. En inglés, **sensible** describe a una persona que tiene buen juicio, es práctica y toma decisiones lógicas. Por ejemplo, alguien que lleva un paraguas cuando ve nubes negras es *sensible*. Por otro lado, **sensitive** se usa para describir a alguien que tiene emociones profundas, es empático o se siente herido con facilidad por las críticas. Si alguien llora fácilmente al ver una película triste, es *sensitive*. Recuerda: *sensible* es para la cabeza (lógica) y *sensitive* es para el corazón (emociones).",
+      "examples": [
+        {
+          "word": "sensible",
+          "en": "It was a sensible decision to save money for the future.",
+          "es": "Fue una decisión sensata ahorrar dinero para el futuro."
+        },
+        {
+          "word": "sensible",
+          "en": "She wears sensible shoes for walking long distances.",
+          "es": "Ella usa zapatos prácticos para caminar largas distancias."
+        },
+        {
+          "word": "sensitive",
+          "en": "He is very sensitive and cries when he hears sad news.",
+          "es": "Él es muy sensible y llora cuando escucha noticias tristes."
+        },
+        {
+          "word": "sensitive",
+          "en": "My skin is very sensitive to the sun.",
+          "es": "Mi piel es muy sensible al sol."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She is very sensible; she cries at every sad movie.",
+          "right": "She is very sensitive; she cries at every sad movie.",
+          "why": "En inglés, sensible significa sensato, no alguien que tiene sentimientos a flor de piel."
+        },
+        {
+          "wrong": "It is not sensitive to drive fast in the rain.",
+          "right": "It is not sensible to drive fast in the rain.",
+          "why": "Se debe usar sensible porque se refiere a una decisión lógica y prudente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It is _____ to wear a coat because it is freezing outside. (sensible/sensitive)",
+          "back": "It is sensible to wear a coat because it is freezing outside."
+        },
+        {
+          "front": "Please be careful with your words, he is very _____ and gets hurt easily. (sensible/sensitive)",
+          "back": "Please be careful with your words, he is very sensitive and gets hurt easily."
+        },
+        {
+          "front": "She made a _____ choice by studying hard before the final exam. (sensible/sensitive)",
+          "back": "She made a sensible choice by studying hard before the final exam."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Sensible refers to having good judgment, while sensitive refers to being easily affected by emotions or physical stimuli.",
+      "explanation_md": "Spanish speakers often confuse these words because they sound like the Spanish word 'sensible'. However, in English, **sensible** means practical, logical, or having good common sense. For example, wearing a coat when it is cold is a sensible decision. On the other hand, **sensitive** describes someone who is easily hurt by criticism or someone who reacts strongly to things like light, sound, or other people's feelings. If you call a person 'sensible', you are giving them a compliment about their good judgment. If you call them 'sensitive', you are describing their emotional nature or their ability to feel things deeply. Remember: sensible = practical/logical, sensitive = emotional/delicate.",
+      "examples": [
+        {
+          "word": "sensible",
+          "en": "It is sensible to save money for the future.",
+          "es": "Es sensato ahorrar dinero para el futuro."
+        },
+        {
+          "word": "sensible",
+          "en": "She wore sensible shoes for the long walk.",
+          "es": "Ella usó zapatos cómodos y prácticos para la larga caminata."
+        },
+        {
+          "word": "sensitive",
+          "en": "He is very sensitive and cries during sad movies.",
+          "es": "Él es muy sensible y llora durante las películas tristes."
+        },
+        {
+          "word": "sensitive",
+          "en": "My skin is sensitive to the sun.",
+          "es": "Mi piel es sensible al sol."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She is very sensible; she cries when I tell her the truth.",
+          "right": "She is very sensitive; she cries when I tell her the truth.",
+          "why": "The word sensible means logical, but the context describes an emotional reaction, which requires sensitive."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It was a _____ decision to bring an umbrella because the sky looked dark. (sensible/sensitive)",
+          "back": "It was a sensible decision to bring an umbrella because the sky looked dark."
+        },
+        {
+          "front": "Please be careful with your words because he is very _____ and gets hurt easily. (sensible/sensitive)",
+          "back": "Please be careful with your words because he is very sensitive and gets hurt easily."
+        },
+        {
+          "front": "She gave me some _____ advice about my career that helped me solve my problem. (sensible/sensitive)",
+          "back": "She gave me some sensible advice about my career that helped me solve my problem."
+        }
+      ]
+    }
+  }
+}

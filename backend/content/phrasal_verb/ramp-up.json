@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "ramp-up",
+  "level": "C1",
+  "title": "ramp up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "aumentar",
+      "intensificar",
+      "incrementar"
+    ],
+    "meanings": [
+      {
+        "definition": "To increase the amount, level, or intensity of something.",
+        "spanish": "aumentar la intensidad o cantidad de algo",
+        "pattern": "ramp sth up",
+        "separable": true,
+        "example": "The company decided to ramp up production to meet the high demand.",
+        "example_es": "La empresa decidió aumentar la producción para satisfacer la alta demanda."
+      }
+    ],
+    "formal": "increase",
+    "note_es": "No confundir con 'ramp down', que significa reducir o disminuir gradualmente."
+  }
+}

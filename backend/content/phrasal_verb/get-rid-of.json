@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-rid-of",
+  "level": "B1",
+  "title": "get rid of",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "deshacerse de",
+      "librarse de",
+      "eliminar"
+    ],
+    "meanings": [
+      {
+        "definition": "To throw away or stop having something you do not want.",
+        "spanish": "deshacerse de algo",
+        "pattern": "get rid of sth",
+        "separable": false,
+        "example": "I need to get rid of these old clothes.",
+        "example_es": "Necesito deshacerme de esta ropa vieja."
+      },
+      {
+        "definition": "To make someone leave or stop bothering you.",
+        "spanish": "librarse de alguien",
+        "pattern": "get rid of sb",
+        "separable": false,
+        "example": "We finally got rid of the annoying salesman.",
+        "example_es": "Por fin nos libramos del vendedor pesado."
+      }
+    ],
+    "formal": "discard",
+    "note_es": "Recuerda que 'get rid of' siempre lleva la preposición 'of', no la omitas."
+  }
+}

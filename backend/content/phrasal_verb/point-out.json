@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "point-out",
+  "level": "B1",
+  "title": "point out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "señalar",
+      "indicar",
+      "hacer notar"
+    ],
+    "meanings": [
+      {
+        "definition": "To draw attention to a fact, detail, or mistake.",
+        "spanish": "señalar o indicar algo",
+        "pattern": "point sth out",
+        "separable": true,
+        "example": "She pointed out that we were running late.",
+        "example_es": "Ella señaló que íbamos tarde."
+      },
+      {
+        "definition": "To show someone where something or someone is.",
+        "spanish": "mostrar o indicar la ubicación de alguien o algo",
+        "pattern": "point sb/sth out",
+        "separable": true,
+        "example": "He pointed out the best restaurant in the city.",
+        "example_es": "Él señaló el mejor restaurante de la ciudad."
+      }
+    ],
+    "formal": "indicate",
+    "note_es": "No confundas 'point out' con 'point at'; 'point at' es señalar físicamente con el dedo, mientras que 'point out' es resaltar información."
+  }
+}

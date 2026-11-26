@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "verbs-with-prepositions",
+  "level": "B1",
+  "title": "Verbs that need a preposition: depend on, listen to",
+  "categories": [
+    "preposition"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 1 (depended/will depend also fit) -> 'The price always depends on the size'; es card 2 'Can you listen to the radio?' -> 'Do you listen to the radio in the car?'; es ex 3 'Please, wait' -> 'Please wait'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar correctamente ciertos verbos en inglés que siempre requieren una preposición específica.",
+      "explanation_md": "En inglés, muchos verbos necesitan ir acompañados de una preposición obligatoria para conectar con el objeto. A diferencia del español, donde a veces no usamos nada o usamos preposiciones distintas, en inglés es fundamental aprender el verbo junto con su pareja. Por ejemplo, decimos *listen to music* (escuchar música), aunque en español no traduzcamos el 'to'.\n\nAquí tienes una tabla con los más comunes:\n\n| Verbo + Preposición | Significado |\n| :--- | :--- |\n| Depend on | Depender de |\n| Listen to | Escuchar a/algo |\n| Wait for | Esperar a/algo |\n| Believe in | Creer en |\n\nEl error más frecuente es intentar traducir literalmente desde el español. Recuerda que la preposición es parte del verbo. Si olvidas la preposición, la frase sonará incompleta o incorrecta para un nativo. Practica estos verbos como bloques únicos para ganar fluidez y evitar confusiones al hablar.",
+      "examples": [
+        {
+          "en": "It depends on the weather.",
+          "es": "Depende del clima."
+        },
+        {
+          "en": "I like to listen to jazz music.",
+          "es": "Me gusta escuchar música jazz."
+        },
+        {
+          "en": "Please wait for me outside.",
+          "es": "Por favor, espérame afuera."
+        },
+        {
+          "en": "Do you believe in ghosts?",
+          "es": "¿Crees en fantasmas?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I listen music every day.",
+          "right": "I listen to music every day.",
+          "why": "El verbo listen siempre requiere la preposición to antes del objeto."
+        },
+        {
+          "wrong": "I am waiting you at the station.",
+          "right": "I am waiting for you at the station.",
+          "why": "En inglés, el verbo wait necesita la preposición for para indicar a quién o qué esperas."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The price always _____ the size. (depend)",
+          "back": "The price always depends on the size."
+        },
+        {
+          "front": "Do you _____ the radio in the car? (listen)",
+          "back": "Do you listen to the radio in the car?"
+        },
+        {
+          "front": "We are _____ the bus. (wait)",
+          "back": "We are waiting for the bus."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use specific verbs that require a preposition to connect to their object.",
+      "explanation_md": "In English, many verbs must be followed by a specific preposition before an object. Unlike Spanish, where you might connect a verb directly to a noun, English requires these links to make sense. For example, we say *listen to music* instead of just *listen music*. \n\n| Verb | Preposition | Example |\n| :--- | :--- | :--- |\n| Depend | on | It depends on the weather. |\n| Listen | to | I like to listen to jazz. |\n| Wait | for | Please wait for me. |\n| Belong | to | This book belongs to Sarah. |\n\nSpanish speakers often make mistakes by translating directly from Spanish, where the preposition might be different or unnecessary. For instance, in Spanish, you say *escuchar música* (no preposition), but in English, the preposition *to* is mandatory. Always remember that the preposition belongs to the verb, not the noun that follows it. If you are unsure, check if the verb is transitive or intransitive in a dictionary.",
+      "examples": [
+        {
+          "en": "It depends on the traffic.",
+          "es": "Depende del tráfico."
+        },
+        {
+          "en": "Do you listen to the radio?",
+          "es": "¿Escuchas la radio?"
+        },
+        {
+          "en": "I am waiting for the bus.",
+          "es": "Estoy esperando el autobús."
+        },
+        {
+          "en": "This pen belongs to my brother.",
+          "es": "Este bolígrafo es de mi hermano."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I listen music every day.",
+          "right": "I listen to music every day.",
+          "why": "The verb listen always requires the preposition to when it has an object."
+        },
+        {
+          "wrong": "It depends of the price.",
+          "right": "It depends on the price.",
+          "why": "The verb depend is always followed by the preposition on."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Who does this bag _____? (belong)",
+          "back": "Who does this bag belong to?"
+        },
+        {
+          "front": "I am waiting _____ my friend outside. (wait)",
+          "back": "I am waiting for my friend outside."
+        },
+        {
+          "front": "Do you like to listen _____ podcasts? (listen)",
+          "back": "Do you like to listen to podcasts?"
+        }
+      ]
+    }
+  }
+}

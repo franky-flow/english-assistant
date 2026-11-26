@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "back-up",
+  "level": "B1",
+  "title": "back up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Replaced misleading note_es ('no confundas back up con support') with pronoun-placement note"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "respaldar",
+      "hacer una copia de seguridad",
+      "dar marcha atrás"
+    ],
+    "meanings": [
+      {
+        "definition": "To make a copy of information stored on a computer.",
+        "spanish": "hacer una copia de seguridad",
+        "pattern": "back sth up",
+        "separable": true,
+        "example": "Make sure you back up your files before you update the software.",
+        "example_es": "Asegúrate de hacer una copia de seguridad de tus archivos antes de actualizar el software."
+      },
+      {
+        "definition": "To support or defend someone or something.",
+        "spanish": "respaldar",
+        "pattern": "back sb/sth up",
+        "separable": true,
+        "example": "My friends backed me up when I told the truth.",
+        "example_es": "Mis amigos me respaldaron cuando dije la verdad."
+      },
+      {
+        "definition": "To move a vehicle backwards.",
+        "spanish": "dar marcha atrás",
+        "pattern": "back up",
+        "separable": false,
+        "example": "You need to back up a little so I can get out.",
+        "example_es": "Necesitas dar marcha atrás un poco para que yo pueda salir."
+      }
+    ],
+    "formal": "support",
+    "note_es": "En el sentido de respaldar, el pronombre va en medio: \"back me up\", no \"back up me\"."
+  }
+}

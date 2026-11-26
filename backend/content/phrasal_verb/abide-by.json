@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "abide-by",
+  "level": "C1",
+  "title": "abide by",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "cumplir",
+      "respetar",
+      "acatar"
+    ],
+    "meanings": [
+      {
+        "definition": "To accept and follow a rule, decision, or agreement.",
+        "spanish": "cumplir con una norma o acuerdo",
+        "pattern": "abide by sth",
+        "separable": false,
+        "example": "All members must abide by the rules of the club.",
+        "example_es": "Todos los miembros deben cumplir las normas del club."
+      }
+    ],
+    "formal": "comply with",
+    "note_es": "Es un verbo intransitivo con preposición; no se puede separar y siempre requiere 'by' antes del objeto."
+  }
+}

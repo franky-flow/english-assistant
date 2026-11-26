@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "keep-up",
+  "level": "B2",
+  "title": "keep up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewer rewrote both meanings (they duplicated keep-up-with); re-read on 2026-11-26: meanings, patterns, separability, Spanish and note are correct; B2 fits."
+    ]
+  },
+  "data": {
+    "spanish": [
+      "seguir el ritmo",
+      "mantener",
+      "seguir así"
+    ],
+    "meanings": [
+      {
+        "definition": "To move or progress at the same speed as someone else.",
+        "spanish": "seguir el ritmo",
+        "pattern": "keep up",
+        "separable": false,
+        "example": "Slow down! I can't keep up.",
+        "example_es": "¡Más despacio! No puedo seguirte el ritmo."
+      },
+      {
+        "definition": "To continue doing something at the same good level.",
+        "spanish": "mantener, seguir así",
+        "pattern": "keep sth up",
+        "separable": true,
+        "example": "You're doing a great job. Keep it up!",
+        "example_es": "Lo estás haciendo muy bien. ¡Sigue así!"
+      }
+    ],
+    "formal": "maintain",
+    "note_es": "Para decir a quién o qué sigues, usa 'keep up with' (keep up with my brother, keep up with the news)."
+  }
+}

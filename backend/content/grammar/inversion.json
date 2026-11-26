@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "inversion",
+  "level": "C1",
+  "title": "Inversion: \"Never have I seen...\"",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 1 front had 'I realized' while back has 'did I realize' -> 'Only then ___ the danger... (I / realize)'; es cards 2-3: hint was the adverb and tense was open (has/had, does/did) -> adverb in front, hints '(she / have, present perfect)', '(he / understand, present simple)'; en cards: subject missing from hints -> added they/I/he."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo utilizar la inversión gramatical para enfatizar oraciones negativas o restrictivas en inglés formal.",
+      "explanation_md": "La inversión ocurre cuando colocamos un adverbio negativo o restrictivo al inicio de la oración para darle mayor énfasis. En lugar del orden sujeto-verbo habitual, invertimos el orden colocando el auxiliar antes del sujeto, como si estuviéramos haciendo una pregunta. Esta estructura es común en contextos formales o literarios.\n\n| Estructura | Ejemplo |\n| :--- | :--- |\n| Adverbio + Auxiliar + Sujeto + Verbo | *Never have I heard such a thing.* |\n\nLos adverbios más comunes que disparan esta inversión son: *never, rarely, seldom, hardly, scarcely, no sooner* y *only*. \n\nPara los hispanohablantes, el error más frecuente es intentar traducir literalmente o mantener el orden sujeto-verbo. En español, simplemente anteponemos el adverbio sin alterar el orden sintáctico (ej. \"Nunca he visto...\"). En inglés, si no realizas la inversión, la oración suena gramaticalmente incompleta o poco natural. Recuerda que si la oración no tiene un auxiliar (como *have, do, can*), debes añadir el auxiliar *do/does/did* para realizar la inversión correctamente.",
+      "examples": [
+        {
+          "en": "Never have I seen such a beautiful sunset.",
+          "es": "Nunca he visto una puesta de sol tan hermosa."
+        },
+        {
+          "en": "Rarely do they visit their hometown.",
+          "es": "Rara vez visitan su ciudad natal."
+        },
+        {
+          "en": "Hardly had I arrived when the phone rang.",
+          "es": "Apenas había llegado cuando sonó el teléfono."
+        },
+        {
+          "en": "Only then did I realize my mistake.",
+          "es": "Solo entonces me di cuenta de mi error."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Never I have seen this.",
+          "right": "Never have I seen this.",
+          "why": "En inglés, tras un adverbio negativo inicial, el auxiliar debe preceder al sujeto obligatoriamente."
+        },
+        {
+          "wrong": "Seldom they go to the cinema.",
+          "right": "Seldom do they go to the cinema.",
+          "why": "Al no haber un auxiliar en la oración original, debemos añadir 'do' para permitir la inversión."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Only then _____ the danger of the situation. (I / realize)",
+          "back": "Only then did I realize the danger of the situation."
+        },
+        {
+          "front": "Never _____ been so insulted in her life. (she / have, present perfect)",
+          "back": "Never has she been so insulted in her life."
+        },
+        {
+          "front": "Rarely _____ the complexity of the task. (he / understand, present simple)",
+          "back": "Rarely does he understand the complexity of the task."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Inversion is a stylistic device used to add emphasis by placing an auxiliary verb before the subject after certain negative or restrictive adverbials.",
+      "explanation_md": "Inversion occurs when we place an auxiliary verb before the subject, following the structure of a question, even though the sentence is a statement. We use this primarily for emphasis or in formal writing after negative or restrictive expressions like *never*, *rarely*, *seldom*, *hardly*, *no sooner*, and *only then*. \n\n| Structure | Example |\n| :--- | :--- |\n| Negative Adverb + Aux + Subject + Verb | *Never have I seen such a mess.* |\n\nSpanish speakers often struggle with this because Spanish relies on word order flexibility or intonation to convey emphasis, whereas English requires this specific syntactic shift. A common error is to maintain the standard subject-verb order after these adverbs. Remember that if there is no auxiliary verb in the original sentence, you must add *do*, *does*, or *did*. For example, *I rarely go out* becomes *Rarely do I go out*. This structure is highly formal and should be used sparingly to avoid sounding unnatural in casual conversation.",
+      "examples": [
+        {
+          "en": "Never have I experienced such hospitality.",
+          "es": "Nunca he experimentado tal hospitalidad."
+        },
+        {
+          "en": "Rarely does he arrive on time for meetings.",
+          "es": "Rara vez llega a tiempo a las reuniones."
+        },
+        {
+          "en": "Not only did she win the race, but she also broke the record.",
+          "es": "No solo ganó la carrera, sino que también batió el récord."
+        },
+        {
+          "en": "Under no circumstances should you open this door.",
+          "es": "Bajo ninguna circunstancia debes abrir esta puerta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Never I have seen this.",
+          "right": "Never have I seen this.",
+          "why": "Inversion requires the auxiliary verb to precede the subject."
+        },
+        {
+          "wrong": "Rarely he speaks in public.",
+          "right": "Rarely does he speak in public.",
+          "why": "When there is no auxiliary verb, you must insert the appropriate form of do."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Little _____ that the surprise was already ruined. (they / know)",
+          "back": "Little did they know that the surprise was already ruined."
+        },
+        {
+          "front": "Seldom _____ to the cinema these days. (I / go)",
+          "back": "Seldom do I go to the cinema these days."
+        },
+        {
+          "front": "Not only _____ the report, but he also presented it perfectly. (he / write)",
+          "back": "Not only did he write the report, but he also presented it perfectly."
+        }
+      ]
+    }
+  }
+}

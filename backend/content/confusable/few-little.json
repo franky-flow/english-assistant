@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "few-little",
+  "level": "B1",
+  "title": "few / little",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "few",
+    "little"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN example 1: 'I have a few friends' -> 'I have few friends' (translation pocos and negative sense); mistakes 'I have little books' / 'There are little people' were grammatical with little=small, replaced with 'Very little students/people came...' -> 'Very few ...'; ES explanation 'two waters' (acceptable English) -> 'two moneys'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que few se usa con sustantivos contables y little con sustantivos incontables.",
+      "explanation_md": "La confusión ocurre porque en español usamos \"poco\" para ambos casos. En inglés, debes fijarte si el sustantivo se puede contar o no. Usamos **few** con sustantivos contables en plural (cosas que puedes enumerar, como *apples* o *friends*). Por otro lado, usamos **little** con sustantivos incontables (cosas que no puedes contar individualmente, como *water*, *money* o *time*). Recuerda: si puedes poner un número delante (ej. *two apples*), usa *few*. Si no puedes (ej. *two moneys* no tiene sentido), usa *little*. Ambos términos tienen una connotación negativa, sugiriendo que la cantidad es insuficiente.",
+      "examples": [
+        {
+          "word": "few",
+          "en": "I have few friends in this city.",
+          "es": "Tengo pocos amigos en esta ciudad."
+        },
+        {
+          "word": "few",
+          "en": "There are few cars on the road today.",
+          "es": "Hay pocos coches en la carretera hoy."
+        },
+        {
+          "word": "little",
+          "en": "There is little milk left in the fridge.",
+          "es": "Queda poca leche en la nevera."
+        },
+        {
+          "word": "little",
+          "en": "I have little patience for rude people.",
+          "es": "Tengo poca paciencia con la gente grosera."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Very little students came to class today.",
+          "right": "Very few students came to class today.",
+          "why": "Students es un sustantivo contable, por lo tanto se debe usar few."
+        },
+        {
+          "wrong": "There is few water in the glass.",
+          "right": "There is little water in the glass.",
+          "why": "Water es un sustantivo incontable, por lo tanto se debe usar little."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ ideas for the project, so we need to brainstorm more. (few/little)",
+          "back": "I have few ideas for the project, so we need to brainstorm more."
+        },
+        {
+          "front": "There is _____ time before the train leaves, hurry up! (few/little)",
+          "back": "There is little time before the train leaves, hurry up!"
+        },
+        {
+          "front": "Very _____ people attended the meeting because it was a holiday. (few/little)",
+          "back": "Very few people attended the meeting because it was a holiday."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use few with countable nouns and little with uncountable nouns to describe a small amount.",
+      "explanation_md": "The main difference between *few* and *little* is whether the noun can be counted. We use **few** for countable nouns (things you can make plural, like books or friends). We use **little** for uncountable nouns (things you cannot count, like water, time, or money). Spanish speakers often confuse these because they might use the same word for both concepts. Remember: if you can add an 's' to the noun, use *few*. If the noun is a mass or an abstract concept, use *little*. Both words usually carry a negative meaning, implying that the amount is not enough.",
+      "examples": [
+        {
+          "word": "few",
+          "en": "I have few friends in this city.",
+          "es": "Tengo pocos amigos en esta ciudad."
+        },
+        {
+          "word": "few",
+          "en": "There are few apples left in the basket.",
+          "es": "Quedan pocas manzanas en la cesta."
+        },
+        {
+          "word": "little",
+          "en": "I have little time to finish the report.",
+          "es": "Tengo poco tiempo para terminar el informe."
+        },
+        {
+          "word": "little",
+          "en": "There is little water in the bottle.",
+          "es": "Hay poca agua en la botella."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have few money in my pocket.",
+          "right": "I have little money in my pocket.",
+          "why": "Money is an uncountable noun, so you must use little instead of few."
+        },
+        {
+          "wrong": "Very little people came to the party.",
+          "right": "Very few people came to the party.",
+          "why": "People is a countable noun, so you must use few."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ patience for people who are always late. (few/little)",
+          "back": "I have little patience for people who are always late."
+        },
+        {
+          "front": "She has _____ books on her shelf because she prefers reading online. (few/little)",
+          "back": "She has few books on her shelf because she prefers reading online."
+        },
+        {
+          "front": "We have _____ sugar left, so we cannot bake the cake. (few/little)",
+          "back": "We have little sugar left, so we cannot bake the cake."
+        }
+      ]
+    }
+  }
+}

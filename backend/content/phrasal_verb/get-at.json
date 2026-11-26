@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-at",
+  "level": "B2",
+  "title": "get at",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "insinuar",
+      "criticar",
+      "alcanzar"
+    ],
+    "meanings": [
+      {
+        "definition": "To suggest something indirectly or imply something.",
+        "spanish": "insinuar",
+        "pattern": "get at sth",
+        "separable": false,
+        "example": "What exactly are you getting at with those comments?",
+        "example_es": "¿Qué es exactamente lo que quieres insinuar con esos comentarios?"
+      },
+      {
+        "definition": "To keep criticizing someone in an unkind way.",
+        "spanish": "criticar",
+        "pattern": "get at sb",
+        "separable": false,
+        "example": "Stop getting at him for every little mistake he makes.",
+        "example_es": "Deja de criticarlo por cada pequeño error que comete."
+      },
+      {
+        "definition": "To manage to reach or access something.",
+        "spanish": "alcanzar",
+        "pattern": "get at sth",
+        "separable": false,
+        "example": "The shelf is too high; I cannot get at the books.",
+        "example_es": "La estantería es muy alta; no puedo alcanzar los libros."
+      }
+    ],
+    "formal": "imply",
+    "note_es": "No confundas 'get at' (insinuar) con 'get to' (llegar a un lugar o molestar a alguien)."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "see-through",
+  "level": "B2",
+  "title": "see through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2 'lo terminamos hasta el final' -> 'lo llevamos hasta el final'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ver a través de",
+      "calar",
+      "descubrir"
+    ],
+    "meanings": [
+      {
+        "definition": "To realize that someone is lying or trying to deceive you.",
+        "spanish": "darse cuenta de las intenciones de alguien",
+        "pattern": "see through sb",
+        "separable": false,
+        "example": "I saw through his lies immediately.",
+        "example_es": "Me di cuenta de sus mentiras inmediatamente."
+      },
+      {
+        "definition": "To continue doing something until it is finished, despite difficulties.",
+        "spanish": "terminar algo a pesar de las dificultades",
+        "pattern": "see sth through",
+        "separable": true,
+        "example": "It was a difficult project, but we saw it through to the end.",
+        "example_es": "Fue un proyecto difícil, pero lo llevamos hasta el final."
+      }
+    ],
+    "formal": "detect",
+    "note_es": "Recuerda que 'see through' es un phrasal verb inseparable cuando significa detectar una mentira."
+  }
+}

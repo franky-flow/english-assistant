@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "set-in",
+  "level": "B2",
+  "title": "set in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Spanish list and meaning 1 spanish: instaurarse -> llegar/instalarse; ex1 es -> 'Por fin ha llegado el invierno.'; ex2 es 'apoderarse de todos' -> 'cundir'; reworded def 2 (was near-duplicate of def 1); formal commence -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llegar (para quedarse)",
+      "empezar",
+      "instalarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To begin and seem likely to continue for a long time.",
+        "spanish": "llegar, instalarse",
+        "pattern": "set in",
+        "separable": false,
+        "example": "Winter has finally set in.",
+        "example_es": "Por fin ha llegado el invierno."
+      },
+      {
+        "definition": "To start and become established, especially of unpleasant feelings or conditions.",
+        "spanish": "empezar",
+        "pattern": "set in",
+        "separable": false,
+        "example": "Panic began to set in as the lights went out.",
+        "example_es": "El pánico empezó a cundir cuando se apagaron las luces."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'set in' con 'set up'; 'set in' es intransitivo y se usa para procesos o condiciones que comienzan."
+  }
+}

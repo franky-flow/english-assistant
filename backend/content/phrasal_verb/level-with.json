@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "level-with",
+  "level": "C1",
+  "title": "level with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'Necesitas ser sincero' -> 'Tienes que ser sincero'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ser sincero con",
+      "hablar con franqueza a"
+    ],
+    "meanings": [
+      {
+        "definition": "To tell someone the truth, especially about something unpleasant or secret.",
+        "spanish": "ser sincero con alguien",
+        "pattern": "level with sb",
+        "separable": false,
+        "example": "You need to level with me about what happened yesterday.",
+        "example_es": "Tienes que ser sincero conmigo sobre lo que pasó ayer."
+      }
+    ],
+    "formal": "be honest with",
+    "note_es": "No confundas este verbo con 'level off', que significa estabilizarse."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "single-out",
+  "level": "C1",
+  "title": "single out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'la distinguió a ella para elogiarla' -> 'la eligió precisamente a ella para elogiarla'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "distinguir",
+      "señalar",
+      "elegir"
+    ],
+    "meanings": [
+      {
+        "definition": "To choose one person or thing from a group for special attention.",
+        "spanish": "distinguir a alguien o algo de un grupo",
+        "pattern": "single sb/sth out",
+        "separable": true,
+        "example": "The teacher singled her out for praise.",
+        "example_es": "El profesor la eligió precisamente a ella para elogiarla."
+      }
+    ],
+    "formal": "distinguish",
+    "note_es": "No confundas 'single out' con 'select'; 'single out' implica que la persona o cosa elegida destaca del resto del grupo, ya sea para bien o para mal."
+  }
+}

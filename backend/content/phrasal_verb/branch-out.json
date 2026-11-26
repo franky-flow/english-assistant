@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "branch-out",
+  "level": "C1",
+  "title": "branch out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "spanish list: 'expandir, diversificar, emprender nuevos caminos' -> reflexive 'diversificarse, expandirse, abrirse a nuevos campos'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "diversificarse",
+      "expandirse",
+      "abrirse a nuevos campos"
+    ],
+    "meanings": [
+      {
+        "definition": "To start doing something different from your usual work or activities.",
+        "spanish": "diversificar actividades",
+        "pattern": "branch out",
+        "separable": false,
+        "example": "After years in retail, she decided to branch out into real estate.",
+        "example_es": "Tras años en el comercio minorista, decidió diversificarse hacia el sector inmobiliario."
+      },
+      {
+        "definition": "To expand a business into new areas or markets.",
+        "spanish": "expandir un negocio",
+        "pattern": "branch out",
+        "separable": false,
+        "example": "The company is planning to branch out into international markets next year.",
+        "example_es": "La empresa planea expandirse a mercados internacionales el próximo año."
+      }
+    ],
+    "formal": "diversify",
+    "note_es": "No confundas 'branch out' con 'branch off'; el primero implica crecimiento o exploración, mientras que el segundo se refiere a separarse de un camino principal."
+  }
+}

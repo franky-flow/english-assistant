@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "plural-nouns",
+  "level": "A2",
+  "title": "Plural nouns: spelling and irregular forms",
+  "categories": [
+    "plural_countable",
+    "spelling"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "f/fe -> ves marked as 'usually' (roofs, chefs) in both tables; es card 3 nonsense 'two cities in my bag' -> 'We visited three cities in Italy'; en card 3 stray space before period"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo formar el plural de los sustantivos en inglés, incluyendo reglas básicas y excepciones irregulares.",
+      "explanation_md": "En inglés, la mayoría de los sustantivos forman su plural añadiendo **-s** al final (ej. *cat* -> *cats*). Sin embargo, existen reglas especiales:\n\n| Terminación | Regla | Ejemplo |\n| :--- | :--- | :--- |\n| -s, -sh, -ch, -x | Añade **-es** | *bus* -> *buses* |\n| Consonante + y | Cambia a **-ies** | *city* -> *cities* |\n| -f o -fe | Normalmente cambia a **-ves** | *leaf* -> *leaves* |\n\nAlgunos sustantivos son **irregulares** y no siguen estas reglas, por lo que debes memorizarlos:\n* *man* -> *men*\n* *woman* -> *women*\n* *child* -> *children*\n* *person* -> *people*\n* *foot* -> *feet*\n\nUn error común es intentar añadir una -s a palabras que ya son plurales irregulares. Recuerda que en inglés, al igual que en español, el plural indica cantidad, pero la forma de cambiar la palabra es distinta. ¡Ten cuidado con los sustantivos que terminan en -o, ya que algunos añaden -s y otros -es!",
+      "examples": [
+        {
+          "en": "I have two dogs.",
+          "es": "Tengo dos perros."
+        },
+        {
+          "en": "She has three children.",
+          "es": "Ella tiene tres hijos."
+        },
+        {
+          "en": "These boxes are heavy.",
+          "es": "Estas cajas son pesadas."
+        },
+        {
+          "en": "Many people live here.",
+          "es": "Muchas personas viven aquí."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have two childs.",
+          "right": "I have two children.",
+          "why": "La palabra child es irregular y su plural es children, no se le añade -s."
+        },
+        {
+          "wrong": "There are many mans in the park.",
+          "right": "There are many men in the park.",
+          "why": "Man cambia la vocal interna a e para formar el plural, no se añade -s."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I bought three _____ at the market. (box)",
+          "back": "I bought three boxes at the market."
+        },
+        {
+          "front": "The _____ are playing in the garden. (child)",
+          "back": "The children are playing in the garden."
+        },
+        {
+          "front": "We visited three _____ in Italy. (city)",
+          "back": "We visited three cities in Italy."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to change singular nouns into plural nouns in English.",
+      "explanation_md": "To make most nouns plural in English, we simply add -s (e.g., *cat* becomes *cats*). However, there are specific rules for different endings:\n\n| Ending | Rule | Example |\n| :--- | :--- | :--- |\n| -s, -sh, -ch, -x | Add -es | *bus* -> *buses* |\n| Consonant + y | Change y to i + es | *city* -> *cities* |\n| -f or -fe | Usually change to -ves | *leaf* -> *leaves* |\n\nSome nouns are irregular and do not follow these rules. You must memorize these common forms:\n\n* *man* -> *men*\n* *woman* -> *women*\n* *child* -> *children*\n* *person* -> *people*\n* *foot* -> *feet*\n\nSpanish speakers often make mistakes by adding an extra -s to irregular plurals or forgetting the -es ending for words ending in -ch or -sh. Remember that in English, we never say *mens* or *childrens*. If a word ends in a vowel + y, like *boy*, just add -s (*boys*), not -ies.",
+      "examples": [
+        {
+          "en": "I have two dogs.",
+          "es": "Tengo dos perros."
+        },
+        {
+          "en": "She washes the dishes.",
+          "es": "Ella lava los platos."
+        },
+        {
+          "en": "There are many children in the park.",
+          "es": "Hay muchos niños en el parque."
+        },
+        {
+          "en": "I have sore feet.",
+          "es": "Me duelen los pies."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I saw three childrens at the party.",
+          "right": "I saw three children at the party.",
+          "why": "The word children is already plural, so you should not add an extra s."
+        },
+        {
+          "wrong": "The citys are very big.",
+          "right": "The cities are very big.",
+          "why": "When a noun ends in a consonant plus y, you must change the y to i before adding es."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I bought two _____ at the market. (box)",
+          "back": "I bought two boxes at the market."
+        },
+        {
+          "front": "The _____ are playing football. (man)",
+          "back": "The men are playing football."
+        },
+        {
+          "front": "She has two beautiful _____. (baby)",
+          "back": "She has two beautiful babies."
+        }
+      ]
+    }
+  }
+}

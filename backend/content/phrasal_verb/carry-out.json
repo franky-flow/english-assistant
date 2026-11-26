@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "carry-out",
+  "level": "B2",
+  "title": "carry out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llevar a cabo",
+      "realizar",
+      "ejecutar"
+    ],
+    "meanings": [
+      {
+        "definition": "To perform or complete a task, duty, or experiment.",
+        "spanish": "llevar a cabo una tarea o plan",
+        "pattern": "carry sth out",
+        "separable": true,
+        "example": "The scientists will carry out a new experiment tomorrow.",
+        "example_es": "Los científicos llevarán a cabo un nuevo experimento mañana."
+      },
+      {
+        "definition": "To fulfill or follow an order, instruction, or threat.",
+        "spanish": "cumplir una orden o amenaza",
+        "pattern": "carry sth out",
+        "separable": true,
+        "example": "The soldiers carried out the general's orders immediately.",
+        "example_es": "Los soldados cumplieron las órdenes del general inmediatamente."
+      }
+    ],
+    "formal": "execute",
+    "note_es": "No confundas 'carry out' con 'carry on'; 'carry out' implica completar una tarea, mientras que 'carry on' significa continuar."
+  }
+}

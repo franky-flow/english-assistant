@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stick-to",
+  "level": "B2",
+  "title": "stick to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "seguir",
+      "mantenerse en",
+      "cumplir"
+    ],
+    "meanings": [
+      {
+        "definition": "To continue doing or using something without changing it.",
+        "spanish": "seguir con algo, mantenerse en algo",
+        "pattern": "stick to sth",
+        "separable": false,
+        "example": "You should stick to your original plan.",
+        "example_es": "Deberías seguir con tu plan original."
+      },
+      {
+        "definition": "To limit yourself to one particular thing or topic.",
+        "spanish": "limitarse a algo",
+        "pattern": "stick to sth",
+        "separable": false,
+        "example": "Please stick to the topic during the meeting.",
+        "example_es": "Por favor, limítate al tema durante la reunión."
+      }
+    ],
+    "formal": "adhere to",
+    "note_es": "No confundas 'stick to' con 'stick with'; aunque son similares, 'stick to' implica seguir una regla o plan, mientras que 'stick with' implica no abandonar a alguien o algo."
+  }
+}

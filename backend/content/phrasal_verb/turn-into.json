@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-into",
+  "level": "B1",
+  "title": "turn into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es: false friend 'eventualmente' -> 'acabará convirtiéndose'; meaning 2 separable -> true (object goes between: turn the prince into)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "convertirse en",
+      "transformarse en"
+    ],
+    "meanings": [
+      {
+        "definition": "To change or develop from one thing into another.",
+        "spanish": "convertirse en",
+        "pattern": "sth turns into sth",
+        "separable": false,
+        "example": "The caterpillar will eventually turn into a butterfly.",
+        "example_es": "La oruga acabará convirtiéndose en una mariposa."
+      },
+      {
+        "definition": "To change someone or something into a different form or character.",
+        "spanish": "transformar en",
+        "pattern": "turn sb/sth into sth",
+        "separable": true,
+        "example": "The witch turned the prince into a frog.",
+        "example_es": "La bruja transformó al príncipe en una rana."
+      }
+    ],
+    "formal": "transform",
+    "note_es": "No confundas 'turn into' con 'turn on' o 'turn off'; 'turn into' implica un cambio de estado o forma."
+  }
+}

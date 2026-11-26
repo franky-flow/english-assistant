@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-up",
+  "level": "B1",
+  "title": "put up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 1 '¿Puedes alojarme por la noche?' -> '¿Me puedes alojar esta noche?'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "alojar",
+      "colgar",
+      "construir"
+    ],
+    "meanings": [
+      {
+        "definition": "To provide a place for someone to stay temporarily.",
+        "spanish": "alojar",
+        "pattern": "put sb up",
+        "separable": true,
+        "example": "Can you put me up for the night?",
+        "example_es": "¿Me puedes alojar esta noche?"
+      },
+      {
+        "definition": "To fix something on a wall or in a high position.",
+        "spanish": "colgar",
+        "pattern": "put sth up",
+        "separable": true,
+        "example": "We need to put up some new shelves.",
+        "example_es": "Necesitamos colgar unas estanterías nuevas."
+      },
+      {
+        "definition": "To build or erect a structure or wall.",
+        "spanish": "construir",
+        "pattern": "put sth up",
+        "separable": true,
+        "example": "They are putting up a new office building downtown.",
+        "example_es": "Están construyendo un nuevo edificio de oficinas en el centro."
+      }
+    ],
+    "formal": "accommodate",
+    "note_es": "No confundir con 'put up with', que significa tolerar o aguantar algo."
+  }
+}

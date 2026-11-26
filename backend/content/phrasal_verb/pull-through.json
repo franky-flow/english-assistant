@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pull-through",
+  "level": "B2",
+  "title": "pull through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recuperarse",
+      "salir adelante",
+      "sobrevivir"
+    ],
+    "meanings": [
+      {
+        "definition": "To recover from a serious illness or injury.",
+        "spanish": "recuperarse de una enfermedad grave",
+        "pattern": "pull through",
+        "separable": false,
+        "example": "The doctors were worried, but she managed to pull through.",
+        "example_es": "Los médicos estaban preocupados, pero ella logró recuperarse."
+      },
+      {
+        "definition": "To survive a difficult situation or crisis.",
+        "spanish": "salir adelante de una situación difícil",
+        "pattern": "pull through",
+        "separable": false,
+        "example": "The company will pull through if we work together.",
+        "example_es": "La empresa saldrá adelante si trabajamos juntos."
+      }
+    ],
+    "formal": "recover",
+    "note_es": "No confundas este verbo con 'pull over', que significa apartarse con el coche."
+  }
+}

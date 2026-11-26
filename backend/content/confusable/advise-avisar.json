@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "advise-avisar",
+  "level": "B1",
+  "title": "advise ≠ avisar",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "advise"
+  ],
+  "spanish": "avisar",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Explanations: fixed 'un médico te advises', noted formal/business 'advise' = inform (en said 'never'). Mistake (es+en) -> 'Advise me when you get home' (formal 'Can you advise me when the meeting starts' is acceptable business English). es card 2 blank restructured (advise me/let me know); es card 3 options advised/warned -> advised/notified (warned also fit). en ex 1 'did advise' -> 'advised'; en card 1 'how to sign' -> 'whether to sign'; en card 2 restructured; en card 3 replaced ('advise my boss that...' is valid)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Advise significa dar un consejo o recomendación, mientras que para avisar o informar se deben usar verbos como warn, notify o let know.",
+      "explanation_md": "El error más común es confundir *advise* con el verbo español 'avisar'. En inglés, *advise* significa dar una recomendación o sugerencia profesional sobre qué hacer. Por ejemplo: *The doctor advised me to rest* (El médico me aconsejó descansar). En cambio, si quieres decir 'avisar' (informar a alguien de algo), debes usar *warn* (si es una advertencia), *notify* (en contextos formales) o *let know* (en contextos cotidianos). Los hispanohablantes cometen este error porque las palabras suenan parecido, pero tienen significados totalmente distintos. En inglés muy formal o de negocios *advise* también puede significar 'informar' (*Please advise us of any changes*), pero en el día a día suena raro. Recuerda: *advise* es para consejos, no para avisos.",
+      "examples": [
+        {
+          "word": "advise",
+          "en": "The doctor will advise you to eat more vegetables.",
+          "es": "El médico te aconsejará comer más verduras."
+        },
+        {
+          "word": "advise",
+          "en": "I advise you to study hard for the exam.",
+          "es": "Te aconsejo estudiar mucho para el examen."
+        },
+        {
+          "word": "let know",
+          "en": "Please let me know when you arrive home.",
+          "es": "Por favor, avísame cuando llegues a casa."
+        },
+        {
+          "word": "warn",
+          "en": "I must warn you that the road is dangerous.",
+          "es": "Debo avisarte (advertirte) de que la carretera es peligrosa."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Advise me when you get home.",
+          "right": "Let me know when you get home.",
+          "why": "En el día a día, advise significa aconsejar; para 'avisar' a alguien se usa let me know."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The teacher _____ me to read more books to improve my English. (advised/let me know)",
+          "back": "The teacher advised me to read more books to improve my English."
+        },
+        {
+          "front": "Please _____ if you are going to be late for dinner. (advise me/let me know)",
+          "back": "Please let me know if you are going to be late for dinner."
+        },
+        {
+          "front": "My lawyer _____ me not to sign the contract without reading it first. (advised/notified)",
+          "back": "My lawyer advised me not to sign the contract without reading it first."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Advise means to give a recommendation, while the Spanish word avisar should be translated as to warn, to notify, or to let someone know.",
+      "explanation_md": "The word **advise** is a classic false friend for Spanish speakers. In English, *advise* is a verb that means to give professional or personal suggestions to someone about what they should do. Only in very formal or business English can it mean 'to inform' (*Please advise us of any changes*); in everyday English it is not used to tell someone about an event. If you want to translate the Spanish verb *avisar*, you should use **to warn** (if there is a danger), **to notify** (in formal contexts), or **to let someone know** (in everyday conversation). Spanish speakers often confuse these because *avisar* sounds like *advise*, but they have completely different meanings. Remember: you *advise* someone on a decision, but you *notify* them about a schedule or a change.",
+      "examples": [
+        {
+          "word": "advise",
+          "en": "My doctor advised me to eat more vegetables.",
+          "es": "Mi médico me aconsejó comer más verduras."
+        },
+        {
+          "word": "advise",
+          "en": "I would advise you to study harder for the exam.",
+          "es": "Te aconsejaría estudiar más para el examen."
+        },
+        {
+          "word": "notify/let know",
+          "en": "Please notify the office if you are going to be late.",
+          "es": "Por favor, avisa a la oficina si vas a llegar tarde."
+        },
+        {
+          "word": "notify/let know",
+          "en": "I will let you know when the train arrives.",
+          "es": "Te avisaré cuando llegue el tren."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Advise me when you get home.",
+          "right": "Let me know when you get home.",
+          "why": "In everyday English, advise means to give a recommendation; to tell someone about an event, use let someone know."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The lawyer will _____ me on whether to sign the contract. (advise/notify)",
+          "back": "The lawyer will advise me on whether to sign the contract."
+        },
+        {
+          "front": "Please _____ as soon as you arrive at the airport. (advise me/let me know)",
+          "back": "Please let me know as soon as you arrive at the airport."
+        },
+        {
+          "front": "Doctors _____ eating less sugar and more vegetables. (advise/notify)",
+          "back": "Doctors advise eating less sugar and more vegetables."
+        }
+      ]
+    }
+  }
+}

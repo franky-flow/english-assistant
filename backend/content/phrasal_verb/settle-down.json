@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "settle-down",
+  "level": "B1",
+  "title": "settle down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning spanish normalized (lowercase, no period); formal stabilize -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "asentarse",
+      "establecerse",
+      "calmarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To start living a quiet, stable life in one place.",
+        "spanish": "establecerse, sentar cabeza",
+        "pattern": "settle down",
+        "separable": false,
+        "example": "They want to get married and settle down in the countryside.",
+        "example_es": "Quieren casarse y establecerse en el campo."
+      },
+      {
+        "definition": "To become quiet or calm after a period of excitement or noise.",
+        "spanish": "calmarse, tranquilizarse",
+        "pattern": "settle down",
+        "separable": false,
+        "example": "The children finally settled down after the movie ended.",
+        "example_es": "Los niños finalmente se calmaron después de que terminó la película."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'settle down' con 'settle in', que significa adaptarse a un nuevo lugar o casa."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "subject-pronouns",
+  "level": "A2",
+  "title": "Subject pronouns: never drop \"it\"",
+  "categories": [
+    "pronoun"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Cards where he/she is acceptable for an animal (pets) replaced: es card 3 cat -> 'Look at that car! It is very fast.', en card 2 dog -> 'I have a new phone. It is very fast.'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta lección explica por qué siempre debes incluir el sujeto en inglés, especialmente el pronombre it.",
+      "explanation_md": "En español, a menudo omitimos el sujeto porque la terminación del verbo nos indica quién realiza la acción (por ejemplo, decimos \"llueve\" en lugar de \"ello llueve\"). En inglés, esto es un error grave. El inglés necesita un sujeto explícito en casi todas las oraciones. Cuando hablamos de cosas, animales o fenómenos meteorológicos, debemos usar el pronombre **it**. \n\n| Situación | Ejemplo | \n| :--- | :--- | \n| Clima | *It is raining.* | \n| Objetos | *Where is my book? It is on the table.* | \n| Animales | *Look at the dog. It is very fast.* | \n\nNunca puedes dejar el verbo solo. Si dices *Is raining*, la oración está incompleta porque falta el sujeto. Recuerda: aunque en español el sujeto sea invisible, en inglés el pronombre **it** siempre debe aparecer para que la frase sea correcta.",
+      "examples": [
+        {
+          "en": "It is cold today.",
+          "es": "Hace frío hoy."
+        },
+        {
+          "en": "I have a car. It is blue.",
+          "es": "Tengo un coche. Es azul."
+        },
+        {
+          "en": "It is snowing in the mountains.",
+          "es": "Está nevando en las montañas."
+        },
+        {
+          "en": "Where is the phone? It is in my bag.",
+          "es": "¿Dónde está el teléfono? Está en mi bolso."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Is raining outside.",
+          "right": "It is raining outside.",
+          "why": "En inglés no puedes omitir el sujeto; siempre necesitas un pronombre antes del verbo."
+        },
+        {
+          "wrong": "My house is big. Is very old.",
+          "right": "My house is big. It is very old.",
+          "why": "El pronombre it es obligatorio para referirse a objetos o lugares mencionados anteriormente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ is a beautiful day. (it/he/she)",
+          "back": "It is a beautiful day."
+        },
+        {
+          "front": "I love this movie. _____ is very funny. (it/they)",
+          "back": "I love this movie. It is very funny."
+        },
+        {
+          "front": "Look at that car! _____ is very fast. (it/he)",
+          "back": "Look at that car! It is very fast."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains why you must always include a subject pronoun in English sentences, even when the subject is not a person.",
+      "explanation_md": "In Spanish, you can often drop the subject pronoun because the verb ending tells you who is doing the action (e.g., 'Como' means 'I eat'). In English, you cannot do this. Every sentence needs a subject, even if it is just a thing or a situation. We use 'it' for objects, animals, or the weather. \n\n| Spanish | English |\n| :--- | :--- |\n| Es grande. | It is big. |\n| Llueve mucho. | It rains a lot. |\n| Está en la mesa. | It is on the table. |\n\nIf you say 'Is big', the listener does not know what you are talking about. You must include 'it' to make the sentence complete. Remember: English verbs do not change enough to show the subject, so you must always say 'I', 'you', 'he', 'she', 'it', 'we', or 'they'. Never drop the subject, especially when talking about things!",
+      "examples": [
+        {
+          "en": "It is a beautiful day.",
+          "es": "Es un día hermoso."
+        },
+        {
+          "en": "I have a car. It is blue.",
+          "es": "Tengo un coche. Es azul."
+        },
+        {
+          "en": "It is raining outside.",
+          "es": "Está lloviendo afuera."
+        },
+        {
+          "en": "Where is the book? It is on the desk.",
+          "es": "¿Dónde está el libro? Está en el escritorio."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Is very cold today.",
+          "right": "It is very cold today.",
+          "why": "English sentences must always have a subject, so you need to add 'it' for the weather."
+        },
+        {
+          "wrong": "I like this movie. Is very funny.",
+          "right": "I like this movie. It is very funny.",
+          "why": "You cannot drop the subject pronoun 'it' when referring to an object like a movie."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ is a sunny day. (it/he/she)",
+          "back": "It is a sunny day."
+        },
+        {
+          "front": "I have a new phone. _____ is very fast. (it/he/she)",
+          "back": "I have a new phone. It is very fast."
+        },
+        {
+          "front": "_____ is important to study English. (it/they/we)",
+          "back": "It is important to study English."
+        }
+      ]
+    }
+  }
+}

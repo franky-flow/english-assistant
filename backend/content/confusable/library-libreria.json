@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "library-libreria",
+  "level": "A2",
+  "title": "library ≠ librería",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "library"
+  ],
+  "spanish": "librería",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES example 1 translation: 'es muy silencioso' -> 'es muy silenciosa'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Library es un lugar para tomar libros prestados, mientras que bookstore es el lugar donde compras libros.",
+      "explanation_md": "Muchos hispanohablantes confunden *library* con 'librería' por su parecido físico, pero son conceptos distintos. Una **library** es un edificio público donde puedes leer o tomar libros prestados gratis. En cambio, si quieres comprar un libro, debes ir a una **bookstore**. En español, usamos 'librería' para el lugar de venta, lo que causa esta confusión común. Recuerda: si el libro es tuyo al salir, es una *bookstore*; si debes devolverlo, es una *library*.",
+      "examples": [
+        {
+          "word": "library",
+          "en": "I need to study in the library because it is very quiet.",
+          "es": "Necesito estudiar en la biblioteca porque es muy silenciosa."
+        },
+        {
+          "word": "library",
+          "en": "She borrowed three novels from the city library.",
+          "es": "Ella tomó prestadas tres novelas de la biblioteca de la ciudad."
+        },
+        {
+          "word": "bookstore",
+          "en": "I bought a new dictionary at the bookstore downtown.",
+          "es": "Compré un diccionario nuevo en la librería del centro."
+        },
+        {
+          "word": "bookstore",
+          "en": "The bookstore is closed on Sundays, so I cannot buy any magazines.",
+          "es": "La librería está cerrada los domingos, así que no puedo comprar revistas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I went to the library to buy a gift for my friend.",
+          "right": "I went to the bookstore to buy a gift for my friend.",
+          "why": "No puedes comprar libros en una biblioteca, solo puedes pedirlos prestados."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I want to pay for this novel, so I am going to the _____ (library/bookstore).",
+          "back": "I want to pay for this novel, so I am going to the bookstore."
+        },
+        {
+          "front": "I have to return these books tomorrow because they are from the _____ (library/bookstore).",
+          "back": "I have to return these books tomorrow because they are from the library."
+        },
+        {
+          "front": "The _____ (library/bookstore) is free, but you cannot keep the books forever.",
+          "back": "The library is free, but you cannot keep the books forever."
+        }
+      ]
+    },
+    "en": {
+      "summary": "A library is a place to borrow books for free, while a bookstore is a shop where you buy them.",
+      "explanation_md": "The word **library** is a false friend for Spanish speakers because it sounds like *librería*. However, in English, a **library** is a public building where you can borrow books for free to read and return later. If you want to talk about a place where you spend money to purchase new books, you must use the word **bookstore**. Spanish speakers often confuse these because *librería* means bookstore in Spanish, but using library to mean a shop will confuse native English speakers. Remember: you borrow from a library, but you buy from a bookstore.",
+      "examples": [
+        {
+          "word": "library",
+          "en": "I am going to the library to study for my exam.",
+          "es": "Voy a la biblioteca a estudiar para mi examen."
+        },
+        {
+          "word": "library",
+          "en": "You must return these books to the library by Friday.",
+          "es": "Debes devolver estos libros a la biblioteca antes del viernes."
+        },
+        {
+          "word": "bookstore",
+          "en": "I bought a new novel at the bookstore downtown.",
+          "es": "Compré una novela nueva en la librería del centro."
+        },
+        {
+          "word": "bookstore",
+          "en": "The bookstore is closed on Sundays, so I cannot buy a gift today.",
+          "es": "La librería está cerrada los domingos, así que no puedo comprar un regalo hoy."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need to go to the library to buy a dictionary.",
+          "right": "I need to go to the bookstore to buy a dictionary.",
+          "why": "You cannot buy items at a library; you only borrow them."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have to return these books today because they are due at the _____ (library/bookstore).",
+          "back": "I have to return these books today because they are due at the library."
+        },
+        {
+          "front": "I want to own this book, so I will go to the _____ (library/bookstore) to pay for it.",
+          "back": "I want to own this book, so I will go to the bookstore to pay for it."
+        },
+        {
+          "front": "The _____ (library/bookstore) is free for everyone, but the shop next door sells expensive magazines.",
+          "back": "The library is free for everyone, but the shop next door sells expensive magazines."
+        }
+      ]
+    }
+  }
+}

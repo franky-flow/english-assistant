@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "deception-decepcion",
+  "level": "B2",
+  "title": "deception ≠ decepción",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "deception"
+  ],
+  "spanish": "decepción",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: removed false claim that Spanish uses one word for feeling and trick; es card 3 reworded; en mistake 'a great disappointment' -> 'great disappointment'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra inglesa deception significa engaño, mientras que para expresar el sentimiento de decepción se debe usar disappointment.",
+      "explanation_md": "El error más común para los hispanohablantes es confundir *deception* con *decepción* debido a su parecido fonético. Sin embargo, son falsos amigos. *Deception* es un sustantivo que se refiere a un acto deliberado para hacer creer a alguien algo falso, es decir, un engaño o fraude. Por otro lado, si quieres expresar el sentimiento de tristeza o desilusión al no cumplirse tus expectativas, la palabra correcta es *disappointment*. En español, *decepción* es ese sentimiento de desilusión, pero en inglés *deception* significa engaño: son conceptos totalmente distintos. Recuerda: si alguien te miente, es *deception*; si algo no sale como esperabas, es *disappointment*.",
+      "examples": [
+        {
+          "word": "deception",
+          "en": "The magician used deception to trick the audience.",
+          "es": "El mago usó el engaño para confundir a la audiencia."
+        },
+        {
+          "word": "deception",
+          "en": "He was arrested for financial deception.",
+          "es": "Fue arrestado por fraude financiero."
+        },
+        {
+          "word": "disappointment",
+          "en": "To my great disappointment, the concert was cancelled.",
+          "es": "Para mi gran decepción, el concierto fue cancelado."
+        },
+        {
+          "word": "disappointment",
+          "en": "The movie was a huge disappointment.",
+          "es": "La película fue una gran decepción."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I felt a lot of deception when I failed the exam.",
+          "right": "I felt a lot of disappointment when I failed the exam.",
+          "why": "La palabra deception implica un engaño activo, mientras que disappointment describe el sentimiento de tristeza por un resultado negativo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The spy was caught in a web of _____ and lies. (deception/disappointment)",
+          "back": "The spy was caught in a web of deception and lies."
+        },
+        {
+          "front": "It was a huge _____ that the restaurant was closed when we arrived. (deception/disappointment)",
+          "back": "It was a huge disappointment that the restaurant was closed when we arrived."
+        },
+        {
+          "front": "The company was accused of _____ because it lied about the quality of its products. (deception/disappointment)",
+          "back": "The company was accused of deception because it lied about the quality of its products."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Deception refers to the act of tricking someone, while the Spanish word decepción translates to disappointment in English.",
+      "explanation_md": "The word **deception** is a classic false friend. In English, it refers to the act of hiding the truth or tricking someone to make them believe something false. It is a noun related to the verb *deceive*. Conversely, the Spanish word *decepción* describes the feeling of sadness when expectations are not met. To express this feeling in English, you must use the word **disappointment**. Spanish speakers often confuse these because they look similar, but they describe completely different concepts: one is a dishonest action, and the other is an emotional reaction.",
+      "examples": [
+        {
+          "word": "deception",
+          "en": "The company was accused of financial deception.",
+          "es": "La empresa fue acusada de engaño financiero."
+        },
+        {
+          "word": "deception",
+          "en": "He used deception to win the game.",
+          "es": "Él usó el engaño para ganar el juego."
+        },
+        {
+          "word": "disappointment",
+          "en": "It was a huge disappointment when the concert was cancelled.",
+          "es": "Fue una gran decepción cuando el concierto fue cancelado."
+        },
+        {
+          "word": "disappointment",
+          "en": "She could not hide her disappointment with the exam results.",
+          "es": "Ella no pudo ocultar su decepción con los resultados del examen."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I felt great deception when I failed the test.",
+          "right": "I felt great disappointment when I failed the test.",
+          "why": "Deception means a trick, but you are describing a feeling of sadness."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The magician used _____ to make the coin disappear. (deception/disappointment)",
+          "back": "The magician used deception to make the coin disappear."
+        },
+        {
+          "front": "I was filled with _____ because the movie was not as good as the trailer. (deception/disappointment)",
+          "back": "I was filled with disappointment because the movie was not as good as the trailer."
+        },
+        {
+          "front": "The spy was caught in a web of _____ and lies. (deception/disappointment)",
+          "back": "The spy was caught in a web of deception and lies."
+        }
+      ]
+    }
+  }
+}

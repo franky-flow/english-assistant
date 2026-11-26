@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-back",
+  "level": "B1",
+  "title": "bring back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "devolver",
+      "traer de vuelta",
+      "hacer recordar"
+    ],
+    "meanings": [
+      {
+        "definition": "To return something to the place it came from.",
+        "spanish": "devolver algo",
+        "pattern": "bring sth back",
+        "separable": true,
+        "example": "Please bring back the book you borrowed yesterday.",
+        "example_es": "Por favor, devuelve el libro que pediste prestado ayer."
+      },
+      {
+        "definition": "To make someone remember something from the past.",
+        "spanish": "hacer recordar algo",
+        "pattern": "bring sth back",
+        "separable": true,
+        "example": "That song brings back many happy memories.",
+        "example_es": "Esa canción me trae muchos recuerdos felices."
+      }
+    ],
+    "formal": "return",
+    "note_es": "No confundas 'bring back' con 'take back'; 'bring' implica movimiento hacia donde está el hablante."
+  }
+}

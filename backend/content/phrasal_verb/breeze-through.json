@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "breeze-through",
+  "level": "C1",
+  "title": "breeze through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'hizo el examen sin esfuerzo y sin preparación' -> 'Aprobó el examen final con mucha facilidad, sin haber estudiado nada.'; formal 'succeed easily in' -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "hacer algo con facilidad",
+      "superar algo sin esfuerzo"
+    ],
+    "meanings": [
+      {
+        "definition": "To complete a task or test very easily and quickly.",
+        "spanish": "hacer algo sin esfuerzo",
+        "pattern": "breeze through sth",
+        "separable": false,
+        "example": "She breezed through the final exam without any preparation.",
+        "example_es": "Aprobó el examen final con mucha facilidad, sin haber estudiado nada."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'breeze through' con 'breeze', que significa brisa; esta expresión implica éxito rápido y sin complicaciones."
+  }
+}

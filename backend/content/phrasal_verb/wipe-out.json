@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "wipe-out",
+  "level": "B2",
+  "title": "wipe out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning spanish lowercased/normalized"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "eliminar",
+      "aniquilar",
+      "destruir"
+    ],
+    "meanings": [
+      {
+        "definition": "To destroy something completely or remove it from existence.",
+        "spanish": "eliminar, aniquilar por completo",
+        "pattern": "wipe sth out",
+        "separable": true,
+        "example": "The disease wiped out the entire population of the village.",
+        "example_es": "La enfermedad eliminó a toda la población del pueblo."
+      },
+      {
+        "definition": "To fall over or crash, especially while riding a bike or surfboard.",
+        "spanish": "caerse, darse un golpe",
+        "pattern": "wipe out",
+        "separable": false,
+        "example": "He wiped out on his skateboard and hurt his knee.",
+        "example_es": "Se cayó de la patineta y se lastimó la rodilla."
+      }
+    ],
+    "formal": "eradicate",
+    "note_es": "No confundas 'wipe out' con 'wipe off'; 'wipe off' significa limpiar una superficie pasando un trapo."
+  }
+}

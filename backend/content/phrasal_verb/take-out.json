@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-out",
+  "level": "A2",
+  "title": "take out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2: definition clarified (you take someone and usually pay); spanish 'llevar a alguien a salir' -> 'invitar a alguien a salir, llevar a alguien a cenar'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "sacar",
+      "retirar"
+    ],
+    "meanings": [
+      {
+        "definition": "To remove something from inside a container or place.",
+        "spanish": "sacar",
+        "pattern": "take sth out",
+        "separable": true,
+        "example": "Please take the trash out.",
+        "example_es": "Por favor, saca la basura."
+      },
+      {
+        "definition": "To take someone to a restaurant, cinema, etc., and usually pay for them.",
+        "spanish": "invitar a alguien a salir, llevar a alguien a cenar",
+        "pattern": "take sb out",
+        "separable": true,
+        "example": "He wants to take her out for dinner.",
+        "example_es": "Él quiere llevarla a cenar."
+      }
+    ],
+    "formal": "remove",
+    "note_es": "No confundas 'take out' con 'go out'; 'take out' implica que tú realizas la acción de llevar a alguien o sacar algo."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "talk-into",
+  "level": "B2",
+  "title": "talk into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "separable false -> true (object always goes between: talk sb into)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "convencer",
+      "persuadir"
+    ],
+    "meanings": [
+      {
+        "definition": "To persuade someone to do something they did not want to do.",
+        "spanish": "convencer a alguien de hacer algo",
+        "pattern": "talk sb into sth",
+        "separable": true,
+        "example": "She finally talked me into going to the party.",
+        "example_es": "Finalmente me convenció de ir a la fiesta."
+      }
+    ],
+    "formal": "persuade",
+    "note_es": "Recuerda que después de 'talk into' debes usar un verbo terminado en -ing o un sustantivo."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-on",
+  "level": "A2",
+  "title": "go on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "continuar",
+      "seguir",
+      "suceder"
+    ],
+    "meanings": [
+      {
+        "definition": "To continue doing something or to continue happening.",
+        "spanish": "continuar",
+        "pattern": "go on",
+        "separable": false,
+        "example": "Please go on with your story.",
+        "example_es": "Por favor, continúa con tu historia."
+      },
+      {
+        "definition": "To happen or take place.",
+        "spanish": "suceder",
+        "pattern": "go on",
+        "separable": false,
+        "example": "What is going on in that room?",
+        "example_es": "¿Qué está pasando en esa habitación?"
+      }
+    ],
+    "formal": "continue",
+    "note_es": "No confundas 'go on' con 'go on to', que significa pasar a hacer algo después de haber terminado otra cosa."
+  }
+}

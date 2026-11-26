@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "tone-down",
+  "level": "C1",
+  "title": "tone down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "suavizar",
+      "atenuar",
+      "rebajar el tono"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something less extreme, severe, or offensive in tone or content.",
+        "spanish": "suavizar o atenuar algo",
+        "pattern": "tone sth down",
+        "separable": true,
+        "example": "You should tone down your criticism before the meeting starts.",
+        "example_es": "Deberías suavizar tus críticas antes de que empiece la reunión."
+      }
+    ],
+    "formal": "moderate",
+    "note_es": "No confundir con 'turn down' (rechazar o bajar el volumen); 'tone down' se refiere específicamente a la intensidad de un mensaje o actitud."
+  }
+}

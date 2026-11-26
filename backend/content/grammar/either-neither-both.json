@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "either-neither-both",
+  "level": "B1",
+  "title": "Either, neither and both",
+  "categories": [
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 1 and en card 3: 'Either ... fits/is perfect' also possible -> added context forcing neither; en card 3 hint was the answer -> (either/neither); en card 1 front had 'plays' but back 'play' and hint was the answer -> front 'play', hint (both/either); en explanation 'often followed by of the' -> singular noun or of + plural; translation 'cualquiera de los dos lados'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Estas palabras se utilizan para hablar de dos personas o cosas y comparar sus situaciones.",
+      "explanation_md": "Usamos *both*, *either* y *neither* cuando hablamos de dos elementos. \n\n- **Both** (ambos/las dos): Se usa para incluir a los dos elementos. *Both my parents are teachers.*\n- **Either** (uno u otro): Se usa para elegir entre dos opciones. *You can have either tea or coffee.*\n- **Neither** (ni uno ni otro): Es la forma negativa de *either*. *Neither of them is ready.*\n\n| Palabra | Significado | Uso |\n| :--- | :--- | :--- |\n| Both | Ambos | Afirmativo |\n| Either | Cualquiera de los dos | Afirmativo/Negativo |\n| Neither | Ninguno de los dos | Negativo |\n\nUn error común es olvidar que *neither* ya tiene un sentido negativo. En español solemos usar la doble negación (\"no me gusta ninguno\"), pero en inglés no puedes decir \"I don't like neither\". Debes usar *either* con un verbo negativo o *neither* con un verbo afirmativo. Recuerda que *both* siempre requiere un verbo en plural, mientras que *either* y *neither* suelen ir seguidos de un verbo en singular cuando se refieren a cada elemento por separado.",
+      "examples": [
+        {
+          "en": "Both of my sisters live in London.",
+          "es": "Mis dos hermanas viven en Londres."
+        },
+        {
+          "en": "You can park on either side of the street.",
+          "es": "Puedes aparcar a cualquiera de los dos lados de la calle."
+        },
+        {
+          "en": "Neither answer is correct.",
+          "es": "Ninguna de las dos respuestas es correcta."
+        },
+        {
+          "en": "I like both movies.",
+          "es": "Me gustan las dos películas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I don't like neither of them.",
+          "right": "I don't like either of them.",
+          "why": "En inglés no se permite la doble negación; si el verbo es negativo, debes usar either."
+        },
+        {
+          "wrong": "Both of them is here.",
+          "right": "Both of them are here.",
+          "why": "La palabra both siempre requiere que el verbo esté en plural."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ of the two shirts fits me, so I need a bigger size. (neither/either)",
+          "back": "Neither of the two shirts fits me, so I need a bigger size."
+        },
+        {
+          "front": "You can choose _____ red or blue. (either/both)",
+          "back": "You can choose either red or blue."
+        },
+        {
+          "front": "_____ my brother and I are going to the party. (both/neither)",
+          "back": "Both my brother and I are going to the party."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use either, neither, and both to talk about two people or things.",
+      "explanation_md": "We use **both**, **either**, and **neither** when talking about two items or people. \n\n| Word | Meaning | Usage |\n| :--- | :--- | :--- |\n| **Both** | The two of them | Positive sentences |\n| **Either** | One or the other | Positive or negative choices |\n| **Neither** | Not one and not the other | Negative sentences |\n\nUse **both** to include two things: *Both my parents are teachers.* Use **either** when you have a choice between two options: *You can have either tea or coffee.* Use **neither** to say that two things are not true: *Neither of them speaks French.* \n\nSpanish speakers often make mistakes because Spanish uses double negatives (e.g., *No quiero ninguno*). In English, we use **neither** (which is already negative) with a positive verb. If you use a negative verb, you must use **either** instead. Remember that **neither** and **either** are followed by a singular noun (*neither answer*) or by *of* + the/these/my + plural noun (*neither of the answers*).",
+      "examples": [
+        {
+          "en": "Both of my sisters live in London.",
+          "es": "Mis dos hermanas viven en Londres."
+        },
+        {
+          "en": "You can park on either side of the street.",
+          "es": "Puedes aparcar en cualquiera de los dos lados de la calle."
+        },
+        {
+          "en": "Neither of the students knew the answer.",
+          "es": "Ninguno de los estudiantes sabía la respuesta."
+        },
+        {
+          "en": "I don't like either of these movies.",
+          "es": "No me gusta ninguna de estas películas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I don't like neither of them.",
+          "right": "I don't like either of them.",
+          "why": "English does not allow double negatives; since the verb is negative, you must use either."
+        },
+        {
+          "wrong": "Both of them is coming.",
+          "right": "Both of them are coming.",
+          "why": "Both always refers to two things, so it requires a plural verb."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ of my brothers play the guitar. (both/either)",
+          "back": "Both of my brothers play the guitar."
+        },
+        {
+          "front": "I don't want _____ of these shirts. (either/neither)",
+          "back": "I don't want either of these shirts."
+        },
+        {
+          "front": "_____ of the two options is perfect for me, so I'll keep looking. (either/neither)",
+          "back": "Neither of the two options is perfect for me, so I'll keep looking."
+        }
+      ]
+    }
+  }
+}

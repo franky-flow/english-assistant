@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "keep-up-with",
+  "level": "B1",
+  "title": "keep up with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mantener el ritmo de",
+      "estar al día con",
+      "seguir el paso a"
+    ],
+    "meanings": [
+      {
+        "definition": "Move or progress at the same speed as someone or something else.",
+        "spanish": "mantener el ritmo de",
+        "pattern": "keep up with sb/sth",
+        "separable": false,
+        "example": "I had to run to keep up with my brother.",
+        "example_es": "Tuve que correr para mantener el ritmo de mi hermano."
+      },
+      {
+        "definition": "Have or learn all the latest information about something.",
+        "spanish": "estar al día con",
+        "pattern": "keep up with sth",
+        "separable": false,
+        "example": "It is hard to keep up with the latest news.",
+        "example_es": "Es difícil estar al día con las últimas noticias."
+      }
+    ],
+    "formal": "maintain pace with",
+    "note_es": "No se puede separar el verbo de la partícula; siempre van juntos."
+  }
+}

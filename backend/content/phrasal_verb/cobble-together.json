@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cobble-together",
+  "level": "C1",
+  "title": "cobble together",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apañar",
+      "improvisar",
+      "montar a toda prisa"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something quickly and roughly from whatever materials are available.",
+        "spanish": "apañar algo rápidamente",
+        "pattern": "cobble sth together",
+        "separable": true,
+        "example": "We had to cobble together a meal from the leftovers in the fridge.",
+        "example_es": "Tuvimos que apañar una comida con las sobras de la nevera."
+      }
+    ],
+    "formal": "improvise",
+    "note_es": "No confundir con 'cobble' (adoquinar); esta expresión siempre implica falta de planificación o recursos adecuados."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-off",
+  "level": "A2",
+  "title": "turn off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apagar",
+      "desconectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop a machine or light from working.",
+        "spanish": "apagar",
+        "pattern": "turn sth off",
+        "separable": true,
+        "example": "Please turn off the lights before you leave.",
+        "example_es": "Por favor, apaga las luces antes de salir."
+      }
+    ],
+    "formal": "switch off",
+    "note_es": "Recuerda que es un verbo separable: puedes decir 'turn off the light' o 'turn the light off'."
+  }
+}

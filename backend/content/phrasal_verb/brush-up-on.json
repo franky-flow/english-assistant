@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "brush-up-on",
+  "level": "B2",
+  "title": "brush up on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es claimed omitting 'on' is an error; 'brush up my French' is correct (esp. BrE). Rewrote note"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repasar",
+      "mejorar",
+      "refrescar"
+    ],
+    "meanings": [
+      {
+        "definition": "To improve your knowledge or skill in something you have not used for a while.",
+        "spanish": "repasar o mejorar conocimientos",
+        "pattern": "brush up on sth",
+        "separable": false,
+        "example": "I need to brush up on my French before the trip to Paris.",
+        "example_es": "Necesito repasar mi francés antes del viaje a París."
+      }
+    ],
+    "formal": "refresh",
+    "note_es": "También se dice sin \"on\" (\"brush up my French\"), sobre todo en inglés británico."
+  }
+}

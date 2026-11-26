@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "run-out-of",
+  "level": "B1",
+  "title": "run out of",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "quedarse sin",
+      "agotarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To have no more of something left.",
+        "spanish": "quedarse sin algo",
+        "pattern": "run out of sth",
+        "separable": false,
+        "example": "We have run out of milk, so I need to go to the shop.",
+        "example_es": "Nos hemos quedado sin leche, así que tengo que ir a la tienda."
+      }
+    ],
+    "formal": "exhaust",
+    "note_es": "Es un verbo inseparable; no se puede decir 'run out milk of'. Recuerda incluir siempre la preposición 'of'."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "set-up",
+  "level": "B1",
+  "title": "set up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: put up does not mean tolerate (that is put up with); corrected"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "instalar",
+      "organizar",
+      "montar"
+    ],
+    "meanings": [
+      {
+        "definition": "To prepare equipment or software so it is ready to be used.",
+        "spanish": "instalar o configurar",
+        "pattern": "set sth up",
+        "separable": true,
+        "example": "I need help to set up my new computer.",
+        "example_es": "Necesito ayuda para instalar mi computadora nueva."
+      },
+      {
+        "definition": "To start a business, organization, or system.",
+        "spanish": "fundar o establecer",
+        "pattern": "set sth up",
+        "separable": true,
+        "example": "They decided to set up a new charity.",
+        "example_es": "Decidieron fundar una nueva organización benéfica."
+      },
+      {
+        "definition": "To arrange or organize an event or a meeting.",
+        "spanish": "organizar o concertar",
+        "pattern": "set sth up",
+        "separable": true,
+        "example": "Can we set up a meeting for next Monday?",
+        "example_es": "¿Podemos concertar una reunión para el próximo lunes?"
+      }
+    ],
+    "formal": "establish",
+    "note_es": "No confundas 'set up' con 'put up'; 'set up' implica preparación o montaje, mientras que 'put up' suele significar colgar algo, levantar algo o alojar a alguien ('tolerar' es 'put up with')."
+  }
+}

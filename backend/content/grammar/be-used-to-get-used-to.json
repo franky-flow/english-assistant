@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "be-used-to-get-used-to",
+  "level": "B2",
+  "title": "Be used to and get used to",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 1: blank also covered 'used' and tense was open -> 'I _____ the heat in this city now. (be used to)'; es explanation example 'I am used to work' (valid with work as noun) -> 'I am used to live here'; en card 2 hint '(be)' -> '(be used to)'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo expresar hábitos y procesos de adaptación utilizando be used to y get used to.",
+      "explanation_md": "En inglés, usamos estas estructuras para hablar de costumbres. Es fundamental no confundirlas con *used to* (para hábitos pasados). \n\n* **Be used to + gerundio/sustantivo**: Indica que algo te resulta familiar o normal. Significa estar acostumbrado a algo. \n* **Get used to + gerundio/sustantivo**: Indica el proceso de adaptación. Significa acostumbrarse a algo. \n\n| Estructura | Significado | Ejemplo |\n| :--- | :--- | :--- |\n| Be used to | Estado (familiaridad) | *I am used to the cold.* |\n| Get used to | Proceso (cambio) | *I am getting used to the cold.* |\n\nEl error más común para los hispanohablantes es intentar traducir literalmente o usar el infinitivo después de estas expresiones. Recuerda siempre que, tras *to*, debes usar un sustantivo o un verbo terminado en *-ing*. Nunca uses el infinitivo (ej. *I am used to live here* es incorrecto).",
+      "examples": [
+        {
+          "en": "I am used to waking up early.",
+          "es": "Estoy acostumbrado a levantarme temprano."
+        },
+        {
+          "en": "She is getting used to her new job.",
+          "es": "Ella se está acostumbrando a su nuevo trabajo."
+        },
+        {
+          "en": "They weren't used to the spicy food.",
+          "es": "Ellos no estaban acostumbrados a la comida picante."
+        },
+        {
+          "en": "You will get used to driving on the left.",
+          "es": "Te acostumbrarás a conducir por la izquierda."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am used to live in London.",
+          "right": "I am used to living in London.",
+          "why": "Después de be used to siempre debe ir un sustantivo o un verbo en gerundio (-ing), nunca el infinitivo."
+        },
+        {
+          "wrong": "I am get used to the noise.",
+          "right": "I am getting used to the noise.",
+          "why": "Para indicar el proceso de adaptación, debes conjugar el verbo get en el tiempo verbal correspondiente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ the heat in this city now. (be used to)",
+          "back": "I am used to the heat in this city now."
+        },
+        {
+          "front": "It took me a while, but I finally _____ to working from home. (get used to - past tense)",
+          "back": "It took me a while, but I finally got used to working from home."
+        },
+        {
+          "front": "She is _____ to speaking in public. (get used to - present continuous)",
+          "back": "She is getting used to speaking in public."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use be used to and get used to to describe habits and the process of adaptation.",
+      "explanation_md": "We use **be used to** to describe a state or habit that is already familiar to you. It means you are accustomed to something. We use **get used to** to describe the process of becoming familiar with a new situation. \n\n| Structure | Meaning |\n| :--- | :--- |\n| Be used to + noun/gerund | To be accustomed to something |\n| Get used to + noun/gerund | To become accustomed to something |\n\nCrucially, both expressions are followed by a noun or a gerund (-ing form), never a bare infinitive. Spanish speakers often confuse these with the structure 'used to' (for past habits), which is followed by an infinitive. Remember: if you see 'be' or 'get' before 'used to', you must use the -ing form. For example, *I am used to waking up early* means it is normal for me now, whereas *I am getting used to waking up early* means I am currently in the process of adapting to this new routine.",
+      "examples": [
+        {
+          "en": "I am used to the cold weather in London.",
+          "es": "Estoy acostumbrado al clima frío de Londres."
+        },
+        {
+          "en": "She is getting used to her new job responsibilities.",
+          "es": "Ella se está acostumbrando a sus nuevas responsabilidades laborales."
+        },
+        {
+          "en": "They are used to driving on the left side of the road.",
+          "es": "Ellos están acostumbrados a conducir por el lado izquierdo de la carretera."
+        },
+        {
+          "en": "It took me a while, but I finally got used to living alone.",
+          "es": "Me tomó un tiempo, pero finalmente me acostumbré a vivir solo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am used to wake up early.",
+          "right": "I am used to waking up early.",
+          "why": "After be used to, you must use a gerund (-ing) or a noun, not the base form of the verb."
+        },
+        {
+          "wrong": "I am used to live in a big city.",
+          "right": "I am used to living in a big city.",
+          "why": "The structure requires the -ing form because 'to' acts as a preposition here, not as part of an infinitive."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It is difficult, but I am _____ to the noise. (get)",
+          "back": "It is difficult, but I am getting used to the noise."
+        },
+        {
+          "front": "He is _____ to working night shifts. (be used to)",
+          "back": "He is used to working night shifts."
+        },
+        {
+          "front": "I finally _____ used to the new software yesterday. (get)",
+          "back": "I finally got used to the new software yesterday."
+        }
+      ]
+    }
+  }
+}

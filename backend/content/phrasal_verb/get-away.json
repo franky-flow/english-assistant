@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-away",
+  "level": "B1",
+  "title": "get away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2: 'irnos de vacaciones' -> 'escaparnos'; note_es: get away with = salirse con la suya, not only crimes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "escapar",
+      "irse de vacaciones",
+      "huir"
+    ],
+    "meanings": [
+      {
+        "definition": "To escape from a person or a place.",
+        "spanish": "escapar",
+        "pattern": "get away",
+        "separable": false,
+        "example": "The thief managed to get away before the police arrived.",
+        "example_es": "El ladrón logró escapar antes de que llegara la policía."
+      },
+      {
+        "definition": "To go somewhere for a short holiday or rest.",
+        "spanish": "irse de vacaciones",
+        "pattern": "get away",
+        "separable": false,
+        "example": "We are planning to get away for the weekend.",
+        "example_es": "Estamos pensando en escaparnos el fin de semana."
+      }
+    ],
+    "formal": "escape",
+    "note_es": "No confundas 'get away' con 'get away with', que significa salirse con la suya (hacer algo malo sin recibir castigo)."
+  }
+}

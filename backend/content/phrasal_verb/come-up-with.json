@@ -7,44 +7,44 @@
     "collocation"
   ],
   "generated": {
-    "model": "gemma4-ea",
-    "profile": "local",
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
     "prompt_version": "2",
-    "date": "2026-11-18"
-  },
-  "data": {
-    "spanish": [
-      "idear",
-      "proponer",
-      "pensar en"
-    ],
-    "meanings": [
-      {
-        "definition": "to think of a new idea or plan.",
-        "spanish": "idear",
-        "pattern": "sb comes up with sth",
-        "separable": true,
-        "example": "She came up with a brilliant idea for the project.",
-        "example_es": "Ella ideó una idea brillante para el proyecto."
-      },
-      {
-        "definition": "to produce or create something new.",
-        "spanish": "crear",
-        "pattern": "sb comes up with sth",
-        "separable": true,
-        "example": "The team came up with a new marketing strategy.",
-        "example_es": "El equipo ideó una nueva estrategia de marketing."
-      }
-    ],
-    "formal": "devise",
-    "note_es": "Recuerda que 'come up with' es separable, puedes poner el objeto entre el verbo y la partícula."
+    "date": "2026-11-26"
   },
   "review": {
     "status": "approved",
     "by": "claude",
-    "date": "2026-11-19",
+    "date": "2026-11-26",
     "notes": [
-      "Read every field on 2026-11-18"
+      "Reviewed, no changes"
     ]
+  },
+  "data": {
+    "spanish": [
+      "ocurrírsele",
+      "idear",
+      "inventar"
+    ],
+    "meanings": [
+      {
+        "definition": "To think of an idea, plan, or solution to a problem.",
+        "spanish": "ocurrírsele una idea o solución",
+        "pattern": "come up with sth",
+        "separable": false,
+        "example": "She came up with a great idea for the party.",
+        "example_es": "Se le ocurrió una idea genial para la fiesta."
+      },
+      {
+        "definition": "To produce or provide an amount of money when needed.",
+        "spanish": "conseguir dinero",
+        "pattern": "come up with sth",
+        "separable": false,
+        "example": "I need to come up with five hundred dollars by tomorrow.",
+        "example_es": "Necesito conseguir quinientos dólares para mañana."
+      }
+    ],
+    "formal": "propose",
+    "note_es": "Es un verbo inseparable; nunca pongas el objeto entre 'come' y 'up'."
   }
 }

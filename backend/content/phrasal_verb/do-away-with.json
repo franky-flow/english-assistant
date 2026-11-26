@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "do-away-with",
+  "level": "B2",
+  "title": "do away with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "eliminar",
+      "suprimir",
+      "acabar con"
+    ],
+    "meanings": [
+      {
+        "definition": "To get rid of something or stop using it.",
+        "spanish": "eliminar o suprimir algo",
+        "pattern": "do away with sth",
+        "separable": false,
+        "example": "The company decided to do away with the old filing system.",
+        "example_es": "La empresa decidió eliminar el antiguo sistema de archivos."
+      },
+      {
+        "definition": "To kill or murder someone.",
+        "spanish": "acabar con alguien",
+        "pattern": "do away with sb",
+        "separable": false,
+        "example": "The villain planned to do away with his rival.",
+        "example_es": "El villano planeaba acabar con su rival."
+      }
+    ],
+    "formal": "abolish",
+    "note_es": "Es un verbo inseparable; nunca pongas el objeto entre 'do' y 'away'."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "lay-lie",
+  "level": "B2",
+  "title": "lay / lie",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "lay",
+    "lie"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que lay requiere un objeto directo, mientras que lie es un verbo intransitivo que describe la posición de alguien o algo.",
+      "explanation_md": "La confusión entre *lay* y *lie* es muy común porque en español usamos el verbo 'poner' o 'acostarse' de forma distinta. La regla de oro es: *lay* significa 'poner algo en una superficie' y siempre necesita un objeto (¿qué pones?). Por ejemplo: *I lay the book on the table*. En cambio, *lie* significa 'tumbarse' o 'estar en posición horizontal' y no lleva objeto. Por ejemplo: *I lie on the bed*. El problema aumenta con el pasado: el pasado de *lie* es *lay*, lo cual confunde a muchos estudiantes. Recuerda: si puedes reemplazar el verbo por 'colocar', usa *lay*. Si te refieres a descansar o estar en una posición, usa *lie*.",
+      "examples": [
+        {
+          "word": "lay",
+          "en": "Please lay the documents on my desk.",
+          "es": "Por favor, coloca los documentos en mi escritorio."
+        },
+        {
+          "word": "lay",
+          "en": "She will lay the baby in the crib.",
+          "es": "Ella pondrá al bebé en la cuna."
+        },
+        {
+          "word": "lie",
+          "en": "I want to lie down for a few minutes.",
+          "es": "Quiero tumbarme unos minutos."
+        },
+        {
+          "word": "lie",
+          "en": "The cat likes to lie in the sun.",
+          "es": "Al gato le gusta tumbarse al sol."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to lay on the sofa.",
+          "right": "I am going to lie on the sofa.",
+          "why": "No estás colocando un objeto, sino que tú mismo te vas a tumbar, por lo que necesitas el verbo intransitivo lie."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am so tired that I need to _____ down for a while. (lay/lie)",
+          "back": "I am so tired that I need to lie down for a while."
+        },
+        {
+          "front": "Could you _____ the plates on the table for dinner? (lay/lie)",
+          "back": "Could you lay the plates on the table for dinner?"
+        },
+        {
+          "front": "The dog likes to _____ on the rug when it is cold outside. (lay/lie)",
+          "back": "The dog likes to lie on the rug when it is cold outside."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The main difference is that lay requires a direct object to receive the action, while lie describes a subject resting or reclining without an object.",
+      "explanation_md": "The confusion between **lay** and **lie** is common because Spanish speakers often use the verb *acostar* or *tumbar* for both concepts. In English, **lay** is a transitive verb, meaning it must have a direct object (you lay *something* down). Its past tense is *laid*. Conversely, **lie** is an intransitive verb, meaning it does not take an object (you simply lie down). Its past tense is *lay*, which causes significant confusion. Remember: if you can replace the verb with 'put' or 'place', use **lay**. If you are talking about a person or thing resting in a horizontal position, use **lie**.",
+      "examples": [
+        {
+          "word": "lay",
+          "en": "Please lay the documents on my desk.",
+          "es": "Por favor, pon los documentos en mi escritorio."
+        },
+        {
+          "word": "lay",
+          "en": "She laid the baby in the crib gently.",
+          "es": "Ella acostó al bebé en la cuna suavemente."
+        },
+        {
+          "word": "lie",
+          "en": "I am tired, so I am going to lie down for a while.",
+          "es": "Estoy cansado, así que voy a tumbarme un rato."
+        },
+        {
+          "word": "lie",
+          "en": "The cat likes to lie in the sun all afternoon.",
+          "es": "Al gato le gusta tumbarse al sol toda la tarde."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to lay on the sofa.",
+          "right": "I am going to lie on the sofa.",
+          "why": "You are not placing an object on the sofa, so you must use the intransitive verb lie."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ my book on the table before I leave. (lay/lie)",
+          "back": "I need to lay my book on the table before I leave."
+        },
+        {
+          "front": "After a long day at work, I just want to _____ down and sleep. (lay/lie)",
+          "back": "After a long day at work, I just want to lie down and sleep."
+        },
+        {
+          "front": "Can you _____ the carpet flat on the floor? (lay/lie)",
+          "back": "Can you lay the carpet flat on the floor?"
+        }
+      ]
+    }
+  }
+}

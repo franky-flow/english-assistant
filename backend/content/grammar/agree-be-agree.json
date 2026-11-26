@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "agree-be-agree",
+  "level": "A2",
+  "title": "\"I agree\", not \"I am agree\"",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "agree is stative, not an 'action verb': reworded es/en explanation and es mistake 'why' to 'verb, not adjective' (analogy now like/want); added 'present simple' to hints of 4 cards (agreed was also possible)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta lección explica por qué usamos el verbo agree en lugar de una estructura con el verbo to be.",
+      "explanation_md": "En español, solemos decir \"estoy de acuerdo\", lo que nos hace pensar que en inglés debemos usar el verbo *to be* (I am agree). Sin embargo, esto es un error común. En inglés, **agree** es un verbo, no un adjetivo. Por lo tanto, no necesitas el verbo *am*, *is* o *are*. Simplemente usa el sujeto seguido de *agree*.\n\n| Estructura | Ejemplo |\n| :--- | :--- |\n| Sujeto + agree | *I agree with you.* |\n| Sujeto + don't + agree | *They don't agree.* |\n\nRecuerda que en inglés, cuando quieres expresar que compartes la opinión de alguien, el verbo *agree* ya contiene el significado de \"estar de acuerdo\". Si añades *am*, la frase pierde sentido gramatical. Úsalo igual que otros verbos como *like* o *want*: no dirías \"I am like\", así que tampoco digas \"I am agree\".",
+      "examples": [
+        {
+          "en": "I agree with your opinion.",
+          "es": "Estoy de acuerdo con tu opinión."
+        },
+        {
+          "en": "We agree on the plan.",
+          "es": "Estamos de acuerdo con el plan."
+        },
+        {
+          "en": "She doesn't agree with him.",
+          "es": "Ella no está de acuerdo con él."
+        },
+        {
+          "en": "Do you agree with me?",
+          "es": "¿Estás de acuerdo conmigo?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am agree with you.",
+          "right": "I agree with you.",
+          "why": "Agree es un verbo (no un adjetivo) y no necesita el verbo to be."
+        },
+        {
+          "wrong": "Are you agree?",
+          "right": "Do you agree?",
+          "why": "Al ser un verbo normal, necesitamos el auxiliar do para hacer preguntas."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ with you completely. (agree, present simple)",
+          "back": "I agree with you completely."
+        },
+        {
+          "front": "_____ you agree with the new rules? (do/are)",
+          "back": "Do you agree with the new rules?"
+        },
+        {
+          "front": "He _____ not agree with my decision. (do/does)",
+          "back": "He does not agree with my decision."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains why we use the verb agree instead of the verb to be when expressing agreement.",
+      "explanation_md": "In English, the word **agree** is a verb, not an adjective. In Spanish, you might say *estoy de acuerdo*, which uses the verb *estar* (to be). However, in English, you must never use the verb *to be* with *agree*. You simply use the verb *agree* by itself.\n\n| Subject | Correct Form |\n| :--- | :--- |\n| I / You / We / They | I agree |\n| He / She / It | He agrees |\n\nWhen you want to say you have the same opinion as someone else, use *I agree*. If you want to say the opposite, use *I disagree*. Remember that *agree* already contains the meaning of *estar de acuerdo*, so adding *am* is grammatically incorrect. Think of *agree* as an ordinary verb, just like *like* or *want*. You would not say *I am like*, so do not say *I am agree*.",
+      "examples": [
+        {
+          "en": "I agree with you.",
+          "es": "Estoy de acuerdo contigo."
+        },
+        {
+          "en": "She agrees that the movie was long.",
+          "es": "Ella está de acuerdo en que la película fue larga."
+        },
+        {
+          "en": "We agree on the plan.",
+          "es": "Estamos de acuerdo con el plan."
+        },
+        {
+          "en": "They do not agree with the decision.",
+          "es": "Ellos no están de acuerdo con la decisión."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am agree with you.",
+          "right": "I agree with you.",
+          "why": "Agree is a verb, so you do not need the verb to be."
+        },
+        {
+          "wrong": "She is not agree.",
+          "right": "She does not agree.",
+          "why": "You must use the auxiliary verb do/does to make the negative form of agree."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ with your opinion. (agree, present simple)",
+          "back": "I agree with your opinion."
+        },
+        {
+          "front": "He _____ that we need more time. (agree, present simple)",
+          "back": "He agrees that we need more time."
+        },
+        {
+          "front": "They _____ with the new rules. (not/agree, present simple)",
+          "back": "They do not agree with the new rules."
+        }
+      ]
+    }
+  }
+}

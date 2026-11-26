@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bear-with",
+  "level": "C1",
+  "title": "bear with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'tolerate' -> null (not an equivalent of 'be patient with')"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tener paciencia con",
+      "esperar un momento"
+    ],
+    "meanings": [
+      {
+        "definition": "To be patient while someone finishes what they are doing or saying.",
+        "spanish": "tener paciencia con alguien",
+        "pattern": "bear with sb",
+        "separable": false,
+        "example": "Please bear with me while I find the correct file.",
+        "example_es": "Por favor, ten paciencia conmigo mientras busco el archivo correcto."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundir con 'bear' (soportar/aguantar) en otros contextos; aquí implica específicamente pedir paciencia ante una espera."
+  }
+}

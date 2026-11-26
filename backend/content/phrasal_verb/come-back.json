@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-back",
+  "level": "A2",
+  "title": "come back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Example 'What time will you come back home?' -> 'What time are you coming back?' / '¿A qué hora vuelves?'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "volver",
+      "regresar"
+    ],
+    "meanings": [
+      {
+        "definition": "To return to a place where you were before.",
+        "spanish": "volver a un lugar",
+        "pattern": "come back",
+        "separable": false,
+        "example": "What time are you coming back?",
+        "example_es": "¿A qué hora vuelves?"
+      }
+    ],
+    "formal": "return",
+    "note_es": "No confundas 'come back' con 'go back'; usa 'come back' cuando te refieres al lugar donde estás ahora."
+  }
+}

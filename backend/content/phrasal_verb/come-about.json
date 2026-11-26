@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-about",
+  "level": "B2",
+  "title": "come about",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Definition dropped incorrect 'especially by chance'; example_es '¿Cómo sucedió esta situación?' -> '¿Cómo se llegó a esta situación?'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "suceder",
+      "ocurrir",
+      "tener lugar"
+    ],
+    "meanings": [
+      {
+        "definition": "To happen, especially in a way that needs explaining.",
+        "spanish": "suceder o ocurrir",
+        "pattern": "come about",
+        "separable": false,
+        "example": "How did this situation come about?",
+        "example_es": "¿Cómo se llegó a esta situación?"
+      }
+    ],
+    "formal": "happen",
+    "note_es": "No confundir con 'bring about', que significa causar algo; 'come about' es intransitivo y no lleva objeto."
+  }
+}

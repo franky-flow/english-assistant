@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "customer-client",
+  "level": "B1",
+  "title": "customer / client",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "customer",
+    "client"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en explanation 'a client is ... such as a lawyer' -> 'for example from a lawyer'; es card 2 ambiguous 'his taxes' fixed; es ex 4 translation 'provee' -> 'ofrece ... a todos sus clientes'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que customer se usa para compras puntuales en tiendas, mientras que client se refiere a relaciones profesionales a largo plazo.",
+      "explanation_md": "En español, usamos la palabra 'cliente' para casi todo, lo que causa confusión al elegir entre *customer* y *client*. Usamos **customer** cuando alguien compra un producto o servicio en una tienda o supermercado; es una transacción comercial simple. Por otro lado, usamos **client** cuando existe una relación profesional continua, como con un abogado, un consultor o un arquitecto, donde hay un asesoramiento personalizado. Si vas a comprar pan, eres un *customer*. Si pagas a un experto para que gestione tus impuestos cada año, eres un *client*.",
+      "examples": [
+        {
+          "word": "customer",
+          "en": "The shop assistant was very helpful to the customer.",
+          "es": "El dependiente fue muy servicial con el cliente."
+        },
+        {
+          "word": "customer",
+          "en": "We have many customers waiting at the checkout.",
+          "es": "Tenemos muchos clientes esperando en la caja."
+        },
+        {
+          "word": "client",
+          "en": "The lawyer met with his client to discuss the case.",
+          "es": "El abogado se reunió con su cliente para discutir el caso."
+        },
+        {
+          "word": "client",
+          "en": "Our agency provides marketing services to every client.",
+          "es": "Nuestra agencia ofrece servicios de marketing a todos sus clientes."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am a client of this supermarket.",
+          "right": "I am a customer of this supermarket.",
+          "why": "En un supermercado realizas compras rápidas, no recibes asesoramiento profesional."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The cashier smiled at the _____ who was buying bread. (customer/client)",
+          "back": "The cashier smiled at the customer who was buying bread."
+        },
+        {
+          "front": "My accountant has a meeting with a _____ to help her with her taxes for next year. (customer/client)",
+          "back": "My accountant has a meeting with a client to help her with her taxes for next year."
+        },
+        {
+          "front": "The store was full of _____ looking for discounts during the sale. (customers/clients)",
+          "back": "The store was full of customers looking for discounts during the sale."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Customer refers to someone buying goods, while client refers to someone receiving professional services.",
+      "explanation_md": "In English, the difference between **customer** and **client** depends on the nature of the relationship. A **customer** is someone who buys goods or products from a shop or business, often in a one-time transaction. Think of a person buying groceries or clothes. A **client** is someone who receives professional advice or services over a longer period, for example from a lawyer, an accountant, or a consultant. Spanish speakers often confuse these because the word 'cliente' is used for both concepts in Spanish. To choose the right word, ask yourself: am I selling a physical product (customer) or providing a specialized service (client)?",
+      "examples": [
+        {
+          "word": "customer",
+          "en": "The shop assistant helped the customer find the right size.",
+          "es": "El dependiente ayudó al cliente a encontrar la talla correcta."
+        },
+        {
+          "word": "customer",
+          "en": "We have many customers waiting in line to buy the new phone.",
+          "es": "Tenemos muchos clientes esperando en la fila para comprar el nuevo teléfono."
+        },
+        {
+          "word": "client",
+          "en": "The lawyer met with her client to discuss the court case.",
+          "es": "La abogada se reunió con su cliente para discutir el caso judicial."
+        },
+        {
+          "word": "client",
+          "en": "Our advertising agency has a new client who needs a marketing strategy.",
+          "es": "Nuestra agencia de publicidad tiene un nuevo cliente que necesita una estrategia de marketing."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am a customer of my accountant.",
+          "right": "I am a client of my accountant.",
+          "why": "Accountants provide professional services, so they have clients, not customers."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The supermarket is very busy today because every _____ wants to buy fresh bread. (customer/client)",
+          "back": "The supermarket is very busy today because every customer wants to buy fresh bread."
+        },
+        {
+          "front": "The architect spent all morning designing a house for his new _____. (customer/client)",
+          "back": "The architect spent all morning designing a house for his new client."
+        },
+        {
+          "front": "She works at a clothing store and she always tries to be polite to every _____. (customer/client)",
+          "back": "She works at a clothing store and she always tries to be polite to every customer."
+        }
+      ]
+    }
+  }
+}

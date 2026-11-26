@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "tie-up",
+  "level": "B2",
+  "title": "tie up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 3: example 'before the deal' -> 'before we sign the deal'; es -> 'atar algunos cabos sueltos'; spanish -> 'concluir, ultimar'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "atar",
+      "ocupar",
+      "finalizar"
+    ],
+    "meanings": [
+      {
+        "definition": "To fasten something securely with rope or string.",
+        "spanish": "atar",
+        "pattern": "tie sth up",
+        "separable": true,
+        "example": "Please tie up your dog before entering the shop.",
+        "example_es": "Por favor, ata a tu perro antes de entrar en la tienda."
+      },
+      {
+        "definition": "To be busy so that you cannot do other things.",
+        "spanish": "estar ocupado",
+        "pattern": "be tied up",
+        "separable": false,
+        "example": "I am tied up in a meeting until five o'clock.",
+        "example_es": "Estoy ocupado en una reunión hasta las cinco."
+      },
+      {
+        "definition": "To finish the final details of a task or agreement.",
+        "spanish": "concluir, ultimar",
+        "pattern": "tie sth up",
+        "separable": true,
+        "example": "We need to tie up a few loose ends before we sign the deal.",
+        "example_es": "Necesitamos atar algunos cabos sueltos antes de firmar el acuerdo."
+      }
+    ],
+    "formal": "fasten, occupy, conclude",
+    "note_es": "No confundas 'tie up' (atar) con 'tie' a secas; 'tie up' implica asegurar algo firmemente o dejarlo inmovilizado."
+  }
+}

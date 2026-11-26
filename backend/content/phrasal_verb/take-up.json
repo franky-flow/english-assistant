@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-up",
+  "level": "B1",
+  "title": "take up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 1 (hobby): pattern 'take up sth' -> 'take sth up', separable -> true (take it up); formal commence -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "empezar (una actividad)",
+      "ocupar (espacio o tiempo)"
+    ],
+    "meanings": [
+      {
+        "definition": "To start doing a new hobby, sport, or activity.",
+        "spanish": "empezar una actividad o afición",
+        "pattern": "take sth up",
+        "separable": true,
+        "example": "I decided to take up tennis last summer.",
+        "example_es": "Decidí empezar a jugar al tenis el verano pasado."
+      },
+      {
+        "definition": "To fill a certain amount of space or time.",
+        "spanish": "ocupar espacio o tiempo",
+        "pattern": "take up sth",
+        "separable": false,
+        "example": "This old desk takes up too much room.",
+        "example_es": "Este escritorio viejo ocupa demasiado espacio."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'take up' con 'start'; 'take up' se usa específicamente para hobbies o actividades que se mantienen en el tiempo."
+  }
+}

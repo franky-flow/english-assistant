@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "see-off",
+  "level": "B1",
+  "title": "see off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Definition: 'Go to' -> 'To go to'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "despedir",
+      "ir a despedir"
+    ],
+    "meanings": [
+      {
+        "definition": "To go to a place to say goodbye to someone who is leaving.",
+        "spanish": "ir a despedir a alguien",
+        "pattern": "see sb off",
+        "separable": true,
+        "example": "We went to the airport to see them off.",
+        "example_es": "Fuimos al aeropuerto a despedirlos."
+      }
+    ],
+    "formal": "bid farewell",
+    "note_es": "No confundas 'see off' con 'say goodbye'; 'see off' implica ir físicamente al lugar de partida."
+  }
+}

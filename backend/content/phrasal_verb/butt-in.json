@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "butt-in",
+  "level": "C1",
+  "title": "butt in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "interrumpir",
+      "meterse en una conversación"
+    ],
+    "meanings": [
+      {
+        "definition": "To interrupt a conversation or activity rudely.",
+        "spanish": "interrumpir una conversación",
+        "pattern": "butt in",
+        "separable": false,
+        "example": "Please don't butt in while I am speaking to your father.",
+        "example_es": "Por favor, no me interrumpas mientras hablo con tu padre."
+      }
+    ],
+    "formal": "interrupt",
+    "note_es": "Es un verbo intransitivo, por lo que nunca lleva un objeto directo detrás."
+  }
+}

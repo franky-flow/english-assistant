@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "gloss-over",
+  "level": "C1",
+  "title": "gloss over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pasar por alto",
+      "minimizar",
+      "tratar superficialmente"
+    ],
+    "meanings": [
+      {
+        "definition": "To avoid dealing with a difficult subject or to treat it briefly.",
+        "spanish": "pasar por alto un tema difícil",
+        "pattern": "gloss over sth",
+        "separable": false,
+        "example": "The report glossed over the company's financial losses.",
+        "example_es": "El informe pasó por alto las pérdidas financieras de la empresa."
+      }
+    ],
+    "formal": "downplay",
+    "note_es": "No confundir con 'overlook', que significa no notar algo por descuido; 'gloss over' implica una intención deliberada de ocultar o minimizar."
+  }
+}

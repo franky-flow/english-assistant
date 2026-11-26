@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "let-in",
+  "level": "B1",
+  "title": "let in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dejar entrar",
+      "permitir el acceso"
+    ],
+    "meanings": [
+      {
+        "definition": "To allow someone or something to enter a place.",
+        "spanish": "dejar entrar a alguien o algo",
+        "pattern": "let sb/sth in",
+        "separable": true,
+        "example": "Please let the cat in before it starts raining.",
+        "example_es": "Por favor, deja entrar al gato antes de que empiece a llover."
+      }
+    ],
+    "formal": "admit",
+    "note_es": "Recuerda que 'let' es un verbo irregular y su pasado sigue siendo 'let'."
+  }
+}

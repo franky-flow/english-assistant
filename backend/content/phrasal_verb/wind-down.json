@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "wind-down",
+  "level": "B2",
+  "title": "wind down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2 is transitive in the example: pattern -> 'wind sth down', separable -> true; note_es: wind up is not 'terminar de forma repentina', corrected"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "relajarse",
+      "desconectar",
+      "bajar el ritmo"
+    ],
+    "meanings": [
+      {
+        "definition": "To gradually relax after a period of activity or excitement.",
+        "spanish": "relajarse tras un periodo de actividad",
+        "pattern": "wind down",
+        "separable": false,
+        "example": "I like to wind down with a book before going to sleep.",
+        "example_es": "Me gusta relajarme con un libro antes de irme a dormir."
+      },
+      {
+        "definition": "To gradually reduce the amount of work or activity before stopping completely.",
+        "spanish": "reducir la actividad gradualmente",
+        "pattern": "wind sth down",
+        "separable": true,
+        "example": "The company is winding down its operations in this region.",
+        "example_es": "La empresa está reduciendo gradualmente sus operaciones en esta región."
+      }
+    ],
+    "formal": "relax",
+    "note_es": "No confundir con 'wind up', que significa terminar algo o acabar en un sitio y, en inglés británico, provocar o tomar el pelo a alguien."
+  }
+}

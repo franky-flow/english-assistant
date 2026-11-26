@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pin-down",
+  "level": "C1",
+  "title": "pin down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2 'Intenté obligarle a comprometerse con una fecha' -> 'Intenté que me concretara una fecha'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "definir con precisión",
+      "obligar a comprometerse",
+      "inmovilizar"
+    ],
+    "meanings": [
+      {
+        "definition": "To discover the exact details or nature of something.",
+        "spanish": "definir con precisión",
+        "pattern": "pin sth down",
+        "separable": true,
+        "example": "It is hard to pin down the exact cause of the problem.",
+        "example_es": "Es difícil definir con precisión la causa exacta del problema."
+      },
+      {
+        "definition": "To force someone to give a clear answer or make a decision.",
+        "spanish": "obligar a alguien a comprometerse",
+        "pattern": "pin sb down",
+        "separable": true,
+        "example": "I tried to pin him down on a date for the meeting.",
+        "example_es": "Intenté que me concretara una fecha para la reunión."
+      },
+      {
+        "definition": "To hold someone firmly so they cannot move.",
+        "spanish": "inmovilizar",
+        "pattern": "pin sb down",
+        "separable": true,
+        "example": "The wrestler managed to pin his opponent down on the mat.",
+        "example_es": "El luchador logró inmovilizar a su oponente en la lona."
+      }
+    ],
+    "formal": "identify, constrain",
+    "note_es": "No confundas este verbo con 'pin up' (colgar algo en una pared con una chincheta)."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "cleft-sentences",
+  "level": "C1",
+  "title": "Cleft sentences: \"What I need is...\"",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistake 1 (both): 'What I need is some books' is acceptable English (is/are both used) -> replaced with 'It was John which called' -> 'who called'; explanations: agreement rule corrected (It-cleft singular; What-cleft plural focus takes is or are); mistake 2 'why' (both): the problem is want + that-clause, not that-clauses in general (What I mean is that... is fine); Spanish comparison reworded (Spanish has Lo que.../Fue ... quien too); en card 2 'two new laptops' (was/were both fit) -> 'a new laptop' -> was."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Las oraciones hendidas (cleft sentences) se utilizan para enfatizar una parte específica de la información en una oración.",
+      "explanation_md": "Las *cleft sentences* (oraciones hendidas) sirven para resaltar un elemento concreto, como el sujeto, el objeto o una acción, dándole mayor peso comunicativo. La estructura más común es *What + sujeto + verbo + be + énfasis*. Por ejemplo, para enfatizar un deseo, decimos *What I need is a coffee*. \n\n| Tipo | Estructura | Ejemplo |\n| :--- | :--- | :--- |\n| What-clause | What + S + V + be + énfasis | What I want is peace |\n| It-clause | It + be + énfasis + that/who | It was John who called |\n\nPara los hispanohablantes, el error más frecuente es intentar traducir literalmente la estructura o añadir un pronombre redundante. El español tiene estructuras parecidas (*Lo que necesito es...*, *Fue Sarah quien...*), pero también cambia mucho el orden de las palabras para enfatizar; el inglés, con un orden más fijo, recurre más a estas estructuras. Con *It*, el verbo es singular aunque el énfasis sea plural (*It was my parents who...*); con *What*, si el énfasis es plural se aceptan *is* y *are* (*What I need is/are some books*). Es una herramienta esencial en el nivel C1 para lograr un discurso más sofisticado y preciso.",
+      "examples": [
+        {
+          "en": "What I really need is a long vacation.",
+          "es": "Lo que realmente necesito es unas largas vacaciones."
+        },
+        {
+          "en": "It was Sarah who told me the truth.",
+          "es": "Fue Sarah quien me dijo la verdad."
+        },
+        {
+          "en": "What we should do is call the manager.",
+          "es": "Lo que deberíamos hacer es llamar al gerente."
+        },
+        {
+          "en": "It is your attitude that bothers me.",
+          "es": "Es tu actitud lo que me molesta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "It was John which called.",
+          "right": "It was John who called.",
+          "why": "Cuando el elemento enfatizado es una persona, se usa who (o that), no which."
+        },
+        {
+          "wrong": "What I want is that you go home.",
+          "right": "What I want is for you to go home.",
+          "why": "El problema es want: no admite una cláusula con that (*I want that you go*); se usa for + persona + to + infinitivo. Con otros verbos sí es correcto: *What I mean is that...*"
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ I love about this city is the architecture. (what/which)",
+          "back": "What I love about this city is the architecture."
+        },
+        {
+          "front": "It _____ my brother who fixed the car. (be)",
+          "back": "It was my brother who fixed the car."
+        },
+        {
+          "front": "What they need _____ more time to finish. (be)",
+          "back": "What they need is more time to finish."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Cleft sentences are used to emphasize specific information by splitting a single clause into two parts.",
+      "explanation_md": "Cleft sentences allow you to highlight a particular piece of information by placing it in a separate clause. The most common structure is the 'wh-cleft', which uses the pattern: **What + subject + verb + be + focus**. \n\n| Structure | Example |\n| :--- | :--- |\n| Wh-cleft | *What I need is a coffee.* |\n| It-cleft | *It was John who called.* |\n\nSpanish has similar structures (*Lo que necesito es...*, *Fue Sarah quien...*) but also moves words around freely for emphasis. English word order is more fixed, so English speakers rely heavily on these structures to focus on the 'new' or 'surprising' part of the sentence. A common mistake for Spanish speakers is to include an extra pronoun or to use the wrong verb tense. With *It*, the verb stays singular even if the focus is plural (*It was my parents who...*); with *What*, a plural focus can take *is* or *are* (*What I need is/are some answers*). This structure is essential for C1 fluency as it adds nuance and rhetorical weight to your arguments.",
+      "examples": [
+        {
+          "en": "What I really appreciate is your honesty.",
+          "es": "Lo que realmente aprecio es tu honestidad."
+        },
+        {
+          "en": "What we need to do is finish the report by Friday.",
+          "es": "Lo que tenemos que hacer es terminar el informe para el viernes."
+        },
+        {
+          "en": "It was Sarah who told me the truth.",
+          "es": "Fue Sarah quien me dijo la verdad."
+        },
+        {
+          "en": "What surprised me was his reaction.",
+          "es": "Lo que me sorprendió fue su reacción."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "It was John which called.",
+          "right": "It was John who called.",
+          "why": "When the focus is a person, use who (or that), not which."
+        },
+        {
+          "wrong": "What I want is that you help me.",
+          "right": "What I want is for you to help me.",
+          "why": "The problem is want: it cannot take a that-clause (*I want that you help me*), so use for + person + to-infinitive. With other verbs a that-clause is fine: *What I mean is that...*"
+        }
+      ],
+      "practice": [
+        {
+          "front": "What I _____ is a long vacation. (want)",
+          "back": "What I want is a long vacation."
+        },
+        {
+          "front": "What I bought _____ a new laptop. (be)",
+          "back": "What I bought was a new laptop."
+        },
+        {
+          "front": "It _____ who solved the problem. (be/Sarah)",
+          "back": "It was Sarah who solved the problem."
+        }
+      ]
+    }
+  }
+}

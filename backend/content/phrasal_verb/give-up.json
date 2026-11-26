@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "give-up",
+  "level": "B1",
+  "title": "give up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: -ing rule applies when a verb follows"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "rendirse",
+      "dejar de",
+      "abandonar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop trying to do something because it is too difficult.",
+        "spanish": "rendirse",
+        "pattern": "give up",
+        "separable": false,
+        "example": "Don't give up, you are almost at the finish line.",
+        "example_es": "No te rindas, casi estás en la meta."
+      },
+      {
+        "definition": "To stop doing or having a habit or activity.",
+        "spanish": "dejar de",
+        "pattern": "give up sth",
+        "separable": true,
+        "example": "I decided to give up smoking last month.",
+        "example_es": "Decidí dejar de fumar el mes pasado."
+      }
+    ],
+    "formal": "quit",
+    "note_es": "Si 'give up' va seguido de un verbo, este va en -ing, no en infinitivo: 'give up smoking', no 'give up to smoke'."
+  }
+}

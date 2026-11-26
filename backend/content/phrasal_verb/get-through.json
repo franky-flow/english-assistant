@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-through",
+  "level": "B1",
+  "title": "get through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "terminar",
+      "superar",
+      "comunicarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To finish or complete a difficult task or period of time.",
+        "spanish": "terminar o completar algo difícil",
+        "pattern": "get through sth",
+        "separable": false,
+        "example": "I have so much work to get through today.",
+        "example_es": "Tengo mucho trabajo que terminar hoy."
+      },
+      {
+        "definition": "To survive or deal with a difficult or unpleasant situation.",
+        "spanish": "superar una situación difícil",
+        "pattern": "get through sth",
+        "separable": false,
+        "example": "They got through the crisis by working together.",
+        "example_es": "Superaron la crisis trabajando juntos."
+      },
+      {
+        "definition": "To succeed in speaking to someone on the telephone.",
+        "spanish": "lograr comunicarse por teléfono",
+        "pattern": "get through to sb",
+        "separable": false,
+        "example": "I tried calling, but I couldn't get through to him.",
+        "example_es": "Intenté llamar, pero no pude comunicarme con él."
+      }
+    ],
+    "formal": "complete, survive, contact",
+    "note_es": "No confundas 'get through' con 'get over'. 'Get through' implica completar o resistir, mientras que 'get over' significa recuperarse de algo."
+  }
+}

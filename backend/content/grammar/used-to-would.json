@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "used-to-would",
+  "level": "B1",
+  "title": "Used to and would for past habits",
+  "categories": [
+    "verb_tense",
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'used to + infinitivo (sin to)' -> 'forma base'; mistake 1 why notes didn't use to; es card 1 hint (read) allowed read/would read -> '(use to + read)'. en: 'English requires these structures' softened; en card 1 expected 'would play' though 'used to play' equally right -> replaced by 'I didn't use to like vegetables...'; en cards 2-3 inline+trailing hints merged into '(use to + verb)'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos used to y would para hablar de hábitos o estados que ocurrían en el pasado pero que ya no suceden.",
+      "explanation_md": "Usamos **used to** para hablar de hábitos, rutinas o estados que eran ciertos en el pasado pero que han cambiado. Es muy útil para contrastar el pasado con el presente. Se forma con *used to* + verbo en forma base (*used to play*).\n\n| Forma | Ejemplo |\n| :--- | :--- |\n| Afirmativa | *I used to play soccer.* |\n| Negativa | *I didn't use to like coffee.* |\n| Pregunta | *Did you use to live here?* |\n\nTambién podemos usar **would** para hablar de acciones repetidas en el pasado. Sin embargo, hay una diferencia clave: **would** solo funciona con verbos de acción (como *run*, *eat*, *go*), mientras que **used to** se puede usar tanto con verbos de acción como con verbos de estado (como *be*, *have*, *like*). Por ejemplo, puedes decir *I used to be shy*, pero no es correcto decir *I would be shy*. Recuerda que en español solemos usar el pretérito imperfecto (jugaba, vivía) para expresar estas mismas ideas.",
+      "examples": [
+        {
+          "en": "I used to live in a small apartment.",
+          "es": "Yo vivía en un apartamento pequeño."
+        },
+        {
+          "en": "We would go to the beach every summer.",
+          "es": "Íbamos a la playa cada verano."
+        },
+        {
+          "en": "She didn't use to eat vegetables.",
+          "es": "Ella no solía comer verduras."
+        },
+        {
+          "en": "Did you use to play the piano?",
+          "es": "¿Solías tocar el piano?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I use to go to the park.",
+          "right": "I used to go to the park.",
+          "why": "En afirmativa siempre es used, con d (sin d solo después de did: didn't use to)."
+        },
+        {
+          "wrong": "I would have a dog.",
+          "right": "I used to have a dog.",
+          "why": "Would no se puede usar con verbos de estado como have; en esos casos, debemos usar used to."
+        }
+      ],
+      "practice": [
+        {
+          "front": "When I was a child, I _____ comics every day. (use to + read)",
+          "back": "When I was a child, I used to read comics every day."
+        },
+        {
+          "front": "_____ you _____ smoke before? (use)",
+          "back": "Did you use to smoke before?"
+        },
+        {
+          "front": "He _____ be very quiet, but now he talks a lot. (use)",
+          "back": "He used to be very quiet, but now he talks a lot."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to talk about past habits and states using used to and would.",
+      "explanation_md": "We use *used to* to talk about past habits or states that are no longer true today. It is very common for things that happened regularly or lasted for a long time. To form it, use *used to* + base verb. For negatives and questions, use *did/didn't* + *use to* (without the 'd').\n\n| Form | Example |\n| :--- | :--- |\n| Positive | *I used to play soccer.* |\n| Negative | *I didn't use to like coffee.* |\n| Question | *Did you use to live here?* |\n\nWe can also use *would* to describe past habits, but only for repeated actions, not for states (like *be*, *have*, or *like*). Unlike Spanish, where you often use the imperfect tense (*jugaba*), English often uses these structures to show that the habit or state has stopped. Remember: if you are talking about a state, you must use *used to*, not *would*.",
+      "examples": [
+        {
+          "en": "I used to live in a small village.",
+          "es": "Yo vivía en un pueblo pequeño."
+        },
+        {
+          "en": "Every summer, we would go to the beach.",
+          "es": "Cada verano, íbamos a la playa."
+        },
+        {
+          "en": "She didn't use to eat vegetables when she was a child.",
+          "es": "Ella no comía verduras cuando era niña."
+        },
+        {
+          "en": "Did you use to play with dolls?",
+          "es": "¿Jugabas con muñecas?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I use to go to the park every day.",
+          "right": "I used to go to the park every day.",
+          "why": "You must add the 'd' to 'used' because the action happened in the past."
+        },
+        {
+          "wrong": "I would be a teacher.",
+          "right": "I used to be a teacher.",
+          "why": "You cannot use 'would' for states like 'be', only for repeated actions."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ vegetables, but now I love them. (not + use to + like)",
+          "back": "I didn't use to like vegetables, but now I love them."
+        },
+        {
+          "front": "She _____ long hair, but now it is short. (use to + have)",
+          "back": "She used to have long hair, but now it is short."
+        },
+        {
+          "front": "_____ you _____ to the cinema often? (use to + go)",
+          "back": "Did you use to go to the cinema often?"
+        }
+      ]
+    }
+  }
+}

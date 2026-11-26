@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "modal-verbs-obligation",
+  "level": "B1",
+  "title": "Must, have to and should",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'en español usamos el presente para todo' -> tener que/deber; added mustn't vs don't have to; all 3 es cards rewritten (must/have to both fit, hints were answers, comma splice) -> don't have to / should / mustn't cards; en card 1 (hint was answer, must also fit) -> 'optional... (mustn't/don't have to)'; en card 3 hint -> (should/mustn't)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los verbos modales must, have to y should para expresar obligación, necesidad y consejo.",
+      "explanation_md": "Usamos estos verbos para hablar de reglas o recomendaciones. \n\n- **Must**: Indica una obligación fuerte o una necesidad personal. Es muy directo.\n- **Have to**: Se usa para obligaciones externas, como reglas de trabajo o leyes. \n- **Should**: Se utiliza para dar consejos o sugerencias. No es una obligación, es lo que consideramos correcto o mejor.\n\n| Verbo | Uso principal |\n| :--- | :--- |\n| Must | Obligación fuerte |\n| Have to | Regla o necesidad externa |\n| Should | Consejo o recomendación |\n\n**Diferencias importantes:**\nEn español usamos *tener que* y *deber* para casi todo, pero en inglés es vital distinguir entre una obligación (*must*, *have to*) y un consejo (*should*). Un error común es pensar que *must* y *have to* son siempre iguales. Recuerda que *must* es subjetivo (yo creo que es necesario), mientras que *have to* es objetivo (las reglas dicen que es necesario). En negativa son muy distintos: *mustn't* significa que está prohibido y *don't have to*, que no es necesario. Además, *should* nunca implica una obligación real, solo una sugerencia amable.",
+      "examples": [
+        {
+          "en": "You must wear a seatbelt.",
+          "es": "Debes usar el cinturón de seguridad."
+        },
+        {
+          "en": "I have to work on Saturdays.",
+          "es": "Tengo que trabajar los sábados."
+        },
+        {
+          "en": "You should see a doctor.",
+          "es": "Deberías ver a un médico."
+        },
+        {
+          "en": "We have to be at the airport by 8:00.",
+          "es": "Tenemos que estar en el aeropuerto a las 8:00."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You must to go now.",
+          "right": "You must go now.",
+          "why": "Después de los verbos modales como must o should, nunca usamos la partícula to."
+        },
+        {
+          "wrong": "I should to study more.",
+          "right": "I should study more.",
+          "why": "Al igual que con must, el verbo que sigue a should va directamente en infinitivo sin to."
+        }
+      ],
+      "practice": [
+        {
+          "front": "It's free, so you _____ pay. (mustn't/don't have to)",
+          "back": "It's free, so you don't have to pay."
+        },
+        {
+          "front": "I think you _____ take an umbrella; it might rain. (should/mustn't)",
+          "back": "I think you should take an umbrella; it might rain."
+        },
+        {
+          "front": "You _____ smoke here. It's forbidden. (mustn't/don't have to)",
+          "back": "You mustn't smoke here. It's forbidden."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use must, have to, and should to express obligation, necessity, and advice.",
+      "explanation_md": "We use **must** and **have to** to talk about obligations. Use **must** when the speaker feels the obligation is important or personal. Use **have to** for external rules or general obligations. In the negative form, they are very different: **mustn't** means it is prohibited, while **don't have to** means it is not necessary.\n\n| Verb | Meaning |\n| :--- | :--- |\n| Must | Strong obligation / Personal opinion |\n| Have to | External obligation / Rules |\n| Should | Advice or recommendation |\n\nWe use **should** to give advice or say what is the right thing to do. It is not an obligation, just a suggestion.\n\nSpanish speakers often confuse these because Spanish uses 'tener que' for both internal and external needs. Remember that 'must' is stronger and more formal than 'have to'. Also, avoid using 'must' for things that are not necessary; use 'don't have to' instead. Finally, remember that 'should' does not change for third-person singular (he/she/it should, not shoulds).",
+      "examples": [
+        {
+          "en": "You must wear a seatbelt in the car.",
+          "es": "Debes llevar puesto el cinturón de seguridad en el coche."
+        },
+        {
+          "en": "I have to work on Saturdays.",
+          "es": "Tengo que trabajar los sábados."
+        },
+        {
+          "en": "You should see a doctor if you feel sick.",
+          "es": "Deberías ver a un médico si te sientes enfermo."
+        },
+        {
+          "en": "You don't have to pay for the entrance.",
+          "es": "No tienes que pagar por la entrada."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You must to go to the meeting.",
+          "right": "You must go to the meeting.",
+          "why": "Must is a modal verb and is followed by the base form of the verb without to."
+        },
+        {
+          "wrong": "He shoulds study more.",
+          "right": "He should study more.",
+          "why": "Modal verbs like should do not add an s in the third person singular."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The meeting is optional, so you _____ come if you're busy. (mustn't/don't have to)",
+          "back": "The meeting is optional, so you don't have to come if you're busy."
+        },
+        {
+          "front": "You _____ smoke in the hospital. (must/not)",
+          "back": "You mustn't smoke in the hospital."
+        },
+        {
+          "front": "I think you _____ talk to your boss about the problem. (should/mustn't)",
+          "back": "I think you should talk to your boss about the problem."
+        }
+      ]
+    }
+  }
+}

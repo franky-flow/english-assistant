@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "run-over",
+  "level": "B2",
+  "title": "run over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 1 (atropellar) separable false -> true (ran him over); formal 'collide with' (not equivalent) -> null; example_es 3 'se excedió veinte minutos' -> 'se alargó veinte minutos más de lo previsto'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "atropellar",
+      "repasar",
+      "excederse"
+    ],
+    "meanings": [
+      {
+        "definition": "To hit someone or something with a vehicle and drive over them.",
+        "spanish": "atropellar",
+        "pattern": "run over sb/sth",
+        "separable": true,
+        "example": "The car ran over a dog on the highway.",
+        "example_es": "El coche atropelló a un perro en la autopista."
+      },
+      {
+        "definition": "To quickly repeat or practice something to ensure it is correct.",
+        "spanish": "repasar",
+        "pattern": "run over sth",
+        "separable": false,
+        "example": "Let's run over the main points of the presentation again.",
+        "example_es": "Repasemos los puntos principales de la presentación otra vez."
+      },
+      {
+        "definition": "To exceed a time limit or a planned amount.",
+        "spanish": "excederse",
+        "pattern": "run over",
+        "separable": false,
+        "example": "The meeting ran over by twenty minutes.",
+        "example_es": "La reunión se alargó veinte minutos más de lo previsto."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'run over' (atropellar) con 'run out of' (quedarse sin algo)."
+  }
+}

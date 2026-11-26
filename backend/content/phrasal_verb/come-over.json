@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-over",
+  "level": "A2",
+  "title": "come over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "venir",
+      "pasarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To visit someone at their home or where they are.",
+        "spanish": "venir a visitar",
+        "pattern": "come over",
+        "separable": false,
+        "example": "Why don't you come over for dinner tonight?",
+        "example_es": "¿Por qué no vienes a cenar a casa esta noche?"
+      }
+    ],
+    "formal": "visit",
+    "note_es": "No confundas 'come over' con 'come back'; 'come over' es para visitar, 'come back' es para regresar."
+  }
+}

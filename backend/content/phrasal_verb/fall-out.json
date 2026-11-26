@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-out",
+  "level": "B1",
+  "title": "fall out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: 'with' is needed only to name the person, not always"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pelearse",
+      "discutir"
+    ],
+    "meanings": [
+      {
+        "definition": "To have an argument and stop being friendly with someone.",
+        "spanish": "pelearse con alguien",
+        "pattern": "fall out with sb",
+        "separable": false,
+        "example": "I fell out with my best friend over a silly misunderstanding.",
+        "example_es": "Me peleé con mi mejor amigo por un malentendido tonto."
+      }
+    ],
+    "formal": "quarrel",
+    "note_es": "Para decir con quién te has peleado usa 'with' (fall out with sb); sin mencionar a la persona también es correcto: 'We fell out last year'."
+  }
+}

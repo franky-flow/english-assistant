@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-across",
+  "level": "B1",
+  "title": "come across",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "encontrarse con",
+      "toparse con",
+      "dar la impresión de"
+    ],
+    "meanings": [
+      {
+        "definition": "To find something or meet someone by chance.",
+        "spanish": "encontrarse con algo o alguien por casualidad",
+        "pattern": "come across sth/sb",
+        "separable": false,
+        "example": "I came across an old photo in the attic.",
+        "example_es": "Me encontré con una foto vieja en el ático."
+      },
+      {
+        "definition": "To seem to have a particular quality or personality.",
+        "spanish": "dar la impresión de ser",
+        "pattern": "come across as sth/sb",
+        "separable": false,
+        "example": "He comes across as a very confident person.",
+        "example_es": "Él da la impresión de ser una persona muy segura."
+      }
+    ],
+    "formal": "encounter",
+    "note_es": "No confundas 'come across' con 'cross', que significa cruzar. 'Come across' implica azar o impresión."
+  }
+}

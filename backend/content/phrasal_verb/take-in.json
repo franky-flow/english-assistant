@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-in",
+  "level": "B2",
+  "title": "take in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "asimilar",
+      "entender",
+      "engañar"
+    ],
+    "meanings": [
+      {
+        "definition": "To completely understand and remember new information or facts.",
+        "spanish": "asimilar o comprender información",
+        "pattern": "take sth in",
+        "separable": true,
+        "example": "I found it hard to take in all the information during the lecture.",
+        "example_es": "Me resultó difícil asimilar toda la información durante la conferencia."
+      },
+      {
+        "definition": "To trick someone into believing something that is not true.",
+        "spanish": "engañar o estafar a alguien",
+        "pattern": "take sb in",
+        "separable": true,
+        "example": "The salesman took me in with his promises of a discount.",
+        "example_es": "El vendedor me engañó con sus promesas de descuento."
+      },
+      {
+        "definition": "To make a piece of clothing smaller by sewing it.",
+        "spanish": "meter o estrechar una prenda",
+        "pattern": "take sth in",
+        "separable": true,
+        "example": "I need to take this dress in because it is too loose.",
+        "example_es": "Necesito estrechar este vestido porque me queda muy grande."
+      }
+    ],
+    "formal": "comprehend",
+    "note_es": "Recuerda que 'take in' es separable, por lo que puedes decir 'take the dress in' o 'take in the dress'."
+  }
+}

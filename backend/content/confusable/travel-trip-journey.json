@@ -1,0 +1,154 @@
+{
+  "kind": "confusable",
+  "key": "travel-trip-journey",
+  "level": "B1",
+  "title": "travel / trip / journey",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "travel",
+    "trip",
+    "journey"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES mistake 1 right 'made a trip' -> 'took a trip'; ES mistake 2 'My trip to Australia was a long journey' (correct English) -> 'Did you have a good travel? -> trip'; EN card 2 'short trip/journey to the museum' (short journey is common BrE) -> 'school trip to the zoo'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Travel es un verbo general, trip es un sustantivo para un viaje corto o específico, y journey es un sustantivo para un trayecto largo o una experiencia personal.",
+      "explanation_md": "La confusión ocurre porque en español usamos \"viaje\" para casi todo. **Travel** es principalmente un verbo que significa desplazarse de un lugar a otro (*I love to travel*). Como sustantivo, se refiere al concepto general de viajar. **Trip** es un sustantivo que usamos para viajes cortos, de negocios o vacaciones, con un punto de ida y vuelta (*We went on a school trip*). Finalmente, **journey** es un sustantivo que describe un trayecto largo, a menudo difícil o transformador, o simplemente el proceso de ir de un punto A a un punto B (*The journey took three days by train*). Recuerda: usa *travel* para la acción, *trip* para un viaje concreto y corto, y *journey* para una experiencia de desplazamiento larga.",
+      "examples": [
+        {
+          "word": "travel",
+          "en": "I want to travel around the world.",
+          "es": "Quiero viajar por todo el mundo."
+        },
+        {
+          "word": "travel",
+          "en": "Air travel is very fast.",
+          "es": "El transporte aéreo es muy rápido."
+        },
+        {
+          "word": "trip",
+          "en": "We are planning a trip to Paris next month.",
+          "es": "Estamos planeando un viaje a París el próximo mes."
+        },
+        {
+          "word": "trip",
+          "en": "Did you enjoy your business trip?",
+          "es": "¿Disfrutaste tu viaje de negocios?"
+        },
+        {
+          "word": "journey",
+          "en": "It was a long journey across the mountains.",
+          "es": "Fue un largo viaje a través de las montañas."
+        },
+        {
+          "word": "journey",
+          "en": "The journey of life is full of surprises.",
+          "es": "El viaje de la vida está lleno de sorpresas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I made a travel to London.",
+          "right": "I took a trip to London.",
+          "why": "Travel es un verbo o concepto general, no se usa con el artículo 'a' para un viaje específico."
+        },
+        {
+          "wrong": "Did you have a good travel?",
+          "right": "Did you have a good trip?",
+          "why": "Travel no se usa con 'a' como sustantivo contable; para un viaje concreto usa trip."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I love to _____ to new countries every summer. (travel/trip)",
+          "back": "I love to travel to new countries every summer."
+        },
+        {
+          "front": "We are going on a school _____ to the museum tomorrow. (trip/journey)",
+          "back": "We are going on a school trip to the museum tomorrow."
+        },
+        {
+          "front": "The _____ across the desert was exhausting because it lasted for weeks. (trip/journey)",
+          "back": "The journey across the desert was exhausting because it lasted for weeks."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Travel is a general verb for moving, trip is a short visit or excursion, and journey is a long, often difficult, process of moving from one place to another.",
+      "explanation_md": "Spanish speakers often confuse these words because they all relate to the verb 'viajar'. Use **travel** as a verb to describe the act of going from place to place (*I love to travel*). **Trip** is a noun for a specific, usually short, visit to a destination (*We went on a school trip*). It implies you go somewhere and come back. **Journey** is a noun for a long, often tiring, or meaningful movement between two distant points (*The journey across the ocean took weeks*). While 'trip' focuses on the destination, 'journey' focuses on the experience of the movement itself. Remember: you travel (verb) on a trip (noun) or a journey (noun).",
+      "examples": [
+        {
+          "word": "travel",
+          "en": "I want to travel to Japan next year.",
+          "es": "Quiero viajar a Japón el próximo año."
+        },
+        {
+          "word": "travel",
+          "en": "Business travel can be very exhausting.",
+          "es": "Los viajes de negocios pueden ser muy agotadores."
+        },
+        {
+          "word": "trip",
+          "en": "We are planning a weekend trip to the beach.",
+          "es": "Estamos planeando un viaje de fin de semana a la playa."
+        },
+        {
+          "word": "trip",
+          "en": "Did you enjoy your trip to London?",
+          "es": "¿Disfrutaste tu viaje a Londres?"
+        },
+        {
+          "word": "journey",
+          "en": "The journey through the mountains was dangerous.",
+          "es": "El viaje a través de las montañas fue peligroso."
+        },
+        {
+          "word": "journey",
+          "en": "Life is a long journey of learning.",
+          "es": "La vida es un largo viaje de aprendizaje."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I made a long travel to India.",
+          "right": "I made a long journey to India.",
+          "why": "Travel is usually a verb, and journey is the correct noun for a long, difficult movement."
+        },
+        {
+          "wrong": "How was your journey to the supermarket?",
+          "right": "How was your trip to the supermarket?",
+          "why": "A trip is used for short, everyday visits, while journey implies a long or epic distance."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ to Paris for my new job. (travel/trip)",
+          "back": "I need to travel to Paris for my new job."
+        },
+        {
+          "front": "We are going on a school _____ to the zoo next Friday. (trip/journey)",
+          "back": "We are going on a school trip to the zoo next Friday."
+        },
+        {
+          "front": "The _____ across the desert took ten days by camel. (travel/journey)",
+          "back": "The journey across the desert took ten days by camel."
+        }
+      ]
+    }
+  }
+}

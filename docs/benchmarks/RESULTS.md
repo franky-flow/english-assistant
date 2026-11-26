@@ -120,6 +120,28 @@ Prompt v2 re-run of the same 7 items (same timings):
 
 Conclusion: the local model is fine for phrasal verbs (short, factual) but grammar and confusable pages need line-by-line review; about 2 in 4 sampled pages had an error a learner would absorb. Practice cards with two valid answers are the most common weak point. Recommendation stands: generate grammar and confusables with the cloud model, and review everything before it is published.
 
+## Cloud model (2026-11-26)
+
+`python -m app.write.bench --profile cloud --model <id> --extra '{"reasoning": {"enabled": false}}'` in the api container: the same 30 sentences and production Write prompt (B1, Spanish) as phase 2, through OpenRouter. Candidates: cheap models from different providers that support strict structured outputs (prices per million tokens on 2026-11-26).
+
+| Model | Price in / out | Exact match | Categories found / correct | In Spanish | First token / total | #5 actually, #7 library | Cost, 30 sentences |
+|---|---|---|---|---|---|---|---|
+| **google/gemini-3.1-flash-lite** | $0.25 / $1.50 | **90%** | **0.85** / 0.83 | 100% | 0.8 s / 1.6 s | caught / caught | $0.012 |
+| mistralai/mistral-small-2603 | $0.15 / $0.60 | 87% | 0.80 / 0.78 | 100% | 0.5 s / 1.5 s | caught / caught | $0.004 |
+| openai/gpt-6-luna | $0.10 / $0.50 | 87% | 0.80 / 0.83 | 100% | 0.8 s / 1.4 s | missed / missed | $0.003 |
+| anthropic/claude-haiku-5.5 | $0.10 / $0.50 | 80% | 0.85 / **0.90** | 100% | 1.0 s / 2.0 s | missed / see below | $0.007 |
+| deepseek/deepseek-v4-flash | $0.09 / $0.18 | 80% | 0.75 / 0.80 | 90% | 1.5 s / 2.8 s | missed / missed | $0.001 |
+| *local gemma4:e4b (phase 2)* | — | 83% | 0.75 / 0.74 | 100% | 9.9 s / 32.9 s | missed / missed | — |
+
+Reading the answers to the hardest sentences (#5, #7, #13, #21, #24):
+- **Gemini 3.1 Flash Lite**: both false friends caught (#7 says *bookstore* for the reference's *bookshop*, which is why it isn't an exact match), clear and accurate explanations, notes on Spanish interference (*make/do* ← "hacer").
+- **Mistral Small**: also catches both, but one explanation is nonsense ("En español, la estructura es similar: 'No fui' (no 'no fui')").
+- **Claude Haiku**: explains *library* correctly but leaves "library" in its corrected sentence; the explanation and the correction disagree.
+
+**Chosen: `google/gemini-3.1-flash-lite`**, reasoning off (`cloud_llm_extra` default). About $0.0004 per correction and 20× faster than local. It is the `deep` mode, and it generated the pre-generated content: 444 items (744 answers, both languages for grammar and confusables) in about 8 minutes for **$0.46**, no failures, 2 retries.
+
+Content quality versus the local model, on the pages the local model got wrong: *A, an or the* now covers generalisations (*I like coffee*, *Life is beautiful*) and professions (*He is a doctor*), with no false mistakes; *actually ≠ actualmente* is correct. Practice cards were still sometimes ambiguous (*I ___ live in a small apartment (actually/currently)*: both fit), so prompt v3 requires exactly one correct option with context that rules out the others; after that, the sampled cards were unambiguous. Occasional English errors remain (*The coffee is so hot to drink*), so every item is still reviewed before publishing (`backend/content/REVIEW.md`).
+
 ## Reproduce
 
 ```sh

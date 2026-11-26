@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "lecture-lectura",
+  "level": "B1",
+  "title": "lecture ≠ lectura",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "lecture"
+  ],
+  "spanish": "lectura",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES explanation: removed false claim that Spanish uses 'lectura' for both meanings; ES example 'a very interesting reading' (unnatural) -> 'The reading for this week is a short article'; EN card 2 'finish the reading of this chapter' -> 'do the reading for this class: three chapters of the textbook'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra lecture significa clase magistral o conferencia, mientras que lectura se traduce como reading.",
+      "explanation_md": "El error más común es confundir *lecture* con *lectura* por su parecido fonético. Sin embargo, *lecture* es un sustantivo que se refiere a una presentación oral o una clase magistral impartida por un profesor ante una audiencia. Por otro lado, si quieres referirte al acto de leer o a un texto escrito, debes usar la palabra *reading*. En español, 'lectura' solo se refiere a leer o a un texto para leer; lo que en inglés es una *lecture* lo llamamos 'conferencia' o 'clase magistral'. Recuerda: si alguien está hablando frente a un grupo, es una *lecture*; si estás con un libro en la mano, es *reading*.",
+      "examples": [
+        {
+          "word": "lecture",
+          "en": "The professor gave a long lecture about history.",
+          "es": "El profesor dio una larga clase magistral sobre historia."
+        },
+        {
+          "word": "lecture",
+          "en": "I have to attend a lecture at the university tomorrow.",
+          "es": "Tengo que asistir a una conferencia en la universidad mañana."
+        },
+        {
+          "word": "reading",
+          "en": "I enjoy reading books in my free time.",
+          "es": "Disfruto de la lectura de libros en mi tiempo libre."
+        },
+        {
+          "word": "reading",
+          "en": "The reading for this week is a short article.",
+          "es": "La lectura de esta semana es un artículo corto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a lot of lecture for my English class.",
+          "right": "I have a lot of reading for my English class.",
+          "why": "No puedes tener una clase magistral como tarea, sino textos para leer."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The professor spoke for two hours during the _____ about physics. (lecture/reading)",
+          "back": "The professor spoke for two hours during the lecture about physics."
+        },
+        {
+          "front": "I finished my _____ before going to bed because I love novels. (lecture/reading)",
+          "back": "I finished my reading before going to bed because I love novels."
+        },
+        {
+          "front": "Please sit down, the _____ is about to start in the auditorium. (lecture/reading)",
+          "back": "Please sit down, the lecture is about to start in the auditorium."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Lecture refers to a formal oral presentation, while reading refers to the act of looking at and understanding written text.",
+      "explanation_md": "The word **lecture** is a classic false friend for Spanish speakers. In Spanish, *lectura* means the act of reading a book or text. However, in English, a **lecture** is a formal talk given to an audience, usually by a professor at a university. If you want to talk about reading a book or a document, you must use the word **reading**. Spanish speakers often confuse these because the words look similar, but they describe completely different activities: one is listening to a speaker, and the other is processing written information.",
+      "examples": [
+        {
+          "word": "lecture",
+          "en": "The professor gave a long lecture about history.",
+          "es": "El profesor dio una larga conferencia sobre historia."
+        },
+        {
+          "word": "lecture",
+          "en": "I fell asleep during the morning lecture.",
+          "es": "Me quedé dormido durante la clase magistral de la mañana."
+        },
+        {
+          "word": "reading",
+          "en": "My favorite hobby is reading mystery novels.",
+          "es": "Mi pasatiempo favorito es la lectura de novelas de misterio."
+        },
+        {
+          "word": "reading",
+          "en": "The reading for this class is very difficult.",
+          "es": "La lectura para esta clase es muy difícil."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a lot of lecture to do for my exam.",
+          "right": "I have a lot of reading to do for my exam.",
+          "why": "You cannot do a lecture; you do reading when you study books or articles."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The professor spoke for two hours during the _____. (lecture/reading)",
+          "back": "The professor spoke for two hours during the lecture."
+        },
+        {
+          "front": "I need to do the _____ for this class: three chapters of the textbook. (lecture/reading)",
+          "back": "I need to do the reading for this class: three chapters of the textbook."
+        },
+        {
+          "front": "She sat in the front row to listen to the _____ about biology. (lecture/reading)",
+          "back": "She sat in the front row to listen to the lecture about biology."
+        }
+      ]
+    }
+  }
+}

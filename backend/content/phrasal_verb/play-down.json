@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "play-down",
+  "level": "C1",
+  "title": "play down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "minimizar",
+      "restar importancia a"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something seem less important or serious than it really is.",
+        "spanish": "minimizar o restar importancia a algo",
+        "pattern": "play sth down",
+        "separable": true,
+        "example": "The government tried to play down the severity of the economic crisis.",
+        "example_es": "El gobierno intentó minimizar la gravedad de la crisis económica."
+      }
+    ],
+    "formal": "understate",
+    "note_es": "No confundir con 'play up', que significa enfatizar o exagerar algo."
+  }
+}

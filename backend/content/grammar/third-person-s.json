@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "third-person-s",
+  "level": "A2",
+  "title": "The third person -s in the present simple",
+  "categories": [
+    "subject_verb_agreement"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'a diferencia del español, el verbo cambia según la persona' had it backwards -> English only changes in the 3rd person, Spanish changes for every person"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo añadir la letra -s al final de los verbos en presente cuando hablamos de él, ella o eso.",
+      "explanation_md": "En inglés, cuando usamos el presente simple con los sujetos *he*, *she* o *it* (tercera persona del singular), debemos añadir una **-s** o **-es** al final del verbo. Es el único cambio del verbo según la persona en presente (en español, en cambio, el verbo cambia con cada persona). \n\n| Sujeto | Verbo | Ejemplo |\n| :--- | :--- | :--- |\n| I / You / We / They | work | I work |\n| He / She / It | works | She works |\n\n**Reglas básicas:**\n1. La mayoría de los verbos solo añaden **-s** (*play* -> *plays*).\n2. Si el verbo termina en -o, -ch, -sh, -ss o -x, añadimos **-es** (*go* -> *goes*, *watch* -> *watches*).\n3. Si el verbo termina en consonante + y, cambiamos la y por **-ies** (*study* -> *studies*).\n\n**¡Cuidado!** Los hispanohablantes suelen olvidar esta -s porque en español conjugamos el verbo de forma distinta para cada persona. En inglés, si olvidas la -s, la frase suena incompleta o incorrecta para un nativo.",
+      "examples": [
+        {
+          "en": "He plays football every Saturday.",
+          "es": "Él juega al fútbol todos los sábados."
+        },
+        {
+          "en": "She works in a big office.",
+          "es": "Ella trabaja en una oficina grande."
+        },
+        {
+          "en": "It rains a lot in London.",
+          "es": "Llueve mucho en Londres."
+        },
+        {
+          "en": "My brother watches TV at night.",
+          "es": "Mi hermano ve la televisión por la noche."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She work in a bank.",
+          "right": "She works in a bank.",
+          "why": "Debes añadir una -s al verbo cuando el sujeto es She."
+        },
+        {
+          "wrong": "He go to the gym.",
+          "right": "He goes to the gym.",
+          "why": "Cuando el verbo termina en -o, debes añadir -es en lugar de solo -s."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He _____ to school every day. (walk)",
+          "back": "He walks to school every day."
+        },
+        {
+          "front": "She _____ her homework in the afternoon. (do)",
+          "back": "She does her homework in the afternoon."
+        },
+        {
+          "front": "My cat _____ all day long. (sleep)",
+          "back": "My cat sleeps all day long."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to add the letter -s to verbs when talking about he, she, or it in the present simple.",
+      "explanation_md": "In English, when you talk about the present simple, you must add an -s or -es to the verb for the third person singular: **he**, **she**, or **it**. For all other subjects (**I**, **you**, **we**, **they**), the verb stays the same. This is a common point of confusion for Spanish speakers because Spanish changes the verb ending for every person. In English, only the third person changes.\n\n| Subject | Verb Form |\n| :--- | :--- |\n| I / You / We / They | work |\n| He / She / It | works |\n\nRemember these rules:\n1. Most verbs: add -s (e.g., *plays*).\n2. Verbs ending in -o, -ch, -sh, -ss, -x: add -es (e.g., *goes*, *watches*).\n3. Verbs ending in a consonant + y: change y to i and add -es (e.g., *study* becomes *studies*).\n\nAlways check your subject! If it is a single person or thing, do not forget the -s.",
+      "examples": [
+        {
+          "en": "She works in a big office.",
+          "es": "Ella trabaja en una oficina grande."
+        },
+        {
+          "en": "He plays football every Sunday.",
+          "es": "Él juega al fútbol cada domingo."
+        },
+        {
+          "en": "It rains a lot in London.",
+          "es": "Llueve mucho en Londres."
+        },
+        {
+          "en": "My brother studies English at night.",
+          "es": "Mi hermano estudia inglés por la noche."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She work in a bank.",
+          "right": "She works in a bank.",
+          "why": "You must add -s to the verb when the subject is she."
+        },
+        {
+          "wrong": "He go to the gym every day.",
+          "right": "He goes to the gym every day.",
+          "why": "Verbs ending in -o need -es in the third person singular."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My sister _____ to music every morning. (listen)",
+          "back": "My sister listens to music every morning."
+        },
+        {
+          "front": "He _____ his homework after school. (do)",
+          "back": "He does his homework after school."
+        },
+        {
+          "front": "The cat _____ on the sofa all day. (sleep)",
+          "back": "The cat sleeps on the sofa all day."
+        }
+      ]
+    }
+  }
+}

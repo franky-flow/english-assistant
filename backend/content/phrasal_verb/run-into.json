@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "run-into",
+  "level": "B1",
+  "title": "run into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Example 2 'The car lost control' -> 'The driver lost control' (+ example_es)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "encontrarse con",
+      "toparse con",
+      "chocar contra"
+    ],
+    "meanings": [
+      {
+        "definition": "To meet someone by chance.",
+        "spanish": "encontrarse con alguien por casualidad",
+        "pattern": "run into sb",
+        "separable": false,
+        "example": "I ran into an old friend at the supermarket yesterday.",
+        "example_es": "Me encontré con un viejo amigo en el supermercado ayer."
+      },
+      {
+        "definition": "To hit something by accident while moving.",
+        "spanish": "chocar contra algo",
+        "pattern": "run into sth",
+        "separable": false,
+        "example": "The driver lost control and ran into a tree.",
+        "example_es": "El conductor perdió el control y chocó contra un árbol."
+      }
+    ],
+    "formal": "encounter",
+    "note_es": "No confundas 'run into' con 'run over'. 'Run over' significa atropellar a alguien o algo con un vehículo."
+  }
+}

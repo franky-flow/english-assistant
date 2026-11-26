@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-through",
+  "level": "B2",
+  "title": "put through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Both meanings separable false -> true (object goes in the middle: put me through); example_es 2 more natural; note_es rewritten (was vague about 'pass')"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "comunicar con",
+      "pasar con",
+      "conectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To connect someone by telephone to another person.",
+        "spanish": "comunicar a alguien por teléfono",
+        "pattern": "put sb through to sb",
+        "separable": true,
+        "example": "Could you put me through to the manager, please?",
+        "example_es": "¿Podría comunicarme con el gerente, por favor?"
+      },
+      {
+        "definition": "To make someone experience a difficult or unpleasant situation.",
+        "spanish": "hacer pasar por una situación difícil",
+        "pattern": "put sb through sth",
+        "separable": true,
+        "example": "I am sorry for the stress I put you through.",
+        "example_es": "Siento haberte hecho pasar por tanto estrés."
+      }
+    ],
+    "formal": "connect",
+    "note_es": "No traduzcas 'pásame con...' como 'pass me with...'; en inglés se dice 'put me through to...'."
+  }
+}

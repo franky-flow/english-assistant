@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-for",
+  "level": "B2",
+  "title": "go for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "elegir",
+      "intentar conseguir",
+      "atacar"
+    ],
+    "meanings": [
+      {
+        "definition": "To choose something from a range of possibilities.",
+        "spanish": "elegir",
+        "pattern": "go for sth",
+        "separable": false,
+        "example": "I think I will go for the chocolate cake.",
+        "example_es": "Creo que elegiré el pastel de chocolate."
+      },
+      {
+        "definition": "To try to achieve or get something.",
+        "spanish": "intentar conseguir",
+        "pattern": "go for sth",
+        "separable": false,
+        "example": "She is going for the gold medal this year.",
+        "example_es": "Ella va a por la medalla de oro este año."
+      },
+      {
+        "definition": "To attack someone physically.",
+        "spanish": "atacar",
+        "pattern": "go for sb",
+        "separable": false,
+        "example": "The dog suddenly went for the postman.",
+        "example_es": "El perro atacó de repente al cartero."
+      }
+    ],
+    "formal": "choose",
+    "note_es": "No confundas 'go for' con 'go to'; 'go for' implica elección o intento, no solo movimiento hacia un lugar."
+  }
+}

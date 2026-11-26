@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "lay-down",
+  "level": "C1",
+  "title": "lay down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "establecer",
+      "dictar",
+      "depositar"
+    ],
+    "meanings": [
+      {
+        "definition": "To officially state rules or principles that must be obeyed.",
+        "spanish": "establecer",
+        "pattern": "lay down sth",
+        "separable": true,
+        "example": "The committee laid down strict guidelines for the project.",
+        "example_es": "El comité estableció directrices estrictas para el proyecto."
+      },
+      {
+        "definition": "To put an object down on a surface, especially a weapon.",
+        "spanish": "dejar",
+        "pattern": "lay sth down",
+        "separable": true,
+        "example": "The soldiers were ordered to lay down their arms.",
+        "example_es": "Se ordenó a los soldados que dejaran las armas."
+      }
+    ],
+    "formal": "stipulate",
+    "note_es": "No confundas 'lay down' con 'lie down' (tumbarse); 'lay' es transitivo y requiere un objeto."
+  }
+}

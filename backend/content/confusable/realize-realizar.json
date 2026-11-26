@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "realize-realizar",
+  "level": "B1",
+  "title": "realize ≠ realizar",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "realize"
+  ],
+  "spanish": "realizar",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES example 4 translation 'realizar (hacer) mi tarea' -> 'hacer mi tarea'; EN summary rewritten (was self-referential 'realize is a false friend for realize...'); EN explanation: no longer says 'achieve' replaces realize for goals, notes fixed phrase 'realize a dream/goal', removed 'sudden'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Realize significa darse cuenta de algo, mientras que realizar se traduce como to do o to carry out.",
+      "explanation_md": "El error más común es confundir *realize* con el verbo español 'realizar'. En inglés, **realize** significa 'darse cuenta' o 'hacerse consciente' de un hecho o situación. Por ejemplo, cuando entiendes algo que antes no sabías. En cambio, si quieres expresar que vas a ejecutar una tarea o llevar a cabo un proyecto, debes usar **to do**, **to make** o **to carry out**. Los hispanohablantes suelen cometer este error porque las palabras suenan parecido, pero tienen significados totalmente distintos. Recuerda: *realize* es mental (darse cuenta), mientras que *realizar* es físico (hacer algo).",
+      "examples": [
+        {
+          "word": "realize",
+          "en": "I didn't realize that it was so late.",
+          "es": "No me di cuenta de que era tan tarde."
+        },
+        {
+          "word": "realize",
+          "en": "She suddenly realized she had lost her keys.",
+          "es": "De repente se dio cuenta de que había perdido sus llaves."
+        },
+        {
+          "word": "carry out",
+          "en": "The team will carry out the experiment tomorrow.",
+          "es": "El equipo realizará el experimento mañana."
+        },
+        {
+          "word": "do",
+          "en": "I have to do my homework before dinner.",
+          "es": "Tengo que hacer mi tarea antes de cenar."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need to realize a new project at work.",
+          "right": "I need to carry out a new project at work.",
+          "why": "Realize no significa hacer o ejecutar una tarea, sino entender algo mentalmente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I didn't _____ that you were waiting for me until you called. (realize/carry out)",
+          "back": "I didn't realize that you were waiting for me until you called."
+        },
+        {
+          "front": "The company plans to _____ a study about the new market trends next month. (realize/carry out)",
+          "back": "The company plans to carry out a study about the new market trends next month."
+        },
+        {
+          "front": "When I saw the price, I _____ that I didn't have enough money. (realized/did)",
+          "back": "When I saw the price, I realized that I didn't have enough money."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Realize means to become aware of something, while the Spanish word realizar usually means to do, perform or carry out.",
+      "explanation_md": "The English verb **realize** means to understand a fact or become aware of a situation. It is a mental process. In contrast, the Spanish word *realizar* means to complete a task, execute an action, or bring something into reality. Because they look similar, Spanish speakers often use *realize* when they should use **make**, **do**, or **carry out**. If you are talking about doing a task or completing a project, do not use *realize*. Instead, use *do*, *perform*, *carry out* or *complete*. (The fixed phrase *realize a dream* or *realize a goal* means to make it come true, but it is formal and rare.) Use *realize* when you have a thought or discovery about the truth of a situation.",
+      "examples": [
+        {
+          "word": "realize",
+          "en": "I did not realize that today was your birthday.",
+          "es": "No me di cuenta de que hoy era tu cumpleaños."
+        },
+        {
+          "word": "realize",
+          "en": "She finally realized that she left her keys at home.",
+          "es": "Ella finalmente se dio cuenta de que dejó sus llaves en casa."
+        },
+        {
+          "word": "carry out",
+          "en": "The team will carry out the experiment tomorrow morning.",
+          "es": "El equipo realizará el experimento mañana por la mañana."
+        },
+        {
+          "word": "perform",
+          "en": "The surgeon will perform the operation at noon.",
+          "es": "El cirujano realizará la operación al mediodía."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need to realize my homework before dinner.",
+          "right": "I need to do my homework before dinner.",
+          "why": "Realize refers to mental awareness, but you need a verb for performing an action like doing homework."
+        },
+        {
+          "wrong": "They realized a survey to see what people think.",
+          "right": "They conducted a survey to see what people think.",
+          "why": "You cannot realize a survey; you conduct or carry out a survey."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I suddenly _____ that I had forgotten my wallet at the restaurant. (realized/performed)",
+          "back": "I suddenly realized that I had forgotten my wallet at the restaurant."
+        },
+        {
+          "front": "The company plans to _____ a new study on climate change next month. (realize/conduct)",
+          "back": "The company plans to conduct a new study on climate change next month."
+        },
+        {
+          "front": "It took me a long time to _____ that he was lying to me. (realize/complete)",
+          "back": "It took me a long time to realize that he was lying to me."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "slow-down",
+  "level": "A2",
+  "title": "slow down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2: spanish -> 'ralentizar, hacer más lento'; example_es -> 'ralentizó el tráfico'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reducir la velocidad",
+      "ir más despacio",
+      "frenar"
+    ],
+    "meanings": [
+      {
+        "definition": "To move or travel at a lower speed.",
+        "spanish": "reducir la velocidad",
+        "pattern": "slow down",
+        "separable": false,
+        "example": "You should slow down when you see the school zone.",
+        "example_es": "Deberías reducir la velocidad cuando veas la zona escolar."
+      },
+      {
+        "definition": "To make something happen at a slower pace.",
+        "spanish": "ralentizar, hacer más lento",
+        "pattern": "slow sth down",
+        "separable": true,
+        "example": "The heavy rain slowed down the traffic.",
+        "example_es": "La lluvia intensa ralentizó el tráfico."
+      }
+    ],
+    "formal": "decelerate",
+    "note_es": "No confundas 'slow down' con 'slow up'; 'slow down' es la forma estándar para reducir la velocidad."
+  }
+}

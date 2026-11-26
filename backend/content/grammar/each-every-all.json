@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "each-every-all",
+  "level": "B1",
+  "title": "Each, every and all",
+  "categories": [
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Card 1 (both): 'Each/Every day I go for a run' both fit -> 'I go for a run almost _____ day' (only every); en card 2 hint (each/all): 'All of the players' also fits -> (each/every)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar correctamente los cuantificadores each, every y all para referirse a grupos de personas o cosas.",
+      "explanation_md": "Usamos **each** y **every** para hablar de los miembros de un grupo de forma individual. **Each** se enfoca en cada elemento por separado, mientras que **every** se usa para referirse a la totalidad del grupo como una unidad. Ambos van seguidos de un sustantivo en singular.\n\n| Cuantificador | Uso principal |\n| :--- | :--- |\n| Each | Individuos por separado |\n| Every | El grupo completo |\n| All | La totalidad (seguido de plural) |\n\n**All** se diferencia porque se usa con sustantivos en plural o incontables para hablar de la totalidad del grupo. Un error común es intentar usar *every* con sustantivos en plural, lo cual es incorrecto en inglés. Recuerda que, aunque *every* y *each* parecen plurales por su significado, gramaticalmente siempre requieren un verbo en singular. En español, a menudo traducimos ambos como \"cada\" o \"todos\", pero en inglés es vital respetar la estructura singular o plural según corresponda.",
+      "examples": [
+        {
+          "en": "Each student has a book.",
+          "es": "Cada estudiante tiene un libro."
+        },
+        {
+          "en": "Every person needs to register.",
+          "es": "Toda persona necesita registrarse."
+        },
+        {
+          "en": "All students are here.",
+          "es": "Todos los estudiantes están aquí."
+        },
+        {
+          "en": "I drink coffee every morning.",
+          "es": "Bebo café todas las mañanas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Every students are happy.",
+          "right": "Every student is happy.",
+          "why": "Every siempre debe ir seguido de un sustantivo en singular y un verbo en singular."
+        },
+        {
+          "wrong": "All person likes music.",
+          "right": "All people like music.",
+          "why": "All requiere un sustantivo en plural y un verbo en plural."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I go for a run almost _____ day. (each/every)",
+          "back": "I go for a run almost every day."
+        },
+        {
+          "front": "_____ of the players received a medal. (each/every)",
+          "back": "Each of the players received a medal."
+        },
+        {
+          "front": "_____ the children are playing in the park. (all/every)",
+          "back": "All the children are playing in the park."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use each, every, and all to talk about groups and individuals.",
+      "explanation_md": "We use *each*, *every*, and *all* to talk about groups, but they have different rules. Use *each* when you think about the individuals in a group separately. Use *every* to talk about the group as a whole, often meaning 'all of them'. Both *each* and *every* are followed by a singular countable noun. \n\n| Word | Followed by | Meaning |\n| :--- | :--- | :--- |\n| Each | Singular noun | Individual items |\n| Every | Singular noun | The whole group |\n| All | Plural/Uncountable | The entire group |\n\nSpanish speakers often confuse these because Spanish uses 'todo/toda/todos/todas' for everything. Remember that *all* is followed by a plural noun (e.g., *all students*), while *every* needs a singular noun (e.g., *every student*). You cannot say 'every students'. Also, *all* can be used with uncountable nouns like *all the water*, whereas *each* and *every* cannot. Use *each* if you want to emphasize the separate members, and *every* if you are thinking about the total number.",
+      "examples": [
+        {
+          "en": "Each student has a unique ID number.",
+          "es": "Cada estudiante tiene un número de identificación único."
+        },
+        {
+          "en": "Every person in the room stood up.",
+          "es": "Todas las personas en la sala se pusieron de pie."
+        },
+        {
+          "en": "All the children were playing outside.",
+          "es": "Todos los niños estaban jugando afuera."
+        },
+        {
+          "en": "I drink coffee every morning.",
+          "es": "Bebo café todas las mañanas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Every students arrived late.",
+          "right": "Every student arrived late.",
+          "why": "Every must always be followed by a singular noun."
+        },
+        {
+          "wrong": "All person was happy.",
+          "right": "Every person was happy.",
+          "why": "All is used with plural nouns, so you should use Every for a singular noun."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I go for a run in the park almost _____ day. (each/every)",
+          "back": "I go for a run in the park almost every day."
+        },
+        {
+          "front": "_____ of the players received a medal. (each/every)",
+          "back": "Each of the players received a medal."
+        },
+        {
+          "front": "_____ the cake was eaten by the guests. (all/every)",
+          "back": "All the cake was eaten by the guests."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-up",
+  "level": "A2",
+  "title": "get up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "spanish list: removed 'despertarse' (= wake up, contradicts note), added 'ponerse de pie'; example 1 to past tense (got up / me levanté)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "levantarse",
+      "ponerse de pie"
+    ],
+    "meanings": [
+      {
+        "definition": "To stand up after sitting or lying down.",
+        "spanish": "levantarse",
+        "pattern": "get up",
+        "separable": false,
+        "example": "I got up from the chair to open the door.",
+        "example_es": "Me levanté de la silla para abrir la puerta."
+      },
+      {
+        "definition": "To leave your bed after sleeping.",
+        "spanish": "levantarse de la cama",
+        "pattern": "get up",
+        "separable": false,
+        "example": "What time do you usually get up on Sundays?",
+        "example_es": "¿A qué hora te levantas normalmente los domingos?"
+      }
+    ],
+    "formal": "arise",
+    "note_es": "No confundir con 'wake up' (despertarse); 'get up' implica salir de la cama o ponerse de pie."
+  }
+}

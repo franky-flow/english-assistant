@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "lay-off",
+  "level": "B2",
+  "title": "lay off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'dismiss' -> 'make redundant' (dismiss contradicted the note: lay off is not for performance)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "despedir",
+      "prescindir de"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop employing someone because there is not enough work.",
+        "spanish": "despedir por falta de trabajo",
+        "pattern": "lay sb off",
+        "separable": true,
+        "example": "The company had to lay off fifty workers due to the recession.",
+        "example_es": "La empresa tuvo que despedir a cincuenta trabajadores debido a la recesión."
+      },
+      {
+        "definition": "To stop doing or using something, especially something annoying or harmful.",
+        "spanish": "dejar de hacer algo",
+        "pattern": "lay off sth",
+        "separable": false,
+        "example": "You should lay off the junk food if you want to get healthy.",
+        "example_es": "Deberías dejar la comida basura si quieres estar sano."
+      }
+    ],
+    "formal": "make redundant",
+    "note_es": "No confundas 'lay off' con 'fire'; 'lay off' implica que el despido es por causas económicas, no por mal rendimiento."
+  }
+}

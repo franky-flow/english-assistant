@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "prepositions-of-place",
+  "level": "A2",
+  "title": "In, on and at for place",
+  "categories": [
+    "preposition"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: bus-stop why reworded (was 'no estamos dentro del poste'). en: 'on = touches the top' contradicted 'on the wall', fixed; en card 2 'met _____ the corner' (at/on both correct) -> 'Someone is _____ the door'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar las preposiciones de lugar in, on y at para indicar dónde se encuentra algo o alguien.",
+      "explanation_md": "En inglés, usamos tres preposiciones principales para hablar de lugares: **in**, **on** y **at**. \n\n* **In**: Se usa para espacios cerrados o áreas con límites, como países, ciudades o habitaciones. Ejemplo: *in the kitchen*.\n* **On**: Se usa para superficies o cuando algo está apoyado sobre algo. También para calles o avenidas. Ejemplo: *on the table*.\n* **At**: Se usa para puntos específicos o lugares concretos donde realizamos una actividad, como una dirección exacta o un edificio. Ejemplo: *at the bus stop*.\n\n| Preposición | Uso principal | Ejemplo |\n| :--- | :--- | :--- |\n| In | Espacios cerrados | In the box |\n| On | Superficies | On the wall |\n| At | Puntos exactos | At the door |\n\nUn error común es traducir literalmente del español. En español usamos \"en\" para todo, pero en inglés debemos elegir según la relación espacial. Recuerda: *in* es dentro, *on* es sobre una superficie y *at* es un punto preciso.",
+      "examples": [
+        {
+          "en": "My keys are in my bag.",
+          "es": "Mis llaves están en mi bolso."
+        },
+        {
+          "en": "The picture is on the wall.",
+          "es": "El cuadro está en la pared."
+        },
+        {
+          "en": "I am waiting at the entrance.",
+          "es": "Estoy esperando en la entrada."
+        },
+        {
+          "en": "She lives in London.",
+          "es": "Ella vive en Londres."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am in the bus stop.",
+          "right": "I am at the bus stop.",
+          "why": "Usamos at para puntos específicos, no in, porque una parada es un punto concreto, no un espacio cerrado."
+        },
+        {
+          "wrong": "The book is in the table.",
+          "right": "The book is on the table.",
+          "why": "Usamos on para superficies, ya que el libro está apoyado sobre la mesa."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My brother is _____ the kitchen. (in/on/at)",
+          "back": "My brother is in the kitchen."
+        },
+        {
+          "front": "There is a photo _____ the wall. (in/on/at)",
+          "back": "There is a photo on the wall."
+        },
+        {
+          "front": "Meet me _____ the school gate. (in/on/at)",
+          "back": "Meet me at the school gate."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use the prepositions in, on, and at to describe locations.",
+      "explanation_md": "We use **in**, **on**, and **at** to talk about where things are. \n\n| Preposition | Use | Example |\n| :--- | :--- | :--- |\n| **In** | Enclosed spaces or areas | *In a room* |\n| **On** | Surfaces or lines | *On the table* |\n| **At** | Specific points or locations | *At the bus stop* |\n\nUse **in** for containers, rooms, buildings, or cities (e.g., *in a box*, *in London*). Use **on** for surfaces that something touches, or for streets (e.g., *on the table*, *on the wall*, *on Oxford Street*). Use **at** for a precise point or a specific place where an event happens (e.g., *at the door*, *at the cinema*).\n\nSpanish speakers often confuse these because Spanish uses 'en' for almost everything. Remember: 'in' is for inside something, 'on' is for touching a surface, and 'at' is for a specific spot. If you are thinking about the building as a space, use 'in'. If you are thinking about it as a meeting point, use 'at'.",
+      "examples": [
+        {
+          "en": "My keys are in my bag.",
+          "es": "Mis llaves están en mi bolso."
+        },
+        {
+          "en": "The picture is on the wall.",
+          "es": "El cuadro está en la pared."
+        },
+        {
+          "en": "I am waiting at the entrance.",
+          "es": "Estoy esperando en la entrada."
+        },
+        {
+          "en": "She lives in Madrid.",
+          "es": "Ella vive en Madrid."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am in the bus stop.",
+          "right": "I am at the bus stop.",
+          "why": "A bus stop is a specific point, not an enclosed space, so we use at."
+        },
+        {
+          "wrong": "The book is in the table.",
+          "right": "The book is on the table.",
+          "why": "The book is touching the surface of the table, so we use on."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The milk is _____ the fridge. (in/on/at)",
+          "back": "The milk is in the fridge."
+        },
+        {
+          "front": "Someone is _____ the door. Can you open it? (in/on/at)",
+          "back": "Someone is at the door. Can you open it?"
+        },
+        {
+          "front": "There is a fly _____ the ceiling. (in/on/at)",
+          "back": "There is a fly on the ceiling."
+        }
+      ]
+    }
+  }
+}

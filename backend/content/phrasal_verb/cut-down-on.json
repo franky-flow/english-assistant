@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cut-down-on",
+  "level": "B1",
+  "title": "cut down on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'reducir el azúcar para perder algo de peso' -> 'tomar menos azúcar para adelgazar un poco'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reducir",
+      "disminuir",
+      "recortar"
+    ],
+    "meanings": [
+      {
+        "definition": "To eat, drink, or use less of something to improve health or save money.",
+        "spanish": "reducir el consumo de algo",
+        "pattern": "cut down on sth",
+        "separable": false,
+        "example": "I am trying to cut down on sugar to lose some weight.",
+        "example_es": "Estoy intentando tomar menos azúcar para adelgazar un poco."
+      }
+    ],
+    "formal": "reduce",
+    "note_es": "No se puede separar; el objeto siempre va después de 'on'."
+  }
+}

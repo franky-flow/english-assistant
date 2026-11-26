@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "mull-over",
+  "level": "C1",
+  "title": "mull over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "pattern 'mull over sth' -> 'mull sth over', separable false -> true (mull it over)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reflexionar sobre",
+      "meditar",
+      "dar vueltas a"
+    ],
+    "meanings": [
+      {
+        "definition": "To think carefully about something for a period of time.",
+        "spanish": "reflexionar sobre algo",
+        "pattern": "mull sth over",
+        "separable": true,
+        "example": "I need a few days to mull over your proposal.",
+        "example_es": "Necesito unos días para reflexionar sobre tu propuesta."
+      }
+    ],
+    "formal": "ponder",
+    "note_es": "No confundas 'mull over' con 'think about'; 'mull over' implica un proceso de reflexión más profundo y prolongado."
+  }
+}

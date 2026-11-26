@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "call-in",
+  "level": "B2",
+  "title": "call in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 1: pattern 'call in sb' -> 'call sb in'; spanish 'pedir ayuda a alguien' -> 'llamar a alguien (para que ayude)'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llamar",
+      "solicitar la presencia de",
+      "pedir ayuda"
+    ],
+    "meanings": [
+      {
+        "definition": "To ask someone to come to help you with a difficult situation.",
+        "spanish": "llamar a alguien (para que ayude)",
+        "pattern": "call sb in",
+        "separable": true,
+        "example": "We had to call in an expert to fix the computer system.",
+        "example_es": "Tuvimos que llamar a un experto para arreglar el sistema informático."
+      },
+      {
+        "definition": "To phone a radio station or program to express an opinion.",
+        "spanish": "llamar por teléfono a un programa",
+        "pattern": "call in",
+        "separable": false,
+        "example": "Many listeners called in to share their thoughts on the new law.",
+        "example_es": "Muchos oyentes llamaron para compartir sus opiniones sobre la nueva ley."
+      }
+    ],
+    "formal": "summon",
+    "note_es": "No confundir con 'call off', que significa cancelar."
+  }
+}

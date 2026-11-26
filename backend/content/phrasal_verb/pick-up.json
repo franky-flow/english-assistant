@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pick-up",
+  "level": "A2",
+  "title": "pick up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recoger",
+      "levantar",
+      "aprender"
+    ],
+    "meanings": [
+      {
+        "definition": "To lift something or someone from the ground or a surface.",
+        "spanish": "recoger, levantar",
+        "pattern": "pick sth/sb up",
+        "separable": true,
+        "example": "Can you pick up that pen from the floor?",
+        "example_es": "¿Puedes recoger ese bolígrafo del suelo?"
+      },
+      {
+        "definition": "To go to a place to collect someone or something.",
+        "spanish": "pasar a buscar, recoger",
+        "pattern": "pick sb/sth up",
+        "separable": true,
+        "example": "I will pick you up at seven o'clock.",
+        "example_es": "Pasaré a buscarte a las siete."
+      },
+      {
+        "definition": "To learn a new skill or language by practicing it naturally.",
+        "spanish": "aprender",
+        "pattern": "pick sth up",
+        "separable": true,
+        "example": "She picked up some Spanish while living in Madrid.",
+        "example_es": "Aprendió algo de español mientras vivía en Madrid."
+      }
+    ],
+    "formal": "collect",
+    "note_es": "No confundas 'pick up' con 'take'. 'Pick up' implica levantar algo o ir a buscar a alguien."
+  }
+}

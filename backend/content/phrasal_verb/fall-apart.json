@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-apart",
+  "level": "B2",
+  "title": "fall apart",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desmoronarse",
+      "deshacerse",
+      "venirse abajo"
+    ],
+    "meanings": [
+      {
+        "definition": "To break into pieces because of age or poor condition.",
+        "spanish": "deshacerse o desmoronarse",
+        "pattern": "fall apart",
+        "separable": false,
+        "example": "My old boots are starting to fall apart.",
+        "example_es": "Mis botas viejas están empezando a deshacerse."
+      },
+      {
+        "definition": "To experience a personal or emotional crisis.",
+        "spanish": "desmoronarse emocionalmente",
+        "pattern": "fall apart",
+        "separable": false,
+        "example": "She fell apart after hearing the bad news.",
+        "example_es": "Ella se desmoronó tras escuchar las malas noticias."
+      }
+    ],
+    "formal": "disintegrate",
+    "note_es": "No confundas 'fall apart' con 'fall down'; el primero implica romperse en pedazos o colapsar emocionalmente, mientras que el segundo significa caerse al suelo."
+  }
+}

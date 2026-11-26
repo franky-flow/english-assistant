@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-away",
+  "level": "A2",
+  "title": "go away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "irse",
+      "marcharse"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave a place or person.",
+        "spanish": "irse de un lugar",
+        "pattern": "go away",
+        "separable": false,
+        "example": "I want to go away for the weekend.",
+        "example_es": "Quiero irme fuera el fin de semana."
+      },
+      {
+        "definition": "To disappear or stop existing.",
+        "spanish": "desaparecer",
+        "pattern": "go away",
+        "separable": false,
+        "example": "The pain will go away soon.",
+        "example_es": "El dolor desaparecerá pronto."
+      }
+    ],
+    "formal": "depart",
+    "note_es": "No confundas 'go away' con 'go out'; 'go away' significa marcharse, mientras que 'go out' significa salir de casa para divertirse."
+  }
+}

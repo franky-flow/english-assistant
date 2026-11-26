@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "draw-up",
+  "level": "B2",
+  "title": "draw up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "redactar",
+      "preparar",
+      "elaborar"
+    ],
+    "meanings": [
+      {
+        "definition": "To prepare a formal document, contract, or plan in writing.",
+        "spanish": "redactar o preparar un documento formal",
+        "pattern": "draw sth up",
+        "separable": true,
+        "example": "The lawyer is drawing up the contract for us.",
+        "example_es": "El abogado está redactando el contrato para nosotros."
+      },
+      {
+        "definition": "To arrive at a place and stop, usually in a vehicle.",
+        "spanish": "llegar y detenerse (un vehículo)",
+        "pattern": "draw up",
+        "separable": false,
+        "example": "A black car drew up outside the house.",
+        "example_es": "Un coche negro se detuvo frente a la casa."
+      }
+    ],
+    "formal": "draft",
+    "note_es": "No confundas 'draw up' con 'draw' (dibujar); en este contexto, siempre implica la creación de un documento o la parada de un vehículo."
+  }
+}

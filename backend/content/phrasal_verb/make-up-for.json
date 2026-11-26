@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "make-up-for",
+  "level": "B2",
+  "title": "make up for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Definition capitalized/punctuated; example_es 'compense mi llegada tarde' -> 'compense mi retraso'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "compensar",
+      "reparar",
+      "resarcir"
+    ],
+    "meanings": [
+      {
+        "definition": "To provide something good to balance a bad situation or mistake.",
+        "spanish": "compensar algo negativo",
+        "pattern": "make up for sth",
+        "separable": false,
+        "example": "I hope this gift makes up for my late arrival.",
+        "example_es": "Espero que este regalo compense mi retraso."
+      }
+    ],
+    "formal": "compensate for",
+    "note_es": "No se puede separar; no digas 'make up it for'."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "think-about",
+  "level": "B1",
+  "title": "think about",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es 'opciones de carrera futura' -> 'opciones profesionales de futuro'; meaning 2 spanish 'recordar' -> 'pensar en, acordarse de'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pensar en",
+      "considerar"
+    ],
+    "meanings": [
+      {
+        "definition": "To consider something or someone when making a decision.",
+        "spanish": "pensar en",
+        "pattern": "think about sth/sb",
+        "separable": false,
+        "example": "I need to think about my future career options.",
+        "example_es": "Necesito pensar en mis opciones profesionales de futuro."
+      },
+      {
+        "definition": "To have something in your mind or remember it.",
+        "spanish": "pensar en, acordarse de",
+        "pattern": "think about sth/sb",
+        "separable": false,
+        "example": "I often think about my childhood in the countryside.",
+        "example_es": "A menudo pienso en mi infancia en el campo."
+      }
+    ],
+    "formal": "consider",
+    "note_es": "No separes el verbo de la preposición; 'think about' siempre va junto."
+  }
+}

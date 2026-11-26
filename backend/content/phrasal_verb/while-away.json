@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "while-away",
+  "level": "C1",
+  "title": "while away",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "separable false -> true and pattern 'while sth away' (while the hours away is common); example_es 'Matamos la tarde leyendo libros' -> 'Pasamos la tarde tranquilamente leyendo'; formal pass -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "matar el tiempo",
+      "pasar el rato"
+    ],
+    "meanings": [
+      {
+        "definition": "To spend time in a relaxed way while waiting for something else to happen.",
+        "spanish": "matar el tiempo",
+        "pattern": "while sth away",
+        "separable": true,
+        "example": "We whiled away the afternoon reading books by the lake.",
+        "example_es": "Pasamos la tarde tranquilamente leyendo junto al lago."
+      }
+    ],
+    "formal": null,
+    "note_es": "Recuerda que siempre se usa con un periodo de tiempo (hours, afternoon, time) como objeto directo."
+  }
+}

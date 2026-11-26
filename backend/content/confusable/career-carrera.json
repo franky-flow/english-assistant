@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "career-carrera",
+  "level": "B1",
+  "title": "career ≠ carrera",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "career"
+  ],
+  "spanish": "carrera",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 3 'but he hopes' -> ', and he hopes'; en ex 3 translation -> 'Estoy estudiando la carrera.'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra career se refiere a tu trayectoria profesional, mientras que carrera universitaria se traduce como degree.",
+      "explanation_md": "El error más común es confundir *career* con la palabra española 'carrera'. En inglés, *career* se refiere a la trayectoria profesional o el conjunto de trabajos que una persona tiene a lo largo de su vida. Por otro lado, si te refieres a tus estudios universitarios, debes usar la palabra *degree*. Los hispanohablantes suelen decir 'I am studying my career' porque en español decimos 'estoy estudiando mi carrera', pero en inglés esto suena extraño. Recuerda: *degree* es el título o los estudios, y *career* es el camino profesional que sigues después de graduarte.",
+      "examples": [
+        {
+          "word": "career",
+          "en": "She has had a long and successful career in medicine.",
+          "es": "Ella ha tenido una larga y exitosa trayectoria profesional en medicina."
+        },
+        {
+          "word": "career",
+          "en": "He is looking for a new career path.",
+          "es": "Él está buscando un nuevo camino profesional."
+        },
+        {
+          "word": "degree",
+          "en": "I am studying for my degree in engineering.",
+          "es": "Estoy estudiando mi carrera de ingeniería."
+        },
+        {
+          "word": "degree",
+          "en": "She finished her university degree last year.",
+          "es": "Ella terminó su carrera universitaria el año pasado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am studying my career at the university.",
+          "right": "I am studying for my degree at the university.",
+          "why": "Career se refiere al trabajo profesional, no a los estudios académicos que estás cursando actualmente."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After I finish my _____ (career/degree), I want to start working as a lawyer.",
+          "back": "After I finish my degree, I want to start working as a lawyer."
+        },
+        {
+          "front": "She has built a very impressive _____ (career/degree) in the fashion industry over the last twenty years.",
+          "back": "She has built a very impressive career in the fashion industry over the last twenty years."
+        },
+        {
+          "front": "He is currently working on his university _____ (career/degree), and he hopes to graduate in June.",
+          "back": "He is currently working on his university degree, and he hopes to graduate in June."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Career refers to your long-term professional path, while degree or race are the correct terms for the different meanings of the Spanish word carrera.",
+      "explanation_md": "The word **career** refers to the series of jobs a person holds throughout their life or the general progress of their professional work. It is not the same as the Spanish word *carrera*. If you are talking about your university studies, you should use the word **degree** (e.g., *a degree in biology*). If you are talking about a competition where people run, you should use the word **race**. Spanish speakers often confuse these because *carrera* covers all three meanings, but in English, you must choose the specific word based on the context: professional life, academic qualification, or athletic competition.",
+      "examples": [
+        {
+          "word": "career",
+          "en": "She has had a long and successful career in medicine.",
+          "es": "Ella ha tenido una larga y exitosa carrera en la medicina."
+        },
+        {
+          "word": "career",
+          "en": "He is planning to change his career path next year.",
+          "es": "Él está planeando cambiar su trayectoria profesional el próximo año."
+        },
+        {
+          "word": "degree",
+          "en": "I am studying for my university degree.",
+          "es": "Estoy estudiando la carrera."
+        },
+        {
+          "word": "race",
+          "en": "The runners are preparing for the 100-meter race.",
+          "es": "Los corredores se están preparando para la carrera de 100 metros."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I finished my career in law last month.",
+          "right": "I finished my degree in law last month.",
+          "why": "Career refers to your professional life, but degree refers to the academic qualification you earn at university."
+        },
+        {
+          "wrong": "I am going to watch a career in the park.",
+          "right": "I am going to watch a race in the park.",
+          "why": "Career is not used for athletic competitions; you must use the word race."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After four years of hard study, she finally received her university _____ (career/degree).",
+          "back": "After four years of hard study, she finally received her university degree."
+        },
+        {
+          "front": "He has spent his entire _____ working as a teacher in different schools. (career/race)",
+          "back": "He has spent his entire career working as a teacher in different schools."
+        },
+        {
+          "front": "The athletes lined up at the start of the _____ to begin the competition. (career/race)",
+          "back": "The athletes lined up at the start of the race to begin the competition."
+        }
+      ]
+    }
+  }
+}

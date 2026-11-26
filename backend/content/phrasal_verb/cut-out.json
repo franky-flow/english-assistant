@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cut-out",
+  "level": "B2",
+  "title": "cut out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recortar",
+      "dejar de consumir",
+      "eliminar"
+    ],
+    "meanings": [
+      {
+        "definition": "To remove something from a larger piece by cutting with scissors or a knife.",
+        "spanish": "recortar",
+        "pattern": "cut sth out",
+        "separable": true,
+        "example": "She cut out a picture from the magazine.",
+        "example_es": "Ella recortó una imagen de la revista."
+      },
+      {
+        "definition": "To stop eating or doing something, usually to improve your health.",
+        "spanish": "dejar de consumir",
+        "pattern": "cut sth out",
+        "separable": true,
+        "example": "I need to cut out sugar from my diet.",
+        "example_es": "Necesito eliminar el azúcar de mi dieta."
+      },
+      {
+        "definition": "To stop working or functioning suddenly.",
+        "spanish": "apagarse",
+        "pattern": "cut out",
+        "separable": false,
+        "example": "The engine suddenly cut out in the middle of the road.",
+        "example_es": "El motor se apagó de repente en medio de la carretera."
+      }
+    ],
+    "formal": "eliminate",
+    "note_es": "No confundas 'cut out' con 'cut off'; 'cut out' implica eliminar o recortar, mientras que 'cut off' suele significar interrumpir o aislar."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-ahead",
+  "level": "B1",
+  "title": "go ahead",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 1: 'Por favor, adelante y empieza...' -> 'Adelante, empezad la reunión sin mí.'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "adelante",
+      "proceder",
+      "continuar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start to do something, especially after asking for permission.",
+        "spanish": "adelante, proceder",
+        "pattern": "go ahead",
+        "separable": false,
+        "example": "Please go ahead and start the meeting without me.",
+        "example_es": "Adelante, empezad la reunión sin mí."
+      },
+      {
+        "definition": "To happen or take place as planned.",
+        "spanish": "llevarse a cabo, seguir adelante",
+        "pattern": "go ahead",
+        "separable": false,
+        "example": "The concert will go ahead despite the bad weather.",
+        "example_es": "El concierto seguirá adelante a pesar del mal tiempo."
+      }
+    ],
+    "formal": "proceed",
+    "note_es": "No confundas 'go ahead' con 'go on'; 'go ahead' implica permiso o inicio de una acción planificada."
+  }
+}

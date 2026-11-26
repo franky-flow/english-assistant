@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "clamp-down-on",
+  "level": "C1",
+  "title": "clamp down on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reprimir",
+      "tomar medidas contra",
+      "poner freno a"
+    ],
+    "meanings": [
+      {
+        "definition": "To take strict action to stop or limit an activity.",
+        "spanish": "tomar medidas estrictas contra algo",
+        "pattern": "clamp down on sth",
+        "separable": false,
+        "example": "The government is clamping down on illegal immigration.",
+        "example_es": "El gobierno está tomando medidas estrictas contra la inmigración ilegal."
+      }
+    ],
+    "formal": "suppress",
+    "note_es": "Es un verbo inseparable; no se puede separar 'clamp' y 'down' con el objeto."
+  }
+}

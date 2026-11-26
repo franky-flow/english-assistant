@@ -7,12 +7,22 @@
     "collocation"
   ],
   "generated": {
-    "model": "gemma4-ea",
-    "profile": "local",
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
     "prompt_version": "2",
-    "date": "2026-11-18"
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es: dropped redundant 'ella'"
+    ]
   },
   "data": {
+    "formal": "tolerate",
+    "note_es": "Es un verbo inseparable; no puedes decir 'put the noise up with'.",
     "spanish": [
       "tolerar",
       "aguantar",
@@ -20,31 +30,13 @@
     ],
     "meanings": [
       {
-        "definition": "To tolerate or endure something unpleasant.",
-        "spanish": "tolerar",
-        "pattern": "sb puts up with sth",
+        "example": "I do not know how she puts up with that noise.",
+        "pattern": "put up with sb/sth",
+        "spanish": "tolerar o aguantar a alguien o algo",
         "separable": false,
-        "example": "I can't put up with that noise any longer.",
-        "example_es": "No puedo tolerar ese ruido más tiempo."
-      },
-      {
-        "definition": "To accept a difficult situation or person.",
-        "spanish": "aguantar",
-        "pattern": "sb puts up with sb",
-        "separable": false,
-        "example": "She had to put up with a difficult boss.",
-        "example_es": "Ella tuvo que aguantar a un jefe difícil."
+        "definition": "To accept an unpleasant situation or person without complaining.",
+        "example_es": "No sé cómo aguanta ese ruido."
       }
-    ],
-    "formal": "tolerate",
-    "note_es": "Recuerda que 'put up with' siempre significa soportar algo negativo."
-  },
-  "review": {
-    "status": "approved",
-    "by": "claude",
-    "date": "2026-11-19",
-    "notes": [
-      "Read every field on 2026-11-18"
     ]
   }
 }

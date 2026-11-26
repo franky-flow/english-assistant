@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sweep-aside",
+  "level": "C1",
+  "title": "sweep aside",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex2 es: 'hacer espacio para' -> 'hacer sitio a', 'de un movimiento' -> 'de un manotazo'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ignorar",
+      "descartar",
+      "hacer caso omiso de"
+    ],
+    "meanings": [
+      {
+        "definition": "To ignore or dismiss something as unimportant or irrelevant.",
+        "spanish": "ignorar o descartar algo por considerarlo irrelevante",
+        "pattern": "sweep sth aside",
+        "separable": true,
+        "example": "He swept aside all concerns about the project's budget.",
+        "example_es": "Él ignoró todas las preocupaciones sobre el presupuesto del proyecto."
+      },
+      {
+        "definition": "To remove something physically with a sweeping motion.",
+        "spanish": "quitar algo de un movimiento rápido",
+        "pattern": "sweep sth aside",
+        "separable": true,
+        "example": "She swept the papers aside to make room for her laptop.",
+        "example_es": "Ella apartó los papeles de un manotazo para hacer sitio a su portátil."
+      }
+    ],
+    "formal": "dismiss",
+    "note_es": "No confundas 'sweep aside' con 'sweep away'; 'sweep aside' implica ignorar algo deliberadamente, mientras que 'sweep away' suele referirse a eliminar o destruir algo por completo."
+  }
+}

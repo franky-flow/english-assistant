@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "nod-off",
+  "level": "C1",
+  "title": "nod off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es kept 'started to': 'Me quedé dormido' -> 'Empecé a dar cabezadas'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "quedarse dormido",
+      "dar una cabezada"
+    ],
+    "meanings": [
+      {
+        "definition": "To fall into a light sleep, especially unintentionally.",
+        "spanish": "quedarse dormido",
+        "pattern": "nod off",
+        "separable": false,
+        "example": "I started to nod off during the long lecture.",
+        "example_es": "Empecé a dar cabezadas durante la larga conferencia."
+      }
+    ],
+    "formal": "doze off",
+    "note_es": "No confundir con 'fall asleep', que es más general; 'nod off' implica que ocurre de forma involuntaria o breve."
+  }
+}

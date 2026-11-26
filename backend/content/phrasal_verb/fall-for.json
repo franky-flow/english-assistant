@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-for",
+  "level": "B2",
+  "title": "fall for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tragarse (una mentira)",
+      "enamorarse de"
+    ],
+    "meanings": [
+      {
+        "definition": "To be tricked into believing something that is not true.",
+        "spanish": "Creerse una mentira o engaño",
+        "pattern": "fall for sth",
+        "separable": false,
+        "example": "I fell for his story about being a millionaire.",
+        "example_es": "Me tragué su historia sobre ser millonario."
+      },
+      {
+        "definition": "To start to feel a strong romantic attraction to someone.",
+        "spanish": "Enamorarse de alguien",
+        "pattern": "fall for sb",
+        "separable": false,
+        "example": "He fell for her the moment they met.",
+        "example_es": "Se enamoró de ella en el momento en que se conocieron."
+      }
+    ],
+    "formal": "be deceived by",
+    "note_es": "No confundas 'fall for' con 'fall in love with'; aunque ambos significan enamorarse, 'fall for' implica un inicio repentino de la atracción."
+  }
+}

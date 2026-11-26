@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-around",
+  "level": "B1",
+  "title": "turn around",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex2 es -> 'darle la vuelta a la situación de la empresa'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "darse la vuelta",
+      "girar",
+      "mejorar"
+    ],
+    "meanings": [
+      {
+        "definition": "To move so that you are facing in the opposite direction.",
+        "spanish": "darse la vuelta",
+        "pattern": "turn around",
+        "separable": false,
+        "example": "Please turn around so I can see your back.",
+        "example_es": "Por favor, date la vuelta para que pueda ver tu espalda."
+      },
+      {
+        "definition": "To cause a situation or business to improve after a bad period.",
+        "spanish": "mejorar una situación",
+        "pattern": "turn sth around",
+        "separable": true,
+        "example": "The new manager managed to turn the company around.",
+        "example_es": "El nuevo gerente logró darle la vuelta a la situación de la empresa."
+      }
+    ],
+    "formal": "reverse",
+    "note_es": "No confundas 'turn around' (girar el cuerpo) con 'turn over' (dar la vuelta a un objeto, como una página o una tortilla)."
+  }
+}

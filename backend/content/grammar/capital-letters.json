@@ -1,0 +1,100 @@
+{
+  "kind": "grammar",
+  "key": "capital-letters",
+  "level": "A2",
+  "title": "Capital letters: days, months, nationalities",
+  "categories": [
+    "spelling",
+    "punctuation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en: 'start with a big letter' -> 'capital letter'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo debemos usar mayúsculas en inglés para días, meses y nacionalidades.",
+      "explanation_md": "En inglés, las reglas para usar mayúsculas son más estrictas que en español. Siempre debes escribir con mayúscula inicial los días de la semana, los meses del año y las nacionalidades o idiomas. Esto es muy importante porque, a diferencia del español, donde los días y meses se escriben en minúscula, en inglés siempre requieren una letra mayúscula al principio.\n\n| Categoría | Ejemplo |\n| :--- | :--- |\n| Días | Monday, Friday |\n| Meses | January, July |\n| Nacionalidades | Spanish, Japanese |\n\nRecuerda que esta regla no cambia aunque la palabra aparezca en medio de una oración. Por ejemplo, si dices *I study English on Monday*, ambas palabras deben llevar mayúscula. No olvides que los nombres de los idiomas también siguen esta regla de las nacionalidades. Si escribes estas palabras en minúscula, se considera un error ortográfico básico en inglés.",
+      "examples": [
+        {
+          "en": "My birthday is in October.",
+          "es": "Mi cumpleaños es en octubre."
+        },
+        {
+          "en": "I have a meeting on Tuesday.",
+          "es": "Tengo una reunión el martes."
+        },
+        {
+          "en": "She speaks French very well.",
+          "es": "Ella habla francés muy bien."
+        },
+        {
+          "en": "He is Italian.",
+          "es": "Él es italiano."
+        }
+      ],
+      "common_mistakes": [],
+      "practice": [
+        {
+          "front": "My brother lives in _____ (germany).",
+          "back": "My brother lives in Germany."
+        },
+        {
+          "front": "We have a class every _____ (wednesday).",
+          "back": "We have a class every Wednesday."
+        },
+        {
+          "front": "Is your teacher _____ (british)?",
+          "back": "Is your teacher British?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to use capital letters for days, months, and nationalities in English.",
+      "explanation_md": "In English, we always use a capital letter for specific words that are lowercase in Spanish. You must capitalize the days of the week (Monday, Tuesday), the months of the year (January, February), and nationalities or languages (Spanish, British, Japanese). \n\n| Category | Examples |\n| :--- | :--- |\n| Days | Monday, Friday |\n| Months | March, August |\n| Nationalities | French, Mexican |\n\nThis is a common point of confusion for Spanish speakers because, in Spanish, these words are written with lowercase letters unless they start a sentence. In English, it does not matter where they appear in the sentence; they always need a capital letter. For example, you write *I was born in May* and *She speaks Italian*. Remember that seasons like summer or winter do not need capital letters, but days, months, and nationalities always do. Always check your writing to ensure these specific words start with a capital letter.",
+      "examples": [
+        {
+          "en": "My birthday is in July.",
+          "es": "Mi cumpleaños es en julio."
+        },
+        {
+          "en": "We have a meeting on Wednesday.",
+          "es": "Tenemos una reunión el miércoles."
+        },
+        {
+          "en": "He is learning Chinese.",
+          "es": "Él está aprendiendo chino."
+        },
+        {
+          "en": "They are visiting a Canadian friend.",
+          "es": "Ellos están visitando a un amigo canadiense."
+        }
+      ],
+      "common_mistakes": [],
+      "practice": [
+        {
+          "front": "My favorite month is _____ (october).",
+          "back": "My favorite month is October."
+        },
+        {
+          "front": "Do you like _____ (italian) food?",
+          "back": "Do you like Italian food?"
+        },
+        {
+          "front": "I will see you on _____ (friday).",
+          "back": "I will see you on Friday."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "large-largo",
+  "level": "A2",
+  "title": "large ≠ largo",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "large"
+  ],
+  "spanish": "largo",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES card 3: 'because I am tall' (long also fits) -> 'because the medium one is too small'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra large significa grande en tamaño, mientras que largo se traduce como long.",
+      "explanation_md": "Muchos estudiantes hispanohablantes confunden *large* con la palabra española *largo* por su parecido físico. Sin embargo, esto es un falso amigo. En inglés, *large* se utiliza para describir algo que tiene un tamaño considerable o es grande (*big*). Por otro lado, si quieres expresar que algo tiene mucha extensión o distancia, debes usar la palabra *long*. Por ejemplo, una calle con mucha distancia es *a long street*, no *a large street*. Recuerda: *large* es para el volumen o tamaño general, y *long* es para la longitud o duración en el tiempo.",
+      "examples": [
+        {
+          "word": "large",
+          "en": "I live in a large house with five bedrooms.",
+          "es": "Vivo en una casa grande con cinco dormitorios."
+        },
+        {
+          "word": "large",
+          "en": "She ordered a large coffee this morning.",
+          "es": "Ella pidió un café grande esta mañana."
+        },
+        {
+          "word": "long",
+          "en": "The movie was very long, it lasted three hours.",
+          "es": "La película fue muy larga, duró tres horas."
+        },
+        {
+          "word": "long",
+          "en": "He has long hair.",
+          "es": "Él tiene el pelo largo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The road is very large.",
+          "right": "The road is very long.",
+          "why": "Se usa long para distancias o caminos, no large."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The elephant is a _____ animal. (large/long)",
+          "back": "The elephant is a large animal."
+        },
+        {
+          "front": "This river is very _____, it crosses the whole country. (large/long)",
+          "back": "This river is very long, it crosses the whole country."
+        },
+        {
+          "front": "I need a _____ shirt because the medium one is too small. (large/long)",
+          "back": "I need a large shirt because the medium one is too small."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Large means big in size, while largo in Spanish means long in length.",
+      "explanation_md": "Many Spanish speakers confuse **large** with the Spanish word *largo*. In English, **large** refers to the physical size or volume of an object, similar to the word 'big'. If you want to describe something that has a great distance from one end to the other, you must use the word **long**. Spanish speakers often make this mistake because the words look similar, but they have different meanings. Use **large** for things that are wide, tall, or bulky, and use **long** for things that have a significant length.",
+      "examples": [
+        {
+          "word": "large",
+          "en": "The elephant is a very large animal.",
+          "es": "El elefante es un animal muy grande."
+        },
+        {
+          "word": "large",
+          "en": "I need a large pizza for the party.",
+          "es": "Necesito una pizza grande para la fiesta."
+        },
+        {
+          "word": "long",
+          "en": "The river is very long.",
+          "es": "El río es muy largo."
+        },
+        {
+          "word": "long",
+          "en": "She has long hair.",
+          "es": "Ella tiene el pelo largo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "This road is very large.",
+          "right": "This road is very long.",
+          "why": "Roads are measured by distance, not by volume or size."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The shirt is too _____ for me, it is size XL. (large/long)",
+          "back": "The shirt is too large for me, it is size XL."
+        },
+        {
+          "front": "The movie was very _____, it lasted three hours. (large/long)",
+          "back": "The movie was very long, it lasted three hours."
+        },
+        {
+          "front": "That house is very _____, it has ten bedrooms. (large/long)",
+          "back": "That house is very large, it has ten bedrooms."
+        }
+      ]
+    }
+  }
+}

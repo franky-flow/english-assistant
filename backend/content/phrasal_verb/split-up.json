@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "split-up",
+  "level": "B1",
+  "title": "split up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was contradictory ('no confundas' two synonyms) -> now says they are near-synonyms; meaning spanish lowercased"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "romper",
+      "separarse",
+      "terminar una relación"
+    ],
+    "meanings": [
+      {
+        "definition": "To end a romantic relationship with someone.",
+        "spanish": "romper con alguien",
+        "pattern": "split up (with sb)",
+        "separable": false,
+        "example": "They decided to split up after five years together.",
+        "example_es": "Decidieron romper después de cinco años juntos."
+      },
+      {
+        "definition": "To divide into smaller groups or parts.",
+        "spanish": "dividirse, separarse",
+        "pattern": "split up",
+        "separable": false,
+        "example": "We should split up to cover more ground.",
+        "example_es": "Deberíamos dividirnos para cubrir más terreno."
+      }
+    ],
+    "formal": "separate",
+    "note_es": "'split up' y 'break up' son casi sinónimos cuando hablamos de terminar una relación sentimental."
+  }
+}

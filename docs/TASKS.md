@@ -66,13 +66,15 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] Learn UI: browse by kind and level, search, item pages, add to deck; focus areas and Ask link to topics
 - [x] Sample generated with the local model (3 phrasal verbs, 2 grammar topics, 2 confusables) to tune the prompts
 - [x] Review workflow: `review.status` in each file, `app.content.review` CLI, seed publishes only approved items
-- [ ] Full generation with the cloud model (owner's decision, 2026-11-19); blocked until `CLOUD_LLM_API_KEY`/`CLOUD_LLM_MODEL` are set on the server
-- [ ] Assistant reviews every generated item; marks the ones it can't vouch for `needs_human`; deploy to publish the approved ones
+- [x] Cloud model chosen by benchmark: `google/gemini-3.1-flash-lite` (RESULTS.md, 2026-11-26)
+- [x] Full generation with the cloud model: 444 items, $0.46, prompts v3 (practice cards with exactly one answer)
+- [x] Every item reviewed against `backend/content/REVIEW.md` (8 parallel reviewers plus spot checks): 442 approved, most with small fixes; deployed
+- [ ] Owner: decide the 2 `needs_human` pages (`argument-argumento`, `especially-specially`; see `python -m app.content.review status`)
 
 ## Phase 6 — PWA, admin, cut-over
 
 - [x] `vite-plugin-pwa`: manifest, icons, service worker (app shell), update prompt; IndexedDB due cards (next 24 h) and rating queue; offline review and sync (tested on localhost with the network cut)
-- [ ] Trusted TLS certificate on oci-server (the host serves a self-signed one, so browsers refuse the service worker: no install or offline until fixed). Proposal: `tailscale cert` + host nginx change, needs the owner's approval
+- [ ] Trusted TLS certificate (the host serves a self-signed one, so browsers refuse the service worker): owner chose DuckDNS + Let's Encrypt (2026-11-26); `deployment/https-duckdns.sh` is ready and needs the owner's subdomain and token
 - [x] Admin UI (`/admin`): users (create, edit, disable, reset password), cloud permission and limit, model usage
 - [x] Playwright smoke test (login → write → practise → review): `make smoke`, against the deployed app with a throwaway user
 - [ ] Cut-over on `oci-server`: stop v1, point `/assistant/` at v2, remove v1 volumes after confirmation

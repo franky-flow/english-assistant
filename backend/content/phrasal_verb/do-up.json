@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "do-up",
+  "level": "B2",
+  "title": "do up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "abrochar",
+      "atar",
+      "remodelar"
+    ],
+    "meanings": [
+      {
+        "definition": "To fasten or close a piece of clothing or a bag.",
+        "spanish": "abrochar, cerrar",
+        "pattern": "do sth up",
+        "separable": true,
+        "example": "Can you help me do up my dress?",
+        "example_es": "¿Puedes ayudarme a abrocharme el vestido?"
+      },
+      {
+        "definition": "To repair or decorate a building or room to make it look better.",
+        "spanish": "remodelar, reformar",
+        "pattern": "do sth up",
+        "separable": true,
+        "example": "They are planning to do up their old kitchen.",
+        "example_es": "Están planeando remodelar su vieja cocina."
+      }
+    ],
+    "formal": "renovate",
+    "note_es": "No confundas 'do up' con 'make up'; 'do up' se refiere a abrochar ropa o renovar edificios, no a inventar historias."
+  }
+}

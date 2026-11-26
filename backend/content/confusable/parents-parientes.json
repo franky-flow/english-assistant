@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "parents-parientes",
+  "level": "A2",
+  "title": "parents ≠ parientes",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "parents"
+  ],
+  "spanish": "parientes",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES card 3 reworded ('for their anniversary, my mom and dad' -> 'because it is my mom and dad's anniversary'); EN card 3 (tautological 'because they are my mother and father') -> 'My _____ got married in 1990, and I was born two years later.'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra parents significa exclusivamente padre y madre, mientras que para referirse a otros familiares se debe usar relatives.",
+      "explanation_md": "Muchos estudiantes hispanohablantes confunden *parents* con *parientes* porque suenan parecido, pero esto es un error. En inglés, *parents* se refiere únicamente a tu padre y a tu madre. Si quieres hablar de tu familia en general (tíos, primos, abuelos), la palabra correcta es *relatives*. Los hablantes de español suelen cometer este error porque la palabra *parientes* es un falso amigo. Recuerda: *parents* son solo los que te dieron la vida, mientras que *relatives* incluye a todo el resto de tu árbol genealógico.",
+      "examples": [
+        {
+          "word": "parents",
+          "en": "My parents are coming to visit me this weekend.",
+          "es": "Mis padres vienen a visitarme este fin de semana."
+        },
+        {
+          "word": "parents",
+          "en": "I need to call my parents to tell them the news.",
+          "es": "Necesito llamar a mis padres para contarles las noticias."
+        },
+        {
+          "word": "relatives",
+          "en": "I have many relatives living in different cities.",
+          "es": "Tengo muchos parientes viviendo en diferentes ciudades."
+        },
+        {
+          "word": "relatives",
+          "en": "We invited all our relatives to the wedding party.",
+          "es": "Invitamos a todos nuestros parientes a la fiesta de boda."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to visit my parents in the countryside, like my uncle and my cousin.",
+          "right": "I am going to visit my relatives in the countryside, like my uncle and my cousin.",
+          "why": "La palabra parents solo incluye a tu padre y a tu madre, no a otros familiares."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I live with my _____ because I am only ten years old. (parents/relatives)",
+          "back": "I live with my parents because I am only ten years old."
+        },
+        {
+          "front": "My _____ are coming to the party, including my cousins and aunts. (parents/relatives)",
+          "back": "My relatives are coming to the party, including my cousins and aunts."
+        },
+        {
+          "front": "I have to buy a gift for my _____ because it is my mom and dad's anniversary. (parents/relatives)",
+          "back": "I have to buy a gift for my parents because it is my mom and dad's anniversary."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Parents refers only to your mother and father, while parientes refers to your extended family.",
+      "explanation_md": "The word **parents** is a false friend for Spanish speakers. In English, it exclusively means your mother and father. It does not include grandparents, aunts, or cousins. Because the Spanish word *parientes* sounds similar, students often use *parents* to talk about their whole family. However, the correct English word for *parientes* is **relatives**. Use *parents* when you are talking about the two people who raised you, and use *relatives* when you are talking about your extended family members like uncles, cousins, or grandparents.",
+      "examples": [
+        {
+          "word": "parents",
+          "en": "My parents are coming to visit me this weekend.",
+          "es": "Mis padres vienen a visitarme este fin de semana."
+        },
+        {
+          "word": "parents",
+          "en": "I live with my parents in a small house.",
+          "es": "Vivo con mis padres en una casa pequeña."
+        },
+        {
+          "word": "relatives",
+          "en": "I have many relatives living in different cities.",
+          "es": "Tengo muchos parientes viviendo en diferentes ciudades."
+        },
+        {
+          "word": "relatives",
+          "en": "We invited all our relatives to the wedding party.",
+          "es": "Invitamos a todos nuestros parientes a la fiesta de boda."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to visit my parents in Mexico, including my cousins and aunts.",
+          "right": "I am going to visit my relatives in Mexico, including my cousins and aunts.",
+          "why": "Parents only includes your mother and father, so you must use relatives for cousins and aunts."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My _____ are my mother and my father. (parents/relatives)",
+          "back": "My parents are my mother and my father."
+        },
+        {
+          "front": "I have many _____ like cousins and uncles who live abroad. (parents/relatives)",
+          "back": "I have many relatives like cousins and uncles who live abroad."
+        },
+        {
+          "front": "My _____ got married in 1990, and I was born two years later. (parents/relatives)",
+          "back": "My parents got married in 1990, and I was born two years later."
+        }
+      ]
+    }
+  }
+}

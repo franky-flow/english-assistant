@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "actually-actualmente",
+  "level": "A2",
+  "title": "actually ≠ actualmente",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "actually"
+  ],
+  "spanish": "actualmente",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistake (es+en) given context so 'Actually, I work in a bank' is clearly the wrong meaning; es card 1 made unambiguous (past context); es card 2 and en card 2 rewritten so 'actually' can't also fit."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Actually significa en realidad, mientras que actualmente se traduce como currently.",
+      "examples": [
+        {
+          "en": "I actually like this movie.",
+          "es": "En realidad, me gusta esta película.",
+          "word": "actually"
+        },
+        {
+          "en": "She looks young, but she is actually forty.",
+          "es": "Ella parece joven, pero en realidad tiene cuarenta años.",
+          "word": "actually"
+        },
+        {
+          "en": "I am currently living in Madrid.",
+          "es": "Actualmente vivo en Madrid.",
+          "word": "currently"
+        },
+        {
+          "en": "The store is currently closed.",
+          "es": "La tienda está actualmente cerrada.",
+          "word": "currently"
+        }
+      ],
+      "practice": [
+        {
+          "front": "I said I was tired, but _____ I just didn't want to go. (actually/currently)",
+          "back": "I said I was tired, but actually I just didn't want to go."
+        },
+        {
+          "front": "Our company _____ has 50 employees, and we plan to hire 20 more next year. (actually/currently)",
+          "back": "Our company currently has 50 employees, and we plan to hire 20 more next year."
+        },
+        {
+          "front": "People think he is rich, but he is _____ very poor. (actually/currently)",
+          "back": "People think he is rich, but he is actually very poor."
+        }
+      ],
+      "explanation_md": "Muchos hispanohablantes confunden *actually* con *actualmente* porque suenan parecido, pero son falsos amigos. *Actually* es un adverbio que significa 'en realidad' o 'de hecho'. Se usa para corregir una idea o decir la verdad sobre algo. Por ejemplo: *I thought he was angry, but he was actually happy*. Por otro lado, si quieres decir 'en este momento' o 'ahora mismo', debes usar la palabra *currently*. Nunca uses *actually* para hablar de tiempo presente, ya que eso confunde a los hablantes nativos de inglés.",
+      "common_mistakes": [
+        {
+          "why": "No debes usar actually para hablar de una situación temporal presente.",
+          "right": "Last year I was a student. Currently, I work in a bank.",
+          "wrong": "Last year I was a student. Actually, I work in a bank."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Actually means in reality, while currently is the correct word to translate the Spanish word actualmente.",
+      "examples": [
+        {
+          "en": "I thought the movie was long, but it was actually quite short.",
+          "es": "Pensé que la película era larga, pero en realidad fue bastante corta.",
+          "word": "actually"
+        },
+        {
+          "en": "She looks young, but she is actually forty years old.",
+          "es": "Ella parece joven, pero en realidad tiene cuarenta años.",
+          "word": "actually"
+        },
+        {
+          "en": "I am currently living in Madrid.",
+          "es": "Actualmente estoy viviendo en Madrid.",
+          "word": "currently"
+        },
+        {
+          "en": "The office is currently closed for lunch.",
+          "es": "La oficina está actualmente cerrada por el almuerzo.",
+          "word": "currently"
+        }
+      ],
+      "practice": [
+        {
+          "front": "I told him I was busy, but _____ I was just tired. (actually/currently)",
+          "back": "I told him I was busy, but actually I was just tired."
+        },
+        {
+          "front": "The museum is _____ closed for repairs, but it will open again in May. (actually/currently)",
+          "back": "The museum is currently closed for repairs, but it will open again in May."
+        },
+        {
+          "front": "People think he is rich, but he is _____ very poor. (actually/currently)",
+          "back": "People think he is rich, but he is actually very poor."
+        }
+      ],
+      "explanation_md": "The word **actually** is a false friend for Spanish speakers. It does not mean 'now' or 'at this moment'. Instead, it means 'in fact' or 'in reality'. You use it when you want to correct someone or provide a surprising truth. For example, if someone thinks you are French, you might say, 'Actually, I am Spanish.' If you want to say that something is happening right now, you must use the word **currently** or **at the moment**. Spanish speakers often confuse these because *actualmente* sounds like *actually*, but they have completely different meanings. Remember: *actualmente* = currently, and *actually* = in reality.",
+      "common_mistakes": [
+        {
+          "why": "You should use currently because you are talking about your present situation, not a surprising fact.",
+          "right": "Last year I was a student. Currently, I work in a bank.",
+          "wrong": "Last year I was a student. Actually, I work in a bank."
+        }
+      ]
+    }
+  }
+}

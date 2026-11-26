@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "gerund-vs-infinitive",
+  "level": "B1",
+  "title": "Verb + -ing or verb + to-infinitive",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed misleading semantic rule 'gustos/preferencias -> -ing' (like/love/prefer take both), table example 'I love swimming' -> 'I enjoy swimming', added like/love/start take both; card 3 'Please, finish ___ your homework' -> 'Have you finished ___ your homework?'; translation 'disfruta jugando'; en 'quit the habit forever' -> 'quit the habit'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo usar un verbo seguido de gerundio (-ing) o de infinitivo (to + verbo).",
+      "explanation_md": "En inglés, cuando un verbo sigue a otro, debemos decidir si usar la forma en *-ing* o el infinitivo con *to*. No hay una regla única, por lo que debemos aprender qué verbos requieren cada forma. \n\nGeneralmente, usamos el **infinitivo** después de verbos que expresan planes, decisiones o deseos, como *want*, *decide*, *hope* o *plan*. Por ejemplo: *I want to travel*. \n\nUsamos el **gerundio (-ing)** después de verbos como *enjoy*, *finish*, *mind*, *suggest* o *avoid*. Por ejemplo: *I enjoy reading*. Algunos verbos, como *like*, *love* o *start*, admiten las dos formas. \n\n| Forma | Uso común | Ejemplo |\n| :--- | :--- | :--- |\n| Verb + to | Planes/Deseos | I hope to see you |\n| Verb + -ing | enjoy, finish, mind | I enjoy swimming |\n\nUn error común es intentar traducir literalmente del español. En español usamos el infinitivo casi siempre (ej. \"quiero comer\", \"disfruto comer\"), pero en inglés, el segundo verbo cambia según el primero. ¡Presta atención a la lista de verbos que aprendes!",
+      "examples": [
+        {
+          "en": "I decided to study English.",
+          "es": "Decidí estudiar inglés."
+        },
+        {
+          "en": "She enjoys playing tennis.",
+          "es": "Ella disfruta jugando al tenis."
+        },
+        {
+          "en": "We hope to visit London soon.",
+          "es": "Esperamos visitar Londres pronto."
+        },
+        {
+          "en": "He finished cleaning his room.",
+          "es": "Él terminó de limpiar su habitación."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I enjoy to read books.",
+          "right": "I enjoy reading books.",
+          "why": "El verbo enjoy siempre requiere un gerundio (-ing) y nunca un infinitivo."
+        },
+        {
+          "wrong": "She wants going to the park.",
+          "right": "She wants to go to the park.",
+          "why": "El verbo want siempre va seguido de la estructura to + infinitivo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I really enjoy _____ in the sea. (swim)",
+          "back": "I really enjoy swimming in the sea."
+        },
+        {
+          "front": "They decided _____ a new car. (buy)",
+          "back": "They decided to buy a new car."
+        },
+        {
+          "front": "Have you finished _____ your homework? (do)",
+          "back": "Have you finished doing your homework?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to use a gerund (-ing) or an infinitive (to + verb) after certain English verbs.",
+      "explanation_md": "In English, some verbs are followed by an -ing form (gerund), while others are followed by an infinitive (to + verb). There is no simple rule for this, so you must learn them by heart. \n\n| Verb Type | Followed by | Example |\n| :--- | :--- | :--- |\n| Enjoy, mind, finish | -ing | *I enjoy reading.* |\n| Want, hope, decide | to + verb | *I want to go.* |\n\nSpanish speakers often make mistakes because they try to translate directly. In Spanish, you often use an infinitive after most verbs (e.g., 'quiero comer', 'disfruto comer'). However, in English, if you use 'enjoy', you must use the -ing form: *I enjoy eating*. \n\nSome verbs, like 'like' or 'start', can take both forms with almost no change in meaning. Others, like 'stop' or 'remember', change their meaning completely depending on which form you choose. For example, *I stopped to smoke* means you paused your activity to have a cigarette, while *I stopped smoking* means you quit the habit.",
+      "examples": [
+        {
+          "en": "I finished doing my homework.",
+          "es": "Terminé de hacer mi tarea."
+        },
+        {
+          "en": "She decided to study medicine.",
+          "es": "Ella decidió estudiar medicina."
+        },
+        {
+          "en": "Do you mind opening the window?",
+          "es": "¿Te importa abrir la ventana?"
+        },
+        {
+          "en": "We hope to see you soon.",
+          "es": "Esperamos verte pronto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I enjoy to play tennis.",
+          "right": "I enjoy playing tennis.",
+          "why": "The verb enjoy must always be followed by the -ing form, not the infinitive."
+        },
+        {
+          "wrong": "She wants going to the park.",
+          "right": "She wants to go to the park.",
+          "why": "The verb want is always followed by the infinitive (to + verb)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I really enjoy _____ time with my friends. (spend)",
+          "back": "I really enjoy spending time with my friends."
+        },
+        {
+          "front": "They decided _____ a new car last week. (buy)",
+          "back": "They decided to buy a new car last week."
+        },
+        {
+          "front": "Would you mind _____ the door for me? (close)",
+          "back": "Would you mind closing the door for me?"
+        }
+      ]
+    }
+  }
+}

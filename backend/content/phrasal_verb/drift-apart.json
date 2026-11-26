@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "drift-apart",
+  "level": "B2",
+  "title": "drift apart",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "distanciarse",
+      "separarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To gradually become less close or friendly to someone over time.",
+        "spanish": "distanciarse",
+        "pattern": "drift apart",
+        "separable": false,
+        "example": "As we grew older, my childhood friend and I slowly drifted apart.",
+        "example_es": "A medida que crecimos, mi amigo de la infancia y yo nos distanciamos poco a poco."
+      }
+    ],
+    "formal": "become estranged",
+    "note_es": "No confundas 'drift apart' con 'break up'; 'drift apart' implica un proceso lento y gradual, no una ruptura repentina."
+  }
+}

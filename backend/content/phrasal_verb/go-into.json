@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-into",
+  "level": "B2",
+  "title": "go into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es reworded: clearer contrast 'enter the room' vs 'go into the room'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entrar en",
+      "examinar",
+      "tratar sobre"
+    ],
+    "meanings": [
+      {
+        "definition": "To discuss or examine something in detail.",
+        "spanish": "examinar o tratar un tema en detalle",
+        "pattern": "go into sth",
+        "separable": false,
+        "example": "We don't have time to go into the details right now.",
+        "example_es": "No tenemos tiempo para entrar en detalles ahora mismo."
+      },
+      {
+        "definition": "To enter a room, building, or area.",
+        "spanish": "entrar en un lugar",
+        "pattern": "go into sth",
+        "separable": false,
+        "example": "She went into the office to speak with her boss.",
+        "example_es": "Ella entró en la oficina para hablar con su jefe."
+      }
+    ],
+    "formal": "examine",
+    "note_es": "Con 'enter' no se usa preposición ('enter the room', no 'enter in the room'); con 'go' sí: 'go into the room'."
+  }
+}

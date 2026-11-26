@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "step-down",
+  "level": "B2",
+  "title": "step down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was wrong (claimed 'step down from' is a mistake) -> now shows step down / step down from / step down as; meaning spanish lowercased"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dimitir",
+      "renunciar",
+      "dejar el cargo"
+    ],
+    "meanings": [
+      {
+        "definition": "To resign from an important position or job.",
+        "spanish": "dimitir, renunciar a un puesto",
+        "pattern": "step down",
+        "separable": false,
+        "example": "The CEO decided to step down after ten years in the company.",
+        "example_es": "El director ejecutivo decidió dimitir después de diez años en la empresa."
+      }
+    ],
+    "formal": "resign",
+    "note_es": "Se usa sin objeto ('He stepped down'), con 'from' + cargo ('She stepped down from the board') o con 'as' ('He stepped down as CEO')."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sleep-on",
+  "level": "B2",
+  "title": "sleep on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'Suena como una buena oferta' -> 'Parece una buena oferta'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "consultar con la almohada",
+      "posponer una decisión"
+    ],
+    "meanings": [
+      {
+        "definition": "To delay making a decision until the next day to think about it.",
+        "spanish": "consultar con la almohada",
+        "pattern": "sleep on sth",
+        "separable": false,
+        "example": "That sounds like a good offer, but I need to sleep on it.",
+        "example_es": "Parece una buena oferta, pero necesito consultarlo con la almohada."
+      }
+    ],
+    "formal": "deliberate",
+    "note_es": "No confundas este verbo con dormir físicamente sobre algo; siempre se refiere a tomarse tiempo para decidir."
+  }
+}

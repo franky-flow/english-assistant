@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "present-perfect",
+  "level": "B1",
+  "title": "The present perfect: experiences and unfinished time",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed false claim that in Spanish the participle works without auxiliary; es card 2 'has studied English for six months' (continuous also fits) -> 'We have had this car for ten years'. en: Spanish comparison rewritten (Spanish also uses pretérito perfecto for distant experiences); en card 2 'has read this book for two weeks' (unnatural, should be continuous) -> 'She has been a teacher since 2018'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El presente perfecto se utiliza para hablar de experiencias pasadas sin especificar cuándo ocurrieron o de situaciones que comenzaron en el pasado y continúan en el presente.",
+      "explanation_md": "Usamos el **Presente Perfecto** (*have/has + participio*) para conectar el pasado con el presente. Se forma con el auxiliar *have* (o *has* para *he/she/it*) seguido del participio del verbo (ej. *eaten, lived, gone*).\n\n| Sujeto | Auxiliar | Participio |\n| :--- | :--- | :--- |\n| I/You/We/They | have | finished |\n| He/She/It | has | finished |\n\nLo usamos en dos casos principales:\n1. **Experiencias de vida:** Cuando no importa el momento exacto, solo si ha ocurrido o no. *I have been to London.*\n2. **Acciones que empezaron en el pasado y siguen hoy:** A menudo usamos *for* (duración) o *since* (punto de inicio). *She has lived here for five years.*\n\n**Diferencia con el español:** Los hispanohablantes suelen confundir el presente perfecto con el pasado simple. En inglés, si mencionas un tiempo específico terminado (como *yesterday* o *last year*), debes usar el pasado simple, nunca el presente perfecto.",
+      "examples": [
+        {
+          "en": "I have visited Japan twice.",
+          "es": "He visitado Japón dos veces."
+        },
+        {
+          "en": "She has worked at this company since 2015.",
+          "es": "Ella trabaja en esta empresa desde 2015."
+        },
+        {
+          "en": "We have never eaten sushi.",
+          "es": "Nunca hemos comido sushi."
+        },
+        {
+          "en": "They have known each other for a long time.",
+          "es": "Ellos se conocen desde hace mucho tiempo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have seen him yesterday.",
+          "right": "I saw him yesterday.",
+          "why": "No puedes usar el presente perfecto con expresiones de tiempo terminadas como yesterday."
+        },
+        {
+          "wrong": "She live here for ten years.",
+          "right": "She has lived here for ten years.",
+          "why": "Si la acción continúa en el presente, debes usar el presente perfecto, no el presente simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to Paris three times. (be)",
+          "back": "I have been to Paris three times."
+        },
+        {
+          "front": "We _____ this car for ten years. (have)",
+          "back": "We have had this car for ten years."
+        },
+        {
+          "front": "We _____ that movie yet. (not/see)",
+          "back": "We have not seen that movie yet."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The present perfect is used to talk about life experiences or actions that started in the past and continue until now.",
+      "explanation_md": "Use the present perfect to describe life experiences without a specific time, or actions that began in the past and are still true today. To form it, use **have/has + past participle**.\n\n| Subject | Form |\n| :--- | :--- |\n| I / You / We / They | have + participle |\n| He / She / It | has + participle |\n\nSpanish speakers often confuse this with the simple past. Remember: if you mention a specific time (like *yesterday* or *in 2010*), you must use the simple past, not the present perfect. The Spanish *pretérito perfecto* (*he visitado*) is similar for experiences, but in English the present perfect can never go with a finished time like *yesterday* or *last week*. Use *for* with a duration (e.g., *for two years*) and *since* with a starting point (e.g., *since 2020*).",
+      "examples": [
+        {
+          "en": "I have visited London twice.",
+          "es": "He visitado Londres dos veces."
+        },
+        {
+          "en": "She has lived here for five years.",
+          "es": "Ella vive aquí desde hace cinco años."
+        },
+        {
+          "en": "We have never eaten sushi.",
+          "es": "Nunca hemos comido sushi."
+        },
+        {
+          "en": "They have known each other since school.",
+          "es": "Se conocen desde la escuela."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have been in Paris last year.",
+          "right": "I was in Paris last year.",
+          "why": "You cannot use the present perfect with a finished time expression like last year."
+        },
+        {
+          "wrong": "I live here since 2015.",
+          "right": "I have lived here since 2015.",
+          "why": "In English, you must use the present perfect for actions that started in the past and continue into the present."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to Japan three times. (be)",
+          "back": "I have been to Japan three times."
+        },
+        {
+          "front": "She _____ a teacher since 2018. (be)",
+          "back": "She has been a teacher since 2018."
+        },
+        {
+          "front": "We _____ each other since we were kids. (know)",
+          "back": "We have known each other since we were kids."
+        }
+      ]
+    }
+  }
+}

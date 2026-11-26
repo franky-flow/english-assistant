@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "quantifiers-few-little",
+  "level": "B1",
+  "title": "A few, few, a little and little",
+  "categories": [
+    "plural_countable"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es table 'Positivo (suficiente)' -> '(algo)'; comma splices fixed with 'so' (es mistake 2, es card 2, en card 2); es card 3 'a little experience, so she got the job' -> 'so she can help us'; en mistake 2 'I have little apples' (correct English: small apples) -> 'I have a little apples -> a few apples'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los cuantificadores a few, few, a little y little para expresar cantidades pequeñas.",
+      "explanation_md": "Usamos estos cuantificadores para hablar de cantidades pequeñas, pero la elección depende de si el sustantivo es contable o incontable.\n\n| Tipo | Positivo (algo) | Negativo (casi nada) |\n| :--- | :--- | :--- |\n| Contables | A few | Few |\n| Incontables | A little | Little |\n\n- **A few / A little**: Tienen un sentido positivo. Indican que, aunque es poco, es suficiente o existe una cantidad. Ejemplo: *I have a few friends* (tengo algunos amigos).\n- **Few / Little**: Tienen un sentido negativo. Indican que la cantidad es insuficiente o casi inexistente. Ejemplo: *I have few friends* (casi no tengo amigos, me siento solo).\n\n**Diferencia con el español:** En español solemos usar \"poco\" para todo. En inglés, es vital distinguir si puedes contar el objeto (como manzanas) o no (como el agua o el dinero). Recuerda: si puedes ponerle un número delante (one, two, three), usa *few*. Si no, usa *little*.",
+      "examples": [
+        {
+          "en": "I have a few ideas for the project.",
+          "es": "Tengo algunas ideas para el proyecto."
+        },
+        {
+          "en": "Few people understand this complex theory.",
+          "es": "Poca gente entiende esta teoría compleja."
+        },
+        {
+          "en": "We have a little time before the train leaves.",
+          "es": "Tenemos un poco de tiempo antes de que salga el tren."
+        },
+        {
+          "en": "There is little hope of finding the keys.",
+          "es": "Hay poca esperanza de encontrar las llaves."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a few money in my pocket.",
+          "right": "I have a little money in my pocket.",
+          "why": "Money es un sustantivo incontable en inglés, por lo que debes usar little en lugar de few."
+        },
+        {
+          "wrong": "I have few apples in the fridge, so let's make a salad.",
+          "right": "I have a few apples in the fridge, so let's make a salad.",
+          "why": "Si quieres decir que tienes suficientes para hacer algo, debes usar a few para darle un sentido positivo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ friends in this city, so I am very happy. (a few/few)",
+          "back": "I have a few friends in this city, so I am very happy."
+        },
+        {
+          "front": "There is _____ water in the bottle, so we need to buy more. (a little/little)",
+          "back": "There is little water in the bottle, so we need to buy more."
+        },
+        {
+          "front": "She has _____ experience, so she can help us. (a little/little)",
+          "back": "She has a little experience, so she can help us."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to use quantifiers to describe small amounts of countable and uncountable nouns.",
+      "explanation_md": "We use these quantifiers to talk about small quantities. The main difference depends on whether the noun is countable (things you can count, like apples) or uncountable (things you cannot count, like water).\n\n| Type | Countable | Uncountable |\n| :--- | :--- | :--- |\n| Positive (some) | A few | A little |\n| Negative (not enough) | Few | Little |\n\nUse *a few* and *a little* when you have a small, positive amount. For example, *I have a few friends* means you have some friends. Use *few* and *little* to emphasize that the amount is not enough or almost zero. \n\nSpanish speakers often confuse these because Spanish uses 'poco' for both. In English, you must check if the noun is countable. Remember: *few* is for things you can count (plural), and *little* is for things you cannot count (singular). Never use 'a few' with uncountable nouns like 'money' or 'information'.",
+      "examples": [
+        {
+          "en": "I have a few friends in London.",
+          "es": "Tengo unos pocos amigos en Londres."
+        },
+        {
+          "en": "There is a little milk in the fridge.",
+          "es": "Hay un poco de leche en la nevera."
+        },
+        {
+          "en": "Few people understand this complex theory.",
+          "es": "Poca gente entiende esta teoría compleja."
+        },
+        {
+          "en": "We have little time to finish the project.",
+          "es": "Tenemos poco tiempo para terminar el proyecto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a few money.",
+          "right": "I have a little money.",
+          "why": "Money is an uncountable noun, so you must use little or a little instead of few."
+        },
+        {
+          "wrong": "I have a little apples.",
+          "right": "I have few apples.",
+          "why": "Apples are countable, so you must use a few, not a little."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I only have _____ coins in my pocket. (a few/a little)",
+          "back": "I only have a few coins in my pocket."
+        },
+        {
+          "front": "There is _____ water left in the bottle, so we need more. (little/a little)",
+          "back": "There is little water left in the bottle, so we need more."
+        },
+        {
+          "front": "She has _____ experience, so she might need help. (little/a little)",
+          "back": "She has little experience, so she might need help."
+        }
+      ]
+    }
+  }
+}

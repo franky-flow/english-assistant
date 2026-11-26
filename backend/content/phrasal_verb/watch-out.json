@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "watch-out",
+  "level": "B1",
+  "title": "watch out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tener cuidado",
+      "estar atento"
+    ],
+    "meanings": [
+      {
+        "definition": "To be careful and alert because there is a possible danger.",
+        "spanish": "tener cuidado",
+        "pattern": "watch out",
+        "separable": false,
+        "example": "Watch out! There is a car coming.",
+        "example_es": "¡Ten cuidado! Viene un coche."
+      },
+      {
+        "definition": "To be careful to notice something or someone.",
+        "spanish": "estar atento a",
+        "pattern": "watch out for sb/sth",
+        "separable": false,
+        "example": "Watch out for pickpockets in this area.",
+        "example_es": "Estate atento a los carteristas en esta zona."
+      }
+    ],
+    "formal": "be careful",
+    "note_es": "No confundas 'watch out' con 'look out'; ambos significan tener cuidado, pero 'watch out' es ligeramente más común en advertencias directas."
+  }
+}

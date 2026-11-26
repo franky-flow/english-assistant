@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "articles-a-an-the",
+  "level": "A2",
+  "title": "A, an or the",
+  "categories": [
+    "article"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'articles don't change for number' -> the doesn't change, a/an only singular countable; es mistake 'I like the cats' (can be correct) -> 'The life is beautiful'; en mistake -> 'In general, (the) cats are independent animals'; en card 3 hint '(the/the)' gave the answer -> '(a/an/the)'; translation 'El coche que está en el garaje'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los artículos determinados e indeterminados en inglés para referirse a sustantivos.",
+      "examples": [
+        {
+          "en": "I have a dog.",
+          "es": "Tengo un perro."
+        },
+        {
+          "en": "She is eating an apple.",
+          "es": "Ella está comiendo una manzana."
+        },
+        {
+          "en": "The book on the table is mine.",
+          "es": "El libro que está sobre la mesa es mío."
+        },
+        {
+          "en": "I love music.",
+          "es": "Me encanta la música."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I saw _____ elephant at the zoo. (a/an)",
+          "back": "I saw an elephant at the zoo."
+        },
+        {
+          "front": "She is _____ doctor. (a/an)",
+          "back": "She is a doctor."
+        },
+        {
+          "front": "_____ sun is very hot today. (the/a)",
+          "back": "The sun is very hot today."
+        }
+      ],
+      "explanation_md": "En inglés, usamos los artículos para indicar si hablamos de algo general o específico. Usamos **a** o **an** para cosas generales o cuando mencionamos algo por primera vez. Usamos **an** antes de sonidos vocales (como *an apple*) y **a** antes de sonidos consonantes (como *a car*). Por el contrario, usamos **the** cuando el objeto es específico o ya sabemos de qué hablamos.\n\n| Artículo | Uso |\n| :--- | :--- |\n| A / An | Algo general o no mencionado antes |\n| The | Algo específico o ya conocido |\n\nUn error común es traducir literalmente del español. En español decimos \"Me gusta el café\" (general), pero en inglés, al ser general, no usamos artículo: *I like coffee*. Además, recuerda que *the* no cambia según el género o el número del sustantivo (*the cat*, *the cats*), y que *a/an* solo se usa con sustantivos contables en singular. Solo debes prestar atención a si el sustantivo es contable o incontable.",
+      "common_mistakes": [
+        {
+          "why": "No usamos the cuando hablamos de algo en sentido general.",
+          "right": "Life is beautiful.",
+          "wrong": "The life is beautiful."
+        },
+        {
+          "why": "Debes usar an antes de palabras que empiezan con sonido de vocal.",
+          "right": "I have an apple.",
+          "wrong": "I have a apple."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to use the articles a, an, and the to talk about nouns in English.",
+      "examples": [
+        {
+          "en": "I saw a movie last night.",
+          "es": "Vi una película anoche."
+        },
+        {
+          "en": "She is eating an orange.",
+          "es": "Ella está comiendo una naranja."
+        },
+        {
+          "en": "The car in the garage is blue.",
+          "es": "El coche que está en el garaje es azul."
+        },
+        {
+          "en": "I have a cat and a dog. The cat is black.",
+          "es": "Tengo un gato y un perro. El gato es negro."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I bought _____ umbrella yesterday. (a/an)",
+          "back": "I bought an umbrella yesterday."
+        },
+        {
+          "front": "He is _____ doctor. (a/an)",
+          "back": "He is a doctor."
+        },
+        {
+          "front": "I have two pets. _____ dog is big and _____ cat is small. (a/an/the)",
+          "back": "I have two pets. The dog is big and the cat is small."
+        }
+      ],
+      "explanation_md": "We use articles to introduce nouns. Use **a** or **an** for singular, countable nouns when we mention them for the first time or when they are not specific. Use **an** before words starting with a vowel sound (a, e, i, o, u) and **a** before consonant sounds. Use **the** when the noun is specific, or when we have already mentioned it before.\n\n| Article | Usage |\n| :--- | :--- |\n| A | Before consonant sounds (a book) |\n| An | Before vowel sounds (an apple) |\n| The | Specific things or second mention (the book) |\n\nSpanish speakers often confuse these because Spanish uses articles differently. In English, you must use an article before singular countable nouns. Never say just \"I have car\"; you must say \"I have a car.\" Also, unlike Spanish, we do not use \"the\" before general plural nouns. For example, we say \"Dogs are friendly,\" not \"The dogs are friendly,\" because we are talking about all dogs in general.",
+      "common_mistakes": [
+        {
+          "why": "You must use an article before a singular countable noun.",
+          "right": "I want an apple.",
+          "wrong": "I want apple."
+        },
+        {
+          "why": "Do not use the when talking about a group in general.",
+          "right": "In general, cats are independent animals.",
+          "wrong": "In general, the cats are independent animals."
+        }
+      ]
+    }
+  }
+}

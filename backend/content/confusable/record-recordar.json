@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "record-recordar",
+  "level": "B1",
+  "title": "record ≠ recordar",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "record"
+  ],
+  "spanish": "recordar",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Mistakes 'I record my childhood memories' (valid English: write them down) replaced: ES -> 'Do you record/remember me? We met last summer.', EN -> 'I can't record/remember where I left my keys.'; EN mistake 2 'Can you record me your phone number? -> Can you remember your phone number?' (changed meaning) -> 'I record/remember you! We met at Ana's party.'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra inglesa record significa registrar o grabar, mientras que para decir recordar debes usar el verbo remember.",
+      "explanation_md": "El error más común es pensar que *record* significa recordar, pero es un falso amigo. En inglés, *record* se refiere a guardar información, sonido o imágenes en un soporte físico o digital, como cuando grabas una canción o anotas datos en un documento. Por otro lado, si quieres expresar que algo ha vuelto a tu memoria, debes usar el verbo *remember*. Los hispanohablantes se confunden porque la palabra española *recordar* suena muy similar, pero tienen significados totalmente distintos. Recuerda: si usas una grabadora o escribes algo, usas *record*; si usas tu mente para traer un recuerdo, usas *remember*.",
+      "examples": [
+        {
+          "word": "record",
+          "en": "I want to record this meeting for later.",
+          "es": "Quiero grabar esta reunión para más tarde."
+        },
+        {
+          "word": "record",
+          "en": "The thermometer will record the temperature every hour.",
+          "es": "El termómetro registrará la temperatura cada hora."
+        },
+        {
+          "word": "remember",
+          "en": "I remember my first day at school.",
+          "es": "Recuerdo mi primer día en la escuela."
+        },
+        {
+          "word": "remember",
+          "en": "Do you remember where you put your keys?",
+          "es": "¿Recuerdas dónde pusiste tus llaves?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Do you record me? We met last summer.",
+          "right": "Do you remember me? We met last summer.",
+          "why": "Preguntas si la otra persona te tiene en la memoria, no si te está grabando."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Please _____ the lecture so I can listen to it again tonight. (record/remember)",
+          "back": "Please record the lecture so I can listen to it again tonight."
+        },
+        {
+          "front": "I cannot _____ the name of that movie, but I know I saw it last year. (record/remember)",
+          "back": "I cannot remember the name of that movie, but I know I saw it last year."
+        },
+        {
+          "front": "The security cameras will _____ everything that happens in the lobby while we are away. (record/remember)",
+          "back": "The security cameras will record everything that happens in the lobby while we are away."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The English word record means to save information or audio, while the Spanish word recordar means to remember.",
+      "explanation_md": "The word **record** is a classic false friend for Spanish speakers. In English, it means to capture sound, video, or data on a device, such as *I will record this meeting*. It can also be a noun, like *a world record*. However, it never means to recall something from your memory. If you want to say 'recordar' in English, you must use the verb **remember**. Spanish speakers often confuse these because they sound similar, but they have completely different meanings. Always use 'remember' when talking about your mind or memories, and 'record' only when using technology or keeping official documents.",
+      "examples": [
+        {
+          "word": "record",
+          "en": "Please record the lecture so I can listen to it later.",
+          "es": "Por favor, graba la conferencia para que pueda escucharla más tarde."
+        },
+        {
+          "word": "record",
+          "en": "She broke the world record for the 100-meter dash.",
+          "es": "Ella rompió el récord mundial de los 100 metros planos."
+        },
+        {
+          "word": "remember",
+          "en": "I remember my first day at school very clearly.",
+          "es": "Recuerdo mi primer día en la escuela muy claramente."
+        },
+        {
+          "word": "remember",
+          "en": "Do you remember where you put your keys?",
+          "es": "¿Recuerdas dónde pusiste tus llaves?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I can't record where I left my keys.",
+          "right": "I can't remember where I left my keys.",
+          "why": "You are talking about your memory, not about saving information on a device."
+        },
+        {
+          "wrong": "I record you! We met at Ana's party.",
+          "right": "I remember you! We met at Ana's party.",
+          "why": "The speaker is recalling a person from memory, not making a recording."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I need to _____ the song on my phone because I love the melody. (record/remember)",
+          "back": "I need to record the song on my phone because I love the melody."
+        },
+        {
+          "front": "I cannot _____ the name of the restaurant we visited last year. (record/remember)",
+          "back": "I cannot remember the name of the restaurant we visited last year."
+        },
+        {
+          "front": "The journalist used a microphone to _____ the interview. (record/remember)",
+          "back": "The journalist used a microphone to record the interview."
+        }
+      ]
+    }
+  }
+}

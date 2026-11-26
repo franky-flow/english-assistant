@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hit-it-off",
+  "level": "C1",
+  "title": "hit it off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llevarse bien",
+      "conectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a good relationship with someone immediately after meeting them.",
+        "spanish": "llevarse bien desde el primer momento",
+        "pattern": "hit it off with sb",
+        "separable": false,
+        "example": "I hit it off with his sister immediately at the party.",
+        "example_es": "Me llevé bien con su hermana nada más conocerla en la fiesta."
+      }
+    ],
+    "formal": "get along well",
+    "note_es": "No confundas 'hit it off' con 'hit on', que significa ligar o intentar seducir a alguien."
+  }
+}

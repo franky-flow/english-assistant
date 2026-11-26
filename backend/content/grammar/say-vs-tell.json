@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "say-vs-tell",
+  "level": "A2",
+  "title": "Say or tell",
+  "categories": [
+    "word_choice"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: table example 'He told me hello' (unnatural) -> 'He told me the news'; say rule notes 'say to me'; tell rule notes exceptions (tell the truth/a lie/a story). en: 'never use to after tell' (tell a story to sb is fine) -> 'never between tell and the person', also in mistake 1 why"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo usar los verbos say y tell para comunicar información en inglés.",
+      "explanation_md": "En inglés, usamos *say* y *tell* para hablar, pero funcionan de forma distinta. La regla principal es: usamos **tell** cuando mencionamos a la persona que recibe el mensaje (el objeto indirecto), mientras que con **say** normalmente no lo mencionamos (y si lo hacemos, va con *to*: *He said to me...*).\n\n| Verbo | Uso principal | Ejemplo |\n| :--- | :--- | :--- |\n| **Say** | Enfocado en las palabras | *He said hello.* |\n| **Tell** | Enfocado en la persona | *He told me the news.* |\n\nUn error común es intentar usar *tell* sin un objeto. Recuerda: con *tell* casi siempre debes decir a quién (*tell me*, *tell him*, *tell us*), salvo en expresiones como *tell the truth*, *tell a lie* o *tell a story*. Si no quieres mencionar a la persona, usa *say*. Por ejemplo, decimos *She said that she was tired* (no mencionamos a quién), pero *She told me that she was tired* (mencionamos que me lo dijo a mí). En español, usamos \"decir\" para ambos casos, por eso es fácil confundirlos. ¡Solo recuerda buscar siempre si hay un receptor del mensaje!",
+      "examples": [
+        {
+          "en": "She said that she was happy.",
+          "es": "Ella dijo que estaba feliz."
+        },
+        {
+          "en": "Can you tell me the time?",
+          "es": "¿Puedes decirme la hora?"
+        },
+        {
+          "en": "He told them a secret.",
+          "es": "Él les contó un secreto."
+        },
+        {
+          "en": "What did you say?",
+          "es": "¿Qué dijiste?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He said me the truth.",
+          "right": "He told me the truth.",
+          "why": "No puedes usar say seguido de un objeto personal como me o him."
+        },
+        {
+          "wrong": "Please tell that you are coming.",
+          "right": "Please say that you are coming.",
+          "why": "Si no hay una persona después del verbo, debes usar say."
+        }
+      ],
+      "practice": [
+        {
+          "front": "She _____ me a story yesterday. (tell/say)",
+          "back": "She told me a story yesterday."
+        },
+        {
+          "front": "What did he _____? (tell/say)",
+          "back": "What did he say?"
+        },
+        {
+          "front": "Please _____ him the news. (tell/say)",
+          "back": "Please tell him the news."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains the difference between using say and tell when reporting speech.",
+      "explanation_md": "We use **say** and **tell** to report what someone else said, but they work differently. Use **say** when you do not mention the listener. If you want to include the listener, use **to** (e.g., *He said to me*). Use **tell** when you mention the listener, and never put 'to' between *tell* and the person. \n\n| Verb | Structure | Example |\n| :--- | :--- | :--- |\n| Say | Say + (that) + sentence | *She said that she was tired.* |\n| Tell | Tell + person + (that) + sentence | *She told me that she was tired.* |\n\nSpanish speakers often make mistakes because the Spanish verb 'decir' covers both meanings. Remember: if you see a person (me, you, him, her, us, them) immediately after the verb, you must use **tell**. If there is no person, use **say**. Never say *He told to me*; it is always *He told me* or *He said to me*.",
+      "examples": [
+        {
+          "en": "She said that she was happy.",
+          "es": "Ella dijo que estaba feliz."
+        },
+        {
+          "en": "He told me a secret.",
+          "es": "Él me contó un secreto."
+        },
+        {
+          "en": "They said to us that they were late.",
+          "es": "Ellos nos dijeron que llegaban tarde."
+        },
+        {
+          "en": "Please tell him the truth.",
+          "es": "Por favor, dile la verdad."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He told to me that he was busy.",
+          "right": "He told me that he was busy.",
+          "why": "Don't put to between tell and the person: tell me, not tell to me."
+        },
+        {
+          "wrong": "She said me that she liked the movie.",
+          "right": "She told me that she liked the movie.",
+          "why": "You cannot use say directly with an object pronoun like me or him."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Can you _____ me what time it is? (say/tell)",
+          "back": "Can you tell me what time it is?"
+        },
+        {
+          "front": "He _____ that he was going to the store. (say/tell)",
+          "back": "He said that he was going to the store."
+        },
+        {
+          "front": "She _____ her friend a funny story. (say/tell)",
+          "back": "She told her friend a funny story."
+        }
+      ]
+    }
+  }
+}

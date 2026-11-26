@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-on",
+  "level": "A2",
+  "title": "get on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 1 used 'get on with sb' (separate page): pattern -> 'get on (well)', new example 'My sister and I get on really well.'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llevarse bien",
+      "subir (a un vehículo)"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a friendly relationship with someone.",
+        "spanish": "llevarse bien",
+        "pattern": "get on (well)",
+        "separable": false,
+        "example": "My sister and I get on really well.",
+        "example_es": "Mi hermana y yo nos llevamos muy bien."
+      },
+      {
+        "definition": "To enter a bus, train, or plane.",
+        "spanish": "subir a un vehículo",
+        "pattern": "get on sth",
+        "separable": false,
+        "example": "We need to get on the bus now.",
+        "example_es": "Tenemos que subir al autobús ahora."
+      }
+    ],
+    "formal": "board",
+    "note_es": "No confundas 'get on' con 'get in'; usamos 'get on' para vehículos grandes donde puedes caminar, como autobuses o trenes."
+  }
+}

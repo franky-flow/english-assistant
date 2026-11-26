@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "egg-on",
+  "level": "C1",
+  "title": "egg on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: replaced invented etymology (fighting animals) with the real one (Old Norse 'eggja', to incite)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "incitar",
+      "animar",
+      "instigar"
+    ],
+    "meanings": [
+      {
+        "definition": "To encourage someone to do something foolish or dangerous.",
+        "spanish": "incitar a alguien a hacer algo",
+        "pattern": "egg sb on",
+        "separable": true,
+        "example": "He didn't want to jump, but his friends egged him on.",
+        "example_es": "Él no quería saltar, pero sus amigos lo incitaron."
+      }
+    ],
+    "formal": "incite",
+    "note_es": "No tiene nada que ver con 'egg' (huevo): viene de un antiguo verbo nórdico que significa 'incitar'."
+  }
+}

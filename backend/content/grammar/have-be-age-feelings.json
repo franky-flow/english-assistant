@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "have-be-age-feelings",
+  "level": "A2",
+  "title": "Be, not have: age, hunger, cold",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Both: added that illnesses use have (I have a cold/headache) instead of 'always be for physical states'; en mistake 'why' said hunger is an adjective -> noun, use hungry."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta lección explica por qué usamos el verbo be en lugar de have para hablar de edad, hambre, sed y temperatura.",
+      "explanation_md": "En español, usamos el verbo tener para expresar edad, hambre, sed, frío o calor. Sin embargo, en inglés, estas expresiones requieren el verbo **be** (am, is, are). Es un error común intentar traducir literalmente el verbo tener (have). \n\nPara formar estas oraciones, simplemente usamos el sujeto seguido de la forma correcta del verbo *be* y el adjetivo o sustantivo correspondiente:\n\n| Español | Inglés (Verbo Be) |\n| :--- | :--- |\n| Tener X años | Be X years old |\n| Tener hambre | Be hungry |\n| Tener frío | Be cold |\n| Tener sed | Be thirsty |\n\nRecuerda que *have* en inglés se reserva para posesión (tener un objeto). Si dices *I have 20 years*, un hablante nativo entenderá que posees 20 años como si fueran objetos, lo cual no tiene sentido. Usa *be* para la edad, el hambre, la sed, el frío y el calor. Ojo: con enfermedades sí se usa *have*: *I have a cold* (estoy resfriado), *I have a headache*.",
+      "examples": [
+        {
+          "en": "I am 25 years old.",
+          "es": "Tengo 25 años."
+        },
+        {
+          "en": "Are you hungry?",
+          "es": "¿Tienes hambre?"
+        },
+        {
+          "en": "She is very cold.",
+          "es": "Ella tiene mucho frío."
+        },
+        {
+          "en": "We are thirsty after the game.",
+          "es": "Tenemos sed después del partido."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have 20 years old.",
+          "right": "I am 20 years old.",
+          "why": "La edad en inglés se expresa con el verbo ser/estar, no con el verbo tener."
+        },
+        {
+          "wrong": "He has cold.",
+          "right": "He is cold.",
+          "why": "No se usa have para sensaciones físicas como el frío o el calor."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My brother _____ 10 years old. (be)",
+          "back": "My brother is 10 years old."
+        },
+        {
+          "front": "I _____ very hungry right now. (be)",
+          "back": "I am very hungry right now."
+        },
+        {
+          "front": "Why _____ you cold? (be)",
+          "back": "Why are you cold?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains why we use the verb to be instead of the verb to have when talking about age, hunger, and physical feelings.",
+      "explanation_md": "In English, we use the verb **to be** (am/is/are) to describe age and physical sensations like hunger, thirst, or cold. In Spanish, you use the verb *tener* for these situations, but in English, using *have* is incorrect. Think of these as states of being rather than things you possess.\n\n| Situation | English Verb | Example |\n| :--- | :--- | :--- |\n| Age | to be | *I am 20 years old.* |\n| Hunger | to be | *Are you hungry?* |\n| Cold | to be | *She is cold.* |\n\nRemember: You are not 'having' age or 'having' hunger. You 'are' a certain age, and you 'are' hungry. Even if it feels natural to say *tener hambre* in Spanish, always switch to *to be* in English. (Illnesses are different: *I have a cold*, *I have a headache*.) For age, remember to include the words 'years old' at the end, although sometimes you can just say the number.",
+      "examples": [
+        {
+          "en": "I am 25 years old.",
+          "es": "Tengo 25 años."
+        },
+        {
+          "en": "Are you hungry?",
+          "es": "¿Tienes hambre?"
+        },
+        {
+          "en": "He is cold because the window is open.",
+          "es": "Él tiene frío porque la ventana está abierta."
+        },
+        {
+          "en": "We are thirsty after the long walk.",
+          "es": "Tenemos sed después de la larga caminata."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have 20 years.",
+          "right": "I am 20 years old.",
+          "why": "In English, age is a state of being, so we use the verb to be."
+        },
+        {
+          "wrong": "She has hunger.",
+          "right": "She is hungry.",
+          "why": "Hunger is a noun; use the adjective hungry with the verb to be."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My brother _____ 10 years old. (be)",
+          "back": "My brother is 10 years old."
+        },
+        {
+          "front": "I _____ very hungry right now. (be)",
+          "back": "I am very hungry right now."
+        },
+        {
+          "front": "Why _____ you so cold? (be)",
+          "back": "Why are you so cold?"
+        }
+      ]
+    }
+  }
+}

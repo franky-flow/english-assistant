@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fill-up",
+  "level": "B2",
+  "title": "fill up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llenar",
+      "repostar",
+      "saciarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something completely full.",
+        "spanish": "llenar algo por completo",
+        "pattern": "fill sth up",
+        "separable": true,
+        "example": "Could you please fill up the tank?",
+        "example_es": "¿Podrías llenar el depósito, por favor?"
+      },
+      {
+        "definition": "To eat or drink until you are no longer hungry.",
+        "spanish": "saciarse o llenarse de comida",
+        "pattern": "fill up (on sth)",
+        "separable": false,
+        "example": "Don't fill up on bread before the main course.",
+        "example_es": "No te llenes de pan antes del plato principal."
+      }
+    ],
+    "formal": "replenish",
+    "note_es": "Recuerda que 'fill up' implica llegar al límite de capacidad, mientras que 'fill' es más general."
+  }
+}

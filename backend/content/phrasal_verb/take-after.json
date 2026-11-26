@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-after",
+  "level": "B1",
+  "title": "take after",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'Realmente te pareces' -> 'Te pareces mucho a tu padre'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "parecerse a",
+      "salir a"
+    ],
+    "meanings": [
+      {
+        "definition": "To look or behave like an older member of your family.",
+        "spanish": "parecerse a alguien",
+        "pattern": "take after sb",
+        "separable": false,
+        "example": "You really take after your father.",
+        "example_es": "Te pareces mucho a tu padre."
+      }
+    ],
+    "formal": "resemble",
+    "note_es": "No confundas 'take after' con 'look like'; 'take after' implica una herencia genética o de comportamiento familiar."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "save-up",
+  "level": "B1",
+  "title": "save up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'accumulate' (not used for saving money) -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ahorrar",
+      "juntar dinero"
+    ],
+    "meanings": [
+      {
+        "definition": "To keep money for a specific purpose in the future.",
+        "spanish": "ahorrar dinero",
+        "pattern": "save up (for sth)",
+        "separable": false,
+        "example": "I am saving up for a new laptop.",
+        "example_es": "Estoy ahorrando para un portátil nuevo."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'save up' con 'save', que significa salvar o guardar en general; 'save up' implica acumular dinero poco a poco."
+  }
+}

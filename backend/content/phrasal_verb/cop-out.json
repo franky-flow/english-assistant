@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cop-out",
+  "level": "C1",
+  "title": "cop out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "escaquearse",
+      "evadir una responsabilidad",
+      "dar marcha atrás"
+    ],
+    "meanings": [
+      {
+        "definition": "To avoid doing something you promised or are expected to do.",
+        "spanish": "escaquearse de una responsabilidad",
+        "pattern": "cop out (of sth)",
+        "separable": false,
+        "example": "He promised to help us move but he copped out at the last minute.",
+        "example_es": "Prometió ayudarnos a mudarnos pero se escaqueó en el último minuto."
+      }
+    ],
+    "formal": "evade",
+    "note_es": "Es un verbo intransitivo; no se puede usar con un objeto directo, por lo que siempre requiere la preposición 'of' si se menciona la tarea."
+  }
+}

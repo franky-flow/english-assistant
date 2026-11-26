@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-along-with",
+  "level": "B1",
+  "title": "get along with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es rewritten (claim about Spanish was meaningless); now explains 'with' + person vs 'We get along', and BrE 'get on with'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "llevarse bien con",
+      "tener buena relación con"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a friendly relationship with someone.",
+        "spanish": "llevarse bien con alguien",
+        "pattern": "get along with sb",
+        "separable": false,
+        "example": "I get along with my new coworkers very well.",
+        "example_es": "Me llevo muy bien con mis nuevos compañeros de trabajo."
+      }
+    ],
+    "formal": "have a good relationship with",
+    "note_es": "No olvides 'with' antes de la persona: 'I get along with her'. Sin mencionar a la persona no se usa 'with': 'We get along'. En inglés británico también se dice 'get on with'."
+  }
+}

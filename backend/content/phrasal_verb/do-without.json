@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "do-without",
+  "level": "B2",
+  "title": "do without",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Definition 'Manage...' -> 'To manage...'; note_es said it must always be followed by an object, rewritten (intransitive use is common)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "prescindir de",
+      "arreglárselas sin"
+    ],
+    "meanings": [
+      {
+        "definition": "To manage to live or do something without having something.",
+        "spanish": "prescindir de algo",
+        "pattern": "do without sth",
+        "separable": false,
+        "example": "We will have to do without a car for a few weeks.",
+        "example_es": "Tendremos que prescindir del coche durante unas semanas."
+      }
+    ],
+    "formal": "forgo",
+    "note_es": "También se usa sin objeto cuando ya se sabe qué falta: \"There's no milk, so we'll have to do without\"."
+  }
+}

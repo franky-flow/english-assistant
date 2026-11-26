@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "wear-out",
+  "level": "B1",
+  "title": "wear out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex2 es -> 'me dejó agotado'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desgastar",
+      "agotar",
+      "cansar"
+    ],
+    "meanings": [
+      {
+        "definition": "To make something thin or weak through long use.",
+        "spanish": "desgastar",
+        "pattern": "wear sth out",
+        "separable": true,
+        "example": "I wore out my favorite shoes after walking all summer.",
+        "example_es": "Desgasté mis zapatos favoritos después de caminar todo el verano."
+      },
+      {
+        "definition": "To make someone feel extremely tired.",
+        "spanish": "agotar",
+        "pattern": "wear sb out",
+        "separable": true,
+        "example": "The long hike really wore me out.",
+        "example_es": "La larga caminata me dejó agotado."
+      }
+    ],
+    "formal": "exhaust",
+    "note_es": "Recuerda que si el objeto es un pronombre (me, it, them), siempre debe ir en medio: wear me out, no wear out me."
+  }
+}

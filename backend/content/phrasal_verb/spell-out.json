@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "spell-out",
+  "level": "C1",
+  "title": "spell out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es passive calque fixed; note_es reworded (was confusing)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "explicar detalladamente",
+      "deletrear",
+      "especificar"
+    ],
+    "meanings": [
+      {
+        "definition": "To explain something in a very clear and detailed way.",
+        "spanish": "explicar con detalle",
+        "pattern": "spell sth out",
+        "separable": true,
+        "example": "The rules were spelled out in the contract.",
+        "example_es": "Las reglas se explicaban detalladamente en el contrato."
+      },
+      {
+        "definition": "To say or write the letters of a word in order.",
+        "spanish": "deletrear",
+        "pattern": "spell sth out",
+        "separable": true,
+        "example": "Could you spell out your last name for me?",
+        "example_es": "¿Podrías deletrearme tu apellido?"
+      }
+    ],
+    "formal": "clarify",
+    "note_es": "Además de 'deletrear', en contextos profesionales suele significar explicar algo de forma explícita para evitar malentendidos."
+  }
+}

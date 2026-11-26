@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "see-to",
+  "level": "B2",
+  "title": "see to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ocuparse de",
+      "encargarse de",
+      "atender"
+    ],
+    "meanings": [
+      {
+        "definition": "To deal with a task, problem, or person that needs attention.",
+        "spanish": "ocuparse de algo o alguien",
+        "pattern": "see to sth",
+        "separable": false,
+        "example": "I will see to the arrangements for the meeting.",
+        "example_es": "Yo me ocuparé de los preparativos para la reunión."
+      },
+      {
+        "definition": "To make sure that something is done or happens.",
+        "spanish": "asegurarse de que algo se haga",
+        "pattern": "see to it that...",
+        "separable": false,
+        "example": "Please see to it that the door is locked.",
+        "example_es": "Por favor, asegúrate de que la puerta esté cerrada con llave."
+      }
+    ],
+    "formal": "attend to",
+    "note_es": "No confundir con 'see', que significa ver; 'see to' siempre implica una acción o responsabilidad."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "chip-in",
+  "level": "C1",
+  "title": "chip in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "contribuir",
+      "poner dinero",
+      "colaborar"
+    ],
+    "meanings": [
+      {
+        "definition": "To contribute money or effort towards a shared goal or expense.",
+        "spanish": "contribuir con dinero o esfuerzo",
+        "pattern": "chip in",
+        "separable": false,
+        "example": "We all chipped in to buy a gift for our boss.",
+        "example_es": "Todos pusimos dinero para comprar un regalo para nuestro jefe."
+      },
+      {
+        "definition": "To interrupt a conversation to provide an opinion or comment.",
+        "spanish": "intervenir en una conversación",
+        "pattern": "chip in",
+        "separable": false,
+        "example": "She chipped in with a helpful suggestion during the meeting.",
+        "example_es": "Ella intervino con una sugerencia útil durante la reunión."
+      }
+    ],
+    "formal": "contribute",
+    "note_es": "No confundas 'chip in' con 'chip away at', que significa desgastar algo poco a poco."
+  }
+}

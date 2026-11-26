@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "opt-out",
+  "level": "B2",
+  "title": "opt out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "excluirse",
+      "darse de baja",
+      "optar por no participar"
+    ],
+    "meanings": [
+      {
+        "definition": "To choose not to participate in something or be part of a group.",
+        "spanish": "decidir no participar",
+        "pattern": "opt out (of sth)",
+        "separable": false,
+        "example": "You can opt out of the company pension scheme if you wish.",
+        "example_es": "Puedes optar por no participar en el plan de pensiones de la empresa si lo deseas."
+      }
+    ],
+    "formal": "withdraw",
+    "note_es": "Recuerda que siempre requiere la preposición 'of' si se menciona la actividad de la que te excluyes."
+  }
+}

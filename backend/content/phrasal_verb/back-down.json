@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "back-down",
+  "level": "B2",
+  "title": "back down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ceder",
+      "dar marcha atrás",
+      "retractarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To admit that you are wrong or stop demanding something in an argument.",
+        "spanish": "ceder en una postura o discusión",
+        "pattern": "back down",
+        "separable": false,
+        "example": "Neither side was willing to back down.",
+        "example_es": "Ninguna de las partes estaba dispuesta a ceder."
+      }
+    ],
+    "formal": "concede",
+    "note_es": "No confundir con 'back out', que significa retirarse de un acuerdo o compromiso."
+  }
+}

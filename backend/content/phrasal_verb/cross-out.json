@@ -1,0 +1,40 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cross-out",
+  "level": "B1",
+  "title": "cross out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Removed 'borrar' from spanish; formal 'delete' -> null; definition 'Draw...' -> 'To draw...'; clarified cross off note"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tachar"
+    ],
+    "meanings": [
+      {
+        "definition": "To draw a line through a word or phrase, usually because it is wrong.",
+        "spanish": "tachar",
+        "pattern": "cross sth out",
+        "separable": true,
+        "example": "Please cross out your mistakes with a pen.",
+        "example_es": "Por favor, tacha tus errores con un bolígrafo."
+      }
+    ],
+    "formal": null,
+    "note_es": "\"Cross off\" se usa para tachar algo de una lista, por ejemplo una tarea ya hecha."
+  }
+}

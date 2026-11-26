@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "weigh-up",
+  "level": "C1",
+  "title": "weigh up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "pattern 'weigh up sth' -> 'weigh sth up' (separable)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "evaluar",
+      "sopesar",
+      "valorar"
+    ],
+    "meanings": [
+      {
+        "definition": "To carefully consider the advantages and disadvantages of a situation or decision.",
+        "spanish": "evaluar o sopesar pros y contras",
+        "pattern": "weigh sth up",
+        "separable": true,
+        "example": "I need to weigh up my options before accepting the new job offer.",
+        "example_es": "Necesito sopesar mis opciones antes de aceptar la nueva oferta de trabajo."
+      }
+    ],
+    "formal": "evaluate",
+    "note_es": "A diferencia de 'weigh', que significa pesar físicamente, 'weigh up' se usa exclusivamente en contextos figurados de toma de decisiones."
+  }
+}

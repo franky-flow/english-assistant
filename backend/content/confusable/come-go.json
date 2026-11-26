@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "come-go",
+  "level": "A2",
+  "title": "come / go",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "come",
+    "go"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es+en: added that come is also used toward the listener (the mistake relies on it); es explanation no longer says Spanish uses 'ir' for everything; en explanation example 'I am going to your house' (contradicted the mistake) -> 'my friend's house'; es card 3 replaced ('going to the party' also fit); comma splices in es mistake and cards."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es la dirección del movimiento: come es hacia donde está el hablante (o la persona con la que habla) y go es hacia otro lugar.",
+      "explanation_md": "En español decimos 'ya voy' o 'voy a tu casa', pero en inglés es fundamental distinguir entre **come** y **go**. Usamos **come** cuando el movimiento es hacia donde está el hablante o hacia donde está la persona con la que habla. Por ejemplo, si alguien te llama por teléfono y te pregunta dónde estás, dices *I am coming* (estoy yendo hacia ti). Usamos **go** cuando el movimiento es desde tu posición actual hacia otro lugar diferente. Los hispanohablantes suelen confundirse porque traducen todo como 'ir', pero recuerda: si el destino es 'aquí' o donde está tu interlocutor, usa *come*; si el destino es 'allí', usa *go*.",
+      "examples": [
+        {
+          "word": "come",
+          "en": "Please come to my house for dinner tonight.",
+          "es": "Por favor, ven a mi casa a cenar esta noche."
+        },
+        {
+          "word": "come",
+          "en": "Can you come here for a second?",
+          "es": "¿Puedes venir aquí un segundo?"
+        },
+        {
+          "word": "go",
+          "en": "I want to go to the beach this weekend.",
+          "es": "Quiero ir a la playa este fin de semana."
+        },
+        {
+          "word": "go",
+          "en": "She goes to school by bus every day.",
+          "es": "Ella va a la escuela en autobús todos los días."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to your house now. Wait for me.",
+          "right": "I am coming to your house now. Wait for me.",
+          "why": "Como te diriges hacia la persona con la que hablas, debes usar come."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am at the office. Please _____ here to help me. (come/go)",
+          "back": "I am at the office. Please come here to help me."
+        },
+        {
+          "front": "It is late, so I have to _____ home now. (come/go)",
+          "back": "It is late, so I have to go home now."
+        },
+        {
+          "front": "Can you _____ to my house for dinner tonight? (come/go)",
+          "back": "Can you come to my house for dinner tonight?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use come when moving toward the speaker (or the person they are talking to) and go when moving toward a different place.",
+      "explanation_md": "The difference between **come** and **go** depends on where the speaker is. Use **come** when the movement is toward the person who is speaking toward the place where the speaker is currently located, or toward the person you are talking to. For example, if you are at home and invite a friend, you say, *Please come to my house*. Use **go** when the movement is away from the speaker or toward a different place. If you are at home and tell your family you are leaving to visit a friend, you say, *I am going to my friend's house*. Spanish speakers often confuse these because they sometimes use 'ir' (go) for both directions, but in English, the perspective of the speaker is very important.",
+      "examples": [
+        {
+          "word": "come",
+          "en": "Please come here and help me with this.",
+          "es": "Por favor ven aquí y ayúdame con esto."
+        },
+        {
+          "word": "come",
+          "en": "Are you coming to the party tonight?",
+          "es": "¿Vas a venir a la fiesta esta noche?"
+        },
+        {
+          "word": "go",
+          "en": "I want to go to the beach this weekend.",
+          "es": "Quiero ir a la playa este fin de semana."
+        },
+        {
+          "word": "go",
+          "en": "It is late, so I must go home now.",
+          "es": "Es tarde, así que debo irme a casa ahora."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am going to your office right now.",
+          "right": "I am coming to your office right now.",
+          "why": "Since you are moving toward the person you are talking to, you should use come."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am at the office. Please _____ here to see me. (come/go)",
+          "back": "I am at the office. Please come here to see me."
+        },
+        {
+          "front": "I am leaving the party now. I have to _____ home. (come/go)",
+          "back": "I am leaving the party now. I have to go home."
+        },
+        {
+          "front": "Are you _____ to my house for dinner later? (come/go)",
+          "back": "Are you coming to my house for dinner later?"
+        }
+      ]
+    }
+  }
+}

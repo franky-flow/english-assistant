@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-care-of",
+  "level": "B1",
+  "title": "take care of",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "cuidar",
+      "encargarse de",
+      "ocuparse de"
+    ],
+    "meanings": [
+      {
+        "definition": "To look after someone or something and keep them healthy or safe.",
+        "spanish": "cuidar",
+        "pattern": "take care of sb/sth",
+        "separable": false,
+        "example": "Can you take care of my cat while I am away?",
+        "example_es": "¿Puedes cuidar de mi gato mientras estoy fuera?"
+      },
+      {
+        "definition": "To be responsible for doing a task or dealing with a situation.",
+        "spanish": "encargarse de",
+        "pattern": "take care of sth",
+        "separable": false,
+        "example": "I will take care of the bill for the dinner.",
+        "example_es": "Yo me encargaré de la cuenta de la cena."
+      }
+    ],
+    "formal": "attend to",
+    "note_es": "No olvides que siempre requiere la preposición 'of' antes del objeto."
+  }
+}

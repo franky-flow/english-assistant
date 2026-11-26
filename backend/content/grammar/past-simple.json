@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "past-simple",
+  "level": "A2",
+  "title": "The past simple: regular and irregular verbs",
+  "categories": [
+    "verb_tense",
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: fixed 'playd' mistake explanation (play ends in -y, not about consonant; -d only after -e)"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El pasado simple se utiliza para describir acciones que comenzaron y terminaron en un momento específico del pasado.",
+      "explanation_md": "Usamos el **past simple** para hablar de acciones completadas en el pasado. Para los verbos regulares, solo añadimos **-ed** al final del verbo (por ejemplo, *walk* se convierte en *walked*). Si el verbo termina en 'e', solo añadimos 'd'.\n\nLos verbos irregulares no siguen esta regla y cambian su forma completamente, por lo que debes memorizarlos (por ejemplo, *go* cambia a *went*). Para oraciones negativas y preguntas, usamos el auxiliar **did** (o *didn't*) y el verbo vuelve a su forma base.\n\n| Tipo | Afirmativo | Negativo |\n| :--- | :--- | :--- |\n| Regular | I played | I didn't play |\n| Irregular | I went | I didn't go |\n\nUn error común es intentar usar el pasado en el verbo principal cuando ya usamos *did*. Recuerda: si aparece *did*, el verbo principal siempre va en infinitivo sin cambios.",
+      "examples": [
+        {
+          "en": "I watched a movie yesterday.",
+          "es": "Vi una película ayer."
+        },
+        {
+          "en": "She went to the park last Sunday.",
+          "es": "Ella fue al parque el domingo pasado."
+        },
+        {
+          "en": "They didn't eat pizza for dinner.",
+          "es": "Ellos no comieron pizza para la cena."
+        },
+        {
+          "en": "Did you finish your homework?",
+          "es": "¿Terminaste tu tarea?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I did not went to the store.",
+          "right": "I did not go to the store.",
+          "why": "Cuando usas el auxiliar did, el verbo principal debe estar en su forma base, no en pasado."
+        },
+        {
+          "wrong": "She playd tennis.",
+          "right": "She played tennis.",
+          "why": "Solo se añade -d cuando el verbo termina en -e; play termina en -y, así que lleva -ed (played)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to London last year. (go)",
+          "back": "I went to London last year."
+        },
+        {
+          "front": "She _____ her keys yesterday. (find)",
+          "back": "She found her keys yesterday."
+        },
+        {
+          "front": "_____ you see the game last night? (do)",
+          "back": "Did you see the game last night?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "The past simple is used to talk about finished actions that happened at a specific time in the past.",
+      "explanation_md": "We use the past simple to describe actions that started and finished in the past. For regular verbs, we add -ed to the base form (e.g., *walk* becomes *walked*). If the verb ends in -e, we just add -d. For irregular verbs, the form changes completely, and you must memorize them (e.g., *go* becomes *went*).\n\n| Type | Rule | Example |\n| :--- | :--- | :--- |\n| Regular | Verb + -ed | *play* -> *played* |\n| Irregular | New form | *eat* -> *ate* |\n\nIn negative sentences and questions, we use the auxiliary verb *did* or *didn't* followed by the base form of the verb. A common mistake for Spanish speakers is adding -ed to irregular verbs or using the past form after *did*. Remember: when *did* is present, the main verb stays in its base form. Unlike Spanish, English does not change the verb ending for each person (I, you, he, she, we, they), which makes it simpler!",
+      "examples": [
+        {
+          "en": "I played football yesterday.",
+          "es": "Jugué al fútbol ayer."
+        },
+        {
+          "en": "She went to the cinema last night.",
+          "es": "Ella fue al cine anoche."
+        },
+        {
+          "en": "We did not see the movie.",
+          "es": "Nosotros no vimos la película."
+        },
+        {
+          "en": "Did you buy the bread?",
+          "es": "¿Compraste el pan?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I eated an apple.",
+          "right": "I ate an apple.",
+          "why": "Eat is an irregular verb, so it does not take the -ed ending."
+        },
+        {
+          "wrong": "Did you went to the park?",
+          "right": "Did you go to the park?",
+          "why": "When you use the auxiliary did, the main verb must be in the base form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ to the store yesterday. (go)",
+          "back": "I went to the store yesterday."
+        },
+        {
+          "front": "She _____ her homework last night. (finish)",
+          "back": "She finished her homework last night."
+        },
+        {
+          "front": "_____ you call your mother? (do)",
+          "back": "Did you call your mother?"
+        }
+      ]
+    }
+  }
+}

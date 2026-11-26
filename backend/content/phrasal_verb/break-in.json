@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "break-in",
+  "level": "B1",
+  "title": "break in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Clarified note_es: break in has no object; use break into + place"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entrar a robar",
+      "interrumpir"
+    ],
+    "meanings": [
+      {
+        "definition": "To enter a building illegally, usually by force, to steal something.",
+        "spanish": "entrar a robar",
+        "pattern": "break in",
+        "separable": false,
+        "example": "Someone broke in while we were on vacation.",
+        "example_es": "Alguien entró a robar mientras estábamos de vacaciones."
+      },
+      {
+        "definition": "To interrupt someone who is speaking.",
+        "spanish": "interrumpir",
+        "pattern": "break in",
+        "separable": false,
+        "example": "Sorry to break in, but I have a quick question.",
+        "example_es": "Siento interrumpir, pero tengo una pregunta rápida."
+      }
+    ],
+    "formal": "burglarize",
+    "note_es": "\"Break in\" no lleva objeto; para mencionar el lugar se usa \"break into\": \"They broke into the house\"."
+  }
+}

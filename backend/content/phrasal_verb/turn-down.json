@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-down",
+  "level": "A2",
+  "title": "turn down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "rechazar",
+      "bajar el volumen"
+    ],
+    "meanings": [
+      {
+        "definition": "To refuse an offer, request, or invitation.",
+        "spanish": "rechazar",
+        "pattern": "turn sth down",
+        "separable": true,
+        "example": "They offered her the job, but she turned it down.",
+        "example_es": "Le ofrecieron el trabajo, pero ella lo rechazó."
+      },
+      {
+        "definition": "To reduce the volume, heat, or power of a device.",
+        "spanish": "bajar (el volumen, la temperatura)",
+        "pattern": "turn sth down",
+        "separable": true,
+        "example": "Please turn the music down, it is too loud.",
+        "example_es": "Por favor, baja la música, está demasiado alta."
+      }
+    ],
+    "formal": "reject",
+    "note_es": "No confundas 'turn down' con 'turn off'; el primero es reducir o rechazar, el segundo es apagar."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "reported-speech",
+  "level": "B1",
+  "title": "Reported speech",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'cambio obligatorio' softened (Spanish backshifts too; present kept if still true). en: removed false comma claim (English does use a comma before direct quotes) and vague Spanish comparison. Mistake 'She said she is happy' (acceptable when still true) -> 'He asked me where did I live -> where I lived' (both). es card 1 'He said he _____ to the party' (went/would go/had gone all fit) -> direct-quote card 'I go to the gym every day' -> went"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El estilo indirecto se utiliza para contar lo que otra persona dijo sin usar sus palabras exactas.",
+      "explanation_md": "El *reported speech* sirve para repetir información. Cuando alguien habla en presente, al contarlo nosotros, debemos cambiar el verbo a un tiempo pasado. Por ejemplo, si alguien dice *I am tired*, nosotros diremos *He said that he was tired*. \n\n| Estilo directo | Estilo indirecto |\n| :--- | :--- |\n| Present Simple | Past Simple |\n| Present Continuous | Past Continuous |\n| Will | Would |\n\nEs muy común olvidar cambiar el tiempo verbal. En español pasa algo parecido (*dijo que estaba cansado*). Si lo dicho sigue siendo cierto, a veces se mantiene el presente, pero lo normal es retroceder el tiempo verbal. También recuerda que los pronombres cambian según quién habla: si alguien dice *I like my job*, tú dirás *He said that he liked his job*. No es necesario usar *that*, pero ayuda a conectar la frase. Ten cuidado con los verbos *say* y *tell*: usamos *tell* cuando mencionamos a la persona que escucha (*He told me that...*), mientras que con *say* no necesitamos mencionar al receptor (*He said that...*).",
+      "examples": [
+        {
+          "en": "She said that she was hungry.",
+          "es": "Ella dijo que tenía hambre."
+        },
+        {
+          "en": "He told me that he would arrive late.",
+          "es": "Él me dijo que llegaría tarde."
+        },
+        {
+          "en": "They said they were studying for the exam.",
+          "es": "Ellos dijeron que estaban estudiando para el examen."
+        },
+        {
+          "en": "She said she liked the movie.",
+          "es": "Ella dijo que le gustó la película."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He said me that he was busy.",
+          "right": "He told me that he was busy.",
+          "why": "No puedes usar say seguido de un objeto personal; debes usar tell."
+        },
+        {
+          "wrong": "He asked me where did I live.",
+          "right": "He asked me where I lived.",
+          "why": "En una pregunta indirecta se usa el orden de una afirmación (sujeto + verbo) y sin did."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Tom said, 'I go to the gym every day.' -> Tom said he _____ to the gym every day. (go)",
+          "back": "Tom said he went to the gym every day."
+        },
+        {
+          "front": "She _____ me that she was tired. (say/tell)",
+          "back": "She told me that she was tired."
+        },
+        {
+          "front": "They said they _____ watching a movie. (be)",
+          "back": "They said they were watching a movie."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Reported speech is used to tell someone what another person said in the past.",
+      "explanation_md": "When we use reported speech, we often change the verb tense to show that the original words were spoken in the past. This is called 'backshifting.' For example, if someone says 'I am hungry,' you report it as 'He said he was hungry.'\n\n| Direct Speech | Reported Speech |\n| :--- | :--- |\n| Present Simple | Past Simple |\n| Present Continuous | Past Continuous |\n| Will | Would |\n| Can | Could |\n\nSpanish does something similar (*Dijo que estaba cansado*). In English, if the reporting verb (like 'said' or 'told') is in the past, the verb inside the reported clause usually moves one step back into the past. Also, note that 'told' always needs an object (e.g., 'He told me'), while 'said' does not (e.g., 'He said that he was tired').",
+      "examples": [
+        {
+          "en": "She said that she was busy.",
+          "es": "Ella dijo que estaba ocupada."
+        },
+        {
+          "en": "He told me he would arrive late.",
+          "es": "Él me dijo que llegaría tarde."
+        },
+        {
+          "en": "They said they were watching a movie.",
+          "es": "Ellos dijeron que estaban viendo una película."
+        },
+        {
+          "en": "She said she could speak three languages.",
+          "es": "Ella dijo que podía hablar tres idiomas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He said me that he was tired.",
+          "right": "He told me that he was tired.",
+          "why": "The verb said cannot be followed by an indirect object like me; use told instead."
+        },
+        {
+          "wrong": "He asked me where did I live.",
+          "right": "He asked me where I lived.",
+          "why": "In a reported question, use statement word order (subject + verb) and no did."
+        }
+      ],
+      "practice": [
+        {
+          "front": "John said, 'I like pizza.' -> John said that he _____ pizza. (like)",
+          "back": "John said that he liked pizza."
+        },
+        {
+          "front": "Maria said, 'I will call you.' -> Maria said that she _____ call me. (will)",
+          "back": "Maria said that she would call me."
+        },
+        {
+          "front": "They said, 'We are working.' -> They said that they _____ working. (be)",
+          "back": "They said that they were working."
+        }
+      ]
+    }
+  }
+}

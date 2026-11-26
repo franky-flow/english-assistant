@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "bring-take",
+  "level": "A2",
+  "title": "bring / take",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "bring",
+    "take"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: added that bring is also used toward the listener (I'll bring it to your house = te lo llevo); es+en mistake replaced ('Can I bring my friend there?' is acceptable) with 'I'm leaving now. I'll bring/take my son to school'; es card 2 and en card 2 replaced (bring also fit 'take my dog with me' / lunchboxes); es card 3 'You are at home' -> 'I am at home'; comma splices; added missing '¿'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia depende de la dirección del movimiento: bring es hacia donde estás tú y take es hacia otro lugar.",
+      "explanation_md": "La confusión ocurre porque *traer* y *llevar* no siempre coinciden con *bring* y *take*. En inglés, la regla es: usa **bring** cuando el objeto se mueve hacia el lugar donde tú estás ahora (traer). Por ejemplo, si estás en casa y pides a alguien que traiga comida, usas *bring*. Por otro lado, usa **take** cuando mueves algo desde donde estás hacia otro lugar (llevar). Si vas a salir de casa y necesitas llevar tu paraguas, usas *take*. Ojo: en inglés también se usa *bring* cuando algo va hacia donde está la persona con la que hablas (*I'll bring it to your house* = Te lo llevo a tu casa). Recuerda: *bring* es 'venir hacia aquí' y *take* es 'ir hacia allá'.",
+      "examples": [
+        {
+          "word": "bring",
+          "en": "Please bring your book to my house tomorrow.",
+          "es": "Por favor, trae tu libro a mi casa mañana."
+        },
+        {
+          "word": "bring",
+          "en": "Can you bring me a glass of water?",
+          "es": "¿Puedes traerme un vaso de agua?"
+        },
+        {
+          "word": "take",
+          "en": "Don't forget to take your umbrella when you leave.",
+          "es": "No olvides llevar tu paraguas cuando salgas."
+        },
+        {
+          "word": "take",
+          "en": "I need to take these documents to the office.",
+          "es": "Necesito llevar estos documentos a la oficina."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Can you take me a coffee to my desk?",
+          "right": "Can you bring me a coffee to my desk?",
+          "why": "Como el café viene hacia donde tú estás, debes usar bring."
+        },
+        {
+          "wrong": "I'm leaving now. I'll bring my son to school.",
+          "right": "I'm leaving now. I'll take my son to school.",
+          "why": "Vas a un lugar diferente al que estás ahora, por eso se usa take."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am at the office. Please _____ your report here. (bring/take)",
+          "back": "I am at the office. Please bring your report here."
+        },
+        {
+          "front": "Please _____ this letter to the post office when you go out. (bring/take)",
+          "back": "Please take this letter to the post office when you go out."
+        },
+        {
+          "front": "I am at home. Can you _____ some milk when you come back? (bring/take)",
+          "back": "I am at home. Can you bring some milk when you come back?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use bring for movement towards the speaker and take for movement away from the speaker.",
+      "explanation_md": "The difference between **bring** and **take** depends on where you are. Use **bring** when something is moving towards your current location or the location of the person you are talking to. Think of it as 'carrying something here.' Use **take** when something is moving away from your current location to another place. Think of it as 'carrying something there.' Spanish speakers often confuse these because the verb *llevar* can mean both 'to take' and 'to bring' depending on the context. To avoid mistakes, ask yourself: 'Is the object coming to me?' If yes, use *bring*. If the object is going away from me, use *take*.",
+      "examples": [
+        {
+          "word": "bring",
+          "en": "Please bring your umbrella because it is raining outside.",
+          "es": "Por favor trae tu paraguas porque está lloviendo afuera."
+        },
+        {
+          "word": "bring",
+          "en": "Can you bring me a glass of water from the kitchen?",
+          "es": "¿Puedes traerme un vaso de agua de la cocina?"
+        },
+        {
+          "word": "take",
+          "en": "Don't forget to take your passport when you go to the airport.",
+          "es": "No olvides llevar tu pasaporte cuando vayas al aeropuerto."
+        },
+        {
+          "word": "take",
+          "en": "I will take these old books to the library tomorrow.",
+          "es": "Llevaré estos libros viejos a la biblioteca mañana."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I'm leaving now. I'll bring my son to school.",
+          "right": "I'm leaving now. I'll take my son to school.",
+          "why": "School is a different place from where you are now, and the person you are talking to is not there, so you must use take."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I am at home. Please _____ some snacks when you come over to visit me. (bring/take)",
+          "back": "I am at home. Please bring some snacks when you come over to visit me."
+        },
+        {
+          "front": "Please _____ these empty bottles to the recycling bin outside. (bring/take)",
+          "back": "Please take these empty bottles to the recycling bin outside."
+        },
+        {
+          "front": "I am at the office. Could you _____ that file to my boss in the other building? (bring/take)",
+          "back": "I am at the office. Could you take that file to my boss in the other building?"
+        }
+      ]
+    }
+  }
+}

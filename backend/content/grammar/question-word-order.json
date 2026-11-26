@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "question-word-order",
+  "level": "A2",
+  "title": "Word order in questions",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: softened 'siempre'/'nunca' (subject questions don't invert); mistake 2 why 'verbos de acción' (like is a state verb) -> 'verbos que no son to be'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo organizar las palabras para hacer preguntas correctamente en inglés.",
+      "explanation_md": "En inglés, para hacer preguntas, el orden de las palabras es diferente al de las oraciones afirmativas. La estructura básica sigue la regla **Auxiliar + Sujeto + Verbo**. Si usas el verbo *to be*, este va primero. Si usas otros verbos, necesitas un auxiliar como *do* o *does*.\n\n| Tipo de pregunta | Estructura |\n| :--- | :--- |\n| Verbo to be | Verbo + Sujeto + Complemento? |\n| Otros verbos | Auxiliar + Sujeto + Verbo + Complemento? |\n\nSi tienes una palabra interrogativa (*What, Where, When, Why*), esta siempre va al principio de todo.\n\n**¡Cuidado!** Los hispanohablantes suelen olvidar el auxiliar *do/does* o poner el sujeto antes del verbo en preguntas con *to be*. En español, a veces solo cambiamos la entonación, pero en inglés normalmente debemos cambiar el orden de las palabras. Recuerda: no digas *You like pizza?* para preguntar, lo correcto es *Do you like pizza?*.",
+      "examples": [
+        {
+          "en": "Are you happy?",
+          "es": "¿Estás feliz?"
+        },
+        {
+          "en": "Do you speak English?",
+          "es": "¿Hablas inglés?"
+        },
+        {
+          "en": "Where does she live?",
+          "es": "¿Dónde vive ella?"
+        },
+        {
+          "en": "Is he your brother?",
+          "es": "¿Es él tu hermano?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You are tired?",
+          "right": "Are you tired?",
+          "why": "En inglés, el verbo to be debe ir antes del sujeto en las preguntas."
+        },
+        {
+          "wrong": "You like coffee?",
+          "right": "Do you like coffee?",
+          "why": "Con los verbos que no son to be (aquí, like) necesitas el auxiliar do para formar la pregunta."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ you hungry? (be)",
+          "back": "Are you hungry?"
+        },
+        {
+          "front": "_____ they play soccer? (do)",
+          "back": "Do they play soccer?"
+        },
+        {
+          "front": "Where _____ he work? (do)",
+          "back": "Where does he work?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to arrange words correctly to form questions in English.",
+      "explanation_md": "In English, questions follow a specific order. Unlike Spanish, where you can often just change your intonation, English requires an auxiliary verb. The basic structure is: **Question Word + Auxiliary Verb + Subject + Main Verb**. \n\n| Type | Structure |\n| :--- | :--- |\n| Yes/No | Auxiliary + Subject + Verb? |\n| Wh- | Question Word + Auxiliary + Subject + Verb? |\n\nFor example, use *do* or *does* for the present simple. If you use the verb *to be*, you do not need an auxiliary; you simply swap the subject and the verb. A common mistake for Spanish speakers is forgetting the auxiliary verb or keeping the statement word order. Remember that in English, the subject must come after the auxiliary verb, not before it. If you are asking about a specific detail, start with words like *what*, *where*, *when*, or *why* before the auxiliary.",
+      "examples": [
+        {
+          "en": "Do you like coffee?",
+          "es": "¿Te gusta el café?"
+        },
+        {
+          "en": "Where does she live?",
+          "es": "¿Dónde vive ella?"
+        },
+        {
+          "en": "Are they at home?",
+          "es": "¿Están ellos en casa?"
+        },
+        {
+          "en": "What time does the movie start?",
+          "es": "¿A qué hora empieza la película?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You like pizza?",
+          "right": "Do you like pizza?",
+          "why": "English questions in the present simple require the auxiliary verb do or does."
+        },
+        {
+          "wrong": "Where she is going?",
+          "right": "Where is she going?",
+          "why": "The verb must come before the subject in a question."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ you speak English? (do/does)",
+          "back": "Do you speak English?"
+        },
+        {
+          "front": "Where _____ he work? (do/does)",
+          "back": "Where does he work?"
+        },
+        {
+          "front": "_____ they happy? (is/are)",
+          "back": "Are they happy?"
+        }
+      ]
+    }
+  }
+}

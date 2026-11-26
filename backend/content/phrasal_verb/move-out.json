@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "move-out",
+  "level": "B1",
+  "title": "move out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es -> 'Mi hijo por fin se va de casa el mes que viene' (keeps 'finally', more natural)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mudarse",
+      "irse de casa"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave the house where you live to live somewhere else.",
+        "spanish": "mudarse de una vivienda",
+        "pattern": "move out",
+        "separable": false,
+        "example": "My son is finally moving out next month.",
+        "example_es": "Mi hijo por fin se va de casa el mes que viene."
+      }
+    ],
+    "formal": "vacate",
+    "note_es": "No confundas 'move out' (mudarse de una casa) con 'move in' (mudarse a una casa nueva)."
+  }
+}

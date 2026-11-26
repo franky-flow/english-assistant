@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "kick-off",
+  "level": "B1",
+  "title": "kick off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "pattern 'kick off sth' -> 'kick sth off' (separable)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "empezar",
+      "dar comienzo",
+      "inaugurar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start or begin an event or a process.",
+        "spanish": "empezar o dar comienzo a un evento",
+        "pattern": "kick sth off",
+        "separable": true,
+        "example": "The band will kick off the concert with their most famous song.",
+        "example_es": "La banda empezará el concierto con su canción más famosa."
+      }
+    ],
+    "formal": "commence",
+    "note_es": "No confundas 'kick off' con 'kick out' (echar a alguien de un lugar)."
+  }
+}

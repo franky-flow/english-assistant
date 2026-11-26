@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "causative-let-make",
+  "level": "B2",
+  "title": "Let, make and get someone to do something",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Added 'past simple' to hints of 3 cards (present also fit); en table: make/let + 'infinitive without to'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los verbos causativos let, make y get para expresar que alguien provoca que otra persona realice una acción.",
+      "explanation_md": "Los verbos causativos se utilizan para indicar que alguien provoca que otra persona realice una acción. Aunque todos expresan influencia, tienen matices distintos:\n\n| Verbo | Significado | Estructura |\n| :--- | :--- | :--- |\n| **Make** | Obligar o forzar | make + persona + infinitivo (sin to) |\n| **Let** | Permitir | let + persona + infinitivo (sin to) |\n| **Get** | Convencer o persuadir | get + persona + to + infinitivo |\n\nEs fundamental notar que *make* y *let* nunca llevan la partícula *to* antes del verbo principal, a diferencia de *get*. Para los hispanohablantes, el error más común es añadir *to* después de *make* o *let* por influencia del español, donde solemos usar preposiciones. Recuerda: *make someone do* (obligar a alguien a hacer) y *get someone to do* (convencer a alguien de hacer). Si la acción es pasiva, usamos *get something done* (hacer que algo sea hecho), pero para acciones activas, sigue estas reglas estrictamente.",
+      "examples": [
+        {
+          "en": "My boss made me work late yesterday.",
+          "es": "Mi jefe me obligó a trabajar hasta tarde ayer."
+        },
+        {
+          "en": "My parents let me go to the party.",
+          "es": "Mis padres me dejaron ir a la fiesta."
+        },
+        {
+          "en": "I got my brother to help me with my homework.",
+          "es": "Convencí a mi hermano para que me ayudara con los deberes."
+        },
+        {
+          "en": "She makes her children clean their rooms.",
+          "es": "Ella hace que sus hijos limpien sus habitaciones."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She made me to clean the kitchen.",
+          "right": "She made me clean the kitchen.",
+          "why": "El verbo make nunca va seguido de la partícula to cuando se usa en la estructura causativa."
+        },
+        {
+          "wrong": "I got him clean the garage.",
+          "right": "I got him to clean the garage.",
+          "why": "El verbo get siempre requiere la partícula to antes del infinitivo en esta estructura."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The teacher _____ the students finish the exam. (make, past simple)",
+          "back": "The teacher made the students finish the exam."
+        },
+        {
+          "front": "I finally _____ my friend to lend me his car. (get)",
+          "back": "I finally got my friend to lend me his car."
+        },
+        {
+          "front": "My boss won't _____ me leave early today. (let)",
+          "back": "My boss won't let me leave early today."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to use causative verbs to describe arranging for someone else to perform an action.",
+      "explanation_md": "We use causative verbs to talk about situations where we influence or arrange for someone else to do a task. \n\n| Verb | Structure | Meaning |\n| :--- | :--- | :--- |\n| Let | let + person + infinitive without to | To give permission |\n| Make | make + person + infinitive without to | To force or require |\n| Get | get + person + to + infinitive | To persuade or convince |\n\nSpanish speakers often confuse these because they might use the same verb for all three. Remember that *make* is stronger than *get*. A common mistake is adding 'to' after *make* or *let*. In English, these two verbs are followed by the bare infinitive (without 'to'), whereas *get* always requires the 'to' particle. For example, you *make* someone clean, but you *get* someone to clean. Think of *let* as 'allowing', *make* as 'obliging', and *get* as 'convincing'. Using these correctly helps you sound more natural when describing delegation or social interactions.",
+      "examples": [
+        {
+          "en": "My boss let me leave early today.",
+          "es": "Mi jefe me dejó salir temprano hoy."
+        },
+        {
+          "en": "The teacher made the students rewrite their essays.",
+          "es": "El profesor hizo que los estudiantes reescribieran sus ensayos."
+        },
+        {
+          "en": "I finally got my brother to help me move house.",
+          "es": "Finalmente conseguí que mi hermano me ayudara a mudarme."
+        },
+        {
+          "en": "Don't let them talk to you like that.",
+          "es": "No dejes que te hablen así."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She made me to clean the room.",
+          "right": "She made me clean the room.",
+          "why": "The verb make is followed by the bare infinitive, so you must remove the to."
+        },
+        {
+          "wrong": "I got him clean the garage.",
+          "right": "I got him to clean the garage.",
+          "why": "The verb get always requires the to particle before the following verb."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My parents won't _____ me go to the party. (let)",
+          "back": "My parents won't let me go to the party."
+        },
+        {
+          "front": "The manager _____ the staff to work overtime. (get, past simple)",
+          "back": "The manager got the staff to work overtime."
+        },
+        {
+          "front": "The comedian _____ the whole audience laugh. (make, past simple)",
+          "back": "The comedian made the whole audience laugh."
+        }
+      ]
+    }
+  }
+}

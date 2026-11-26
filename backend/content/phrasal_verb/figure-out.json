@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "figure-out",
+  "level": "B1",
+  "title": "figure out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entender",
+      "resolver",
+      "descubrir"
+    ],
+    "meanings": [
+      {
+        "definition": "To understand or solve a problem after thinking about it.",
+        "spanish": "entender o resolver",
+        "pattern": "figure sth out",
+        "separable": true,
+        "example": "I cannot figure out how to use this new phone.",
+        "example_es": "No puedo entender cómo usar este teléfono nuevo."
+      },
+      {
+        "definition": "To understand the reason for someone's behavior.",
+        "spanish": "comprender a alguien",
+        "pattern": "figure sb out",
+        "separable": true,
+        "example": "It is hard to figure him out sometimes.",
+        "example_es": "A veces es difícil comprenderlo."
+      }
+    ],
+    "formal": "understand",
+    "note_es": "No confundas 'figure out' con 'calculate'; aunque a veces se usa para números, su uso principal es para procesos mentales o resolución de problemas."
+  }
+}

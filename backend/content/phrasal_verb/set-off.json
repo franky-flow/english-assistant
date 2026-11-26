@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "set-off",
+  "level": "B1",
+  "title": "set off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "salir",
+      "partir",
+      "activar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start a journey.",
+        "spanish": "salir de viaje",
+        "pattern": "set off",
+        "separable": false,
+        "example": "We set off for the airport at six in the morning.",
+        "example_es": "Salimos hacia el aeropuerto a las seis de la mañana."
+      },
+      {
+        "definition": "To make a bomb or alarm start working or explode.",
+        "spanish": "activar",
+        "pattern": "set sth off",
+        "separable": true,
+        "example": "The smoke set off the fire alarm.",
+        "example_es": "El humo activó la alarma de incendios."
+      }
+    ],
+    "formal": "depart",
+    "note_es": "No confundas 'set off' con 'set out'; aunque son sinónimos al hablar de viajes, 'set off' es mucho más común en el habla cotidiana."
+  }
+}

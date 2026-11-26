@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-on",
+  "level": "A2",
+  "title": "put on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'wear' (a state, not 'put on') -> 'don'; meaning 3 (weight) separable false -> true (put a few kilos on)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse",
+      "encender",
+      "aumentar"
+    ],
+    "meanings": [
+      {
+        "definition": "To dress yourself in a piece of clothing.",
+        "spanish": "ponerse (ropa)",
+        "pattern": "put sth on",
+        "separable": true,
+        "example": "It is cold outside, so put on your coat.",
+        "example_es": "Hace frío fuera, así que ponte el abrigo."
+      },
+      {
+        "definition": "To start a machine or device.",
+        "spanish": "encender",
+        "pattern": "put sth on",
+        "separable": true,
+        "example": "Can you put the light on, please?",
+        "example_es": "¿Puedes encender la luz, por favor?"
+      },
+      {
+        "definition": "To gain weight.",
+        "spanish": "engordar",
+        "pattern": "put on sth",
+        "separable": true,
+        "example": "I have put on a few kilos this winter.",
+        "example_es": "He engordado unos kilos este invierno."
+      }
+    ],
+    "formal": "don",
+    "note_es": "Recuerda que si el objeto es un pronombre (it, them), siempre debe ir entre 'put' y 'on'."
+  }
+}

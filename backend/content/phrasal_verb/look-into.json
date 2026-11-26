@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-into",
+  "level": "B1",
+  "title": "look into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "investigar",
+      "examinar"
+    ],
+    "meanings": [
+      {
+        "definition": "To investigate or examine the facts about a problem or situation.",
+        "spanish": "investigar",
+        "pattern": "look into sth",
+        "separable": false,
+        "example": "The police are looking into the cause of the accident.",
+        "example_es": "La policía está investigando la causa del accidente."
+      }
+    ],
+    "formal": "investigate",
+    "note_es": "No se puede separar el verbo de la partícula; no digas 'look the case into'."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "jot-down",
+  "level": "C1",
+  "title": "jot down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "anotar",
+      "apuntar",
+      "tomar nota de"
+    ],
+    "meanings": [
+      {
+        "definition": "To write something quickly on a piece of paper.",
+        "spanish": "escribir algo rápidamente",
+        "pattern": "jot sth down",
+        "separable": true,
+        "example": "I will jot down your phone number before I forget it.",
+        "example_es": "Anotaré tu número de teléfono antes de que se me olvide."
+      }
+    ],
+    "formal": "record",
+    "note_es": "No confundas 'jot down' con 'write down'; 'jot down' implica rapidez o brevedad."
+  }
+}

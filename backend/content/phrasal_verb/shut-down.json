@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "shut-down",
+  "level": "B2",
+  "title": "shut down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apagar",
+      "cerrar",
+      "clausurar"
+    ],
+    "meanings": [
+      {
+        "definition": "To turn off a machine, computer, or system.",
+        "spanish": "apagar",
+        "pattern": "shut sth down",
+        "separable": true,
+        "example": "Don't forget to shut down your computer before you leave.",
+        "example_es": "No olvides apagar tu ordenador antes de irte."
+      },
+      {
+        "definition": "To stop a business or factory from operating.",
+        "spanish": "cerrar",
+        "pattern": "shut sth down",
+        "separable": true,
+        "example": "The company had to shut down its main factory last year.",
+        "example_es": "La empresa tuvo que cerrar su fábrica principal el año pasado."
+      }
+    ],
+    "formal": "deactivate",
+    "note_es": "No confundas 'shut down' con 'turn off'; 'shut down' implica un proceso de cierre completo, especialmente en sistemas informáticos."
+  }
+}

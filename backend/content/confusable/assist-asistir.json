@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "assist-asistir",
+  "level": "B1",
+  "title": "assist ≠ asistir",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "assist"
+  ],
+  "spanish": "asistir",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: noted that Spanish 'asistir' also means 'ayudar' (asistir a un herido) instead of 'totally different meanings'. en card 1 'the wedding of my best friend' -> 'my best friend's wedding'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Assist significa ayudar, mientras que para decir asistir a un evento se debe usar el verbo attend.",
+      "explanation_md": "El error más común para los hispanohablantes es confundir **assist** con el verbo español *asistir*. En inglés, **assist** significa *ayudar* o *dar apoyo* a alguien en una tarea. Por el contrario, si quieres decir que vas a un evento, una clase o una reunión, debes usar el verbo **attend**. Los hispanohablantes suelen cometer este error porque las palabras se parecen, pero *assist* solo comparte con *asistir* el sentido de 'ayudar' (asistir a un herido), nunca el de 'ir a' un evento. Recuerda: si estás ayudando a alguien, usa *assist*; si estás presente en un lugar, usa *attend*.",
+      "examples": [
+        {
+          "word": "assist",
+          "en": "Can you assist me with these heavy boxes?",
+          "es": "¿Puedes ayudarme con estas cajas pesadas?"
+        },
+        {
+          "word": "assist",
+          "en": "The nurse will assist the doctor during the surgery.",
+          "es": "La enfermera asistirá (ayudará) al doctor durante la cirugía."
+        },
+        {
+          "word": "attend",
+          "en": "I have to attend a meeting at ten o'clock.",
+          "es": "Tengo que asistir a una reunión a las diez en punto."
+        },
+        {
+          "word": "attend",
+          "en": "She will attend the university next year.",
+          "es": "Ella asistirá a la universidad el próximo año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will assist to the concert tonight.",
+          "right": "I will attend the concert tonight.",
+          "why": "Assist no significa ir a un evento, sino ayudar a alguien."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I cannot _____ the conference because I have to work. (assist/attend)",
+          "back": "I cannot attend the conference because I have to work."
+        },
+        {
+          "front": "Could you please _____ me with this math problem? (assist/attend)",
+          "back": "Could you please assist me with this math problem?"
+        },
+        {
+          "front": "She decided to _____ the wedding, even though she was very busy. (assist/attend)",
+          "back": "She decided to attend the wedding, even though she was very busy."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Assist means to help someone, while the Spanish word asistir is translated as attend.",
+      "explanation_md": "The word **assist** is a false friend. In English, it means to help or support someone with a task. It does not mean to be present at an event. If you want to say you were present at a meeting, class, or concert, you must use the verb **attend**. Spanish speakers often confuse these because *asistir* looks like *assist*, but they have different meanings. Remember: if you are helping, use *assist*; if you are going to an event, use *attend*.",
+      "examples": [
+        {
+          "word": "assist",
+          "en": "Can you assist me with these heavy boxes?",
+          "es": "¿Puedes ayudarme con estas cajas pesadas?"
+        },
+        {
+          "word": "assist",
+          "en": "The nurse will assist the doctor during the surgery.",
+          "es": "La enfermera asistirá (ayudará) al médico durante la cirugía."
+        },
+        {
+          "word": "attend",
+          "en": "I need to attend a meeting at ten o'clock.",
+          "es": "Necesito asistir a una reunión a las diez."
+        },
+        {
+          "word": "attend",
+          "en": "She will attend the university next year.",
+          "es": "Ella asistirá a la universidad el próximo año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I assisted to the conference yesterday.",
+          "right": "I attended the conference yesterday.",
+          "why": "Assist means to help, but attend is the correct verb for being present at an event."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have to _____ my best friend's wedding this Saturday. (assist/attend)",
+          "back": "I have to attend my best friend's wedding this Saturday."
+        },
+        {
+          "front": "Could you please _____ me with this difficult math problem? (assist/attend)",
+          "back": "Could you please assist me with this difficult math problem?"
+        },
+        {
+          "front": "She did not _____ the lecture because she was sick, so she asked me to help her study. (assist/attend)",
+          "back": "She did not attend the lecture because she was sick, so she asked me to help her study."
+        }
+      ]
+    }
+  }
+}

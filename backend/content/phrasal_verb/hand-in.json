@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hand-in",
+  "level": "B1",
+  "title": "hand in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entregar",
+      "presentar"
+    ],
+    "meanings": [
+      {
+        "definition": "To give something to a person in authority, like a teacher or boss.",
+        "spanish": "entregar",
+        "pattern": "hand sth in",
+        "separable": true,
+        "example": "Did you hand in your homework on time?",
+        "example_es": "¿Entregaste tu tarea a tiempo?"
+      }
+    ],
+    "formal": "submit",
+    "note_es": "No confundas 'hand in' con 'give in', que significa rendirse."
+  }
+}

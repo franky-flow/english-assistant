@@ -1,0 +1,116 @@
+{
+  "kind": "grammar",
+  "key": "adverb-position",
+  "level": "B1",
+  "title": "Where to put adverbs of frequency",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en explanation: clarified only sometimes/usually/often can go sentence-initially (not always/never); es translation 'usualmente camina' -> 'normalmente va caminando'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica dónde colocar los adverbios de frecuencia como always, never o sometimes en una oración en inglés.",
+      "explanation_md": "Los adverbios de frecuencia indican con qué regularidad ocurre una acción. Su posición en la oración es fundamental para sonar natural. La regla principal es que se colocan **antes del verbo principal**, pero **después del verbo to be**.\n\n| Posición | Regla | Ejemplo |\n| :--- | :--- | :--- |\n| Antes del verbo | Sujeto + adverbio + verbo | *I always study.* |\n| Después de to be | Sujeto + to be + adverbio | *She is never late.* |\n\nPara los hispanohablantes, el error más común es intentar traducir literalmente el orden del español. En español, podemos decir \"Yo siempre estudio\" o \"Yo estudio siempre\", pero en inglés, la posición es más rígida. Recuerda: si usas un verbo de acción (como *eat*, *go*, *work*), el adverbio va justo antes. Si usas *am*, *is* o *are*, el adverbio va después. ¡No olvides esta diferencia clave para evitar sonar confuso!",
+      "examples": [
+        {
+          "en": "I usually drink coffee in the morning.",
+          "es": "Normalmente bebo café por la mañana."
+        },
+        {
+          "en": "They are often happy to help.",
+          "es": "A menudo están felices de ayudar."
+        },
+        {
+          "en": "He never forgets his keys.",
+          "es": "Él nunca olvida sus llaves."
+        },
+        {
+          "en": "We are sometimes tired after work.",
+          "es": "A veces estamos cansados después del trabajo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I eat always pizza.",
+          "right": "I always eat pizza.",
+          "why": "El adverbio debe ir antes del verbo principal, no después."
+        },
+        {
+          "wrong": "She always is busy.",
+          "right": "She is always busy.",
+          "why": "Con el verbo to be, el adverbio debe ir después del verbo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "They _____ late for class. (be/often)",
+          "back": "They are often late for class."
+        },
+        {
+          "front": "I _____ my homework before dinner. (always/do)",
+          "back": "I always do my homework before dinner."
+        },
+        {
+          "front": "He _____ to the gym on Sundays. (go/sometimes)",
+          "back": "He sometimes goes to the gym on Sundays."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains the correct position of adverbs of frequency like always, never, and sometimes in English sentences.",
+      "explanation_md": "Adverbs of frequency tell us how often something happens. In English, their position depends on the type of verb you use. \n\n| Verb Type | Position |\n| :--- | :--- |\n| Main Verb | Before the verb |\n| Verb 'to be' | After the verb |\n\nFor example, we say *I always eat breakfast* (before the main verb 'eat') but *I am always hungry* (after the verb 'am'). \n\nThis is different from Spanish, where adverbs are more flexible and can often go at the beginning or end of a sentence. In English, *sometimes*, *usually* and *often* can also go at the beginning for emphasis (but not *always* or *never*); placing the adverb in the middle is the standard rule. Remember: if you have a modal verb like 'can' or 'should', the adverb goes between the modal and the main verb, such as *You should always listen*.",
+      "examples": [
+        {
+          "en": "She usually walks to work.",
+          "es": "Ella normalmente va caminando al trabajo."
+        },
+        {
+          "en": "They are never late for class.",
+          "es": "Ellos nunca llegan tarde a clase."
+        },
+        {
+          "en": "I sometimes watch movies on Sundays.",
+          "es": "A veces veo películas los domingos."
+        },
+        {
+          "en": "He can always help you with your homework.",
+          "es": "Él siempre puede ayudarte con tu tarea."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I eat always pizza.",
+          "right": "I always eat pizza.",
+          "why": "The adverb of frequency must come before the main verb, not after it."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ late for meetings. (be/never)",
+          "back": "I am never late for meetings."
+        },
+        {
+          "front": "He _____ his keys. (forget/often)",
+          "back": "He often forgets his keys."
+        },
+        {
+          "front": "We _____ to the gym on Saturdays. (go/usually)",
+          "back": "We usually go to the gym on Saturdays."
+        }
+      ]
+    }
+  }
+}

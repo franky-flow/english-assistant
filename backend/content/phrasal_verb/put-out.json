@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-out",
+  "level": "B1",
+  "title": "put out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apagar",
+      "sacar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop a fire or light from burning.",
+        "spanish": "apagar",
+        "pattern": "put sth out",
+        "separable": true,
+        "example": "The firefighters managed to put out the fire quickly.",
+        "example_es": "Los bomberos lograron apagar el fuego rápidamente."
+      },
+      {
+        "definition": "To place something outside of a house or building.",
+        "spanish": "sacar",
+        "pattern": "put sth out",
+        "separable": true,
+        "example": "Don't forget to put out the trash tonight.",
+        "example_es": "No olvides sacar la basura esta noche."
+      }
+    ],
+    "formal": "extinguish",
+    "note_es": "No confundas 'put out' con 'turn off'; 'put out' se usa principalmente para fuego o cosas que sacas al exterior."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "run-through",
+  "level": "B2",
+  "title": "run through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es said 'run over' means reviewing more thoroughly (wrong); rewritten"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repasar",
+      "ensayar",
+      "explicar brevemente"
+    ],
+    "meanings": [
+      {
+        "definition": "To practice or rehearse something quickly.",
+        "spanish": "ensayar",
+        "pattern": "run through sth",
+        "separable": false,
+        "example": "Let's run through the presentation one more time before the meeting.",
+        "example_es": "Vamos a repasar la presentación una vez más antes de la reunión."
+      },
+      {
+        "definition": "To explain or read something quickly to someone.",
+        "spanish": "explicar brevemente",
+        "pattern": "run through sth with sb",
+        "separable": false,
+        "example": "Can you run through the main points with me?",
+        "example_es": "¿Puedes explicarme brevemente los puntos principales?"
+      }
+    ],
+    "formal": "rehearse",
+    "note_es": "No confundas 'run through' con 'run over': con un vehículo, 'run over' significa atropellar."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "there-is-there-are",
+  "level": "A2",
+  "title": "There is and there are",
+  "categories": [
+    "subject_verb_agreement"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos there is y there are para indicar la existencia de algo o alguien en un lugar.",
+      "explanation_md": "Usamos *there is* y *there are* para decir que algo existe o está en un lugar. Es el equivalente al verbo haber en español (hay). La diferencia principal es que en inglés debemos distinguir entre singular y plural:\n\n| Forma | Uso | Ejemplo |\n| :--- | :--- | :--- |\n| There is | Singular o incontable | *There is a cat* |\n| There are | Plural | *There are two cats* |\n\nPara hacer una pregunta, invertimos el orden: *Is there...?* o *Are there...?*. Para la forma negativa, añadimos *not*: *There is not* (o *There isn't*) y *There are not* (o *There aren't*).\n\nUn error común es intentar traducir literalmente el verbo tener. En español decimos \"tengo un coche\" para indicar posesión, pero si quieres decir que hay un coche en el garaje, debes usar *there is*. Recuerda: *there is/are* es para existencia, no para posesión.",
+      "examples": [
+        {
+          "en": "There is a book on the table.",
+          "es": "Hay un libro sobre la mesa."
+        },
+        {
+          "en": "There are many people in the park.",
+          "es": "Hay muchas personas en el parque."
+        },
+        {
+          "en": "Is there a supermarket near here?",
+          "es": "¿Hay un supermercado cerca de aquí?"
+        },
+        {
+          "en": "There aren't any apples in the fridge.",
+          "es": "No hay manzanas en la nevera."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Have a car in my street.",
+          "right": "There is a car in my street.",
+          "why": "No usamos el verbo have para indicar existencia, siempre usamos there is."
+        },
+        {
+          "wrong": "There is three chairs in the room.",
+          "right": "There are three chairs in the room.",
+          "why": "Debes usar are cuando el sustantivo es plural."
+        }
+      ],
+      "practice": [
+        {
+          "front": "_____ a big tree in the garden. (there is/there are)",
+          "back": "There is a big tree in the garden."
+        },
+        {
+          "front": "_____ any students in the classroom today? (is there/are there)",
+          "back": "Are there any students in the classroom today?"
+        },
+        {
+          "front": "_____ five cookies on the plate. (there is/there are)",
+          "back": "There are five cookies on the plate."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use there is and there are to describe the existence of people or things in a specific place.",
+      "explanation_md": "We use *there is* and *there are* to say that something exists in a place. Use *there is* for singular nouns (one item) and *there are* for plural nouns (two or more items). \n\n| Form | Usage |\n| :--- | :--- |\n| There is | Singular (a book) |\n| There are | Plural (two books) |\n\nIn Spanish, you use the word *hay* for both singular and plural. This is a common point of confusion for Spanish speakers. In English, you must change the verb to match the number of the noun. For example, if you are talking about one apple, you say *there is an apple*. If you are talking about three apples, you must say *there are three apples*. Remember that *there is* can be shortened to *there's*, but *there are* does not have a common contraction. Always check if the noun is singular or plural before choosing your verb.",
+      "examples": [
+        {
+          "en": "There is a cat in the garden.",
+          "es": "Hay un gato en el jardín."
+        },
+        {
+          "en": "There are three chairs in the kitchen.",
+          "es": "Hay tres sillas en la cocina."
+        },
+        {
+          "en": "There is some water in the glass.",
+          "es": "Hay algo de agua en el vaso."
+        },
+        {
+          "en": "There are many people at the party.",
+          "es": "Hay muchas personas en la fiesta."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "There are a table in the room.",
+          "right": "There is a table in the room.",
+          "why": "You must use is because table is a singular noun."
+        },
+        {
+          "wrong": "There is many students in the class.",
+          "right": "There are many students in the class.",
+          "why": "You must use are because students is a plural noun."
+        }
+      ],
+      "practice": [
+        {
+          "front": "There _____ a pen on the desk. (be)",
+          "back": "There is a pen on the desk."
+        },
+        {
+          "front": "There _____ five apples in the basket. (be)",
+          "back": "There are five apples in the basket."
+        },
+        {
+          "front": "There _____ a lot of noise outside. (be)",
+          "back": "There is a lot of noise outside."
+        }
+      ]
+    }
+  }
+}

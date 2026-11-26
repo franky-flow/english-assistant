@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hammer-out",
+  "level": "C1",
+  "title": "hammer out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "patterns 'hammer out sth' -> 'hammer sth out' (separable); note_es softened (literal sense exists)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "acordar",
+      "resolver",
+      "elaborar"
+    ],
+    "meanings": [
+      {
+        "definition": "To reach an agreement or solution after a long or difficult discussion.",
+        "spanish": "llegar a un acuerdo",
+        "pattern": "hammer sth out",
+        "separable": true,
+        "example": "The two parties finally hammered out a peace treaty after weeks of negotiations.",
+        "example_es": "Las dos partes finalmente acordaron un tratado de paz tras semanas de negociaciones."
+      },
+      {
+        "definition": "To work out the details of a plan or document.",
+        "spanish": "elaborar los detalles",
+        "pattern": "hammer sth out",
+        "separable": true,
+        "example": "We need to hammer out the details of the contract before signing it.",
+        "example_es": "Necesitamos elaborar los detalles del contrato antes de firmarlo."
+      }
+    ],
+    "formal": "negotiate",
+    "note_es": "Aquí no tiene sentido literal (martillo): se usa para acuerdos, planes o detalles que se consiguen tras mucha discusión."
+  }
+}

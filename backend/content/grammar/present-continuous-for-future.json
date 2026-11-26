@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "present-continuous-for-future",
+  "level": "A2",
+  "title": "Present continuous for future plans",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: clarified the Spanish contrast (simple present 'I go... tomorrow' is wrong in English, not just 'need to be'); timetable rule no longer says 'plan muy formal'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Usamos el presente continuo para hablar de planes futuros que ya hemos organizado.",
+      "explanation_md": "En inglés, usamos el presente continuo (*am/is/are + verbo con -ing*) para hablar de planes futuros que ya están decididos o confirmados. Es muy común cuando hay una fecha, hora o lugar específico. Por ejemplo, si ya compraste un billete de avión o quedaste con un amigo, esta es la forma ideal.\n\n| Sujeto | Verbo to be | Verbo -ing |\n| :--- | :--- | :--- |\n| I | am | working |\n| He/She/It | is | meeting |\n| You/We/They | are | traveling |\n\nEs muy parecido al español, donde también usamos el presente para el futuro (ej. \"Mañana voy al cine\"). La diferencia es que en inglés no vale el presente simple (*I go to the cinema tomorrow* es incorrecto): hay que usar el continuo, con *am, is* o *are*. Un error común es olvidar el *am, is* o *are*. Recuerda que no usamos esto para predicciones, solo para planes personales organizados. Para horarios fijos (como un tren o una clase) preferimos el presente simple, pero para planes personales, ¡el presente continuo es perfecto!",
+      "examples": [
+        {
+          "en": "I am meeting my friends tonight.",
+          "es": "Me voy a reunir con mis amigos esta noche."
+        },
+        {
+          "en": "She is flying to London tomorrow.",
+          "es": "Ella vuela a Londres mañana."
+        },
+        {
+          "en": "We are having dinner at 8 PM.",
+          "es": "Cenaremos a las 8 de la tarde."
+        },
+        {
+          "en": "They are playing tennis on Saturday.",
+          "es": "Ellos juegan al tenis el sábado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I meeting my boss tomorrow.",
+          "right": "I am meeting my boss tomorrow.",
+          "why": "Siempre necesitas incluir el verbo to be (am) antes del verbo con -ing."
+        },
+        {
+          "wrong": "We are go to the cinema tonight.",
+          "right": "We are going to the cinema tonight.",
+          "why": "El verbo principal debe terminar en -ing para formar el presente continuo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ my dentist tomorrow morning. (visit)",
+          "back": "I am visiting my dentist tomorrow morning."
+        },
+        {
+          "front": "They _____ a party this weekend. (have)",
+          "back": "They are having a party this weekend."
+        },
+        {
+          "front": "She _____ to Paris next week. (travel)",
+          "back": "She is traveling to Paris next week."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The present continuous is used to talk about fixed plans or arrangements in the near future.",
+      "explanation_md": "We use the present continuous (am/is/are + verb-ing) to talk about future plans that are already decided. This means you have a specific time, place, or person involved. It is very common when talking about appointments, travel, or meetings.\n\n| Subject | Verb to be | Verb + ing |\n| :--- | :--- | :--- |\n| I | am | meeting |\n| He/She/It | is | working |\n| You/We/They | are | traveling |\n\nSpanish speakers often confuse this with the simple present or the 'going to' structure. While 'going to' is for general intentions, the present continuous implies that you have already made the arrangements. For example, if you say *I am seeing the doctor tomorrow*, it means you have already booked the appointment. Unlike Spanish, where you might use the simple present for the future (e.g., 'Mañana voy al cine'), in English, we must use the continuous form to show that the plan is fixed and confirmed.",
+      "examples": [
+        {
+          "en": "I am meeting my friend for lunch tomorrow.",
+          "es": "Me encuentro con mi amigo para almorzar mañana."
+        },
+        {
+          "en": "We are flying to London next week.",
+          "es": "Volamos a Londres la próxima semana."
+        },
+        {
+          "en": "She is seeing the dentist on Friday morning.",
+          "es": "Ella va al dentista el viernes por la mañana."
+        },
+        {
+          "en": "They are playing tennis this afternoon.",
+          "es": "Ellos juegan al tenis esta tarde."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I meet my boss tomorrow.",
+          "right": "I am meeting my boss tomorrow.",
+          "why": "For specific future arrangements, you must use the continuous form instead of the simple present."
+        },
+        {
+          "wrong": "We are go to the cinema tonight.",
+          "right": "We are going to the cinema tonight.",
+          "why": "You must add the -ing suffix to the main verb to form the present continuous."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ dinner with my parents tonight. (have)",
+          "back": "I am having dinner with my parents tonight."
+        },
+        {
+          "front": "They _____ to Paris on Saturday. (travel)",
+          "back": "They are traveling to Paris on Saturday."
+        },
+        {
+          "front": "She _____ a new project next week. (start)",
+          "back": "She is starting a new project next week."
+        }
+      ]
+    }
+  }
+}

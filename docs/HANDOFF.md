@@ -1,4 +1,4 @@
-# Handoff: state and pending decisions (2026-11-19)
+# Handoff: state and pending decisions (2026-11-26)
 
 Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DESIGN.md`. Visual summary of phases 0–4 and the model evaluation: `docs/reports/summary-2026-11-18.html`.
 
@@ -6,15 +6,12 @@ Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DE
 
 - **Branch `v2`.** Phases 0–5 are done. Phase 6 is done except the cut-over, which the owner said to leave for now. Everything is deployed. 88 backend tests pass (`make check`), and `make smoke` (a browser test against production) passes.
 - **Live:** https://frankyclaw-server.tailef14cf.ts.net/assistant/ (oci-server, over Tailscale). Only user: `fran` (admin).
-- **Model:** local `gemma4:e4b`. Cloud (OpenRouter) is wired in but **not configured**: no key.
+- **Models:** quick = local `gemma4:e4b`; deep = cloud `google/gemini-3.1-flash-lite` via OpenRouter (configured 2026-11-26, reasoning off; ~$0.0004 and ~1.6 s per correction). Choice and benchmark: RESULTS.md, "Cloud model".
 - **Phase 6 delivered:**
   - Admin page (`/admin`): users and model usage.
   - Installable app with offline review. It is tested, but it **needs a trusted certificate** before it works on real devices; see decision B.
   - Smoke test (`make smoke`).
-- **Content:**
-  - Owner's decision (2026-11-19): generate it with the cloud model.
-  - Review rule: the assistant reviews everything it can and marks the rest `needs_human`. Only `approved` items are published (`python -m app.content.review status`).
-  - Live today: 5 approved items.
+- **Content:** 444 items generated with the cloud model ($0.46) and reviewed against `backend/content/REVIEW.md`: 442 approved and published, 2 `needs_human` (`argument-argumento`, `especially-specially`).
 
 ## Owner decisions already made (2026-11-19)
 
@@ -24,24 +21,23 @@ Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DE
 
 ## Waiting on the owner
 
-### A. Cloud key (blocks the content)
+### A. Two content pages to decide
 
-- Create an OpenRouter key.
-- On oci-server, set `CLOUD_LLM_API_KEY` and `CLOUD_LLM_MODEL` in `/opt/apps/english-assistant-v2/deployment/.env`, then `docker compose -f deployment/compose.yml up -d api`. Never paste the key into a chat.
-- Then the assistant will:
-  1. Benchmark 1–2 candidate models with `bench.py`.
-  2. Generate everything (`--profile cloud`).
-  3. Review each item: approve it, or mark it `needs_human` with notes.
-  4. Commit and deploy.
+`python -m app.content.review status` lists them with the reviewer's notes. Either rewrite and approve them (`review set ... --status approved --by fran`), or leave them unpublished.
+- **argument-argumento:** Spanish "argumento" also means a line of reasoning, so only the "plot" sense is a false friend.
+- **especially-specially:** dictionaries accept *especially* in the purpose sense ("made especially for you").
 
-### B. Trusted TLS certificate (blocks installing the app and offline use)
+Also worth setting: a **spending limit on the OpenRouter key**. It has none, and the account already shows earlier usage.
 
-- The host nginx serves a **self-signed** certificate (CN frankyclaw-server.tailef14cf.ts.net, valid until 2036). Browsers refuse to register a service worker on it, so the app can't be installed or used offline.
-- Proposal, which needs approval because it changes the host nginx:
-  1. In the Tailscale admin console, enable **HTTPS certificates** (and MagicDNS, if it's off).
-  2. On oci-server, run `sudo tailscale cert --cert-file /etc/ssl/tailscale/frankyclaw.crt --key-file /etc/ssl/tailscale/frankyclaw.key frankyclaw-server.tailef14cf.ts.net`.
-  3. Point `ssl_certificate` and `ssl_certificate_key` in `/etc/nginx/sites-available/openclaw` at those files (back up the file first), then `nginx -t && systemctl reload nginx`.
-  4. Add a monthly renewal (a systemd timer running `tailscale cert`, then an nginx reload). The certificates last 90 days.
+### B. Trusted TLS certificate: DuckDNS + Let's Encrypt (owner's choice, 2026-11-26)
+
+The host serves a self-signed certificate, so browsers refuse the service worker: the app can't be installed or used offline. `deployment/https-duckdns.sh` does the whole setup and is safe to re-run:
+- A DuckDNS A record pointing at the Tailscale IP, so the name works only inside the tailnet.
+- A Let's Encrypt certificate through a DNS-01 challenge (acme.sh 3.1.1, pinned), so no port is opened.
+- A **new** nginx site file. The existing `openclaw` site is not touched, and nginx reloads only after `nginx -t` passes.
+- Automatic renewal through acme.sh's cron job.
+
+It needs from the owner a DuckDNS subdomain and the token in `/root/duckdns.token` (mode 600). Then run `sudo bash deployment/https-duckdns.sh <subdomain>` on oci-server, and update `APP_URL` in `.deploy`.
 
 ### C. Later (owner said to ignore for now)
 

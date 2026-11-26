@@ -7,44 +7,43 @@
     "collocation"
   ],
   "generated": {
-    "model": "gemma4-ea",
-    "profile": "local",
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
     "prompt_version": "2",
-    "date": "2026-11-18"
-  },
-  "data": {
-    "spanish": [
-      "superar",
-      "olvidar",
-      "recuperarse de"
-    ],
-    "meanings": [
-      {
-        "definition": "Recover from an illness, shock, or emotional difficulty.",
-        "spanish": "recuperarse de",
-        "pattern": "get over sth",
-        "separable": false,
-        "example": "It took him months to get over the flu.",
-        "example_es": "Le tomó meses recuperarse de la gripe."
-      },
-      {
-        "definition": "Stop thinking or feeling about something difficult.",
-        "spanish": "superar",
-        "pattern": "get over sth",
-        "separable": false,
-        "example": "I hope you can get over the breakup soon.",
-        "example_es": "Espero que puedas superar la ruptura pronto."
-      }
-    ],
-    "formal": "recover from",
-    "note_es": "Recuerda que 'get over' se usa mucho para sentimientos, no solo para enfermedades."
+    "date": "2026-11-26"
   },
   "review": {
     "status": "approved",
     "by": "claude",
-    "date": "2026-11-19",
+    "date": "2026-11-26",
     "notes": [
-      "Read every field on 2026-11-18"
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "formal": "recover from",
+    "note_es": "No confundas 'get over' con 'get through'; 'get over' implica superar un obstáculo emocional o físico, mientras que 'get through' significa terminar o completar algo difícil.",
+    "spanish": [
+      "superar",
+      "recuperarse de"
+    ],
+    "meanings": [
+      {
+        "example": "It took me a long time to get over the flu.",
+        "pattern": "get over sth",
+        "spanish": "superar una situación difícil o una enfermedad",
+        "separable": false,
+        "definition": "To recover from an illness, a bad experience, or a difficult situation.",
+        "example_es": "Me tomó mucho tiempo recuperarme de la gripe."
+      },
+      {
+        "example": "She finally got over her ex-boyfriend.",
+        "pattern": "get over sb/sth",
+        "spanish": "superar un sentimiento o una ruptura",
+        "separable": false,
+        "definition": "To stop feeling sad or unhappy about a person or an event.",
+        "example_es": "Ella finalmente superó a su exnovio."
+      }
     ]
   }
 }

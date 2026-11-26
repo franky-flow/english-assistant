@@ -1,0 +1,154 @@
+{
+  "kind": "confusable",
+  "key": "other-another-others",
+  "level": "B1",
+  "title": "other / another / others",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "other",
+    "another",
+    "others"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES and EN explanations: added that other also goes with a singular noun after the/my (the other book), so the rule is not misleading"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal radica en si el sustantivo es singular o plural y si es específico o indefinido.",
+      "explanation_md": "Para los hispanohablantes, es fácil confundirse porque en español usamos 'otro' para casi todo. Usa **another** (an + other) para hablar de una cosa más, singular y contable (ej. *another apple*). Usa **other** como adjetivo antes de un sustantivo plural (ej. *other people*) o incontable, y también con un singular después de *the*, *my*, etc. (ej. *the other book*). Finalmente, usa **others** como un pronombre para reemplazar un sustantivo plural, sin añadir nada después (ej. *I have some books, but where are the others?*). Recuerda: nunca digas 'an others' porque 'others' ya incluye el plural. Si el sustantivo es plural, no añadas una 's' a 'other' si va seguido del nombre.",
+      "examples": [
+        {
+          "word": "another",
+          "en": "I need another cup of coffee.",
+          "es": "Necesito otra taza de café."
+        },
+        {
+          "word": "another",
+          "en": "Can you give me another option?",
+          "es": "¿Puedes darme otra opción?"
+        },
+        {
+          "word": "other",
+          "en": "I have other ideas for the project.",
+          "es": "Tengo otras ideas para el proyecto."
+        },
+        {
+          "word": "other",
+          "en": "Do you have other questions?",
+          "es": "¿Tienes otras preguntas?"
+        },
+        {
+          "word": "others",
+          "en": "Some students are here, but where are the others?",
+          "es": "Algunos estudiantes están aquí, pero ¿dónde están los otros?"
+        },
+        {
+          "word": "others",
+          "en": "I don't like these shoes, show me others.",
+          "es": "No me gustan estos zapatos, muéstrame otros."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I want an others apple.",
+          "right": "I want another apple.",
+          "why": "No puedes usar un artículo indefinido con un plural."
+        },
+        {
+          "wrong": "I have others friends.",
+          "right": "I have other friends.",
+          "why": "Cuando 'other' acompaña a un sustantivo, no debe llevar 's'."
+        }
+      ],
+      "practice": [
+        {
+          "front": "This cake is delicious, can I have _____ piece? (another/others)",
+          "back": "This cake is delicious, can I have another piece?"
+        },
+        {
+          "front": "I have one blue pen, but I need _____ pens for the exam. (other/others)",
+          "back": "I have one blue pen, but I need other pens for the exam."
+        },
+        {
+          "front": "Some people like tea, but _____ prefer coffee. (other/others)",
+          "back": "Some people like tea, but others prefer coffee."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use another for one more singular item, other for plural or uncountable nouns, and others as a pronoun to replace a plural noun.",
+      "explanation_md": "Spanish speakers often confuse these words because they all translate to 'otro' or 'otros'. Use **another** for a single, additional item (an + other). For example, *I want another cookie*. Use **other** before plural nouns or uncountable nouns to mean 'different' or 'additional' (and with a singular noun after *the*, *my*, etc.: *the other book*). For example, *Do you have other ideas?* Finally, use **others** as a pronoun when you want to avoid repeating a noun that was already mentioned. It stands alone and never comes before a noun. For example, *Some students are here, but others are late*. Remember: never use 'others' directly before a noun, as it is already plural.",
+      "examples": [
+        {
+          "word": "another",
+          "en": "I need another pen because this one is broken.",
+          "es": "Necesito otro bolígrafo porque este está roto."
+        },
+        {
+          "word": "another",
+          "en": "Can I have another cup of coffee?",
+          "es": "¿Puedo tomar otra taza de café?"
+        },
+        {
+          "word": "other",
+          "en": "I have other things to do today.",
+          "es": "Tengo otras cosas que hacer hoy."
+        },
+        {
+          "word": "other",
+          "en": "Are there other ways to solve this problem?",
+          "es": "¿Hay otras formas de resolver este problema?"
+        },
+        {
+          "word": "others",
+          "en": "Some people like tea, but others prefer coffee.",
+          "es": "A algunas personas les gusta el té, pero a otras les gusta el café."
+        },
+        {
+          "word": "others",
+          "en": "I finished my book, but the others are still reading.",
+          "es": "Terminé mi libro, pero los otros todavía están leyendo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have others friends in London.",
+          "right": "I have other friends in London.",
+          "why": "You cannot use others as an adjective before a noun; use other instead."
+        },
+        {
+          "wrong": "I want other apple.",
+          "right": "I want another apple.",
+          "why": "Use another for a singular countable noun."
+        }
+      ],
+      "practice": [
+        {
+          "front": "This coffee is cold, can I have _____ one? (another/others)",
+          "back": "This coffee is cold, can I have another one?"
+        },
+        {
+          "front": "I don't like these shoes, do you have _____ colors? (other/others)",
+          "back": "I don't like these shoes, do you have other colors?"
+        },
+        {
+          "front": "Some guests arrived early, but _____ arrived late. (other/others)",
+          "back": "Some guests arrived early, but others arrived late."
+        }
+      ]
+    }
+  }
+}

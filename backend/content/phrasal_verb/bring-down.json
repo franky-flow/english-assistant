@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-down",
+  "level": "B2",
+  "title": "bring down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "derribar",
+      "reducir",
+      "hacer caer"
+    ],
+    "meanings": [
+      {
+        "definition": "To make a government or leader lose power.",
+        "spanish": "derrocar",
+        "pattern": "bring sb/sth down",
+        "separable": true,
+        "example": "The scandal brought down the government.",
+        "example_es": "El escándalo derrocó al gobierno."
+      },
+      {
+        "definition": "To reduce the level or amount of something.",
+        "spanish": "reducir",
+        "pattern": "bring sth down",
+        "separable": true,
+        "example": "We need to bring down the costs of production.",
+        "example_es": "Necesitamos reducir los costes de producción."
+      },
+      {
+        "definition": "To cause someone to fall to the ground.",
+        "spanish": "hacer caer",
+        "pattern": "bring sb down",
+        "separable": true,
+        "example": "A single tackle brought him down.",
+        "example_es": "Una sola entrada lo hizo caer."
+      }
+    ],
+    "formal": "overthrow, reduce",
+    "note_es": "No confundir con 'take down', que suele referirse a escribir algo o desmontar un objeto físico."
+  }
+}

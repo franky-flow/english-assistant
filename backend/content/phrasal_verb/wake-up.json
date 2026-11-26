@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "wake-up",
+  "level": "A2",
+  "title": "wake up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was wrong (said you must always separate) -> only pronouns must go in the middle"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "despertarse",
+      "despertar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop sleeping and become conscious.",
+        "spanish": "despertarse",
+        "pattern": "wake up",
+        "separable": false,
+        "example": "I usually wake up at seven o'clock.",
+        "example_es": "Normalmente me despierto a las siete."
+      },
+      {
+        "definition": "To make someone stop sleeping.",
+        "spanish": "despertar a alguien",
+        "pattern": "wake sb up",
+        "separable": true,
+        "example": "Please wake me up at six tomorrow.",
+        "example_es": "Por favor, despiértame a las seis mañana."
+      }
+    ],
+    "formal": "awaken",
+    "note_es": "'Wake up' sin objeto es despertarse. Para despertar a otra persona, el pronombre va en medio ('wake him up'); con un sustantivo vale 'wake up your brother' o 'wake your brother up'."
+  }
+}

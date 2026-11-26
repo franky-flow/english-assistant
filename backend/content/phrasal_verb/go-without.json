@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-without",
+  "level": "B2",
+  "title": "go without",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es rewritten (contrasted the verb with itself); now explains noun / -ing after without"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pasar sin",
+      "prescindir de"
+    ],
+    "meanings": [
+      {
+        "definition": "To live or function without having something you usually have or need.",
+        "spanish": "pasar sin algo",
+        "pattern": "go without sth",
+        "separable": false,
+        "example": "We had to go without electricity for two days after the storm.",
+        "example_es": "Tuvimos que pasar sin electricidad durante dos días después de la tormenta."
+      }
+    ],
+    "formal": "forgo",
+    "note_es": "Después de 'without' usa un sustantivo o un verbo en -ing: 'go without food', 'go without sleeping'."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-apart",
+  "level": "B1",
+  "title": "take apart",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "desmontar",
+      "desarmar"
+    ],
+    "meanings": [
+      {
+        "definition": "To separate an object into its different parts.",
+        "spanish": "desmontar o desarmar algo",
+        "pattern": "take sth apart",
+        "separable": true,
+        "example": "He took the computer apart to fix the fan.",
+        "example_es": "Desmontó el ordenador para arreglar el ventilador."
+      }
+    ],
+    "formal": "dismantle",
+    "note_es": "Recuerda que es un verbo separable: puedes decir 'take apart the engine' o 'take the engine apart'."
+  }
+}

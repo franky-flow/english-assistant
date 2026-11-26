@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-back",
+  "level": "A2",
+  "title": "go back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2: 'discutiendo' (can mean arguing) -> 'hablando'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "volver",
+      "regresar"
+    ],
+    "meanings": [
+      {
+        "definition": "To return to a place where you were before.",
+        "spanish": "volver a un lugar",
+        "pattern": "go back to sth",
+        "separable": false,
+        "example": "I need to go back to my house to get my keys.",
+        "example_es": "Necesito volver a mi casa para recoger mis llaves."
+      },
+      {
+        "definition": "To return to a previous activity or topic.",
+        "spanish": "retomar un tema o actividad",
+        "pattern": "go back to sth",
+        "separable": false,
+        "example": "Let's go back to what we were discussing earlier.",
+        "example_es": "Volvamos a lo que estábamos hablando antes."
+      }
+    ],
+    "formal": "return",
+    "note_es": "No confundas 'go back' con 'come back'. Usa 'go back' cuando te alejas del lugar donde estás ahora."
+  }
+}

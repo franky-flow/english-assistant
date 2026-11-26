@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "past-perfect",
+  "level": "B1",
+  "title": "The past perfect",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed contradictory/false claim that Spanish uses pluscuamperfecto more flexibly and English 'obligatorio'; es cards 2-3 cleaned (inline '(not/see)'/'(finish)' removed, proper blanks and hint). en: 'no second past action' -> 'no other past action or moment'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El pasado perfecto se utiliza para hablar de una acción que ocurrió antes que otra acción en el pasado.",
+      "explanation_md": "El pasado perfecto (Past Perfect) se usa para establecer una secuencia temporal cuando ya estamos hablando del pasado. Imagina que tienes dos eventos: uno ocurrió primero y otro después. El evento más antiguo se expresa en pasado perfecto, mientras que el más reciente se expresa en pasado simple. Para formarlo, usamos el auxiliar *had* seguido del participio del verbo principal.\n\n| Forma | Estructura |\n| :--- | :--- |\n| Afirmativa | Sujeto + had + participio |\n| Negativa | Sujeto + had not (hadn't) + participio |\n| Interrogativa | Had + sujeto + participio? |\n\nUn error común es intentar usar el pasado perfecto para cualquier acción pasada. Recuerda que solo es necesario si quieres enfatizar que algo sucedió antes que otra cosa. Funciona de forma muy parecida al pretérito pluscuamperfecto español (*había comido*). Si el orden de los eventos es obvio por el contexto o por palabras como *before* o *after*, a veces el pasado simple es suficiente, pero el pasado perfecto aporta precisión.",
+      "examples": [
+        {
+          "en": "When I arrived at the station, the train had already left.",
+          "es": "Cuando llegué a la estación, el tren ya se había ido."
+        },
+        {
+          "en": "She was hungry because she hadn't eaten anything all day.",
+          "es": "Ella tenía hambre porque no había comido nada en todo el día."
+        },
+        {
+          "en": "I recognized him because I had seen him before.",
+          "es": "Lo reconocí porque lo había visto antes."
+        },
+        {
+          "en": "Had you finished your homework before you went out?",
+          "es": "¿Habías terminado tu tarea antes de salir?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I arrived home and I had cooked dinner.",
+          "right": "I arrived home and I cooked dinner.",
+          "why": "No uses pasado perfecto si las acciones ocurrieron en orden cronológico; usa pasado simple para ambas."
+        },
+        {
+          "wrong": "She has finished the report before the meeting started.",
+          "right": "She had finished the report before the meeting started.",
+          "why": "Has es presente perfecto; para acciones pasadas anteriores a otra, debes usar had."
+        }
+      ],
+      "practice": [
+        {
+          "front": "By the time we got to the cinema, the movie _____ already started. (have)",
+          "back": "By the time we got to the cinema, the movie had already started."
+        },
+        {
+          "front": "I _____ him for years before we met again last week. (not see)",
+          "back": "I hadn't seen him for years before we met again last week."
+        },
+        {
+          "front": "_____ you _____ your work before you left the office? (finish)",
+          "back": "Had you finished your work before you left the office?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "The past perfect is used to talk about an action that happened before another action in the past.",
+      "explanation_md": "Use the past perfect to describe an action that was completed before a specific moment or another action in the past. Think of it as the 'past of the past.' To form it, use **had** + the **past participle** of the verb (e.g., *eaten*, *gone*, *finished*).\n\n| Subject | Auxiliary | Past Participle |\n| :--- | :--- | :--- |\n| I / You / He / She / It / We / They | had | finished |\n\nSpanish speakers often confuse this with the simple past. In Spanish, you might use the *pretérito pluscuamperfecto* (había comido), which is very similar. However, remember that in English, you must use the past perfect only when you need to show the sequence of two past events. If the order of events is already clear (for example, using words like *before* or *after*), you can sometimes use the simple past instead. Do not use the past perfect if there is no other past action or moment to compare it to.",
+      "examples": [
+        {
+          "en": "I had already eaten when he arrived.",
+          "es": "Ya había comido cuando él llegó."
+        },
+        {
+          "en": "She was nervous because she had never flown before.",
+          "es": "Ella estaba nerviosa porque nunca había volado antes."
+        },
+        {
+          "en": "The train had left by the time we got to the station.",
+          "es": "El tren se había ido para cuando llegamos a la estación."
+        },
+        {
+          "en": "They had finished their homework before they went out.",
+          "es": "Ellos habían terminado su tarea antes de salir."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I arrived home and I had cooked dinner.",
+          "right": "I arrived home and I cooked dinner.",
+          "why": "Do not use the past perfect if the actions happened in a sequence; use the simple past for both."
+        },
+        {
+          "wrong": "She has finished the report before the meeting started.",
+          "right": "She had finished the report before the meeting started.",
+          "why": "Use had, not has, because the entire situation is in the past."
+        }
+      ],
+      "practice": [
+        {
+          "front": "When I got to the cinema, the movie _____ already _____. (start)",
+          "back": "When I got to the cinema, the movie had already started."
+        },
+        {
+          "front": "She was hungry because she _____ anything all day. (not eat)",
+          "back": "She was hungry because she had not eaten anything all day."
+        },
+        {
+          "front": "_____ you _____ the email before you left the office? (send)",
+          "back": "Had you sent the email before you left the office?"
+        }
+      ]
+    }
+  }
+}

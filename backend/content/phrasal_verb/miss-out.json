@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "miss-out",
+  "level": "B2",
+  "title": "miss out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'forgo' (= give up voluntarily, wrong sense) -> null"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "perderse algo",
+      "dejar pasar una oportunidad"
+    ],
+    "meanings": [
+      {
+        "definition": "To not have the chance to enjoy or experience something good.",
+        "spanish": "perderse una oportunidad o experiencia",
+        "pattern": "miss out on sth",
+        "separable": false,
+        "example": "Don't miss out on our special summer discounts.",
+        "example_es": "No te pierdas nuestros descuentos especiales de verano."
+      }
+    ],
+    "formal": null,
+    "note_es": "Recuerda que siempre debe ir seguido de la preposición 'on' cuando mencionas lo que te pierdes."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-down-to",
+  "level": "B2",
+  "title": "get down to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse a",
+      "empezar a hacer"
+    ],
+    "meanings": [
+      {
+        "definition": "To start doing something seriously or with a lot of attention.",
+        "spanish": "ponerse manos a la obra con algo",
+        "pattern": "get down to sth",
+        "separable": false,
+        "example": "We need to get down to work before the deadline arrives.",
+        "example_es": "Tenemos que ponernos manos a la obra antes de que llegue la fecha límite."
+      }
+    ],
+    "formal": "commence",
+    "note_es": "Recuerda que siempre va seguido de un sustantivo o un verbo en gerundio (-ing), nunca de un infinitivo."
+  }
+}

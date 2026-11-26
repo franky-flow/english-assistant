@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "rob-steal",
+  "level": "B1",
+  "title": "rob / steal",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "rob",
+    "steal"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES card 3 had two blanks with hint form 'stole' for an infinitive -> one blank ('didn't manage to take any cash'); EN card 1 'rob/steal the cash register' (both possible) -> 'rob the owner at gunpoint'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que rob se refiere a la persona o lugar que sufre el delito, mientras que steal se refiere al objeto que es sustraído.",
+      "explanation_md": "En español, usamos el verbo 'robar' para ambas situaciones, lo que causa confusión. En inglés, la estructura es distinta. Usamos **rob** cuando el foco es la víctima (una persona, un banco o una casa). Por ejemplo: *They robbed the bank*. Nota que después de 'rob' siempre va la víctima. Por otro lado, usamos **steal** cuando el foco es el objeto que desaparece (dinero, un coche, un bolso). Por ejemplo: *Someone stole my wallet*. Nunca decimos 'someone stole me' porque el objeto robado debe aparecer en la oración. Recuerda: robas a alguien (rob a person), pero robas algo (steal something).",
+      "examples": [
+        {
+          "word": "rob",
+          "en": "The masked man tried to rob the jewelry store.",
+          "es": "El hombre enmascarado intentó robar la joyería."
+        },
+        {
+          "word": "rob",
+          "en": "I was robbed on my way home last night.",
+          "es": "Me robaron de camino a casa anoche."
+        },
+        {
+          "word": "steal",
+          "en": "Someone managed to steal my bicycle from the garage.",
+          "es": "Alguien logró robar mi bicicleta del garaje."
+        },
+        {
+          "word": "steal",
+          "en": "It is wrong to steal money from your parents.",
+          "es": "Está mal robar dinero a tus padres."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He stole me my phone.",
+          "right": "He stole my phone.",
+          "why": "No puedes usar steal con la persona como objeto directo; debes usar rob si quieres mencionar a la víctima."
+        },
+        {
+          "wrong": "They robbed my car.",
+          "right": "They stole my car.",
+          "why": "Rob se usa para lugares o personas, pero para objetos específicos como un coche, debes usar steal."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The thief entered the house to _____ the expensive paintings. (rob/steal)",
+          "back": "The thief entered the house to steal the expensive paintings."
+        },
+        {
+          "front": "Be careful in the city center, or someone might _____ you. (rob/steal)",
+          "back": "Be careful in the city center, or someone might rob you."
+        },
+        {
+          "front": "They _____ the bank yesterday, but they didn't manage to take any cash. (robbed/stole)",
+          "back": "They robbed the bank yesterday, but they didn't manage to take any cash."
+        }
+      ]
+    },
+    "en": {
+      "summary": "You rob a person or a place, but you steal an object.",
+      "explanation_md": "The main difference between these two verbs is the focus of the action. You **rob** a person, a bank, or a house; in other words, you rob a victim or a location. You **steal** an object, such as money, a car, or a phone. Spanish speakers often confuse these because the Spanish verb 'robar' can be used for both people and objects. In English, you cannot 'rob a wallet' because the wallet is the object being taken, not the victim. Think of it this way: you rob a place to steal something from it.",
+      "examples": [
+        {
+          "word": "rob",
+          "en": "The masked man tried to rob the bank yesterday.",
+          "es": "El hombre enmascarado intentó robar el banco ayer."
+        },
+        {
+          "word": "rob",
+          "en": "Someone tried to rob me while I was walking home.",
+          "es": "Alguien intentó robarme mientras caminaba a casa."
+        },
+        {
+          "word": "steal",
+          "en": "The thief managed to steal my laptop from the office.",
+          "es": "El ladrón logró robar mi portátil de la oficina."
+        },
+        {
+          "word": "steal",
+          "en": "It is wrong to steal money from your friends.",
+          "es": "Está mal robar dinero a tus amigos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He robbed my phone from my bag.",
+          "right": "He stole my phone from my bag.",
+          "why": "You must use steal when referring to the object that was taken."
+        },
+        {
+          "wrong": "They stole the bank last night.",
+          "right": "They robbed the bank last night.",
+          "why": "You must use rob when referring to the place or person being targeted."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The criminal entered the store to _____ the owner at gunpoint. (rob/steal)",
+          "back": "The criminal entered the store to rob the owner at gunpoint."
+        },
+        {
+          "front": "Someone managed to _____ my bicycle while I was inside the shop. (rob/steal)",
+          "back": "Someone managed to steal my bicycle while I was inside the shop."
+        },
+        {
+          "front": "The gang planned to _____ the jewelry store at midnight. (rob/steal)",
+          "back": "The gang planned to rob the jewelry store at midnight."
+        }
+      ]
+    }
+  }
+}

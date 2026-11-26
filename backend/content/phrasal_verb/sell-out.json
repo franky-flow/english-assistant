@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "sell-out",
+  "level": "B2",
+  "title": "sell out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es claim ('no digas sell out your principles', 'intransitivo') was questionable; replaced with the 'sell sb out' = betray point"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "quedarse sin existencias",
+      "venderse (traicionar principios)"
+    ],
+    "meanings": [
+      {
+        "definition": "To have no more of a product available for sale.",
+        "spanish": "agotarse",
+        "pattern": "sell out of sth",
+        "separable": false,
+        "example": "The store sold out of the new game within an hour.",
+        "example_es": "La tienda se quedó sin existencias del nuevo juego en una hora."
+      },
+      {
+        "definition": "To compromise one's principles for money or personal gain.",
+        "spanish": "venderse",
+        "pattern": "sell out",
+        "separable": false,
+        "example": "Many fans felt the band sold out when they started making pop music.",
+        "example_es": "Muchos fans sintieron que el grupo se vendió cuando empezaron a hacer música pop."
+      }
+    ],
+    "formal": "compromise",
+    "note_es": "Con una persona como objeto significa traicionarla: he sold us out (nos traicionó)."
+  }
+}

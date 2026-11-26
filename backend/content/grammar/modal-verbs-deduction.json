@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "modal-verbs-deduction",
+  "level": "B2",
+  "title": "Must, might and can't for deductions",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation said 'we never use to be after the modal' (wrong; must be) -> rewritten (Spanish uses future/deber de; modal + base form without to); en: removed 'never use future for deductions' and mistake 'It will be the postman' (That'll be the postman is valid BrE) -> 'She can't to be at work'; card 1 (both) must/might both fit -> stronger evidence + (must/can't); es cards 2-3 hints were the answer -> (might/must), and card 3 rewritten 'so that ___ him at the door (must/can't, be)'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los verbos modales must, might y can't para expresar deducciones lógicas sobre situaciones presentes.",
+      "explanation_md": "Usamos verbos modales para expresar nuestro grado de certeza sobre algo. Cuando deducimos información, no estamos describiendo un hecho, sino nuestra opinión basada en evidencias.\n\n| Modal | Grado de certeza | Significado |\n| :--- | :--- | :--- |\n| Must | Muy seguro (lógico) | Debe ser / Tiene que ser |\n| Might | No muy seguro (posibilidad) | Podría ser / Quizás sea |\n| Can't | Muy seguro (imposible) | No puede ser |\n\nEn español solemos usar el futuro (*estará cansado*) o *deber de*; en inglés usamos estos modales seguidos del infinitivo sin *to*: decimos *He must be tired*, no *He must to be tired*. Además, recuerda que *must* aquí no indica obligación, sino una conclusión lógica. Si crees que algo es imposible, usa siempre *can't*, nunca *mustn't*, ya que *mustn't* solo se usa para prohibiciones.",
+      "examples": [
+        {
+          "en": "She has been working all day; she must be exhausted.",
+          "es": "Ella ha estado trabajando todo el día; debe estar agotada."
+        },
+        {
+          "en": "I don't know where he is; he might be at the gym.",
+          "es": "No sé dónde está; podría estar en el gimnasio."
+        },
+        {
+          "en": "They can't be at home because their car is not in the driveway.",
+          "es": "No pueden estar en casa porque su coche no está en la entrada."
+        },
+        {
+          "en": "It might rain later, so take an umbrella.",
+          "es": "Podría llover más tarde, así que lleva un paraguas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He must to be at work.",
+          "right": "He must be at work.",
+          "why": "Después de un verbo modal como must, siempre usamos el infinitivo sin la partícula to."
+        },
+        {
+          "wrong": "She mustn't be at home, the lights are off.",
+          "right": "She can't be at home, the lights are off.",
+          "why": "Mustn't se usa solo para prohibiciones; para expresar que algo es imposible, debemos usar can't."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He drives a Ferrari and lives in a mansion; he _____ very rich. (must/can't, be)",
+          "back": "He drives a Ferrari and lives in a mansion; he must be very rich."
+        },
+        {
+          "front": "I am not sure, but they _____ arrive late today. (might/must)",
+          "back": "I am not sure, but they might arrive late today."
+        },
+        {
+          "front": "He is in London right now, so that _____ him at the door. (must/can't, be)",
+          "back": "He is in London right now, so that can't be him at the door."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This topic explains how to use modal verbs to express degrees of certainty about a situation based on evidence.",
+      "explanation_md": "We use modal verbs of deduction to make logical guesses about the present. The choice of verb depends on how certain you are:\n\n| Verb | Certainty | Meaning |\n| :--- | :--- | :--- |\n| Must | High (95%) | You are almost sure it is true. |\n| Might | Low (50%) | It is possible, but you are not sure. |\n| Can't | High (95%) | You are almost sure it is impossible. |\n\nIn Spanish, you often use the future tense (e.g., *¿Qué hora será?*) or *deber de* to express these ideas. In English, use a modal (*must*, *might*, *can't*) for these deductions. Remember that *must* here does not mean obligation; it means logical necessity. Use *can't* for negative deductions, not *mustn't*, as *mustn't* is only used for prohibition. Always follow these modals with the base form of the verb (infinitive without 'to').",
+      "examples": [
+        {
+          "en": "She has been working all day; she must be exhausted.",
+          "es": "Ha estado trabajando todo el día; debe estar agotada."
+        },
+        {
+          "en": "I don't know where he is; he might be at the gym.",
+          "es": "No sé dónde está; podría estar en el gimnasio."
+        },
+        {
+          "en": "That can't be John; he is currently in London.",
+          "es": "Ese no puede ser John; él está actualmente en Londres."
+        },
+        {
+          "en": "They might come to the party later tonight.",
+          "es": "Puede que vengan a la fiesta más tarde esta noche."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He mustn't be at home because the lights are off.",
+          "right": "He can't be at home because the lights are off.",
+          "why": "Mustn't is only used for prohibition, while can't is used for negative logical deductions."
+        },
+        {
+          "wrong": "She can't to be at work; it's Sunday.",
+          "right": "She can't be at work; it's Sunday.",
+          "why": "Modal verbs like can't are followed by the base form without to."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He drives a Ferrari and lives in a mansion; he _____ be very rich. (must/can't)",
+          "back": "He drives a Ferrari and lives in a mansion; he must be very rich."
+        },
+        {
+          "front": "I am not sure, but it _____ rain later today. (might/can't)",
+          "back": "I am not sure, but it might rain later today."
+        },
+        {
+          "front": "That _____ be true because I saw him leave an hour ago. (must/can't)",
+          "back": "That can't be true because I saw him leave an hour ago."
+        }
+      ]
+    }
+  }
+}

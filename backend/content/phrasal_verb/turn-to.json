@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-to",
+  "level": "B2",
+  "title": "turn to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recurrir a",
+      "acudir a"
+    ],
+    "meanings": [
+      {
+        "definition": "To ask someone for help or advice in a difficult situation.",
+        "spanish": "recurrir a alguien",
+        "pattern": "turn to sb",
+        "separable": false,
+        "example": "She had no one else to turn to for advice.",
+        "example_es": "No tenía a nadie más a quien recurrir para pedir consejo."
+      },
+      {
+        "definition": "To start doing or using something new, often as a last resort.",
+        "spanish": "recurrir a algo",
+        "pattern": "turn to sth",
+        "separable": false,
+        "example": "He turned to alcohol to cope with his stress.",
+        "example_es": "Recurrió al alcohol para sobrellevar su estrés."
+      }
+    ],
+    "formal": "resort to",
+    "note_es": "No confundas 'turn to' con 'turn into'; el primero significa recurrir, mientras que el segundo significa convertirse en algo."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "actual-current",
+  "level": "B1",
+  "title": "actual / current",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "actual",
+    "current"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: explanation 'confunden actual con actual' clarified, dropped 'de moda'; example 4 'current magazine' -> 'current events'; card 2 (contradictory 'actual events were actually fictional') replaced; card 3 'update your current email' -> 'tell us your current email; the old one doesn't work'. en: removed mistake 2 ('current state of the project' is correct English); card 2 (contradictory Paris/Madrid) rewritten; card 3 'an actual story' -> 'actual events'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Actual significa real o verdadero, mientras que current se refiere a algo que sucede en el momento presente.",
+      "explanation_md": "Muchos hispanohablantes confunden el *actual* inglés con el *actual* español, pero son falsos amigos. En inglés, **actual** se usa para enfatizar que algo es real, auténtico o un hecho, no una suposición. Por otro lado, **current** se utiliza para hablar de cosas que están ocurriendo ahora mismo. El error ocurre porque en español usamos 'actual' para referirnos al presente, pero en inglés esa palabra no tiene nada que ver con el tiempo. Si quieres decir que algo es del presente, siempre debes usar *current*.",
+      "examples": [
+        {
+          "word": "actual",
+          "en": "The actual cost of the car was higher than expected.",
+          "es": "El coste real del coche fue más alto de lo esperado."
+        },
+        {
+          "word": "actual",
+          "en": "I want to know the actual reason why he left.",
+          "es": "Quiero saber la razón verdadera por la que se fue."
+        },
+        {
+          "word": "current",
+          "en": "What is your current address?",
+          "es": "¿Cuál es tu dirección actual?"
+        },
+        {
+          "word": "current",
+          "en": "I like to read about current events.",
+          "es": "Me gusta leer sobre temas de actualidad."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My actual job is in a bank.",
+          "right": "My current job is in a bank.",
+          "why": "Se usa current para hablar de un trabajo que tienes en el presente, no actual."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The _____ situation is difficult, but we hope it improves next month. (actual/current)",
+          "back": "The current situation is difficult, but we hope it improves next month."
+        },
+        {
+          "front": "The photo looks small online, but the _____ size of the painting is huge. (actual/current)",
+          "back": "The photo looks small online, but the actual size of the painting is huge."
+        },
+        {
+          "front": "Please tell us your _____ email address; the old one doesn't work anymore. (actual/current)",
+          "back": "Please tell us your current email address; the old one doesn't work anymore."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Actual means real or true, while current refers to something happening right now.",
+      "explanation_md": "Spanish speakers often confuse these words because *actual* in Spanish means *current* in English. This is a classic 'false friend.' In English, **actual** is used to emphasize that something is real, factual, or exists in reality, rather than being imagined or theoretical. For example, you might talk about the *actual* cost of a car versus the advertised price. On the other hand, **current** refers to the present time or something that is happening now. Use *current* when talking about trends, events, or situations that are ongoing in the present moment. Remember: if you mean 'now,' use *current*; if you mean 'real,' use *actual*.",
+      "examples": [
+        {
+          "word": "actual",
+          "en": "The actual price of the phone was higher than the advertisement said.",
+          "es": "El precio real del teléfono era más alto de lo que decía el anuncio."
+        },
+        {
+          "word": "actual",
+          "en": "I want to know the actual reason why he left the party early.",
+          "es": "Quiero saber la verdadera razón por la que se fue temprano de la fiesta."
+        },
+        {
+          "word": "current",
+          "en": "What is your current address in London?",
+          "es": "¿Cuál es tu dirección actual en Londres?"
+        },
+        {
+          "word": "current",
+          "en": "The current situation in the office is very stressful.",
+          "es": "La situación actual en la oficina es muy estresante."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My actual job is in a bank.",
+          "right": "My current job is in a bank.",
+          "why": "You mean the job you have right now, so you must use current."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I know you said it was cheap, but what is the _____ cost including taxes? (actual/current)",
+          "back": "I know you said it was cheap, but what is the actual cost including taxes?"
+        },
+        {
+          "front": "Her old address was in Madrid, but her _____ address is in Paris. (actual/current)",
+          "back": "Her old address was in Madrid, but her current address is in Paris."
+        },
+        {
+          "front": "The movie is based on _____ events that happened in 1995. (actual/current)",
+          "back": "The movie is based on actual events that happened in 1995."
+        }
+      ]
+    }
+  }
+}

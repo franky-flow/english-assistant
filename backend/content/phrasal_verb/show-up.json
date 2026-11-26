@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "show-up",
+  "level": "B1",
+  "title": "show up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: clarified intransitive only in these senses (show sb up exists)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "aparecer",
+      "llegar",
+      "presentarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To arrive at a place where you have arranged to meet someone.",
+        "spanish": "llegar a una cita o reunión",
+        "pattern": "show up",
+        "separable": false,
+        "example": "He didn't show up for the meeting this morning.",
+        "example_es": "Él no apareció en la reunión esta mañana."
+      },
+      {
+        "definition": "To appear or be found somewhere, often unexpectedly.",
+        "spanish": "aparecer o encontrarse",
+        "pattern": "show up",
+        "separable": false,
+        "example": "The missing keys finally showed up under the sofa.",
+        "example_es": "Las llaves perdidas finalmente aparecieron debajo del sofá."
+      }
+    ],
+    "formal": "arrive",
+    "note_es": "No confundas 'show up' con 'show off' (presumir). En estos sentidos 'show up' es intransitivo y no lleva objeto directo ('show sb up' significa dejar a alguien en evidencia)."
+  }
+}

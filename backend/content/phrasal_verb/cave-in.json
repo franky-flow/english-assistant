@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cave-in",
+  "level": "C1",
+  "title": "cave in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ceder",
+      "derrumbarse",
+      "claudicar"
+    ],
+    "meanings": [
+      {
+        "definition": "To finally agree to something after refusing for a long time.",
+        "spanish": "ceder ante la presión",
+        "pattern": "cave in to sth",
+        "separable": false,
+        "example": "The government finally caved in to the protesters' demands.",
+        "example_es": "El gobierno finalmente cedió ante las demandas de los manifestantes."
+      },
+      {
+        "definition": "To collapse or fall inwards, often due to pressure or weakness.",
+        "spanish": "derrumbarse",
+        "pattern": "cave in",
+        "separable": false,
+        "example": "The roof of the old barn caved in during the storm.",
+        "example_es": "El techo del viejo granero se derrumbó durante la tormenta."
+      }
+    ],
+    "formal": "capitulate",
+    "note_es": "No confundas 'cave in' con 'give in'; aunque son similares, 'cave in' implica una presión externa más fuerte o un colapso físico."
+  }
+}

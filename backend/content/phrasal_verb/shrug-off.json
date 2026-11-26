@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "shrug-off",
+  "level": "C1",
+  "title": "shrug off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ignorar",
+      "restar importancia a",
+      "desestimar"
+    ],
+    "meanings": [
+      {
+        "definition": "To treat something as unimportant or not worth worrying about.",
+        "spanish": "restar importancia a algo",
+        "pattern": "shrug sth off",
+        "separable": true,
+        "example": "He shrugged off the criticism and continued with his work.",
+        "example_es": "Él restó importancia a las críticas y continuó con su trabajo."
+      },
+      {
+        "definition": "To recover quickly from a minor illness or negative feeling.",
+        "spanish": "recuperarse de algo",
+        "pattern": "shrug sth off",
+        "separable": true,
+        "example": "She managed to shrug off her cold in just a few days.",
+        "example_es": "Ella logró recuperarse de su resfriado en solo unos días."
+      }
+    ],
+    "formal": "dismiss",
+    "note_es": "No confundas 'shrug off' con 'shrug', que significa simplemente encogerse de hombros como gesto físico."
+  }
+}

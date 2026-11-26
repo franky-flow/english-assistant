@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "deal-with",
+  "level": "B1",
+  "title": "deal with",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tratar con",
+      "ocuparse de",
+      "gestionar"
+    ],
+    "meanings": [
+      {
+        "definition": "To take action to solve a problem or perform a task.",
+        "spanish": "ocuparse de",
+        "pattern": "deal with sth",
+        "separable": false,
+        "example": "I need to deal with these emails before I leave.",
+        "example_es": "Necesito ocuparme de estos correos antes de irme."
+      },
+      {
+        "definition": "To interact with someone, especially in a professional or difficult way.",
+        "spanish": "tratar con",
+        "pattern": "deal with sb",
+        "separable": false,
+        "example": "It is difficult to deal with angry customers all day.",
+        "example_es": "Es difícil tratar con clientes enfadados todo el día."
+      }
+    ],
+    "formal": "handle",
+    "note_es": "No olvides que 'deal with' es inseparable; nunca pongas el objeto entre 'deal' y 'with'."
+  }
+}

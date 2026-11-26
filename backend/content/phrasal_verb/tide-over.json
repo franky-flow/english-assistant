@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "tide-over",
+  "level": "C1",
+  "title": "tide over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal sustain -> null (not an equivalent)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ayudar a salir del paso",
+      "mantener a alguien temporalmente"
+    ],
+    "meanings": [
+      {
+        "definition": "To help someone survive or continue until they get more money or resources.",
+        "spanish": "ayudar a salir del paso",
+        "pattern": "tide sb over",
+        "separable": true,
+        "example": "This small loan will tide me over until my next paycheck arrives.",
+        "example_es": "Este pequeño préstamo me ayudará a salir del paso hasta que llegue mi próximo sueldo."
+      }
+    ],
+    "formal": null,
+    "note_es": "Recuerda que siempre requiere un objeto (alguien) entre el verbo y la partícula si usas un pronombre."
+  }
+}

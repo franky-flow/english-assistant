@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "present-simple-vs-continuous",
+  "level": "A2",
+  "title": "Present simple or present continuous",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es mistake 1 why: 'verbos de sentimiento ... no se usan' -> 'verbos de estado ... normalmente no se usan'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cuándo usar el presente simple para rutinas y el presente continuo para acciones que ocurren ahora mismo.",
+      "explanation_md": "Usamos el **Present Simple** para hablar de rutinas, hábitos o hechos permanentes. Por ejemplo: *I drink coffee every morning*. Usamos el **Present Continuous** (verbo to be + verbo con -ing) para acciones que están ocurriendo en este preciso momento o situaciones temporales. Por ejemplo: *I am drinking coffee now*.\n\n| Tiempo | Uso | Palabra clave |\n| :--- | :--- | :--- |\n| Present Simple | Rutinas | always, every day |\n| Present Continuous | Ahora | now, at the moment |\n\nUn error común es usar el presente continuo para todo. Recuerda: si es algo que haces siempre, usa el presente simple. Si es algo que sucede mientras hablas, usa el continuo. En español, a veces usamos el presente para ambas cosas, pero en inglés es fundamental diferenciarlas. ¡Cuidado con los verbos de estado como *like*, *love* o *know*! Estos casi nunca se usan en continuo, aunque estemos hablando de ahora.",
+      "examples": [
+        {
+          "en": "I play tennis on Sundays.",
+          "es": "Juego al tenis los domingos."
+        },
+        {
+          "en": "She is reading a book right now.",
+          "es": "Ella está leyendo un libro ahora mismo."
+        },
+        {
+          "en": "They work in a bank.",
+          "es": "Ellos trabajan en un banco."
+        },
+        {
+          "en": "Look! It is raining outside.",
+          "es": "¡Mira! Está lloviendo afuera."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am liking this movie.",
+          "right": "I like this movie.",
+          "why": "Los verbos de estado como like normalmente no se usan en presente continuo."
+        },
+        {
+          "wrong": "She eat lunch every day.",
+          "right": "She eats lunch every day.",
+          "why": "En presente simple, con la tercera persona del singular (he, she, it) debemos añadir una -s al verbo."
+        }
+      ],
+      "practice": [
+        {
+          "front": "He _____ to the gym every Tuesday. (go)",
+          "back": "He goes to the gym every Tuesday."
+        },
+        {
+          "front": "Listen! The baby _____ in the other room. (cry)",
+          "back": "Listen! The baby is crying in the other room."
+        },
+        {
+          "front": "I _____ my homework at the moment. (do)",
+          "back": "I am doing my homework at the moment."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains when to use the present simple for habits and the present continuous for actions happening right now.",
+      "explanation_md": "Use the **Present Simple** for habits, routines, or permanent facts. Use the **Present Continuous** for actions happening at this exact moment or temporary situations. \n\n| Tense | Use | Example |\n| :--- | :--- | :--- |\n| Present Simple | Habits/Routines | *I drink coffee every day.* |\n| Present Continuous | Right now | *I am drinking coffee now.* |\n\nSpanish speakers often make mistakes because they use the present tense for both. In English, you must add the verb *to be* (am/is/are) plus the *-ing* form for actions happening now. If you say *I eat*, it means a habit. If you want to say you are eating at this moment, you must say *I am eating*. Remember: if you see words like *now*, *at the moment*, or *currently*, use the Present Continuous. If you see words like *always*, *every day*, or *usually*, use the Present Simple.",
+      "examples": [
+        {
+          "en": "She plays tennis every Saturday.",
+          "es": "Ella juega al tenis todos los sábados."
+        },
+        {
+          "en": "She is playing tennis right now.",
+          "es": "Ella está jugando al tenis ahora mismo."
+        },
+        {
+          "en": "I usually work in the office.",
+          "es": "Normalmente trabajo en la oficina."
+        },
+        {
+          "en": "I am working from home today.",
+          "es": "Hoy estoy trabajando desde casa."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I reading a book now.",
+          "right": "I am reading a book now.",
+          "why": "You must include the verb to be before the verb ending in ing."
+        },
+        {
+          "wrong": "He is liking pizza.",
+          "right": "He likes pizza.",
+          "why": "State verbs like like, love, or know are usually not used in the continuous form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "They _____ to school every morning. (walk)",
+          "back": "They walk to school every morning."
+        },
+        {
+          "front": "Look! The baby _____ in the garden. (play)",
+          "back": "Look! The baby is playing in the garden."
+        },
+        {
+          "front": "I _____ my homework at the moment. (do)",
+          "back": "I am doing my homework at the moment."
+        }
+      ]
+    }
+  }
+}

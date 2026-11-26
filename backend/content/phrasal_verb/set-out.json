@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "set-out",
+  "level": "B1",
+  "title": "set out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal commence -> embark; note_es: 'plan más detallado' -> 'viajes largos o con un propósito'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse en camino",
+      "empezar",
+      "proponerse"
+    ],
+    "meanings": [
+      {
+        "definition": "To start a journey, especially a long one.",
+        "spanish": "ponerse en camino",
+        "pattern": "set out",
+        "separable": false,
+        "example": "They set out on their journey early in the morning.",
+        "example_es": "Se pusieron en camino temprano por la mañana."
+      },
+      {
+        "definition": "To start an activity with a particular aim.",
+        "spanish": "proponerse",
+        "pattern": "set out to do sth",
+        "separable": false,
+        "example": "She set out to become a professional musician.",
+        "example_es": "Ella se propuso convertirse en música profesional."
+      }
+    ],
+    "formal": "embark",
+    "note_es": "No confundir con 'set off', que también significa empezar un viaje; 'set out' suele usarse para viajes largos o hechos con un propósito."
+  }
+}

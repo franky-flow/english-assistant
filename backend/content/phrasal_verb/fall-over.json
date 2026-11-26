@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "fall-over",
+  "level": "B1",
+  "title": "fall over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'collapse' -> null; spanish list: 'tropezar' (= trip) -> 'irse al suelo'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "caerse",
+      "irse al suelo"
+    ],
+    "meanings": [
+      {
+        "definition": "To lose your balance and fall to the ground.",
+        "spanish": "caerse al suelo",
+        "pattern": "fall over",
+        "separable": false,
+        "example": "I tripped on the rug and fell over.",
+        "example_es": "Tropecé con la alfombra y me caí."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'fall over' con 'fall down'; ambos significan caerse, pero 'fall over' implica perder el equilibrio hacia un lado."
+  }
+}

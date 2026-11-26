@@ -242,3 +242,21 @@ async def test_focus_area_links_to_topic(app, client, tmp_path):
         await s.commit()
     focus = (await client.get(f"{PREFIX}/progress/summary")).json()["focus"]
     assert focus[0]["topic"] == {"kind": "grammar", "key": "present-perfect", "title": "The present perfect"}
+
+
+def test_committed_content_files_are_valid():
+    """Every file in backend/content passes the same schema the generator used (catches hand edits)."""
+    from app.content.build import PER_LANGUAGE, SCHEMAS
+    from app.content.review import STATUSES
+
+    items = all_items(CONTENT_DIR)
+    assert items, "no content files"
+    for path, item in items:
+        kind = ContentKind(item["kind"])
+        assert item["key"] == path.stem and path.parent.name == kind.value, path
+        assert item.get("review", {}).get("status") in STATUSES, path
+        variants = [item["data"][lang] for lang in ("es", "en")] if kind in PER_LANGUAGE else [item["data"]]
+        for v in variants:
+            SCHEMAS[kind].model_validate(v)
+            if kind in PER_LANGUAGE:
+                assert all("_____" in p["front"] for p in v["practice"]), (path, "practice card without a blank")

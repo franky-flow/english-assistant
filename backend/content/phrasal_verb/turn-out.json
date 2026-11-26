@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "turn-out",
+  "level": "B1",
+  "title": "turn out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ex1 es 'resultó perfecto' -> 'salió perfecto'; meaning spanish normalized"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "resultar",
+      "acabar siendo",
+      "apagar"
+    ],
+    "meanings": [
+      {
+        "definition": "To develop in a particular way or have a particular result.",
+        "spanish": "resultar, salir (bien o mal)",
+        "pattern": "turn out",
+        "separable": false,
+        "example": "The cake turned out perfectly.",
+        "example_es": "El pastel salió perfecto."
+      },
+      {
+        "definition": "To switch off a light or a piece of equipment.",
+        "spanish": "apagar (una luz o aparato)",
+        "pattern": "turn sth out",
+        "separable": true,
+        "example": "Please turn out the lights before you leave.",
+        "example_es": "Por favor, apaga las luces antes de irte."
+      }
+    ],
+    "formal": "extinguish",
+    "note_es": "No confundas 'turn out' con 'turn off'; aunque ambos pueden significar apagar, 'turn out' se usa principalmente para luces."
+  }
+}

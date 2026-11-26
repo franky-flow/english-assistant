@@ -1,0 +1,127 @@
+{
+  "kind": "grammar",
+  "key": "comparatives-superlatives",
+  "level": "A2",
+  "title": "Comparatives and superlatives",
+  "categories": [
+    "word_order",
+    "other"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Both: added two-syllable -y rule (happier) instead of 'two or more syllables use more'; es: superlatives 'siempre' take the -> normally (or possessive), than/que sentence reworded."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo comparar dos cosas o destacar una sobre el resto usando adjetivos.",
+      "explanation_md": "Usamos los comparativos para contrastar dos elementos y los superlativos para destacar uno sobre un grupo. Para adjetivos cortos (una sílaba), añadimos -er para comparar y -est para el superlativo. Si el adjetivo termina en consonante-vocal-consonante, duplicamos la última letra (ej. *bigger*). Los de dos sílabas terminados en -y cambian la y por i: *happy → happier, the happiest*. Para los demás adjetivos largos (la mayoría de los de dos sílabas y todos los de tres o más), usamos *more* o *the most* antes del adjetivo.\n\n| Tipo | Comparativo | Superlativo |\n| :--- | :--- | :--- |\n| Corto | -er | the -est |\n| Largo | more | the most |\n\nUn error común es olvidar la palabra *than* al comparar o cambiarla por *that*: el \"que\" de \"más alto que\" es *than*. Además, recuerda que los superlativos normalmente llevan *the* antes del adjetivo (o un posesivo: *my best friend*). Algunos adjetivos son irregulares, como *good* (mejor: *better*, el mejor: *the best*) y *bad* (peor: *worse*, el peor: *the worst*). ¡Practica estas formas para sonar más natural!",
+      "examples": [
+        {
+          "en": "My house is bigger than yours.",
+          "es": "Mi casa es más grande que la tuya."
+        },
+        {
+          "en": "This is the most beautiful park in the city.",
+          "es": "Este es el parque más hermoso de la ciudad."
+        },
+        {
+          "en": "She is taller than her brother.",
+          "es": "Ella es más alta que su hermano."
+        },
+        {
+          "en": "That was the best movie of the year.",
+          "es": "Esa fue la mejor película del año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He is more tall than me.",
+          "right": "He is taller than me.",
+          "why": "Los adjetivos cortos de una sílaba no usan more, sino la terminación -er."
+        },
+        {
+          "wrong": "This is the most big cake.",
+          "right": "This is the biggest cake.",
+          "why": "Con adjetivos cortos, el superlativo se forma con -est, no con most."
+        },
+        {
+          "wrong": "She is faster that me.",
+          "right": "She is faster than me.",
+          "why": "Para comparar siempre debes usar than, no that."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My car is _____ than yours. (fast)",
+          "back": "My car is faster than yours."
+        },
+        {
+          "front": "This is _____ book in the library. (interesting)",
+          "back": "This is the most interesting book in the library."
+        },
+        {
+          "front": "Today is _____ day of the week. (good)",
+          "back": "Today is the best day of the week."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to compare two things or describe the extreme quality of one thing.",
+      "explanation_md": "We use comparatives to compare two things and superlatives to describe one thing that is at the top of a group. For short adjectives (one syllable), add -er for comparatives and -est for superlatives. Two-syllable adjectives ending in -y change y to i: happy → happier, the happiest. For other long adjectives (most two-syllable ones and all with three or more syllables), use more or the most before the adjective.\n\n| Type | Comparative | Superlative |\n| :--- | :--- | :--- |\n| Short | taller | the tallest |\n| Long | more beautiful | the most beautiful |\n\nRemember that some adjectives are irregular: good becomes better/the best, and bad becomes worse/the worst. A common mistake for Spanish speakers is using 'more' with short adjectives (e.g., 'more tall'). In English, we only add -er to short words. Also, do not forget to use 'than' when comparing two things and 'the' before a superlative. Unlike Spanish, where you might use 'más' for everything, English requires you to change the word ending for short adjectives.",
+      "examples": [
+        {
+          "en": "My house is bigger than yours.",
+          "es": "Mi casa es más grande que la tuya."
+        },
+        {
+          "en": "She is the most intelligent student in the class.",
+          "es": "Ella es la estudiante más inteligente de la clase."
+        },
+        {
+          "en": "This book is better than the movie.",
+          "es": "Este libro es mejor que la película."
+        },
+        {
+          "en": "He is the fastest runner in the team.",
+          "es": "Él es el corredor más rápido del equipo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He is more tall than his brother.",
+          "right": "He is taller than his brother.",
+          "why": "Short adjectives take the -er suffix instead of the word more."
+        },
+        {
+          "wrong": "She is the most fast person I know.",
+          "right": "She is the fastest person I know.",
+          "why": "Short adjectives take the -est suffix instead of the most."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My car is _____ than yours. (fast)",
+          "back": "My car is faster than yours."
+        },
+        {
+          "front": "This is _____ movie of the year. (interesting)",
+          "back": "This is the most interesting movie of the year."
+        },
+        {
+          "front": "Today is _____ day of the week. (bad)",
+          "back": "Today is the worst day of the week."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-down",
+  "level": "A2",
+  "title": "put down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dejar",
+      "anotar",
+      "humillar"
+    ],
+    "meanings": [
+      {
+        "definition": "To place something that you are holding onto a surface.",
+        "spanish": "dejar (algo) en el suelo o una superficie",
+        "pattern": "put sth down",
+        "separable": true,
+        "example": "Please put your bags down on the floor.",
+        "example_es": "Por favor, deja tus maletas en el suelo."
+      },
+      {
+        "definition": "To write information on a piece of paper.",
+        "spanish": "anotar o escribir",
+        "pattern": "put sth down",
+        "separable": true,
+        "example": "Can you put your name down on this list?",
+        "example_es": "¿Puedes anotar tu nombre en esta lista?"
+      },
+      {
+        "definition": "To make someone feel stupid or unimportant.",
+        "spanish": "humillar o menospreciar a alguien",
+        "pattern": "put sb down",
+        "separable": true,
+        "example": "It is not nice to put your friends down in public.",
+        "example_es": "No está bien humillar a tus amigos en público."
+      }
+    ],
+    "formal": "criticize",
+    "note_es": "No confundas 'put down' con 'write down'; aunque son similares, 'put down' se usa más para dejar objetos físicos."
+  }
+}

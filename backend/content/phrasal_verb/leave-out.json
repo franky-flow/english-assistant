@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "leave-out",
+  "level": "B1",
+  "title": "leave out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "omitir",
+      "excluir",
+      "dejar fuera"
+    ],
+    "meanings": [
+      {
+        "definition": "To not include someone or something.",
+        "spanish": "omitir o excluir a alguien o algo",
+        "pattern": "leave sb/sth out",
+        "separable": true,
+        "example": "You can leave out the salt if you want.",
+        "example_es": "Puedes omitir la sal si quieres."
+      }
+    ],
+    "formal": "omit",
+    "note_es": "No confundas 'leave out' con 'leave', que significa irse o abandonar un lugar."
+  }
+}

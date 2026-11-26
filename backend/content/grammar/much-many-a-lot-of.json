@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "much-many-a-lot-of",
+  "level": "A2",
+  "title": "Much, many and a lot of",
+  "categories": [
+    "plural_countable"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "en mistake 1 'I have much homework' (unnatural, not ungrammatical) -> 'I have many homework' with uncountable why; fixed '¡Cuánta' -> '¿Cuánta'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar much, many y a lot of para expresar cantidad en inglés.",
+      "explanation_md": "Usamos estas palabras para hablar de cantidades grandes. La regla principal depende de si el sustantivo es contable (se puede contar, como *apples*) o incontable (no se puede contar, como *water* o *money*).\n\n| Palabra | Uso |\n| :--- | :--- |\n| **Many** | Sustantivos contables (plural) |\n| **Much** | Sustantivos incontables |\n| **A lot of** | Ambos (contables e incontables) |\n\n**Many** y **much** se usan principalmente en preguntas y oraciones negativas. En oraciones afirmativas, es mucho más natural usar **a lot of**. \n\nUn error común para los hispanohablantes es intentar traducir literalmente. En español usamos \"mucho\" para todo, pero en inglés debes fijarte si el objeto se puede contar. Recuerda: si puedes poner un número delante (one apple, two apples), usa *many*. Si no puedes (water, sugar), usa *much*. *A lot of* es tu mejor opción si no estás seguro, ya que funciona en casi cualquier situación afirmativa.",
+      "examples": [
+        {
+          "en": "I have many friends in London.",
+          "es": "Tengo muchos amigos en Londres."
+        },
+        {
+          "en": "How much water do you drink?",
+          "es": "¿Cuánta agua bebes?"
+        },
+        {
+          "en": "She eats a lot of fruit every day.",
+          "es": "Ella come mucha fruta cada día."
+        },
+        {
+          "en": "There aren't many cars in the street.",
+          "es": "No hay muchos coches en la calle."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have much friends.",
+          "right": "I have many friends.",
+          "why": "Friends es un sustantivo contable, por lo tanto debes usar many en lugar de much."
+        },
+        {
+          "wrong": "I have many homework today.",
+          "right": "I have a lot of homework today.",
+          "why": "Homework es incontable en inglés, así que no puedes usar many."
+        }
+      ],
+      "practice": [
+        {
+          "front": "How _____ people are at the party? (many/much)",
+          "back": "How many people are at the party?"
+        },
+        {
+          "front": "I don't have _____ time to finish this. (many/much)",
+          "back": "I don't have much time to finish this."
+        },
+        {
+          "front": "She has _____ books in her bag. (a lot of/much)",
+          "back": "She has a lot of books in her bag."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use much, many, and a lot of to talk about quantities of things.",
+      "explanation_md": "We use these words to talk about large quantities. Use **many** with countable nouns (things you can count, like *apples* or *books*). Use **much** with uncountable nouns (things you cannot count, like *water* or *money*). In English, we usually use **much** and **many** in negative sentences and questions. In positive sentences, it is more natural to use **a lot of** for both countable and uncountable nouns.\n\n| Word | Type | Example |\n| :--- | :--- | :--- |\n| Many | Countable | *Many friends* |\n| Much | Uncountable | *Much time* |\n| A lot of | Both | *A lot of food* |\n\nSpanish speakers often try to use *much* in positive sentences (like *tengo mucho dinero*), but in English, *I have much money* sounds unnatural. Always prefer *a lot of* for positive statements to sound like a native speaker.",
+      "examples": [
+        {
+          "en": "I have many friends in London.",
+          "es": "Tengo muchos amigos en Londres."
+        },
+        {
+          "en": "How much water do you drink?",
+          "es": "¿Cuánta agua bebes?"
+        },
+        {
+          "en": "She has a lot of work today.",
+          "es": "Ella tiene mucho trabajo hoy."
+        },
+        {
+          "en": "There aren't many people here.",
+          "es": "No hay mucha gente aquí."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have many homework.",
+          "right": "I have a lot of homework.",
+          "why": "Homework is uncountable, so you can't use many; in positive sentences, use a lot of."
+        },
+        {
+          "wrong": "How many money do you have?",
+          "right": "How much money do you have?",
+          "why": "Money is an uncountable noun, so you must use much."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I don't have _____ time to finish this. (much/many)",
+          "back": "I don't have much time to finish this."
+        },
+        {
+          "front": "There are _____ students in the classroom. (a lot of/much)",
+          "back": "There are a lot of students in the classroom."
+        },
+        {
+          "front": "How _____ apples do you need for the pie? (much/many)",
+          "back": "How many apples do you need for the pie?"
+        }
+      ]
+    }
+  }
+}

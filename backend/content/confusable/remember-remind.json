@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "remember-remind",
+  "level": "B1",
+  "title": "remember / remind",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "remember",
+    "remind"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN card 2 'remember the name ... cannot recall her last name' (contradictory) -> 'remember my first teacher's face, but cannot recall her name'; EN example 'remind me to buy milk on your way home' -> 'later' (+ translation)"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Remember se refiere a tener algo en tu propia memoria, mientras que remind significa ayudar a otra persona a que no olvide algo.",
+      "explanation_md": "La confusión ocurre porque en español usamos el verbo \"recordar\" para ambas situaciones. Sin embargo, en inglés son distintos. Usamos **remember** cuando algo viene a tu mente por ti mismo, sin ayuda externa. Es un proceso interno. Por otro lado, usamos **remind** cuando alguien o algo externo te hace pensar en un recuerdo o te ayuda a no olvidar una tarea. La estructura común es *remind someone to do something*. Si alguien te dice \"don't forget\", te está recordando algo, por lo tanto, te está *reminding*.",
+      "examples": [
+        {
+          "word": "remember",
+          "en": "I remember my childhood clearly.",
+          "es": "Recuerdo mi infancia claramente."
+        },
+        {
+          "word": "remember",
+          "en": "Did you remember to lock the door?",
+          "es": "¿Te acordaste de cerrar la puerta con llave?"
+        },
+        {
+          "word": "remind",
+          "en": "Please remind me to call my boss later.",
+          "es": "Por favor, recuérdame llamar a mi jefe más tarde."
+        },
+        {
+          "word": "remind",
+          "en": "This song reminds me of my trip to Spain.",
+          "es": "Esta canción me recuerda a mi viaje a España."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Can you remember me to buy milk?",
+          "right": "Can you remind me to buy milk?",
+          "why": "Remember se refiere a tu propia memoria, pero si necesitas que alguien más te ayude a no olvidar, debes usar remind."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have a bad memory, so please _____ me to take my medicine every morning. (remember/remind)",
+          "back": "I have a bad memory, so please remind me to take my medicine every morning."
+        },
+        {
+          "front": "I _____ the password for my email account without any help. (remember/remind)",
+          "back": "I remember the password for my email account without any help."
+        },
+        {
+          "front": "The smell of fresh bread _____ me of my grandmother's house. (remembers/reminds)",
+          "back": "The smell of fresh bread reminds me of my grandmother's house."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Remember refers to keeping something in your own memory, while remind means to help someone else recall something.",
+      "explanation_md": "The confusion between **remember** and **remind** happens because both relate to the Spanish verb *recordar*. However, they function differently in English. Use **remember** when you are talking about your own memory; it means to keep information in your mind or to recall it without help. For example, *I remember my childhood.* Use **remind** when you are talking about helping someone else remember something they might have forgotten. It requires an object, usually a person. For example, *Please remind me to call my mom.* If you say *remind me*, you are asking for help, but if you say *I remember*, you are stating that the information is already in your mind.",
+      "examples": [
+        {
+          "word": "remember",
+          "en": "I remember the password for my email account.",
+          "es": "Recuerdo la contraseña de mi cuenta de correo."
+        },
+        {
+          "word": "remember",
+          "en": "Do you remember where we parked the car?",
+          "es": "¿Recuerdas dónde aparcamos el coche?"
+        },
+        {
+          "word": "remind",
+          "en": "Can you remind me to buy milk later?",
+          "es": "¿Puedes recordarme que compre leche más tarde?"
+        },
+        {
+          "word": "remind",
+          "en": "The alarm clock will remind you to wake up at seven.",
+          "es": "El despertador te recordará levantarte a las siete."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Can you remember me to call him?",
+          "right": "Can you remind me to call him?",
+          "why": "Remember is for your own memory, but remind is for helping someone else recall something."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have a bad memory, so please _____ me to take my medicine every morning. (remember/remind)",
+          "back": "I have a bad memory, so please remind me to take my medicine every morning."
+        },
+        {
+          "front": "I _____ my first teacher's face, but I cannot recall her name. (remember/remind)",
+          "back": "I remember my first teacher's face, but I cannot recall her name."
+        },
+        {
+          "front": "The teacher had to _____ the students that the exam starts at 9:00 AM. (remember/remind)",
+          "back": "The teacher had to remind the students that the exam starts at 9:00 AM."
+        }
+      ]
+    }
+  }
+}

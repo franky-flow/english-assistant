@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pull-off",
+  "level": "B2",
+  "title": "pull off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was confusing (treated 'pull off' clothes as a different verb); rewritten"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "lograr",
+      "conseguir",
+      "llevar a cabo"
+    ],
+    "meanings": [
+      {
+        "definition": "To succeed in doing something difficult or unexpected.",
+        "spanish": "lograr algo difícil",
+        "pattern": "pull sth off",
+        "separable": true,
+        "example": "It was a risky plan, but they pulled it off.",
+        "example_es": "Era un plan arriesgado, pero lo lograron."
+      }
+    ],
+    "formal": "succeed in",
+    "note_es": "'Pull off' también significa quitar algo tirando (pull off your boots, quitarse las botas); el contexto indica qué sentido tiene."
+  }
+}

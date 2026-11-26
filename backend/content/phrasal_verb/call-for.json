@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "call-for",
+  "level": "B2",
+  "title": "call for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "exigir",
+      "requerir",
+      "pedir públicamente"
+    ],
+    "meanings": [
+      {
+        "definition": "To publicly demand that something should happen.",
+        "spanish": "exigir",
+        "pattern": "call for sth",
+        "separable": false,
+        "example": "The protesters are calling for immediate changes to the law.",
+        "example_es": "Los manifestantes exigen cambios inmediatos en la ley."
+      },
+      {
+        "definition": "To need a particular action or quality.",
+        "spanish": "requerir",
+        "pattern": "call for sth",
+        "separable": false,
+        "example": "This situation calls for a very careful approach.",
+        "example_es": "Esta situación requiere un enfoque muy cuidadoso."
+      }
+    ],
+    "formal": "demand",
+    "note_es": "No confundas 'call for' con 'call', ya que 'call for' implica una exigencia o necesidad, no una llamada telefónica."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pan-out",
+  "level": "C1",
+  "title": "pan out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'salga bien como planeamos' -> 'salga como lo planeamos'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "salir bien",
+      "desarrollarse",
+      "resultar"
+    ],
+    "meanings": [
+      {
+        "definition": "To develop or happen in a particular way, often successfully.",
+        "spanish": "salir bien o desarrollarse de cierta manera",
+        "pattern": "sth pans out",
+        "separable": false,
+        "example": "I hope everything pans out as we planned.",
+        "example_es": "Espero que todo salga como lo planeamos."
+      }
+    ],
+    "formal": "succeed",
+    "note_es": "No confundas 'pan out' con 'turn out'; aunque son similares, 'pan out' se usa frecuentemente para situaciones que requieren un proceso o desarrollo."
+  }
+}

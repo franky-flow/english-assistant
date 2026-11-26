@@ -1,0 +1,126 @@
+{
+  "kind": "grammar",
+  "key": "object-possessive-pronouns",
+  "level": "A2",
+  "title": "Object pronouns and possessives",
+  "categories": [
+    "pronoun"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: fixed misleading 'posesivos nunca llevan s' (his/its do) -> 'no cambian en plural'; reworded her's mistake why. en: removed bogus examples 'hiss'/'theirs' from the adding-s claim; fixed 'hers dog' why (hers is a pronoun used alone); example translation 'Ellos aman su nueva casa' -> 'Les encanta su nueva casa'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Esta guía explica cómo usar los pronombres de objeto y los adjetivos posesivos para evitar repetir nombres.",
+      "explanation_md": "Los pronombres de objeto (me, you, him, her, it, us, them) se usan cuando alguien recibe la acción del verbo. A diferencia del español, siempre van después del verbo o de una preposición. Por ejemplo, decimos *I see him* (lo veo). Los adjetivos posesivos (my, your, his, her, its, our, their) indican a quién pertenece algo y siempre acompañan a un sustantivo. Un error común es confundir *his* (de él) y *her* (de ella) con el género del objeto poseído; en inglés, el posesivo depende de quién es el dueño, no de lo que se posee. \n\n| Sujeto | Objeto | Posesivo |\n| :--- | :--- | :--- |\n| I | me | my |\n| You | you | your |\n| He | him | his |\n| She | her | her |\n| It | it | its |\n| We | us | our |\n| They | them | their |\n\nRecuerda: los adjetivos posesivos no cambian en plural (*my books*, nunca *mys books*), a diferencia de *mis* o *sus* en español.",
+      "examples": [
+        {
+          "en": "She loves him.",
+          "es": "Ella lo ama."
+        },
+        {
+          "en": "This is my book.",
+          "es": "Este es mi libro."
+        },
+        {
+          "en": "Can you help us?",
+          "es": "¿Puedes ayudarnos?"
+        },
+        {
+          "en": "Their house is big.",
+          "es": "Su casa es grande."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I see he.",
+          "right": "I see him.",
+          "why": "Después del verbo necesitamos un pronombre de objeto, no de sujeto."
+        },
+        {
+          "wrong": "This is her's car.",
+          "right": "This is her car.",
+          "why": "No existe her's: delante de un sustantivo se usa her (her car); si va solo, hers, sin apóstrofo (it's hers)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I really like this song. Do you like _____? (it/them)",
+          "back": "I really like this song. Do you like it?"
+        },
+        {
+          "front": "John is my brother. I love _____ very much. (he/him)",
+          "back": "John is my brother. I love him very much."
+        },
+        {
+          "front": "Sarah has a new bag. _____ bag is blue. (his/her)",
+          "back": "Sarah has a new bag. Her bag is blue."
+        }
+      ]
+    },
+    "en": {
+      "summary": "This guide explains how to use object pronouns and possessive adjectives to refer to people, things, and ownership.",
+      "explanation_md": "In English, we use **object pronouns** (me, you, him, her, it, us, them) when someone receives the action of a verb. Unlike Spanish, where pronouns often change position, English object pronouns always come after the verb or a preposition. \n\n| Subject | Object | Possessive Adjective |\n| :--- | :--- | :--- |\n| I | me | my |\n| You | you | your |\n| He | him | his |\n| She | her | her |\n| It | it | its |\n| We | us | our |\n| They | them | their |\n\n**Possessive adjectives** (my, your, his, her, its, our, their) show who owns something. A common mistake for Spanish speakers is adding an 's' to possessive adjectives when the noun is plural, as in Spanish *mis* or *sus*. Remember: possessive adjectives never change, even if the noun is plural. For example, we say *my books*, not *mys books*. Also, note that *his* and *her* depend on the owner, not the object. If a man owns a car, it is *his car*; if a woman owns it, it is *her car*.",
+      "examples": [
+        {
+          "en": "I see him every day.",
+          "es": "Lo veo todos los días."
+        },
+        {
+          "en": "She is my sister.",
+          "es": "Ella es mi hermana."
+        },
+        {
+          "en": "Can you help us with our homework?",
+          "es": "¿Puedes ayudarnos con nuestra tarea?"
+        },
+        {
+          "en": "They love their new house.",
+          "es": "Les encanta su nueva casa."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I see he at the park.",
+          "right": "I see him at the park.",
+          "why": "You must use the object pronoun him after the verb see, not the subject pronoun he."
+        },
+        {
+          "wrong": "This is mine book.",
+          "right": "This is my book.",
+          "why": "Mine is a possessive pronoun used alone, but my is the adjective used before a noun."
+        },
+        {
+          "wrong": "She likes hers dog.",
+          "right": "She likes her dog.",
+          "why": "Before a noun, use the possessive adjective her. Hers is a possessive pronoun used alone (The dog is hers)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Please give _____ the keys. (I)",
+          "back": "Please give me the keys."
+        },
+        {
+          "front": "Is this _____ phone? (you)",
+          "back": "Is this your phone?"
+        },
+        {
+          "front": "We visited _____ grandmother yesterday. (they)",
+          "back": "We visited their grandmother yesterday."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-up",
+  "level": "B1",
+  "title": "bring up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Rewrote contradictory note_es ('no confundas bring up con raise; ambos son correctos')"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "mencionar",
+      "sacar un tema",
+      "criar"
+    ],
+    "meanings": [
+      {
+        "definition": "To start talking about a particular subject.",
+        "spanish": "mencionar o sacar un tema",
+        "pattern": "bring sth up",
+        "separable": true,
+        "example": "Please don't bring up the argument we had yesterday.",
+        "example_es": "Por favor, no saques el tema de la discusión que tuvimos ayer."
+      },
+      {
+        "definition": "To look after a child until they become an adult.",
+        "spanish": "criar a un niño",
+        "pattern": "bring sb up",
+        "separable": true,
+        "example": "She was brought up by her grandparents in a small village.",
+        "example_es": "Fue criada por sus abuelos en un pueblo pequeño."
+      }
+    ],
+    "formal": "mention",
+    "note_es": "\"Bring up\" (criar) es más coloquial que \"raise\". El contexto indica si significa criar o sacar un tema."
+  }
+}

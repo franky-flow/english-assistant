@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "throw-up",
+  "level": "B1",
+  "title": "throw up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2: 'factory threw up many jobs' unnatural -> 'investigation threw up some surprising results'; def/spanish adjusted"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "vomitar",
+      "devolver"
+    ],
+    "meanings": [
+      {
+        "definition": "To bring food or drink back up from your stomach through your mouth.",
+        "spanish": "vomitar",
+        "pattern": "throw up",
+        "separable": false,
+        "example": "I felt sick and had to throw up.",
+        "example_es": "Me sentí mal y tuve que vomitar."
+      },
+      {
+        "definition": "To produce or reveal something, especially unexpected problems or results.",
+        "spanish": "sacar a la luz, dar como resultado",
+        "pattern": "throw sth up",
+        "separable": true,
+        "example": "The investigation threw up some surprising results.",
+        "example_es": "La investigación sacó a la luz algunos resultados sorprendentes."
+      }
+    ],
+    "formal": "vomit",
+    "note_es": "No confundas 'throw up' con 'throw away' (tirar a la basura); son verbos totalmente distintos."
+  }
+}

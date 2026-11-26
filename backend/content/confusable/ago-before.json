@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "ago-before",
+  "level": "B1",
+  "title": "ago / before",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "ago",
+    "before"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Explanations (es+en): wrong claim that Spanish uses 'hace'/'antes' for both -> 'hace dos días' vs 'dos días antes'. es card 1: blank didn't match back ('ten minutes' added to front)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Ago se usa para contar tiempo hacia atrás desde el presente, mientras que before indica un momento anterior a otro punto de referencia en el pasado o futuro.",
+      "explanation_md": "La confusión ocurre porque en español decimos 'hace dos días' pero también 'dos días antes', y en inglés no son intercambiables. Usamos **ago** para medir cuánto tiempo ha pasado desde un evento hasta el momento actual; siempre va después de la expresión de tiempo (*two years ago*). Por otro lado, **before** se utiliza para situar un evento en relación con otro punto en el tiempo, no necesariamente el presente. Por ejemplo, si dices *I saw him before the meeting*, te refieres a un momento previo a la reunión, no a una cantidad de tiempo contada desde hoy. Recuerda: usa *ago* con el presente y *before* para comparar dos momentos distintos.",
+      "examples": [
+        {
+          "word": "ago",
+          "en": "I moved to this city five years ago.",
+          "es": "Me mudé a esta ciudad hace cinco años."
+        },
+        {
+          "word": "ago",
+          "en": "She called me ten minutes ago.",
+          "es": "Ella me llamó hace diez minutos."
+        },
+        {
+          "word": "before",
+          "en": "I had finished my work before he arrived.",
+          "es": "Había terminado mi trabajo antes de que él llegara."
+        },
+        {
+          "word": "before",
+          "en": "Please wash your hands before dinner.",
+          "es": "Por favor, lávate las manos antes de la cena."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I saw him two days before.",
+          "right": "I saw him two days ago.",
+          "why": "Cuando indicas una cantidad de tiempo exacta desde el presente, debes usar ago, no before."
+        },
+        {
+          "wrong": "I visited London three years.",
+          "right": "I visited London three years ago.",
+          "why": "En inglés es obligatorio añadir ago al final de la expresión temporal para indicar cuánto tiempo ha pasado."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My brother left the house ten minutes _____ (ago/before) to go to the store, so he should be back soon.",
+          "back": "My brother left the house ten minutes ago to go to the store, so he should be back soon."
+        },
+        {
+          "front": "You must sign the document _____ (ago/before) you leave the office today.",
+          "back": "You must sign the document before you leave the office today."
+        },
+        {
+          "front": "We met for the first time three years _____ (ago/before) at a party.",
+          "back": "We met for the first time three years ago at a party."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Ago refers to a specific time in the past counting back from now, while before refers to a time earlier than another point in time.",
+      "explanation_md": "The confusion arises because Spanish says *hace dos días* but also *dos días antes*, so learners use *before* where English needs *ago*. Use **ago** only when counting backward from the present moment (e.g., *three years ago*). It always follows the time expression. Use **before** to describe an event that happened earlier than another event or a specific point in time. It does not need a specific duration. For example, you can say *I saw him before the meeting* or *I had visited that city before*. If you are looking at a clock or a calendar and counting back from 'now', use ago. If you are comparing two different moments in the past, use before.",
+      "examples": [
+        {
+          "word": "ago",
+          "en": "I moved to London five years ago.",
+          "es": "Me mudé a Londres hace cinco años."
+        },
+        {
+          "word": "ago",
+          "en": "She called me ten minutes ago.",
+          "es": "Ella me llamó hace diez minutos."
+        },
+        {
+          "word": "before",
+          "en": "I had finished my work before the boss arrived.",
+          "es": "Había terminado mi trabajo antes de que llegara el jefe."
+        },
+        {
+          "word": "before",
+          "en": "Have you been to this restaurant before?",
+          "es": "¿Has estado en este restaurante antes?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I saw him two days before.",
+          "right": "I saw him two days ago.",
+          "why": "When counting back from the present, you must use ago instead of before."
+        },
+        {
+          "wrong": "I have been here ago.",
+          "right": "I have been here before.",
+          "why": "Ago requires a specific time duration, whereas before is used for general past experiences."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My brother left the house ten minutes _____. (ago/before)",
+          "back": "My brother left the house ten minutes ago."
+        },
+        {
+          "front": "I had already eaten lunch _____ the meeting started. (ago/before)",
+          "back": "I had already eaten lunch before the meeting started."
+        },
+        {
+          "front": "She told me she had visited Paris once _____. (ago/before)",
+          "back": "She told me she had visited Paris once before."
+        }
+      ]
+    }
+  }
+}

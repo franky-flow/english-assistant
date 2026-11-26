@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-on",
+  "level": "B2",
+  "title": "take on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "patterns 'take on sth/sb' -> 'take sth on'/'take sb on' (separable, consistent with other items)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "asumir",
+      "hacerse cargo de",
+      "contratar"
+    ],
+    "meanings": [
+      {
+        "definition": "To accept a particular job, responsibility, or challenge.",
+        "spanish": "asumir una responsabilidad o tarea",
+        "pattern": "take sth on",
+        "separable": true,
+        "example": "I decided to take on more work to earn extra money.",
+        "example_es": "Decidí asumir más trabajo para ganar dinero extra."
+      },
+      {
+        "definition": "To employ someone to do a job.",
+        "spanish": "contratar a alguien",
+        "pattern": "take sb on",
+        "separable": true,
+        "example": "The company is taking on new staff for the summer.",
+        "example_es": "La empresa está contratando personal nuevo para el verano."
+      }
+    ],
+    "formal": "undertake",
+    "note_es": "No confundas 'take on' con 'take over'; 'take on' es aceptar una tarea, mientras que 'take over' es tomar el control de algo."
+  }
+}

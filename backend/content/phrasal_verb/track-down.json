@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "track-down",
+  "level": "B2",
+  "title": "track down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "localizar",
+      "encontrar",
+      "rastrear"
+    ],
+    "meanings": [
+      {
+        "definition": "To find someone or something after searching for a long time.",
+        "spanish": "localizar tras una búsqueda",
+        "pattern": "track sb/sth down",
+        "separable": true,
+        "example": "I finally tracked down the book I needed for my research.",
+        "example_es": "Finalmente localicé el libro que necesitaba para mi investigación."
+      }
+    ],
+    "formal": "locate",
+    "note_es": "No confundas 'track down' con 'track'; 'track down' implica un esfuerzo de búsqueda hasta conseguir el objetivo."
+  }
+}

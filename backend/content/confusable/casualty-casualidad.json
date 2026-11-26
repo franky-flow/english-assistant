@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "casualty-casualidad",
+  "level": "B2",
+  "title": "casualty ≠ casualidad",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "casualty"
+  ],
+  "spanish": "casualidad",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es mistake why 'coincidencia' -> 'coincidence'; es card 2 comma splice; en card 1 plural mismatch ('soldiers ... a casualty') rewritten as 'Three soldiers were among the casualties'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Casualty se refiere a una víctima o baja en un accidente o guerra, mientras que casualidad se traduce como coincidence.",
+      "explanation_md": "El error más común para los hispanohablantes es confundir **casualty** con *casualidad* debido a su similitud fonética. Sin embargo, son palabras totalmente distintas. **Casualty** es un sustantivo que se utiliza en contextos de emergencias, guerras o desastres para referirse a una persona que ha muerto o ha resultado herida (*a victim*). Por otro lado, si quieres expresar que algo ocurrió por azar o suerte, la palabra correcta en inglés es **coincidence**. Nunca uses *casualty* para hablar de eventos fortuitos, ya que estarías diciendo que hubo muertos o heridos en lugar de una coincidencia.",
+      "examples": [
+        {
+          "word": "casualty",
+          "en": "There were no casualties in the train accident.",
+          "es": "No hubo víctimas en el accidente de tren."
+        },
+        {
+          "word": "casualty",
+          "en": "The army reported many casualties after the battle.",
+          "es": "El ejército reportó muchas bajas después de la batalla."
+        },
+        {
+          "word": "coincidence",
+          "en": "It is a strange coincidence that we are wearing the same shirt.",
+          "es": "Es una extraña casualidad que llevemos la misma camisa."
+        },
+        {
+          "word": "coincidence",
+          "en": "By pure coincidence, I met my old teacher at the airport.",
+          "es": "Por pura casualidad, me encontré con mi antiguo profesor en el aeropuerto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "It was a big casualty that we met there.",
+          "right": "It was a big coincidence that we met there.",
+          "why": "Casualty implica daño físico o muerte, mientras que coincidence describe un evento fortuito."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The earthquake was devastating, and the number of _____ is still unknown. (casualties/coincidences)",
+          "back": "The earthquake was devastating, and the number of casualties is still unknown."
+        },
+        {
+          "front": "Meeting my friend in Tokyo was a total _____; we didn't plan it at all. (casualty/coincidence)",
+          "back": "Meeting my friend in Tokyo was a total coincidence; we didn't plan it at all."
+        },
+        {
+          "front": "The hospital prepared for many _____ after the explosion. (casualties/coincidences)",
+          "back": "The hospital prepared for many casualties after the explosion."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Casualty refers to a person injured or killed in an accident or war, while coincidence is the correct term for a chance occurrence.",
+      "explanation_md": "The word **casualty** is a classic false friend for Spanish speakers because it sounds like *casualidad*. However, they have completely different meanings. In English, a **casualty** is a person who is killed or injured in a war, accident, or disaster. If you want to express the Spanish concept of *casualidad*, you must use the word **coincidence**. This mistake happens because Spanish speakers often assume that similar-sounding words share the same meaning. Remember: if someone is hurt, it is a casualty; if two things happen at the same time by chance, it is a coincidence.",
+      "examples": [
+        {
+          "word": "casualty",
+          "en": "The earthquake resulted in a high number of casualties.",
+          "es": "El terremoto resultó en un gran número de víctimas."
+        },
+        {
+          "word": "casualty",
+          "en": "He was a casualty of the recent company layoffs.",
+          "es": "Él fue una víctima de los recientes despidos de la empresa."
+        },
+        {
+          "word": "coincidence",
+          "en": "It was a strange coincidence that we wore the same shirt.",
+          "es": "Fue una extraña casualidad que lleváramos la misma camisa."
+        },
+        {
+          "word": "coincidence",
+          "en": "By pure coincidence, we met at the airport.",
+          "es": "Por pura casualidad, nos encontramos en el aeropuerto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "It was a big casualty that we met in Paris.",
+          "right": "It was a big coincidence that we met in Paris.",
+          "why": "Casualty refers to physical harm or death, not to an unexpected event."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Three soldiers were among the _____ of the explosion. (casualties/coincidences)",
+          "back": "Three soldiers were among the casualties of the explosion."
+        },
+        {
+          "front": "It is just a _____ that we both chose the same book to read today. (casualty/coincidence)",
+          "back": "It is just a coincidence that we both chose the same book to read today."
+        },
+        {
+          "front": "The report lists the number of _____ after the hurricane hit the coast. (casualties/coincidences)",
+          "back": "The report lists the number of casualties after the hurricane hit the coast."
+        }
+      ]
+    }
+  }
+}

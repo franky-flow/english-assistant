@@ -1,0 +1,122 @@
+{
+  "kind": "grammar",
+  "key": "non-defining-relative-clauses",
+  "level": "B2",
+  "title": "Non-defining relative clauses and commas",
+  "categories": [
+    "pronoun",
+    "punctuation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'A diferencia de las explicativas' -> 'especificativas'; es mistake 2 'The movie I saw yesterday, which was long, was boring' is grammatical -> 'My father, I admire a lot, is a doctor' -> 'who I admire a lot', why reworded."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Las oraciones de relativo explicativas añaden información extra sobre un sustantivo y siempre requieren el uso de comas.",
+      "explanation_md": "Las oraciones de relativo explicativas (*non-defining relative clauses*) proporcionan información adicional que no es esencial para identificar al sujeto u objeto. Si eliminamos esta parte, la oración principal sigue teniendo sentido completo. A diferencia de las especificativas, estas siempre van entre comas (o una coma si van al final). \n\n| Regla | Uso |\n| :--- | :--- |\n| Comas | Obligatorias al inicio y al final de la cláusula |\n| Pronombres | No se puede usar 'that'; se usa 'who', 'which', 'whose' |\n| Omisión | El pronombre relativo nunca se puede omitir |\n\nUn error común para los hispanohablantes es intentar usar 'that' en estos casos, ya que en español usamos 'que' para todo. Recuerda que, si la información es prescindible, debes usar 'which' para cosas o 'who' para personas, siempre rodeando la frase con comas. Por ejemplo, en *My brother, who lives in London, is a doctor*, la información sobre dónde vive es un detalle extra, no define a qué hermano nos referimos.",
+      "examples": [
+        {
+          "en": "Paris, which is the capital of France, is very beautiful.",
+          "es": "París, que es la capital de Francia, es muy hermosa."
+        },
+        {
+          "en": "My car, which I bought last year, is broken.",
+          "es": "Mi coche, que compré el año pasado, está roto."
+        },
+        {
+          "en": "Mr. Smith, who is my neighbor, is a retired teacher.",
+          "es": "El señor Smith, que es mi vecino, es un profesor jubilado."
+        },
+        {
+          "en": "The book, which I finished yesterday, was very interesting.",
+          "es": "El libro, que terminé ayer, fue muy interesante."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My house, that is very old, needs repairs.",
+          "right": "My house, which is very old, needs repairs.",
+          "why": "No se puede usar 'that' en oraciones de relativo explicativas; debes usar 'which'."
+        },
+        {
+          "wrong": "My father, I admire a lot, is a doctor.",
+          "right": "My father, who I admire a lot, is a doctor.",
+          "why": "En una oración explicativa no se puede omitir el pronombre relativo (who, which...)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My sister, _____ lives in Madrid, is visiting me. (who/that)",
+          "back": "My sister, who lives in Madrid, is visiting me."
+        },
+        {
+          "front": "The Eiffel Tower, _____ is in Paris, is iconic. (which/that)",
+          "back": "The Eiffel Tower, which is in Paris, is iconic."
+        },
+        {
+          "front": "My laptop, _____ I bought in 2020, is still working. (which/that)",
+          "back": "My laptop, which I bought in 2020, is still working."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Non-defining relative clauses provide extra, non-essential information about a noun and require commas.",
+      "explanation_md": "Non-defining relative clauses add extra information about a person or thing that is already clearly identified. Because this information is not necessary to understand who or what we are talking about, we must use commas to separate the clause from the rest of the sentence. If you remove the clause, the sentence still makes perfect sense.\n\n| Feature | Rule |\n| :--- | :--- |\n| Commas | Always use them before and after the clause |\n| That | Never use 'that' in these clauses |\n| Pronouns | Use 'who', 'which', 'whose', or 'where' |\n\nSpanish speakers often forget the commas or try to use 'that' instead of 'which' or 'who'. Remember that in Spanish, you might use 'que' for everything, but in English, non-defining clauses require specific relative pronouns. If the clause is in the middle of the sentence, you need a comma before and after. If it is at the end, you only need a comma before it.",
+      "examples": [
+        {
+          "en": "My brother, who lives in London, is a doctor.",
+          "es": "Mi hermano, que vive en Londres, es médico."
+        },
+        {
+          "en": "The Eiffel Tower, which was built in 1889, is very famous.",
+          "es": "La Torre Eiffel, que fue construida en 1889, es muy famosa."
+        },
+        {
+          "en": "Paris, where I spent my childhood, is beautiful.",
+          "es": "París, donde pasé mi infancia, es hermosa."
+        },
+        {
+          "en": "Mr. Smith, whose car is red, is my neighbor.",
+          "es": "El señor Smith, cuyo coche es rojo, es mi vecino."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My car that is very old broke down today.",
+          "right": "My car, which is very old, broke down today.",
+          "why": "You cannot use 'that' in non-defining relative clauses and you must use commas."
+        },
+        {
+          "wrong": "My mother who is a teacher loves reading.",
+          "right": "My mother, who is a teacher, loves reading.",
+          "why": "Non-defining clauses must be enclosed in commas because the information is extra."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My laptop, _____ is brand new, is very fast. (which/that)",
+          "back": "My laptop, which is brand new, is very fast."
+        },
+        {
+          "front": "Sarah, _____ works at the bank, is my best friend. (who/that)",
+          "back": "Sarah, who works at the bank, is my best friend."
+        },
+        {
+          "front": "The house, _____ I grew up in, is for sale. (which/where)",
+          "back": "The house, which I grew up in, is for sale."
+        }
+      ]
+    }
+  }
+}

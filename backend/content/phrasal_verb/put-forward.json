@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "put-forward",
+  "level": "B2",
+  "title": "put forward",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 'propuso una nueva propuesta' -> 'presentó una nueva propuesta'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "proponer",
+      "presentar",
+      "sugerir"
+    ],
+    "meanings": [
+      {
+        "definition": "To suggest an idea or plan for other people to consider.",
+        "spanish": "proponer",
+        "pattern": "put sth forward",
+        "separable": true,
+        "example": "The committee put forward a new proposal for the project.",
+        "example_es": "El comité presentó una nueva propuesta para el proyecto."
+      },
+      {
+        "definition": "To suggest someone as a candidate for a job or position.",
+        "spanish": "presentar como candidato",
+        "pattern": "put sb forward",
+        "separable": true,
+        "example": "They decided to put her forward for the manager position.",
+        "example_es": "Decidieron presentarla como candidata para el puesto de gerente."
+      }
+    ],
+    "formal": "propose",
+    "note_es": "No confundas 'put forward' con 'put off' (posponer); son verbos totalmente distintos."
+  }
+}

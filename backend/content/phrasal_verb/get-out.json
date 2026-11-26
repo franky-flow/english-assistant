@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-out",
+  "level": "A2",
+  "title": "get out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "salir",
+      "bajarse",
+      "sacar"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave a place or a vehicle.",
+        "spanish": "salir o bajarse de un lugar",
+        "pattern": "get out",
+        "separable": false,
+        "example": "We need to get out of the house now.",
+        "example_es": "Tenemos que salir de la casa ahora."
+      },
+      {
+        "definition": "To remove something from a container or place.",
+        "spanish": "sacar algo de un lugar",
+        "pattern": "get sth out",
+        "separable": true,
+        "example": "Please get your books out of your bag.",
+        "example_es": "Por favor, saca tus libros de la mochila."
+      }
+    ],
+    "formal": "exit",
+    "note_es": "No confundas 'get out' con 'go out'; 'get out' implica salir de un espacio cerrado o vehículo."
+  }
+}

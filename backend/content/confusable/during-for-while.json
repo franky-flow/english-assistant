@@ -1,0 +1,154 @@
+{
+  "kind": "confusable",
+  "key": "during-for-while",
+  "level": "B1",
+  "title": "during / for / while",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "during",
+    "for",
+    "while"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Spanish translations 'He vivido aquí por cinco años' / 'esperó por diez minutos' -> 'Llevo cinco años viviendo aquí' / 'esperó diez minutos' (es+en)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal radica en si la palabra va seguida de un sustantivo, una cantidad de tiempo o una oración completa con verbo.",
+      "explanation_md": "Es común confundir estas palabras porque en español solemos usar 'durante' para casi todo. Sin embargo, en inglés tienen reglas estrictas:\n\n- **During** se usa antes de un sustantivo para indicar cuándo ocurre algo (*during the movie*).\n- **For** se usa antes de una duración o cantidad de tiempo (*for two hours*).\n- **While** se usa antes de una oración completa que incluye un sujeto y un verbo (*while I was sleeping*).\n\nEl error ocurre porque los hispanohablantes intentan traducir 'durante' literalmente, pero en inglés, si quieres mencionar una acción que ocurre al mismo tiempo que otra, debes usar *while* seguido de una estructura de sujeto y verbo, no *during*.",
+      "examples": [
+        {
+          "word": "during",
+          "en": "I fell asleep during the lecture.",
+          "es": "Me quedé dormido durante la conferencia."
+        },
+        {
+          "word": "during",
+          "en": "We met many people during our vacation.",
+          "es": "Conocimos a muchas personas durante nuestras vacaciones."
+        },
+        {
+          "word": "for",
+          "en": "I have lived here for five years.",
+          "es": "Llevo cinco años viviendo aquí."
+        },
+        {
+          "word": "for",
+          "en": "She waited for ten minutes.",
+          "es": "Ella esperó diez minutos."
+        },
+        {
+          "word": "while",
+          "en": "I read a book while I was waiting for the bus.",
+          "es": "Leí un libro mientras esperaba el autobús."
+        },
+        {
+          "word": "while",
+          "en": "He called me while I was cooking dinner.",
+          "es": "Él me llamó mientras yo preparaba la cena."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I studied during I was at the library.",
+          "right": "I studied while I was at the library.",
+          "why": "No puedes usar during antes de una oración con sujeto y verbo; para eso se usa while."
+        },
+        {
+          "wrong": "I stayed there while three days.",
+          "right": "I stayed there for three days.",
+          "why": "While no se usa con cantidades de tiempo; para medir la duración se utiliza for."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I lost my keys _____ the concert. (during/while)",
+          "back": "I lost my keys during the concert."
+        },
+        {
+          "front": "We talked _____ we were walking home. (during/while)",
+          "back": "We talked while we were walking home."
+        },
+        {
+          "front": "She has been working here _____ six months. (for/while)",
+          "back": "She has been working here for six months."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use 'for' with a duration of time, 'during' before a noun representing an event, and 'while' before a clause with a verb.",
+      "explanation_md": "Spanish speakers often confuse these because they all translate to 'durante' or 'mientras' in different contexts. Use **for** to talk about the length of time something lasts (e.g., *for two hours*). Use **during** before a noun that describes an event or a period (e.g., *during the movie*). Never use 'during' with a verb. Use **while** to connect two actions happening at the same time; it must be followed by a subject and a verb (e.g., *while I was sleeping*). A common error is using 'during' before a verb phrase, which is grammatically incorrect in English.",
+      "examples": [
+        {
+          "word": "for",
+          "en": "I have lived here for five years.",
+          "es": "Llevo cinco años viviendo aquí."
+        },
+        {
+          "word": "for",
+          "en": "We waited for ten minutes.",
+          "es": "Esperamos diez minutos."
+        },
+        {
+          "word": "during",
+          "en": "It rained during the concert.",
+          "es": "Llovió durante el concierto."
+        },
+        {
+          "word": "during",
+          "en": "I fell asleep during the meeting.",
+          "es": "Me quedé dormido durante la reunión."
+        },
+        {
+          "word": "while",
+          "en": "I read a book while I was waiting.",
+          "es": "Leí un libro mientras esperaba."
+        },
+        {
+          "word": "while",
+          "en": "She called while we were eating dinner.",
+          "es": "Ella llamó mientras cenábamos."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I studied during I was at the library.",
+          "right": "I studied while I was at the library.",
+          "why": "During must be followed by a noun, not a clause with a verb."
+        },
+        {
+          "wrong": "I stayed there while three days.",
+          "right": "I stayed there for three days.",
+          "why": "While cannot be followed by a duration of time; use for instead."
+        }
+      ],
+      "practice": [
+        {
+          "front": "We played soccer _____ the afternoon. (during/while)",
+          "back": "We played soccer during the afternoon."
+        },
+        {
+          "front": "I studied _____ three hours before the exam. (for/during)",
+          "back": "I studied for three hours before the exam."
+        },
+        {
+          "front": "_____ you were out, the phone rang. (During/While)",
+          "back": "While you were out, the phone rang."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-off",
+  "level": "A2",
+  "title": "get off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "bajarse",
+      "salir"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave a bus, train, or plane.",
+        "spanish": "bajarse de un vehículo",
+        "pattern": "get off sth",
+        "separable": false,
+        "example": "We need to get off the bus at the next stop.",
+        "example_es": "Tenemos que bajarnos del autobús en la próxima parada."
+      },
+      {
+        "definition": "To finish work or leave a place.",
+        "spanish": "terminar de trabajar",
+        "pattern": "get off",
+        "separable": false,
+        "example": "What time do you get off today?",
+        "example_es": "¿A qué hora sales de trabajar hoy?"
+      }
+    ],
+    "formal": "disembark",
+    "note_es": "Recuerda que 'get off' se usa para vehículos grandes como autobuses o trenes, no para coches (para coches usamos 'get out of')."
+  }
+}

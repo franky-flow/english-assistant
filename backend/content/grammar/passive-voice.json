@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "passive-voice",
+  "level": "B1",
+  "title": "The passive voice",
+  "categories": [
+    "verb_form"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Translations 'El inglés es hablado' -> 'se habla' (both), 'Las ventanas fueron rotas ayer' -> 'Rompieron las ventanas ayer'. Cards made unambiguous by adding time markers: es card 2 'every year', es card 3 'last week', en card 2 'in 1985' (back now 'was sung')"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La voz pasiva se utiliza para poner el énfasis en el objeto de una acción en lugar de en quién la realiza.",
+      "explanation_md": "Usamos la voz pasiva cuando el objeto de la acción es más importante que el sujeto, o cuando no sabemos quién realizó la acción. Para formarla, necesitamos el verbo *to be* conjugado en el tiempo verbal correspondiente, seguido del participio pasado del verbo principal.\n\n| Tiempo | Estructura |\n| :--- | :--- |\n| Presente | am/is/are + participio |\n| Pasado | was/were + participio |\n\nUn error común es intentar traducir literalmente la estructura española. En español usamos mucho el \"se\" pasivo (ej. \"se venden casas\"), pero en inglés siempre debemos incluir el verbo *to be*. Si queremos mencionar quién hace la acción, usamos la preposición *by*. Recuerda que solo los verbos transitivos (aquellos que tienen un objeto directo) pueden transformarse a voz pasiva. Si el verbo no tiene objeto, no puedes usar esta estructura.",
+      "examples": [
+        {
+          "en": "The cake was eaten by my brother.",
+          "es": "El pastel fue comido por mi hermano."
+        },
+        {
+          "en": "English is spoken in many countries.",
+          "es": "El inglés se habla en muchos países."
+        },
+        {
+          "en": "The windows were broken yesterday.",
+          "es": "Rompieron las ventanas ayer."
+        },
+        {
+          "en": "This book was written in 1990.",
+          "es": "Este libro fue escrito en 1990."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The house built in 1920.",
+          "right": "The house was built in 1920.",
+          "why": "Olvidaste incluir el verbo to be, que es obligatorio en la voz pasiva."
+        },
+        {
+          "wrong": "The letter is write by him.",
+          "right": "The letter is written by him.",
+          "why": "Debes usar el participio pasado (written) y no el infinitivo (write)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The report _____ yesterday. (finish)",
+          "back": "The report was finished yesterday."
+        },
+        {
+          "front": "Many cars _____ in this factory every year. (make)",
+          "back": "Many cars are made in this factory every year."
+        },
+        {
+          "front": "The decision _____ by the manager last week. (take)",
+          "back": "The decision was taken by the manager last week."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The passive voice is used to focus on the action or the object receiving the action rather than the person performing it.",
+      "explanation_md": "We use the passive voice when the action is more important than who did it, or when we do not know who performed the action. To form the passive, use the verb *to be* followed by the past participle of the main verb.\n\n| Tense | Passive Structure |\n| :--- | :--- |\n| Present Simple | am/is/are + past participle |\n| Past Simple | was/were + past participle |\n\nExample: *The letter was written yesterday.* \n\nSpanish speakers often confuse the passive voice with the 'se' construction. In English, you must always include the verb *to be*. If you want to mention the person who did the action, use the word *by*. For example: *The cake was made by my grandmother.* Remember that the object of the active sentence becomes the subject of the passive sentence. If the verb is irregular, make sure to use the correct past participle form (e.g., *written*, *eaten*, *done*).",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "es": "La casa fue construida en 1990."
+        },
+        {
+          "en": "English is spoken in many countries.",
+          "es": "El inglés se habla en muchos países."
+        },
+        {
+          "en": "The report was finished by the manager.",
+          "es": "El informe fue terminado por el gerente."
+        },
+        {
+          "en": "These photos were taken in London.",
+          "es": "Estas fotos fueron tomadas en Londres."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The car repaired yesterday.",
+          "right": "The car was repaired yesterday.",
+          "why": "You must include the verb to be to form the passive voice."
+        },
+        {
+          "wrong": "The book is write by him.",
+          "right": "The book is written by him.",
+          "why": "You must use the past participle form of the verb, not the base form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The windows _____ yesterday. (clean)",
+          "back": "The windows were cleaned yesterday."
+        },
+        {
+          "front": "This song _____ by a famous artist in 1985. (sing)",
+          "back": "This song was sung by a famous artist in 1985."
+        },
+        {
+          "front": "The email _____ an hour ago. (send)",
+          "back": "The email was sent an hour ago."
+        }
+      ]
+    }
+  }
+}

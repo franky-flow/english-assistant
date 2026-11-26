@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "hear-listen",
+  "level": "A2",
+  "title": "hear / listen",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "hear",
+    "listen"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN explanation: 'the verb oír and escuchar' -> 'the verbs'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Hear es percibir sonidos de forma involuntaria, mientras que listen es prestar atención a un sonido de forma voluntaria.",
+      "explanation_md": "La diferencia principal es la intención. Usamos **hear** cuando los sonidos llegan a nuestros oídos sin que hagamos un esfuerzo, como cuando escuchas un ruido en la calle. En español, a veces usamos \"oír\" para esto. Por otro lado, usamos **listen** cuando decidimos concentrarnos en un sonido, como cuando escuchas música o a un profesor. Los hispanohablantes suelen confundirlos porque en español usamos \"escuchar\" para ambos casos. Recuerda: si es pasivo, usa *hear*; si es activo y pones atención, usa *listen* (y recuerda añadir la preposición *to* si mencionas qué escuchas).",
+      "examples": [
+        {
+          "word": "hear",
+          "en": "I can hear a bird singing outside.",
+          "es": "Puedo oír a un pájaro cantando afuera."
+        },
+        {
+          "word": "hear",
+          "en": "Did you hear that loud noise?",
+          "es": "¿Oíste ese ruido fuerte?"
+        },
+        {
+          "word": "listen",
+          "en": "I like to listen to music while I work.",
+          "es": "Me gusta escuchar música mientras trabajo."
+        },
+        {
+          "word": "listen",
+          "en": "Please listen to the teacher carefully.",
+          "es": "Por favor, escucha al profesor con atención."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am listening a song right now.",
+          "right": "I am listening to a song right now.",
+          "why": "El verbo listen siempre requiere la preposición to cuando mencionas el objeto."
+        },
+        {
+          "wrong": "Can you listen that sound?",
+          "right": "Can you hear that sound?",
+          "why": "No puedes decidir escuchar un sonido repentino, solo puedes percibirlo (hear)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ the music, but I am not paying attention to it. (hear/listen)",
+          "back": "I hear the music, but I am not paying attention to it."
+        },
+        {
+          "front": "Please _____ to me because I have something important to say. (hear/listen)",
+          "back": "Please listen to me because I have something important to say."
+        },
+        {
+          "front": "I can _____ the rain hitting the window, it is very loud. (hear/listen)",
+          "back": "I can hear the rain hitting the window, it is very loud."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Hear is a physical ability, while listen is a conscious action that requires your attention.",
+      "explanation_md": "In Spanish, the verbs 'oír' and 'escuchar' are often used differently than 'hear' and 'listen' in English. You use **hear** when sound enters your ears naturally, without you trying. It is a passive sense, like seeing. For example, *I can hear the rain on the roof.* On the other hand, you use **listen** when you pay attention to a sound on purpose. It is an active choice. For example, *I like to listen to music while I work.* Spanish speakers often confuse these because they might translate 'escuchar' as 'hear' in some contexts. Remember: if you are focusing on the sound, use 'listen'. If the sound just happens, use 'hear'.",
+      "examples": [
+        {
+          "word": "hear",
+          "en": "I can hear a dog barking outside.",
+          "es": "Puedo oír a un perro ladrando afuera."
+        },
+        {
+          "word": "hear",
+          "en": "Did you hear that loud noise just now?",
+          "es": "¿Oíste ese ruido fuerte hace un momento?"
+        },
+        {
+          "word": "listen",
+          "en": "Please listen to the teacher carefully.",
+          "es": "Por favor, escucha al profesor con atención."
+        },
+        {
+          "word": "listen",
+          "en": "I listen to podcasts every morning.",
+          "es": "Escucho podcasts todas las mañanas."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am hearing to the radio right now.",
+          "right": "I am listening to the radio right now.",
+          "why": "You are paying attention to the radio, so you must use the active verb listen."
+        },
+        {
+          "wrong": "Did you listen that bird?",
+          "right": "Did you hear that bird?",
+          "why": "Hearing a bird is usually a passive experience, not a conscious action."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ the music, but I am not paying attention to the lyrics. (hear/listen)",
+          "back": "I hear the music, but I am not paying attention to the lyrics."
+        },
+        {
+          "front": "Please _____ to me because I have something important to say. (hear/listen)",
+          "back": "Please listen to me because I have something important to say."
+        },
+        {
+          "front": "I can _____ someone knocking at the door, can you? (hear/listen)",
+          "back": "I can hear someone knocking at the door, can you?"
+        }
+      ]
+    }
+  }
+}

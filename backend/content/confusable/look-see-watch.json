@@ -1,0 +1,154 @@
+{
+  "kind": "confusable",
+  "key": "look-see-watch",
+  "level": "A2",
+  "title": "look / see / watch",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "look",
+    "see",
+    "watch"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES card 1 'saw/watched a sunset' (both fit) -> 'saw an old friend at the supermarket'; ES card 3 'are watching ... every morning' -> 'right now'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es la intención: see es involuntario, look es dirigir la vista y watch es observar algo en movimiento o con atención.",
+      "explanation_md": "Para los hispanohablantes, es fácil confundir estos verbos porque en español usamos 'ver' para casi todo. \n\n- **See** es percibir algo con los ojos de forma natural o involuntaria. Es una capacidad física.\n- **Look** significa dirigir la mirada hacia algo. Es una acción voluntaria y puntual.\n- **Watch** se usa para observar algo que tiene movimiento o que requiere atención durante un tiempo, como una película o un partido de fútbol.\n\nRecuerda: *See* es pasivo, *look* es un movimiento de ojos y *watch* es prestar atención a una acción que ocurre.",
+      "examples": [
+        {
+          "word": "see",
+          "en": "I can see the mountains from my window.",
+          "es": "Puedo ver las montañas desde mi ventana."
+        },
+        {
+          "word": "see",
+          "en": "Did you see that bird?",
+          "es": "¿Viste ese pájaro?"
+        },
+        {
+          "word": "look",
+          "en": "Look at the blackboard, please.",
+          "es": "Mira la pizarra, por favor."
+        },
+        {
+          "word": "look",
+          "en": "Look! There is a cat in the garden.",
+          "es": "¡Mira! Hay un gato en el jardín."
+        },
+        {
+          "word": "watch",
+          "en": "We like to watch movies on Friday nights.",
+          "es": "Nos gusta ver películas los viernes por la noche."
+        },
+        {
+          "word": "watch",
+          "en": "He is watching a football match on TV.",
+          "es": "Él está viendo un partido de fútbol en la televisión."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am looking a movie right now.",
+          "right": "I am watching a movie right now.",
+          "why": "Usamos watch para cosas que tienen movimiento o duran un tiempo, como las películas."
+        },
+        {
+          "wrong": "Did you watch the sign on the wall?",
+          "right": "Did you look at the sign on the wall?",
+          "why": "Usamos look at para dirigir la vista a un objeto estático."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ an old friend at the supermarket yesterday. (saw/watched)",
+          "back": "I saw an old friend at the supermarket yesterday."
+        },
+        {
+          "front": "Please _____ at the photo I sent you. (look/see)",
+          "back": "Please look at the photo I sent you."
+        },
+        {
+          "front": "They are _____ the news on TV right now. (watching/looking)",
+          "back": "They are watching the news on TV right now."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Look is for focusing your eyes, see is for noticing things naturally, and watch is for observing something that is moving or changing.",
+      "explanation_md": "These three verbs are often confused because Spanish speakers use 'ver' or 'mirar' for all of them. Use **see** when you notice something with your eyes without trying, like a natural ability. Use **look** when you focus your eyes on a specific point or direction; it is an active choice. Finally, use **watch** when you pay attention to something that is moving or changing over time, like a movie or a sports game. If you are just glancing at a photo, you 'look' at it. If you are sitting on the sofa for two hours, you 'watch' a film. Remember: 'see' is passive, 'look' is a quick action, and 'watch' is a longer, active process.",
+      "examples": [
+        {
+          "word": "look",
+          "en": "Please look at the whiteboard.",
+          "es": "Por favor, mira la pizarra."
+        },
+        {
+          "word": "look",
+          "en": "Look at that beautiful sunset!",
+          "es": "¡Mira esa hermosa puesta de sol!"
+        },
+        {
+          "word": "see",
+          "en": "I can see the mountains from my window.",
+          "es": "Puedo ver las montañas desde mi ventana."
+        },
+        {
+          "word": "see",
+          "en": "Did you see that bird?",
+          "es": "¿Viste ese pájaro?"
+        },
+        {
+          "word": "watch",
+          "en": "We like to watch TV on Sundays.",
+          "es": "Nos gusta ver la televisión los domingos."
+        },
+        {
+          "word": "watch",
+          "en": "I am watching a football match right now.",
+          "es": "Estoy viendo un partido de fútbol ahora mismo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am looking a movie.",
+          "right": "I am watching a movie.",
+          "why": "Movies involve movement and time, so watch is the correct verb."
+        },
+        {
+          "wrong": "Did you watch the sign on the wall?",
+          "right": "Did you look at the sign on the wall?",
+          "why": "A sign is a static object, so you look at it, you do not watch it."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I _____ the birds flying in the sky for twenty minutes. (see/watch)",
+          "back": "I watched the birds flying in the sky for twenty minutes."
+        },
+        {
+          "front": "Can you _____ the keys on the table? (look/see)",
+          "back": "Can you see the keys on the table?"
+        },
+        {
+          "front": "_____ at this photo of my family! (Look/Watch)",
+          "back": "Look at this photo of my family!"
+        }
+      ]
+    }
+  }
+}

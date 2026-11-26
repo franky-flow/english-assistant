@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "speak-up",
+  "level": "B1",
+  "title": "speak up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 2 spanish/example_es: 'expresarse' -> 'decir lo que piensas'/'Deberías decirlo'; spanish list updated; formal articulate -> null; note_es no longer says speak up is only about volume"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "hablar más alto",
+      "decir lo que piensas",
+      "alzar la voz"
+    ],
+    "meanings": [
+      {
+        "definition": "To speak more loudly so that people can hear you.",
+        "spanish": "hablar más alto",
+        "pattern": "speak up",
+        "separable": false,
+        "example": "Could you speak up? I cannot hear you.",
+        "example_es": "¿Podrías hablar más alto? No te oigo."
+      },
+      {
+        "definition": "To express your opinion clearly and bravely.",
+        "spanish": "decir lo que piensas, hablar claro",
+        "pattern": "speak up",
+        "separable": false,
+        "example": "You should speak up if you disagree with the plan.",
+        "example_es": "Deberías decirlo si no estás de acuerdo con el plan."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'speak up' con 'speak out': 'speak up' puede referirse al volumen o a dar tu opinión, mientras que 'speak out' es hablar públicamente en contra de algo o defender una causa."
+  }
+}

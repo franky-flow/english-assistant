@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "compromise-compromiso",
+  "level": "B2",
+  "title": "compromise ≠ compromiso",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "compromise"
+  ],
+  "spanish": "compromiso",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: 'una cita' moved from commitment to appointment (contradicted the mistake)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra compromise significa llegar a un acuerdo mutuo cediendo algo, mientras que compromiso se traduce generalmente como commitment.",
+      "explanation_md": "El error más común es pensar que *compromise* significa compromiso. En inglés, *compromise* implica una negociación donde ambas partes ceden algo para llegar a un punto medio. Es un término muy usado en contextos de resolución de conflictos o acuerdos. Por otro lado, si quieres expresar una obligación, una promesa o una relación seria, la palabra correcta es *commitment*. Los hispanohablantes suelen confundirse porque la palabra española 'compromiso' abarca ambos significados, pero en inglés son conceptos distintos. Recuerda: si hay una negociación y concesiones, usa *compromise*; si hablas de una obligación, lealtad o dedicación, usa *commitment*; y si es una cita (con el médico, por ejemplo), usa *appointment*.",
+      "examples": [
+        {
+          "word": "compromise",
+          "en": "We had to compromise on the price to close the deal.",
+          "es": "Tuvimos que llegar a un acuerdo sobre el precio para cerrar el trato."
+        },
+        {
+          "word": "compromise",
+          "en": "It is difficult to find a compromise that satisfies everyone.",
+          "es": "Es difícil encontrar un punto medio que satisfaga a todos."
+        },
+        {
+          "word": "commitment",
+          "en": "Marriage requires a high level of commitment.",
+          "es": "El matrimonio requiere un alto nivel de compromiso."
+        },
+        {
+          "word": "commitment",
+          "en": "I have a prior commitment at 5 PM, so I cannot attend.",
+          "es": "Tengo un compromiso previo a las 5 PM, así que no puedo asistir."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a compromise with my dentist tomorrow.",
+          "right": "I have an appointment with my dentist tomorrow.",
+          "why": "En inglés no se usa compromise para citas médicas, sino appointment."
+        },
+        {
+          "wrong": "He showed a lot of compromise to his job.",
+          "right": "He showed a lot of commitment to his job.",
+          "why": "Compromise implica ceder en una negociación, mientras que commitment significa dedicación."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After hours of arguing, the couple finally reached a _____ to solve their problem. (compromise/commitment)",
+          "back": "After hours of arguing, the couple finally reached a compromise to solve their problem."
+        },
+        {
+          "front": "She is very dedicated to her career and shows great _____ to her goals. (compromise/commitment)",
+          "back": "She is very dedicated to her career and shows great commitment to her goals."
+        },
+        {
+          "front": "We couldn't agree on the color, so we made a _____ and chose a neutral tone. (compromise/commitment)",
+          "back": "We couldn't agree on the color, so we made a compromise and chose a neutral tone."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Compromise means reaching an agreement through mutual concessions, whereas the Spanish word compromiso usually refers to a commitment or obligation.",
+      "explanation_md": "The word **compromise** is a classic false friend. In English, it refers to a situation where two sides give up something they want to reach a middle-ground agreement. It implies negotiation. Conversely, the Spanish word *compromiso* translates to **commitment**, **obligation**, or **appointment** in English. Spanish speakers often mistakenly say \"I have a compromise\" when they mean they have a prior engagement or a duty. If you want to express that you have a promise to keep or a meeting to attend, use *commitment* or *appointment*. Use *compromise* only when you are talking about resolving a conflict by meeting halfway.",
+      "examples": [
+        {
+          "word": "compromise",
+          "en": "We had to compromise on the price to close the deal.",
+          "es": "Tuvimos que llegar a un acuerdo sobre el precio para cerrar el trato."
+        },
+        {
+          "word": "compromise",
+          "en": "The couple reached a compromise regarding where to spend their holidays.",
+          "es": "La pareja llegó a un punto medio sobre dónde pasar sus vacaciones."
+        },
+        {
+          "word": "commitment",
+          "en": "I cannot go to the party because I have a prior commitment.",
+          "es": "No puedo ir a la fiesta porque tengo un compromiso previo."
+        },
+        {
+          "word": "commitment",
+          "en": "Marriage is a serious commitment.",
+          "es": "El matrimonio es un compromiso serio."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have a compromise at 5:00 PM with my doctor.",
+          "right": "I have an appointment at 5:00 PM with my doctor.",
+          "why": "Compromise refers to an agreement, not a scheduled meeting or medical visit."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After hours of arguing, the two parties finally reached a _____ to end the strike. (compromise/commitment)",
+          "back": "After hours of arguing, the two parties finally reached a compromise to end the strike."
+        },
+        {
+          "front": "I am sorry I cannot join you for dinner, but I have a previous _____ with my boss. (compromise/commitment)",
+          "back": "I am sorry I cannot join you for dinner, but I have a previous commitment with my boss."
+        },
+        {
+          "front": "Neither side wanted to give in, so they had to find a _____ that satisfied both. (compromise/commitment)",
+          "back": "Neither side wanted to give in, so they had to find a compromise that satisfied both."
+        }
+      ]
+    }
+  }
+}

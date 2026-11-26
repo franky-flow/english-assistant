@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-after",
+  "level": "B1",
+  "title": "look after",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "cuidar",
+      "ocuparse de",
+      "atender"
+    ],
+    "meanings": [
+      {
+        "definition": "To take care of someone or something and keep them healthy or safe.",
+        "spanish": "cuidar a alguien o algo",
+        "pattern": "look after sb/sth",
+        "separable": false,
+        "example": "Can you look after my cat while I am on vacation?",
+        "example_es": "¿Puedes cuidar a mi gato mientras estoy de vacaciones?"
+      }
+    ],
+    "formal": "take care of",
+    "note_es": "No confundas 'look after' con 'look for' (buscar). 'Look after' implica responsabilidad y cuidado."
+  }
+}

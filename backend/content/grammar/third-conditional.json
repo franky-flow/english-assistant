@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "third-conditional",
+  "level": "B2",
+  "title": "The third conditional",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: removed false claim that English 'no admite variaciones' (mixed conditionals exist), replaced by hubiera = past perfect comparison. en: false claim 'Spanish uses habría in both parts' corrected (standard Spanish uses hubiera; si habría is nonstandard). en mistake 2 'If I had money, I would have bought the car' (a valid mixed conditional) -> 'If I had went... -> had gone'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El tercer condicional se utiliza para hablar de situaciones hipotéticas en el pasado y sus consecuencias imaginarias.",
+      "explanation_md": "El tercer condicional se usa para expresar arrepentimiento o imaginar cómo habría sido el pasado si las cosas hubieran ocurrido de forma distinta. Como el pasado ya no se puede cambiar, estas situaciones son imposibles. La estructura es: **If + past perfect, would have + past participle**.\n\n| Parte de la oración | Estructura |\n| :--- | :--- |\n| If clause | If + sujeto + had + participio |\n| Main clause | Sujeto + would have + participio |\n\nUn error común para los hispanohablantes es intentar usar *would* en la parte del *if*. En inglés, nunca usamos *would* junto al *if*. Además, recuerda que el *past perfect* (had + participio) es obligatorio en la condición. En español usamos el pluscuamperfecto de subjuntivo en la condición (*si hubiera estudiado*); en inglés, su equivalente es el *past perfect* (*if I had studied*). Es fundamental recordar que estamos hablando de algo que no sucedió, por lo que el resultado es puramente especulativo.",
+      "examples": [
+        {
+          "en": "If I had studied more, I would have passed the exam.",
+          "es": "Si hubiera estudiado más, habría aprobado el examen."
+        },
+        {
+          "en": "She would have called you if she had known your number.",
+          "es": "Ella te habría llamado si hubiera sabido tu número."
+        },
+        {
+          "en": "If we had left earlier, we wouldn't have missed the train.",
+          "es": "Si hubiéramos salido antes, no habríamos perdido el tren."
+        },
+        {
+          "en": "What would you have done if you had won the lottery?",
+          "es": "¿Qué habrías hecho si hubieras ganado la lotería?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would have known, I would have come.",
+          "right": "If I had known, I would have come.",
+          "why": "Nunca se utiliza would dentro de la cláusula que contiene if."
+        },
+        {
+          "wrong": "If I had see him, I would have talked to him.",
+          "right": "If I had seen him, I would have talked to him.",
+          "why": "Después de had siempre debe ir el participio del verbo, no el infinitivo o pasado simple."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If I _____ (know) about the party, I would have gone.",
+          "back": "If I had known about the party, I would have gone."
+        },
+        {
+          "front": "They would have finished the project if they _____ (have) more time.",
+          "back": "They would have finished the project if they had had more time."
+        },
+        {
+          "front": "If she _____ (not/forget) her keys, she wouldn't have been locked out.",
+          "back": "If she hadn't forgotten her keys, she wouldn't have been locked out."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The third conditional is used to talk about hypothetical situations in the past and their imaginary results.",
+      "explanation_md": "The third conditional describes a situation that did not happen in the past and its imagined consequence. Because the event is impossible to change, we use the past perfect in the 'if' clause and 'would have' plus the past participle in the main clause. \n\n| Clause | Structure |\n| :--- | :--- |\n| If clause | If + subject + had + past participle |\n| Main clause | Subject + would have + past participle |\n\nStandard Spanish uses *hubiera* in the 'if' part (*si hubiera sabido*), and English uses the past perfect there (*if I had known*); some Spanish speakers say *si habría sabido*, and carry that into English as *if I would have known*. Remember: never use 'would have' inside the 'if' clause. It is also common to use contractions like 'If I'd known' instead of 'If I had known'. Use this structure to express regret or relief about past events that are now fixed in history.",
+      "examples": [
+        {
+          "en": "If I had studied harder, I would have passed the exam.",
+          "es": "Si hubiera estudiado más, habría aprobado el examen."
+        },
+        {
+          "en": "She would have called you if she had known you were home.",
+          "es": "Te habría llamado si hubiera sabido que estabas en casa."
+        },
+        {
+          "en": "If we had left earlier, we wouldn't have missed the train.",
+          "es": "Si hubiéramos salido antes, no habríamos perdido el tren."
+        },
+        {
+          "en": "They would have been happy if you had invited them.",
+          "es": "Habrían estado felices si los hubieras invitado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would have known, I would have helped.",
+          "right": "If I had known, I would have helped.",
+          "why": "You must use the past perfect (had known) in the if-clause, never the conditional (would have)."
+        },
+        {
+          "wrong": "If I had went to the party, I would have met her.",
+          "right": "If I had gone to the party, I would have met her.",
+          "why": "After had you need the past participle (gone), not the past simple (went)."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If he _____ (be) more careful, he wouldn't have broken the vase.",
+          "back": "If he had been more careful, he wouldn't have broken the vase."
+        },
+        {
+          "front": "We _____ (arrive) on time if the flight hadn't been delayed.",
+          "back": "We would have arrived on time if the flight hadn't been delayed."
+        },
+        {
+          "front": "If they _____ (not/forget) the map, they wouldn't have gotten lost.",
+          "back": "If they hadn't forgotten the map, they wouldn't have gotten lost."
+        }
+      ]
+    }
+  }
+}

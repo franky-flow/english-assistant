@@ -1,0 +1,40 @@
+{
+  "kind": "phrasal_verb",
+  "key": "look-for",
+  "level": "A2",
+  "title": "look for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was nonsensical (about 'search'); rewritten: don't drop 'for' (*I'm looking my keys)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "buscar"
+    ],
+    "meanings": [
+      {
+        "definition": "To try to find someone or something that is lost or missing.",
+        "spanish": "buscar",
+        "pattern": "look for sb/sth",
+        "separable": false,
+        "example": "I am looking for my keys.",
+        "example_es": "Estoy buscando mis llaves."
+      }
+    ],
+    "formal": "search for",
+    "note_es": "No uses 'look' solo con el sentido de buscar: se dice 'I'm looking for my keys', no 'I'm looking my keys'."
+  }
+}

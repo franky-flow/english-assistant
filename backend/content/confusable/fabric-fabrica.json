@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "fabric-fabrica",
+  "level": "B1",
+  "title": "fabric ≠ fábrica",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "fabric"
+  ],
+  "spanish": "fábrica",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra fabric se refiere al material textil, mientras que para referirse a una planta industrial debes usar factory.",
+      "explanation_md": "El error ocurre porque *fabric* suena muy parecido a la palabra española *fábrica*. Sin embargo, en inglés, **fabric** significa tela o tejido (el material con el que se hace la ropa o las cortinas). Si quieres decir el lugar donde se producen bienes, la palabra correcta es **factory**. Los hispanohablantes suelen confundirse porque la forma escrita es casi idéntica, pero sus significados no tienen ninguna relación. Recuerda: *fabric* es lo que usas para coser una camisa, y *factory* es el edificio donde trabajan las máquinas y los empleados.",
+      "examples": [
+        {
+          "word": "fabric",
+          "en": "This dress is made of a very soft fabric.",
+          "es": "Este vestido está hecho de una tela muy suave."
+        },
+        {
+          "word": "fabric",
+          "en": "I need to buy more fabric to make the curtains.",
+          "es": "Necesito comprar más tela para hacer las cortinas."
+        },
+        {
+          "word": "factory",
+          "en": "My father works in a car factory.",
+          "es": "Mi padre trabaja en una fábrica de coches."
+        },
+        {
+          "word": "factory",
+          "en": "The factory produces thousands of toys every day.",
+          "es": "La fábrica produce miles de juguetes cada día."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I visited a big fabric in the city center.",
+          "right": "I visited a big factory in the city center.",
+          "why": "La palabra fabric significa tela, no el edificio industrial donde se fabrican productos."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The _____ was closed because they finished producing all the shoes. (fabric/factory)",
+          "back": "The factory was closed because they finished producing all the shoes."
+        },
+        {
+          "front": "I love the color of this _____ because it feels like silk. (fabric/factory)",
+          "back": "I love the color of this fabric because it feels like silk."
+        },
+        {
+          "front": "She works in a _____ where they sew clothes for famous brands. (fabric/factory)",
+          "back": "She works in a factory where they sew clothes for famous brands."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Fabric refers to cloth or material, while the Spanish word fábrica translates to factory in English.",
+      "explanation_md": "The word **fabric** is a classic false friend for Spanish speakers. In English, *fabric* refers to cloth or textile material used for making clothes, curtains, or furniture. It has nothing to do with buildings where things are produced. If you want to talk about the place where products are manufactured, you must use the word **factory**. Spanish speakers often confuse these because *fábrica* sounds very similar to *fabric*. Remember: you buy *fabric* at a store to sew a dress, but you visit a *factory* to see how cars or shoes are made.",
+      "examples": [
+        {
+          "word": "fabric",
+          "en": "This dress is made of a very soft silk fabric.",
+          "es": "Este vestido está hecho de una tela de seda muy suave."
+        },
+        {
+          "word": "fabric",
+          "en": "I need to choose a durable fabric for the new sofa.",
+          "es": "Necesito elegir una tela duradera para el sofá nuevo."
+        },
+        {
+          "word": "factory",
+          "en": "My father works in a large car factory.",
+          "es": "Mi padre trabaja en una gran fábrica de coches."
+        },
+        {
+          "word": "factory",
+          "en": "The factory produces thousands of toys every day.",
+          "es": "La fábrica produce miles de juguetes cada día."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My uncle owns a fabric of shoes.",
+          "right": "My uncle owns a shoe factory.",
+          "why": "Fabric refers to cloth, not a building where items are manufactured."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The workers went home after the _____ closed for the night. (fabric/factory)",
+          "back": "The workers went home after the factory closed for the night."
+        },
+        {
+          "front": "I bought some blue _____ to make new curtains for my bedroom. (fabric/factory)",
+          "back": "I bought some blue fabric to make new curtains for my bedroom."
+        },
+        {
+          "front": "This company has a large _____ in the city center that employs many people. (fabric/factory)",
+          "back": "This company has a large factory in the city center that employs many people."
+        }
+      ]
+    }
+  }
+}

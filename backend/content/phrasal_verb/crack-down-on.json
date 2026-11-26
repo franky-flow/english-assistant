@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "crack-down-on",
+  "level": "C1",
+  "title": "crack down on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "tomar medidas enérgicas contra",
+      "reprimir",
+      "endurecer la vigilancia sobre"
+    ],
+    "meanings": [
+      {
+        "definition": "To start dealing with bad or illegal behavior in a more severe way.",
+        "spanish": "tomar medidas severas contra algo o alguien",
+        "pattern": "crack down on sb/sth",
+        "separable": false,
+        "example": "The police are cracking down on speeding in this area.",
+        "example_es": "La policía está tomando medidas severas contra el exceso de velocidad en esta zona."
+      }
+    ],
+    "formal": "suppress",
+    "note_es": "Recuerda que es un verbo inseparable; no puedes poner el objeto entre 'crack' y 'down'."
+  }
+}

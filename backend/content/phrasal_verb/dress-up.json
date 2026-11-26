@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "dress-up",
+  "level": "B1",
+  "title": "dress up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'adorn' -> null (not an equivalent)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "vestirse elegante",
+      "disfrazarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To wear clothes that are more formal or elegant than usual.",
+        "spanish": "vestirse de manera elegante",
+        "pattern": "dress up",
+        "separable": false,
+        "example": "We should dress up for the wedding tonight.",
+        "example_es": "Deberíamos vestirnos elegantes para la boda de esta noche."
+      },
+      {
+        "definition": "To put on special clothes to look like someone or something else.",
+        "spanish": "disfrazarse",
+        "pattern": "dress up as sb/sth",
+        "separable": false,
+        "example": "The children like to dress up as superheroes.",
+        "example_es": "A los niños les gusta disfrazarse de superhéroes."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'dress up' con 'get dressed'; el primero implica elegancia o disfraces, mientras que el segundo es simplemente ponerse la ropa diaria."
+  }
+}

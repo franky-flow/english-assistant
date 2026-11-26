@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pay-back",
+  "level": "B1",
+  "title": "pay back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es: dropped redundant 'Él'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "devolver el dinero",
+      "vengarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To return money that you borrowed from someone.",
+        "spanish": "devolver dinero",
+        "pattern": "pay sb back",
+        "separable": true,
+        "example": "I will pay you back tomorrow.",
+        "example_es": "Te devolveré el dinero mañana."
+      },
+      {
+        "definition": "To do something harmful to someone because they harmed you.",
+        "spanish": "vengarse",
+        "pattern": "pay sb back for sth",
+        "separable": true,
+        "example": "He wanted to pay her back for the insult.",
+        "example_es": "Quería vengarse de ella por el insulto."
+      }
+    ],
+    "formal": "repay",
+    "note_es": "Recuerda que 'pay back' es separable; puedes decir 'pay me back' o 'pay back the money'."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cut-back",
+  "level": "B2",
+  "title": "cut back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 pattern 'cut back sth' -> 'cut sth back'; note_es said 'on' is always required, rewritten (intransitive use is fine)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "recortar",
+      "reducir",
+      "disminuir"
+    ],
+    "meanings": [
+      {
+        "definition": "To reduce the amount of something that you spend or use.",
+        "spanish": "reducir el consumo o gasto de algo",
+        "pattern": "cut back on sth",
+        "separable": false,
+        "example": "We need to cut back on our monthly expenses.",
+        "example_es": "Necesitamos reducir nuestros gastos mensuales."
+      },
+      {
+        "definition": "To prune a plant or tree to encourage growth.",
+        "spanish": "podar una planta",
+        "pattern": "cut sth back",
+        "separable": true,
+        "example": "You should cut back the roses before winter.",
+        "example_es": "Deberías podar los rosales antes del invierno."
+      }
+    ],
+    "formal": "reduce",
+    "note_es": "Para decir qué se reduce se usa \"on\": \"cut back on sugar\". Sin objeto también es correcto: \"We need to cut back\"."
+  }
+}

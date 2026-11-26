@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "support-soportar",
+  "level": "B1",
+  "title": "support ≠ soportar",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "support"
+  ],
+  "spanish": "soportar",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES and EN explanations: added note that soportar = hold up a weight does translate as support"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Support significa ayudar o sostener algo, mientras que soportar se traduce como tolerate o stand.",
+      "explanation_md": "El error más común para los hispanohablantes es confundir **support** con el verbo español *soportar*. En inglés, **support** significa ayudar, financiar o sostener físicamente algo (como una columna que sostiene un techo). Por el contrario, si quieres expresar que alguien no aguanta una situación o a una persona, debes usar los verbos **tolerate** o **stand**. Por ejemplo, decir *I cannot support this noise* suena como si estuvieras financiando el ruido, cuando en realidad quieres decir que no lo aguantas. Ojo: cuando *soportar* significa sostener un peso, sí se traduce como *support*. Recuerda: usa **support** para ayuda y **tolerate/stand** para paciencia.",
+      "examples": [
+        {
+          "word": "support",
+          "en": "My family will support my decision to study abroad.",
+          "es": "Mi familia apoyará mi decisión de estudiar en el extranjero."
+        },
+        {
+          "word": "support",
+          "en": "These pillars support the weight of the bridge.",
+          "es": "Estos pilares sostienen el peso del puente."
+        },
+        {
+          "word": "tolerate",
+          "en": "I cannot tolerate his rude behavior anymore.",
+          "es": "No puedo soportar su comportamiento grosero nunca más."
+        },
+        {
+          "word": "stand",
+          "en": "I can't stand the heat in this room.",
+          "es": "No puedo soportar el calor en esta habitación."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I cannot support this pain in my back.",
+          "right": "I cannot stand this pain in my back.",
+          "why": "Support implica ayuda, mientras que stand se usa para expresar que algo es insoportable."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My friends always _____ me when I have problems. (support/tolerate)",
+          "back": "My friends always support me when I have problems."
+        },
+        {
+          "front": "It is too loud here, I cannot _____ this noise anymore. (support/stand)",
+          "back": "It is too loud here, I cannot stand this noise anymore."
+        },
+        {
+          "front": "The government decided to _____ the new education project with more funds. (support/tolerate)",
+          "back": "The government decided to support the new education project with more funds."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Support means to help or hold something up, while tolerate or stand is used for the Spanish meaning of soportar.",
+      "explanation_md": "The English word **support** is a false friend for the Spanish word *soportar*. In English, *support* means to provide help, encouragement, or to physically hold something so it does not fall. For example, you can support a friend during a hard time or support a heavy shelf. However, if you mean that you cannot deal with a bad situation or a person's behavior, you should use **tolerate**, **stand**, or **bear**. Spanish speakers often confuse these because *soportar* usually means to endure something unpleasant. Note: when *soportar* means to hold up a weight, *support* is correct. Remember: use *support* for help and *tolerate* or *stand* for endurance.",
+      "examples": [
+        {
+          "word": "support",
+          "en": "My family will support my decision to study abroad.",
+          "es": "Mi familia apoyará mi decisión de estudiar en el extranjero."
+        },
+        {
+          "word": "support",
+          "en": "These pillars support the weight of the roof.",
+          "es": "Estos pilares soportan el peso del techo."
+        },
+        {
+          "word": "tolerate",
+          "en": "I cannot tolerate his rude behavior anymore.",
+          "es": "No puedo soportar su comportamiento grosero más tiempo."
+        },
+        {
+          "word": "stand",
+          "en": "I can't stand the noise in this room; it is too loud.",
+          "es": "No puedo soportar el ruido en esta habitación; es demasiado fuerte."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I cannot support this heat anymore.",
+          "right": "I cannot stand this heat anymore.",
+          "why": "Support refers to help, but you need a word for endurance when talking about unpleasant weather."
+        }
+      ],
+      "practice": [
+        {
+          "front": "My best friend decided to _____ me when I lost my job. (support/stand)",
+          "back": "My best friend decided to support me when I lost my job."
+        },
+        {
+          "front": "I really like my neighbors, but I cannot _____ their loud music at 3 AM. (support/stand)",
+          "back": "I really like my neighbors, but I cannot stand their loud music at 3 AM."
+        },
+        {
+          "front": "The government promised to _____ the local schools with more funding. (support/tolerate)",
+          "back": "The government promised to support the local schools with more funding."
+        }
+      ]
+    }
+  }
+}

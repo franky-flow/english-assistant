@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "fewer-less",
+  "level": "B2",
+  "title": "fewer / less",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "fewer",
+    "less"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN explanation: countable example 'dollars' -> 'books' (money amounts usually take 'less than')"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es que fewer se usa con sustantivos contables en plural, mientras que less se usa con sustantivos incontables.",
+      "explanation_md": "El error común ocurre porque en español usamos \"menos\" para ambos casos. En inglés, debes distinguir si puedes contar el objeto. Usa **fewer** con sustantivos contables (cosas que puedes enumerar, como *apples*, *people* o *books*). Por el contrario, usa **less** con sustantivos incontables o conceptos abstractos (como *water*, *money*, *time* o *sugar*). Una regla sencilla es pensar: si puedes añadir una \"s\" al final del sustantivo para hacerlo plural, probablemente necesites *fewer*. Si el sustantivo es una masa o un concepto que no se puede pluralizar, utiliza *less*.",
+      "examples": [
+        {
+          "word": "fewer",
+          "en": "I have fewer problems than before.",
+          "es": "Tengo menos problemas que antes."
+        },
+        {
+          "word": "fewer",
+          "en": "There are fewer students in class today.",
+          "es": "Hay menos estudiantes en clase hoy."
+        },
+        {
+          "word": "less",
+          "en": "I drink less coffee in the afternoon.",
+          "es": "Bebo menos café por la tarde."
+        },
+        {
+          "word": "less",
+          "en": "We have less time to finish the project.",
+          "es": "Tenemos menos tiempo para terminar el proyecto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I have less friends now.",
+          "right": "I have fewer friends now.",
+          "why": "Amigos es un sustantivo contable, por lo tanto se debe usar fewer."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Since I started my diet, I eat _____ calories every day. (fewer/less)",
+          "back": "Since I started my diet, I eat fewer calories every day."
+        },
+        {
+          "front": "There is _____ pollution in the city center since they banned cars. (fewer/less)",
+          "back": "There is less pollution in the city center since they banned cars."
+        },
+        {
+          "front": "I bought _____ apples today because I am cooking for one person. (fewer/less)",
+          "back": "I bought fewer apples today because I am cooking for one person."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use fewer for things you can count individually, and less for things that are uncountable or represent a single mass.",
+      "explanation_md": "The difference between **fewer** and **less** is based on whether a noun is countable or uncountable. Use **fewer** with plural nouns that you can count, such as *apples*, *people*, or *books*. Use **less** with uncountable nouns that represent a mass, a concept, or a quantity, such as *water*, *time*, or *money*. Spanish speakers often confuse these because the word *menos* is used for both concepts. In English, however, if you can put a number in front of the noun (e.g., *three apples*), you must use *fewer*. If you cannot count the noun individually (e.g., *some water*), you must use *less*.",
+      "examples": [
+        {
+          "word": "fewer",
+          "en": "I have fewer problems than I did last year.",
+          "es": "Tengo menos problemas que el año pasado."
+        },
+        {
+          "word": "fewer",
+          "en": "There are fewer students in class today.",
+          "es": "Hay menos estudiantes en clase hoy."
+        },
+        {
+          "word": "less",
+          "en": "I drink less coffee in the afternoon.",
+          "es": "Bebo menos café por la tarde."
+        },
+        {
+          "word": "less",
+          "en": "We have less time to finish the project.",
+          "es": "Tenemos menos tiempo para terminar el proyecto."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "There are less people at the party.",
+          "right": "There are fewer people at the party.",
+          "why": "People is a countable noun, so you must use fewer instead of less."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have _____ chores to do today than yesterday, so I can relax. (fewer/less)",
+          "back": "I have fewer chores to do today than yesterday, so I can relax."
+        },
+        {
+          "front": "Since I started exercising, I have _____ stress in my life. (fewer/less)",
+          "back": "Since I started exercising, I have less stress in my life."
+        },
+        {
+          "front": "The store sells _____ items now because the shop is much smaller. (fewer/less)",
+          "back": "The store sells fewer items now because the shop is much smaller."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pick-up-on",
+  "level": "B2",
+  "title": "pick up on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "notar",
+      "darse cuenta de",
+      "captar"
+    ],
+    "meanings": [
+      {
+        "definition": "To notice or become aware of something that is not obvious.",
+        "spanish": "darse cuenta de algo",
+        "pattern": "pick up on sth",
+        "separable": false,
+        "example": "Did you pick up on his nervous tone during the meeting?",
+        "example_es": "¿Te diste cuenta de su tono nervioso durante la reunión?"
+      },
+      {
+        "definition": "To return to a topic or point that was mentioned earlier.",
+        "spanish": "retomar un tema",
+        "pattern": "pick up on sth",
+        "separable": false,
+        "example": "I would like to pick up on the point you made earlier.",
+        "example_es": "Me gustaría retomar el punto que mencionaste antes."
+      }
+    ],
+    "formal": "perceive",
+    "note_es": "No confundas 'pick up on' con 'pick up'; el primero implica notar detalles sutiles, mientras que el segundo es más general."
+  }
+}

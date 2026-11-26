@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "switch-off",
+  "level": "B1",
+  "title": "switch off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es was contradictory -> clarified both mean the same for devices, switch off for 'stop paying attention'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apagar",
+      "desconectar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop a machine or light by pressing a button or switch.",
+        "spanish": "apagar",
+        "pattern": "switch sth off",
+        "separable": true,
+        "example": "Please switch off the lights before you leave the room.",
+        "example_es": "Por favor, apaga las luces antes de salir de la habitación."
+      },
+      {
+        "definition": "To stop listening or paying attention to something.",
+        "spanish": "desconectar",
+        "pattern": "switch off",
+        "separable": false,
+        "example": "I often switch off during long and boring meetings.",
+        "example_es": "A menudo desconecto durante las reuniones largas y aburridas."
+      }
+    ],
+    "formal": "deactivate",
+    "note_es": "'Switch off' y 'turn off' significan lo mismo con aparatos y luces; para 'dejar de prestar atención' se usa sobre todo 'switch off'."
+  }
+}

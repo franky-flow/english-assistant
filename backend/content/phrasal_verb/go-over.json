@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-over",
+  "level": "B1",
+  "title": "go over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "repasar",
+      "examinar",
+      "revisar"
+    ],
+    "meanings": [
+      {
+        "definition": "To examine or check something carefully.",
+        "spanish": "repasar o revisar algo",
+        "pattern": "go over sth",
+        "separable": false,
+        "example": "Please go over your essay before you hand it in.",
+        "example_es": "Por favor, repasa tu redacción antes de entregarla."
+      },
+      {
+        "definition": "To explain or repeat something to make sure it is understood.",
+        "spanish": "explicar o repetir algo",
+        "pattern": "go over sth",
+        "separable": false,
+        "example": "Let's go over the instructions one more time.",
+        "example_es": "Repasemos las instrucciones una vez más."
+      }
+    ],
+    "formal": "review",
+    "note_es": "No se puede separar el verbo de la partícula; no digas 'go the lesson over'."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "settle-for",
+  "level": "B2",
+  "title": "settle for",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "conformarse con",
+      "aceptar"
+    ],
+    "meanings": [
+      {
+        "definition": "To accept something that is not exactly what you wanted.",
+        "spanish": "conformarse con algo",
+        "pattern": "settle for sth",
+        "separable": false,
+        "example": "They didn't have my size, so I had to settle for a smaller one.",
+        "example_es": "No tenían mi talla, así que tuve que conformarme con una más pequeña."
+      }
+    ],
+    "formal": "accept",
+    "note_es": "No confundir con 'settle down', que significa establecerse o calmarse."
+  }
+}

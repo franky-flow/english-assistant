@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "stand-up",
+  "level": "A2",
+  "title": "stand up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse de pie",
+      "levantarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To move from a sitting or lying position to a vertical position.",
+        "spanish": "ponerse de pie",
+        "pattern": "stand up",
+        "separable": false,
+        "example": "Please stand up when the teacher enters the room.",
+        "example_es": "Por favor, pónganse de pie cuando el profesor entre al aula."
+      }
+    ],
+    "formal": "rise",
+    "note_es": "No confundas 'stand up' con 'get up', que se usa principalmente para levantarse de la cama por la mañana."
+  }
+}

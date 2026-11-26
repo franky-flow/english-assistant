@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bear-out",
+  "level": "C1",
+  "title": "bear out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "confirmar",
+      "corroborar",
+      "respaldar"
+    ],
+    "meanings": [
+      {
+        "definition": "To provide evidence that supports a claim or statement.",
+        "spanish": "confirmar o corroborar una afirmación",
+        "pattern": "bear sth out",
+        "separable": true,
+        "example": "The evidence does not bear out his version of events.",
+        "example_es": "Las pruebas no corroboran su versión de los hechos."
+      }
+    ],
+    "formal": "corroborate",
+    "note_es": "No confundir con 'bear with', que significa tener paciencia."
+  }
+}

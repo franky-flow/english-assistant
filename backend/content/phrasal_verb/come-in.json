@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-in",
+  "level": "A2",
+  "title": "come in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es said never add 'to' after come in; rewritten to point to 'come into' + place"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entrar",
+      "pasar"
+    ],
+    "meanings": [
+      {
+        "definition": "To enter a room or a building.",
+        "spanish": "entrar en un lugar",
+        "pattern": "come in",
+        "separable": false,
+        "example": "Please come in and sit down.",
+        "example_es": "Por favor, entra y siéntate."
+      }
+    ],
+    "formal": "enter",
+    "note_es": "Para mencionar el lugar se usa \"come into\": \"She came into the room\"."
+  }
+}

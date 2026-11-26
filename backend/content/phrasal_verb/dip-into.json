@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "dip-into",
+  "level": "C1",
+  "title": "dip into",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'utilize' -> null; spanish list 'consultar brevemente, hurgar en' -> 'hojear, consultar por encima' (hurgar en matched no meaning)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "echar mano de",
+      "hojear",
+      "consultar por encima"
+    ],
+    "meanings": [
+      {
+        "definition": "To spend a part of a sum of money that you had saved.",
+        "spanish": "echar mano de ahorros",
+        "pattern": "dip into sth",
+        "separable": false,
+        "example": "I had to dip into my savings to pay for the car repairs.",
+        "example_es": "Tuve que echar mano de mis ahorros para pagar las reparaciones del coche."
+      },
+      {
+        "definition": "To read or look at something briefly or occasionally.",
+        "spanish": "consultar brevemente",
+        "pattern": "dip into sth",
+        "separable": false,
+        "example": "I only had time to dip into the report before the meeting.",
+        "example_es": "Solo tuve tiempo de echar un vistazo al informe antes de la reunión."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'dip into' con 'dip in'; 'dip into' siempre requiere un objeto."
+  }
+}

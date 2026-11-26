@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "write-down",
+  "level": "A2",
+  "title": "write down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es calque 'anota ... para mí' -> 'apúntame tu número de teléfono'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "anotar",
+      "apuntar",
+      "escribir"
+    ],
+    "meanings": [
+      {
+        "definition": "To record information on paper or a computer.",
+        "spanish": "anotar o apuntar información",
+        "pattern": "write sth down",
+        "separable": true,
+        "example": "Please write down your phone number for me.",
+        "example_es": "Por favor, apúntame tu número de teléfono."
+      }
+    ],
+    "formal": "record",
+    "note_es": "Recuerda que es un verbo separable, por lo que puedes decir 'write it down' pero no 'write down it'."
+  }
+}

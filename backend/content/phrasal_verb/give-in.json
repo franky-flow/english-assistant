@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "give-in",
+  "level": "B1",
+  "title": "give in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ceder",
+      "rendirse"
+    ],
+    "meanings": [
+      {
+        "definition": "To finally agree to something after refusing for a long time.",
+        "spanish": "ceder",
+        "pattern": "give in",
+        "separable": false,
+        "example": "He finally gave in and let her go to the party.",
+        "example_es": "Finalmente cedió y la dejó ir a la fiesta."
+      },
+      {
+        "definition": "To admit that you have been defeated in a fight or argument.",
+        "spanish": "rendirse",
+        "pattern": "give in",
+        "separable": false,
+        "example": "The enemy refused to give in despite the heavy attacks.",
+        "example_es": "El enemigo se negó a rendirse a pesar de los fuertes ataques."
+      }
+    ],
+    "formal": "surrender",
+    "note_es": "No confundas 'give in' con 'give up'; 'give in' implica ceder ante una presión externa, mientras que 'give up' suele significar abandonar una actividad o hábito."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-along",
+  "level": "B2",
+  "title": "come along",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 2 example_es '¿Cómo va progresando...?' -> '¿Cómo va tu proyecto de inglés?'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "acompañar",
+      "progresar",
+      "aparecer"
+    ],
+    "meanings": [
+      {
+        "definition": "To go somewhere with someone else.",
+        "spanish": "acompañar",
+        "pattern": "come along with sb",
+        "separable": false,
+        "example": "I am going to the store, do you want to come along?",
+        "example_es": "Voy a la tienda, ¿quieres acompañarme?"
+      },
+      {
+        "definition": "To make progress or develop in a particular way.",
+        "spanish": "progresar",
+        "pattern": "come along",
+        "separable": false,
+        "example": "How is your English project coming along?",
+        "example_es": "¿Cómo va tu proyecto de inglés?"
+      },
+      {
+        "definition": "To arrive or appear by chance.",
+        "spanish": "aparecer",
+        "pattern": "come along",
+        "separable": false,
+        "example": "Wait for a better opportunity to come along.",
+        "example_es": "Espera a que aparezca una mejor oportunidad."
+      }
+    ],
+    "formal": "accompany",
+    "note_es": "No confundas 'come along' con 'go along with', que significa estar de acuerdo con una idea o sugerencia."
+  }
+}

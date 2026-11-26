@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "eventually-eventualmente",
+  "level": "B2",
+  "title": "eventually ≠ eventualmente",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "eventually"
+  ],
+  "spanish": "eventualmente",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: '*eventually* (en español)' -> 'eventualmente'; ex 3 'might possibly' replaced; card 2 (eventually also fit, 'possibly might') and card 3 (illogical) replaced. es+en ex 1 translation no longer uses 'eventualmente'/'finalmente' -> 'con el tiempo'. en card 1 dropped 'on time'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Eventually significa finalmente o a largo plazo, mientras que eventualmente se traduce como possibly o occasionally.",
+      "explanation_md": "El error más común para los hispanohablantes es confundir *eventually* con 'eventualmente'. En inglés, *eventually* se refiere a algo que sucederá después de un periodo de tiempo o tras una serie de eventos, es decir, 'finalmente' o 'al final'. Por el contrario, la palabra española 'eventualmente' indica algo que puede ocurrir de forma ocasional o incierta. Para expresar esta idea en inglés, debes usar *possibly*, *occasionally* o *maybe*. Recuerda: *eventually* implica una certeza de que algo pasará, solo es cuestión de tiempo, mientras que 'eventualmente' en español implica una posibilidad.",
+      "examples": [
+        {
+          "word": "eventually",
+          "en": "If you keep practicing, you will eventually speak English fluently.",
+          "es": "Si sigues practicando, con el tiempo hablarás inglés con fluidez."
+        },
+        {
+          "word": "eventually",
+          "en": "They eventually arrived at the hotel after a long flight.",
+          "es": "Finalmente llegaron al hotel después de un vuelo largo."
+        },
+        {
+          "word": "possibly",
+          "en": "We could possibly meet next week if you are free.",
+          "es": "Eventualmente (posiblemente) podríamos vernos la semana que viene si estás libre."
+        },
+        {
+          "word": "occasionally",
+          "en": "We occasionally meet for coffee on weekends.",
+          "es": "Eventualmente (de vez en cuando) nos reunimos para tomar café los fines de semana."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I will eventually go to the gym, but I am not sure yet.",
+          "right": "I might possibly go to the gym, but I am not sure yet.",
+          "why": "El uso de eventually implica que irás al gimnasio con seguridad, lo cual contradice la duda expresada en la segunda parte de la oración."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The project was difficult, but we _____ finished it after three months of hard work. (eventually/possibly)",
+          "back": "The project was difficult, but we eventually finished it after three months of hard work."
+        },
+        {
+          "front": "We don't meet every week, but we _____ have lunch together. (eventually/occasionally)",
+          "back": "We don't meet every week, but we occasionally have lunch together."
+        },
+        {
+          "front": "If you don't charge your phone, it will _____ turn off. (eventually/occasionally)",
+          "back": "If you don't charge your phone, it will eventually turn off."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Eventually means something happens after a long time, while eventualmente means something happens occasionally or by chance.",
+      "explanation_md": "The word **eventually** is a classic false friend for Spanish speakers. In English, it means 'in the end' or 'after a long period of time,' often implying a result that took effort or patience. It is used to describe the final outcome of a process. In contrast, the Spanish word *eventualmente* means 'occasionally' or 'possibly.' If you want to express that something happens from time to time in English, you should use words like 'occasionally,' 'sometimes,' or 'possibly.' Spanish speakers often confuse these because the words look identical, but they describe completely different concepts: one refers to a final result, while the other refers to frequency or probability.",
+      "examples": [
+        {
+          "word": "eventually",
+          "en": "If you keep practicing, you will eventually speak English fluently.",
+          "es": "Si sigues practicando, con el tiempo hablarás inglés con fluidez."
+        },
+        {
+          "word": "eventually",
+          "en": "We waited for hours, but eventually the train arrived.",
+          "es": "Esperamos durante horas, pero finalmente llegó el tren."
+        },
+        {
+          "word": "occasionally",
+          "en": "I occasionally go to the gym on weekends.",
+          "es": "Eventualmente voy al gimnasio los fines de semana."
+        },
+        {
+          "word": "occasionally",
+          "en": "She occasionally visits her family in Spain.",
+          "es": "Ella eventualmente visita a su familia en España."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I eventually go to the cinema on Fridays.",
+          "right": "I occasionally go to the cinema on Fridays.",
+          "why": "Eventually refers to a final result after a long time, not a recurring habit."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The project was difficult, but _____ we finished it. (eventually/occasionally)",
+          "back": "The project was difficult, but eventually we finished it."
+        },
+        {
+          "front": "I _____ eat chocolate, but only when I am very stressed. (eventually/occasionally)",
+          "back": "I occasionally eat chocolate, but only when I am very stressed."
+        },
+        {
+          "front": "He studied hard for years and _____ passed his medical exams. (eventually/occasionally)",
+          "back": "He studied hard for years and eventually passed his medical exams."
+        }
+      ]
+    }
+  }
+}

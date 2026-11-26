@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "second-conditional",
+  "level": "B1",
+  "title": "The second conditional",
+  "categories": [
+    "verb_tense"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "'If I _____ (be) you' cards (was also used informally) -> es 'If I knew the answer, I would tell you', en 'If I spoke French, I would move to Paris'; en cards: removed duplicated inline hints. en mistake 'If I was you' (the page itself says was is common in speech) -> 'If I will see him, I would tell him -> If I saw him'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "El segundo condicional se utiliza para hablar de situaciones hipotéticas o imaginarias en el presente o futuro.",
+      "explanation_md": "El segundo condicional se usa para situaciones que son poco probables o irreales. A diferencia del primer condicional, aquí imaginamos escenarios que no están ocurriendo ahora. La estructura es: **If + sujeto + pasado simple, sujeto + would + verbo en infinitivo**.\n\n| Parte de la oración | Estructura |\n| :--- | :--- |\n| Condición (If clause) | If + pasado simple |\n| Resultado (Main clause) | would + verbo base |\n\nUn error común es intentar traducir literalmente el tiempo verbal. En español usamos el subjuntivo (si tuviera...), pero en inglés, aunque la idea es hipotética, usamos la forma del pasado simple en la parte del *if*. Recuerda que *would* es invariable para todas las personas. Además, en contextos formales, es muy común usar *were* en lugar de *was* para todas las personas (incluyendo I, he, she, it) al hablar de situaciones imaginarias: *If I were you, I would study more*.",
+      "examples": [
+        {
+          "en": "If I won the lottery, I would travel around the world.",
+          "es": "Si ganara la lotería, viajaría por todo el mundo."
+        },
+        {
+          "en": "If she had more time, she would learn to play the guitar.",
+          "es": "Si ella tuviera más tiempo, aprendería a tocar la guitarra."
+        },
+        {
+          "en": "They would be happier if they lived in the countryside.",
+          "es": "Ellos serían más felices si vivieran en el campo."
+        },
+        {
+          "en": "If I were you, I would accept the job offer.",
+          "es": "Si yo fuera tú, aceptaría la oferta de trabajo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would win, I would be happy.",
+          "right": "If I won, I would be happy.",
+          "why": "No se debe usar would en la parte de la oración que contiene el if."
+        },
+        {
+          "wrong": "If I have money, I would buy a car.",
+          "right": "If I had money, I would buy a car.",
+          "why": "Debes usar el pasado simple (had) en la condición para indicar que es una situación hipotética."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If I _____ (know) the answer, I would tell you.",
+          "back": "If I knew the answer, I would tell you."
+        },
+        {
+          "front": "She would be very surprised if she _____ (see) him here.",
+          "back": "She would be very surprised if she saw him here."
+        },
+        {
+          "front": "If we _____ (have) a boat, we would sail every weekend.",
+          "back": "If we had a boat, we would sail every weekend."
+        }
+      ]
+    },
+    "en": {
+      "summary": "The second conditional is used to talk about imaginary or unlikely situations in the present or future.",
+      "explanation_md": "Use the second conditional to describe hypothetical situations that are not real or are very unlikely to happen. We imagine a different present or future. The structure is: **If + past simple, would + base verb.**\n\n| Part | Structure |\n| :--- | :--- |\n| If clause | If + subject + past simple |\n| Main clause | subject + would + verb |\n\nFor example: *If I won the lottery, I would travel the world.* Note that the 'if' clause uses the past simple, but the meaning is not about the past. Spanish speakers often try to use the conditional in the 'if' clause (like *si tendría*), but in English, you must use the past simple (*if I had*). Also, remember that for the verb 'to be', we often use 'were' for all subjects (I, he, she, it) in formal English, although 'was' is common in spoken English. Use this structure to dream, give advice, or talk about impossible scenarios.",
+      "examples": [
+        {
+          "en": "If I had more time, I would learn to play the guitar.",
+          "es": "Si tuviera más tiempo, aprendería a tocar la guitarra."
+        },
+        {
+          "en": "If she lived in London, she would speak better English.",
+          "es": "Si ella viviera en Londres, hablaría mejor inglés."
+        },
+        {
+          "en": "What would you do if you saw a ghost?",
+          "es": "¿Qué harías si vieras un fantasma?"
+        },
+        {
+          "en": "If I were you, I would accept the job offer.",
+          "es": "Si yo fuera tú, aceptaría la oferta de trabajo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I would have money, I would buy a car.",
+          "right": "If I had money, I would buy a car.",
+          "why": "You cannot use 'would' in the 'if' clause; use the past simple instead."
+        },
+        {
+          "wrong": "If I will see him, I would tell him.",
+          "right": "If I saw him, I would tell him.",
+          "why": "The if clause of the second conditional uses the past simple, not will."
+        }
+      ],
+      "practice": [
+        {
+          "front": "If I _____ French, I would move to Paris. (speak)",
+          "back": "If I spoke French, I would move to Paris."
+        },
+        {
+          "front": "She would be happy if she _____ the competition. (win)",
+          "back": "She would be happy if she won the competition."
+        },
+        {
+          "front": "If they _____ a car, they would drive to the beach. (have)",
+          "back": "If they had a car, they would drive to the beach."
+        }
+      ]
+    }
+  }
+}

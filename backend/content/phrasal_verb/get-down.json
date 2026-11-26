@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-down",
+  "level": "B2",
+  "title": "get down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "bajar",
+      "desanimar",
+      "agacharse"
+    ],
+    "meanings": [
+      {
+        "definition": "To move your body to a lower position.",
+        "spanish": "bajar",
+        "pattern": "get down",
+        "separable": false,
+        "example": "Get down behind the wall so they do not see you.",
+        "example_es": "Agáchate detrás del muro para que no te vean."
+      },
+      {
+        "definition": "To make someone feel sad or depressed.",
+        "spanish": "desanimar",
+        "pattern": "get sb down",
+        "separable": true,
+        "example": "This rainy weather is really getting me down.",
+        "example_es": "Este clima lluvioso realmente me está desanimando."
+      }
+    ],
+    "formal": "descend, depress",
+    "note_es": "No confundas 'get down' con 'get off', que se usa para bajar de un vehículo."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hang-up",
+  "level": "B1",
+  "title": "hang up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "colgar (el teléfono)"
+    ],
+    "meanings": [
+      {
+        "definition": "To end a phone conversation.",
+        "spanish": "colgar el teléfono",
+        "pattern": "hang up",
+        "separable": false,
+        "example": "Please do not hang up while I check the information.",
+        "example_es": "Por favor, no cuelgues mientras compruebo la información."
+      },
+      {
+        "definition": "To place a piece of clothing on a hook or hanger.",
+        "spanish": "colgar (ropa)",
+        "pattern": "hang sth up",
+        "separable": true,
+        "example": "Can you hang up your coat in the closet?",
+        "example_es": "¿Puedes colgar tu abrigo en el armario?"
+      }
+    ],
+    "formal": "terminate a call",
+    "note_es": "No confundas 'hang up' con 'hang out', que significa pasar el rato."
+  }
+}

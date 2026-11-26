@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "come-round",
+  "level": "B2",
+  "title": "come round",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es wrongly told learners not to confuse come round with come around (same verb, BrE/AmE); rewritten"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "venir de visita",
+      "recuperar el conocimiento",
+      "cambiar de opinión"
+    ],
+    "meanings": [
+      {
+        "definition": "To visit someone at their home.",
+        "spanish": "venir de visita",
+        "pattern": "come round",
+        "separable": false,
+        "example": "Why don't you come round for dinner tonight?",
+        "example_es": "¿Por qué no vienes a cenar a casa esta noche?"
+      },
+      {
+        "definition": "To become conscious again after fainting or being unconscious.",
+        "spanish": "recuperar el conocimiento",
+        "pattern": "come round",
+        "separable": false,
+        "example": "He finally came round after the doctor gave him some water.",
+        "example_es": "Finalmente recuperó el conocimiento después de que el médico le diera agua."
+      },
+      {
+        "definition": "To change your opinion or decision, often influenced by someone else.",
+        "spanish": "cambiar de opinión",
+        "pattern": "come round to sth",
+        "separable": false,
+        "example": "She eventually came round to my way of thinking.",
+        "example_es": "Finalmente cambió de opinión y aceptó mi punto de vista."
+      }
+    ],
+    "formal": "visit, regain consciousness, be persuaded",
+    "note_es": "\"Come round\" es la forma británica; en inglés americano se dice \"come around\"."
+  }
+}

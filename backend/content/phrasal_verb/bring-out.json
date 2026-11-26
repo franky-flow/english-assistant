@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "bring-out",
+  "level": "B2",
+  "title": "bring out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "sacar",
+      "lanzar",
+      "resaltar"
+    ],
+    "meanings": [
+      {
+        "definition": "To produce or publish a new product for the public.",
+        "spanish": "lanzar al mercado",
+        "pattern": "bring sth out",
+        "separable": true,
+        "example": "The company is bringing out a new smartphone next month.",
+        "example_es": "La empresa lanzará un nuevo teléfono inteligente el próximo mes."
+      },
+      {
+        "definition": "To make a particular quality or detail more noticeable.",
+        "spanish": "resaltar",
+        "pattern": "bring sth out",
+        "separable": true,
+        "example": "This dress really brings out the color of your eyes.",
+        "example_es": "Este vestido realmente resalta el color de tus ojos."
+      }
+    ],
+    "formal": "release",
+    "note_es": "No confundas 'bring out' con 'take out'; 'bring out' se usa para productos o cualidades, mientras que 'take out' es para sacar algo de un lugar."
+  }
+}

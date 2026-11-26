@@ -1,0 +1,40 @@
+{
+  "kind": "phrasal_verb",
+  "key": "try-on",
+  "level": "A2",
+  "title": "try on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "formal 'test' -> null (not an equivalent of try on clothes)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "probarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To put on clothes to see if they fit or look good.",
+        "spanish": "probarse (ropa)",
+        "pattern": "try sth on",
+        "separable": true,
+        "example": "I want to try on this blue shirt.",
+        "example_es": "Quiero probarme esta camisa azul."
+      }
+    ],
+    "formal": null,
+    "note_es": "Recuerda que el objeto (la prenda) puede ir en medio: 'try the shirt on' o al final: 'try on the shirt'."
+  }
+}

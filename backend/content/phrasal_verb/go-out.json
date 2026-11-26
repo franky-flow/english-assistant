@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-out",
+  "level": "A2",
+  "title": "go out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "salir",
+      "apagarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To leave your house to go to a social event or restaurant.",
+        "spanish": "salir",
+        "pattern": "go out",
+        "separable": false,
+        "example": "We are going out for dinner tonight.",
+        "example_es": "Vamos a salir a cenar esta noche."
+      },
+      {
+        "definition": "When a light or fire stops burning.",
+        "spanish": "apagarse",
+        "pattern": "go out",
+        "separable": false,
+        "example": "The candles went out when the wind blew.",
+        "example_es": "Las velas se apagaron cuando sopló el viento."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'go out' con 'leave'. 'Go out' implica salir por ocio o diversión."
+  }
+}

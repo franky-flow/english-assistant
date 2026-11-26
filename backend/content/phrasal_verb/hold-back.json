@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hold-back",
+  "level": "B2",
+  "title": "hold back",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "contener",
+      "reprimir",
+      "frenar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop yourself from showing or expressing your emotions.",
+        "spanish": "contenerse, reprimir",
+        "pattern": "hold sth back",
+        "separable": true,
+        "example": "He held back his tears during the funeral.",
+        "example_es": "Él contuvo sus lágrimas durante el funeral."
+      },
+      {
+        "definition": "To prevent someone or something from making progress.",
+        "spanish": "frenar, impedir el progreso",
+        "pattern": "hold sb/sth back",
+        "separable": true,
+        "example": "Lack of education is holding her back.",
+        "example_es": "La falta de educación la está frenando."
+      }
+    ],
+    "formal": "restrain",
+    "note_es": "No confundas 'hold back' con 'hold on', que significa esperar."
+  }
+}

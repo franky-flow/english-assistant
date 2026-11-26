@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "grow-out-of",
+  "level": "B2",
+  "title": "grow out of",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dejar de hacer algo por la edad",
+      "quedar pequeño"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop doing something as you become older and more mature.",
+        "spanish": "dejar de hacer algo por madurez",
+        "pattern": "grow out of sth",
+        "separable": false,
+        "example": "He used to bite his nails, but he grew out of it.",
+        "example_es": "Solía morderse las uñas, pero dejó de hacerlo al crecer."
+      },
+      {
+        "definition": "To become too big to wear a piece of clothing.",
+        "spanish": "quedar pequeña (una prenda)",
+        "pattern": "grow out of sth",
+        "separable": false,
+        "example": "The child grew out of his shoes in just three months.",
+        "example_es": "Al niño le quedaron pequeños los zapatos en solo tres meses."
+      }
+    ],
+    "formal": null,
+    "note_es": "No confundas 'grow out of' con 'grow up'. 'Grow out of' implica dejar algo atrás, mientras que 'grow up' significa crecer o madurar."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "cut-off",
+  "level": "B2",
+  "title": "cut off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Meaning 3 example_es 'aisló al pequeño pueblo' -> 'dejó aislado el pequeño pueblo'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "interrumpir",
+      "cortar",
+      "aislar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop someone from speaking or doing something.",
+        "spanish": "interrumpir",
+        "pattern": "cut sb off",
+        "separable": true,
+        "example": "He cut me off in the middle of my sentence.",
+        "example_es": "Me interrumpió en mitad de mi frase."
+      },
+      {
+        "definition": "To stop the supply of something like electricity or water.",
+        "spanish": "cortar",
+        "pattern": "cut sth off",
+        "separable": true,
+        "example": "They cut off our electricity because we forgot to pay.",
+        "example_es": "Nos cortaron la luz porque olvidamos pagar."
+      },
+      {
+        "definition": "To prevent someone from leaving or reaching a place.",
+        "spanish": "aislar",
+        "pattern": "cut sb/sth off",
+        "separable": true,
+        "example": "The heavy snow cut off the small village.",
+        "example_es": "La fuerte nevada dejó aislado el pequeño pueblo."
+      }
+    ],
+    "formal": "interrupt",
+    "note_es": "No confundas 'cut off' con 'cut out'; 'cut off' implica una interrupción externa o un bloqueo."
+  }
+}

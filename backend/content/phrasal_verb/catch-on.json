@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "catch-on",
+  "level": "B2",
+  "title": "catch on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "ponerse de moda",
+      "entender",
+      "pillar"
+    ],
+    "meanings": [
+      {
+        "definition": "To become popular or fashionable.",
+        "spanish": "ponerse de moda",
+        "pattern": "catch on",
+        "separable": false,
+        "example": "The new dance craze is really starting to catch on.",
+        "example_es": "La nueva moda de baile está empezando a popularizarse."
+      },
+      {
+        "definition": "To understand something that was not clear at first.",
+        "spanish": "entender",
+        "pattern": "catch on (to sth)",
+        "separable": false,
+        "example": "He was slow to catch on to the joke.",
+        "example_es": "Le costó entender el chiste."
+      }
+    ],
+    "formal": "become popular",
+    "note_es": "No confundir con 'catch up', que significa ponerse al día."
+  }
+}

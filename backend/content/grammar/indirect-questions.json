@@ -1,0 +1,121 @@
+{
+  "kind": "grammar",
+  "key": "indirect-questions",
+  "level": "B1",
+  "title": "Indirect questions: \"Can you tell me where it is?\"",
+  "categories": [
+    "word_order"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 2 (will rain / is going to rain) -> hint '(it / will / rain)'; es card 3 and en card 2 (closes / will close) -> hint adds 'present simple'; en card 3 'how ___ to the park' (how to get / how I get) and off-topic -> 'Can you tell me how much ___? (this jacket/cost)'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Las preguntas indirectas se utilizan para sonar más educados o formales al pedir información.",
+      "explanation_md": "Usamos preguntas indirectas cuando queremos ser más corteses. En lugar de preguntar directamente *Where is the station?*, añadimos una frase introductoria como *Could you tell me...* o *Do you know...*. \n\nLa regla de oro es el orden de las palabras: en la pregunta indirecta, el sujeto va antes del verbo, igual que en una oración afirmativa. No usamos el auxiliar *do/does* en la parte de la pregunta que sigue a la frase introductoria.\n\n| Pregunta directa | Pregunta indirecta |\n| :--- | :--- |\n| Where is the bank? | Could you tell me where the bank is? |\n| What time does it start? | Do you know what time it starts? |\n\nUn error común es mantener el orden de pregunta (verbo antes del sujeto) después de la frase introductoria. Recuerda: una vez que dices *Could you tell me...*, el resto de la frase debe seguir el orden de una oración normal. Si la pregunta original no tiene una partícula interrogativa (como *where* o *what*), usamos *if* o *whether* para conectar las frases.",
+      "examples": [
+        {
+          "en": "Could you tell me where the nearest pharmacy is?",
+          "es": "¿Podrías decirme dónde está la farmacia más cercana?"
+        },
+        {
+          "en": "Do you know what time the movie starts?",
+          "es": "¿Sabes a qué hora empieza la película?"
+        },
+        {
+          "en": "I was wondering if you could help me.",
+          "es": "Me preguntaba si podrías ayudarme."
+        },
+        {
+          "en": "Can you tell me how much this costs?",
+          "es": "¿Puedes decirme cuánto cuesta esto?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Could you tell me where is the station?",
+          "right": "Could you tell me where the station is?",
+          "why": "En preguntas indirectas, el sujeto (the station) debe ir antes del verbo (is)."
+        },
+        {
+          "wrong": "Do you know what time does the bus arrive?",
+          "right": "Do you know what time the bus arrives?",
+          "why": "No se debe usar el auxiliar 'does' en la parte indirecta de la pregunta."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Could you tell me where _____? (the library / be)",
+          "back": "Could you tell me where the library is?"
+        },
+        {
+          "front": "Do you know if _____ tomorrow? (it / will / rain)",
+          "back": "Do you know if it will rain tomorrow?"
+        },
+        {
+          "front": "I wonder what time _____. (the shop / close, present simple)",
+          "back": "I wonder what time the shop closes."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Indirect questions are a polite way to ask for information by embedding a question inside a statement.",
+      "explanation_md": "We use indirect questions to sound more polite or formal when asking for information. Instead of starting directly with a question word, we begin with phrases like *Could you tell me...* or *Do you know...*. \n\nWhen you form an indirect question, the word order changes. You must use the **subject + verb** order, just like in a normal sentence, rather than the inverted order used in direct questions. \n\n| Direct Question | Indirect Question |\n| :--- | :--- |\n| Where is the bank? | Could you tell me where the bank is? |\n| What time does it start? | Do you know what time it starts? |\n\nSpanish speakers often make mistakes by keeping the question word order (verb before subject) after the introductory phrase. Remember: once you add *Could you tell me*, the rest of the sentence is no longer a direct question, so the verb must come after the subject. Also, do not use the auxiliary verb *do/does* in the second part of the sentence.",
+      "examples": [
+        {
+          "en": "Could you tell me where the station is?",
+          "es": "¿Podrías decirme dónde está la estación?"
+        },
+        {
+          "en": "Do you know what time the movie starts?",
+          "es": "¿Sabes a qué hora empieza la película?"
+        },
+        {
+          "en": "I was wondering if you could help me.",
+          "es": "Me preguntaba si podrías ayudarme."
+        },
+        {
+          "en": "Can you tell me how much this costs?",
+          "es": "¿Puedes decirme cuánto cuesta esto?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Could you tell me where is the bank?",
+          "right": "Could you tell me where the bank is?",
+          "why": "In indirect questions, the subject must come before the verb."
+        },
+        {
+          "wrong": "Do you know what time does the train leave?",
+          "right": "Do you know what time the train leaves?",
+          "why": "You should not use the auxiliary verb 'does' in the embedded question."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Could you tell me where _____? (the bathroom/be)",
+          "back": "Could you tell me where the bathroom is?"
+        },
+        {
+          "front": "Do you know what time _____? (the shop/close, present simple)",
+          "back": "Do you know what time the shop closes?"
+        },
+        {
+          "front": "Can you tell me how much _____? (this jacket/cost)",
+          "back": "Can you tell me how much this jacket costs?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "kind": "confusable",
+  "key": "win-earn-gain",
+  "level": "B1",
+  "title": "win / earn / gain",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "win",
+    "earn",
+    "gain"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Cards 'win/earn the gold medal' (earn a medal also correct) -> ES 'win the final match', EN 'win the race by two seconds'; EN card 2 'earn a higher salary' via overtime -> 'earn more money'; ES gain 'algo positivo' -> 'algo' (weight); ES translation 'Ganarás mucho conocimiento' -> 'Adquirirás muchos conocimientos'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal radica en si obtienes algo por suerte o competición (win), por tu trabajo (earn) o como un beneficio gradual (gain).",
+      "explanation_md": "Para los hispanohablantes, es fácil confundir estos verbos porque en español solemos usar 'ganar' para todo. Sin embargo, en inglés tienen usos distintos:\n\n- **Win**: Se usa para competiciones, juegos, loterías o premios donde hay un ganador y un perdedor. *I want to win the game.*\n- **Earn**: Se refiere a obtener dinero o respeto a través de tu esfuerzo, trabajo o tiempo dedicado. *She earns a good salary.*\n- **Gain**: Se usa para obtener algo de forma gradual, como experiencia, peso, velocidad o conocimiento. *I hope to gain more experience in this job.*\n\nRecuerda: si hay un trofeo o una medalla, usa 'win'. Si hay un sueldo, usa 'earn'. Si es un proceso de mejora o aumento, usa 'gain'.",
+      "examples": [
+        {
+          "word": "win",
+          "en": "Did your team win the match yesterday?",
+          "es": "¿Tu equipo ganó el partido ayer?"
+        },
+        {
+          "word": "win",
+          "en": "I hope to win the lottery one day.",
+          "es": "Espero ganar la lotería algún día."
+        },
+        {
+          "word": "earn",
+          "en": "He works hard to earn enough money for his family.",
+          "es": "Él trabaja duro para ganar suficiente dinero para su familia."
+        },
+        {
+          "word": "earn",
+          "en": "She earned the respect of her colleagues.",
+          "es": "Ella se ganó el respeto de sus colegas."
+        },
+        {
+          "word": "gain",
+          "en": "You will gain a lot of knowledge by reading.",
+          "es": "Adquirirás muchos conocimientos leyendo."
+        },
+        {
+          "word": "gain",
+          "en": "The car started to gain speed on the highway.",
+          "es": "El coche empezó a ganar velocidad en la autopista."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I win a good salary at my new job.",
+          "right": "I earn a good salary at my new job.",
+          "why": "El salario es una recompensa por tu trabajo, no un premio de una competición."
+        },
+        {
+          "wrong": "I need to earn weight for the winter.",
+          "right": "I need to gain weight for the winter.",
+          "why": "Gain se usa para cambios físicos graduales como el peso."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After training for months, she finally managed to _____ the final match. (win/earn)",
+          "back": "After training for months, she finally managed to win the final match."
+        },
+        {
+          "front": "He is looking for a job where he can _____ a higher salary than his current one. (win/earn)",
+          "back": "He is looking for a job where he can earn a higher salary than his current one."
+        },
+        {
+          "front": "If you study every day, you will _____ a better understanding of the subject. (win/gain)",
+          "back": "If you study every day, you will gain a better understanding of the subject."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Win refers to victory in a competition, earn refers to getting money or rewards through work, and gain refers to an increase in something abstract or physical.",
+      "explanation_md": "Spanish speakers often confuse these words because they can all translate to 'ganar'. Use **win** when you talk about competitions, games, or lotteries where you defeat others or get lucky. Use **earn** when you receive money or respect as a result of your hard work or effort. Finally, use **gain** when you talk about an increase in something, such as weight, knowledge, speed, or experience. While 'ganar' covers all these situations in Spanish, English requires you to choose the word based on whether you are competing, working for a salary, or simply increasing a quantity.",
+      "examples": [
+        {
+          "word": "win",
+          "en": "I hope our team will win the match today.",
+          "es": "Espero que nuestro equipo gane el partido hoy."
+        },
+        {
+          "word": "win",
+          "en": "She was so happy to win the lottery.",
+          "es": "Ella estaba muy feliz de ganar la lotería."
+        },
+        {
+          "word": "earn",
+          "en": "He works hard to earn a good salary.",
+          "es": "Él trabaja duro para ganar un buen salario."
+        },
+        {
+          "word": "earn",
+          "en": "You need to earn the trust of your colleagues.",
+          "es": "Necesitas ganar la confianza de tus colegas."
+        },
+        {
+          "word": "gain",
+          "en": "I want to gain more experience in this field.",
+          "es": "Quiero ganar más experiencia en este campo."
+        },
+        {
+          "word": "gain",
+          "en": "The car started to gain speed on the highway.",
+          "es": "El coche empezó a ganar velocidad en la autopista."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I need to win more money at my job.",
+          "right": "I need to earn more money at my job.",
+          "why": "You earn money through work, whereas you win money in games or gambling."
+        }
+      ],
+      "practice": [
+        {
+          "front": "After training for months, she managed to _____ the race by two seconds. (win/earn)",
+          "back": "After training for months, she managed to win the race by two seconds."
+        },
+        {
+          "front": "If you work overtime this month, you will _____ more money. (win/earn)",
+          "back": "If you work overtime this month, you will earn more money."
+        },
+        {
+          "front": "The hiker started to _____ altitude as he climbed the steep mountain. (win/gain)",
+          "back": "The hiker started to gain altitude as he climbed the steep mountain."
+        }
+      ]
+    }
+  }
+}

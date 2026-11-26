@@ -1,0 +1,58 @@
+{
+  "kind": "phrasal_verb",
+  "key": "blow-up",
+  "level": "B1",
+  "title": "blow up",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Rewrote note_es: was framed as 'no confundas blow up con inflate'; now says inflate is more formal"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "explotar",
+      "inflar",
+      "enfadarse"
+    ],
+    "meanings": [
+      {
+        "definition": "To destroy something or be destroyed by an explosion.",
+        "spanish": "explotar",
+        "pattern": "blow sth up",
+        "separable": true,
+        "example": "The terrorists tried to blow up the bridge.",
+        "example_es": "Los terroristas intentaron volar el puente."
+      },
+      {
+        "definition": "To fill something with air.",
+        "spanish": "inflar",
+        "pattern": "blow sth up",
+        "separable": true,
+        "example": "We need to blow up some balloons for the party.",
+        "example_es": "Necesitamos inflar algunos globos para la fiesta."
+      },
+      {
+        "definition": "To suddenly become very angry.",
+        "spanish": "enfadarse mucho",
+        "pattern": "blow up",
+        "separable": false,
+        "example": "My boss blew up when I told him about the mistake.",
+        "example_es": "Mi jefe se puso furioso cuando le conté sobre el error."
+      }
+    ],
+    "formal": "explode",
+    "note_es": "\"Inflate\" es más formal; para globos y neumáticos lo normal es decir \"blow up\"."
+  }
+}

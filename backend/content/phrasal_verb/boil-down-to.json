@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "boil-down-to",
+  "level": "C1",
+  "title": "boil down to",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "reducirse a",
+      "resumirse en"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a particular thing as the main or most important reason.",
+        "spanish": "reducirse a algo",
+        "pattern": "boil down to sth",
+        "separable": false,
+        "example": "The problem really boils down to a lack of communication.",
+        "example_es": "El problema realmente se reduce a una falta de comunicación."
+      }
+    ],
+    "formal": "amount to",
+    "note_es": "No se puede separar; el objeto siempre va después de la partícula 'to'."
+  }
+}

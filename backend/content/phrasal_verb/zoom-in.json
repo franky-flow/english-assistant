@@ -1,0 +1,42 @@
+{
+  "kind": "phrasal_verb",
+  "key": "zoom-in",
+  "level": "B1",
+  "title": "zoom in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "acercar",
+      "hacer zoom",
+      "ampliar"
+    ],
+    "meanings": [
+      {
+        "definition": "To make an image or part of an image appear larger.",
+        "spanish": "acercar la imagen",
+        "pattern": "zoom in on sth",
+        "separable": false,
+        "example": "You should zoom in on the photo to see the details.",
+        "example_es": "Deberías hacer zoom en la foto para ver los detalles."
+      }
+    ],
+    "formal": "magnify",
+    "note_es": "Recuerda que siempre requiere la preposición 'on' si mencionas el objeto que quieres ampliar."
+  }
+}

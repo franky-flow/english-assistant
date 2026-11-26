@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "rule-out",
+  "level": "B2",
+  "title": "rule out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 1 'ha descartado un crimen en la investigación' -> 'ha descartado que se trate de un crimen'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "descartar",
+      "excluir"
+    ],
+    "meanings": [
+      {
+        "definition": "To decide that something is not possible or suitable.",
+        "spanish": "descartar una posibilidad",
+        "pattern": "rule sth out",
+        "separable": true,
+        "example": "The police have ruled out foul play in the investigation.",
+        "example_es": "La policía ha descartado que se trate de un crimen."
+      },
+      {
+        "definition": "To prevent someone from doing something.",
+        "spanish": "impedir que alguien haga algo",
+        "pattern": "rule sb out",
+        "separable": true,
+        "example": "An injury ruled him out of the final match.",
+        "example_es": "Una lesión le impidió participar en el partido final."
+      }
+    ],
+    "formal": "exclude",
+    "note_es": "No confundas 'rule out' con 'rule over', que significa gobernar o dominar."
+  }
+}

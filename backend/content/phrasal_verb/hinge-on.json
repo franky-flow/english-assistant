@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "hinge-on",
+  "level": "C1",
+  "title": "hinge on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: 'don't confuse with depend on' contradicted formal field; now says it is a stronger 'depend on'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "depender de",
+      "estar supeditado a"
+    ],
+    "meanings": [
+      {
+        "definition": "To depend entirely on something or someone.",
+        "spanish": "depender totalmente de algo",
+        "pattern": "hinge on sth",
+        "separable": false,
+        "example": "The success of the project hinges on your cooperation.",
+        "example_es": "El éxito del proyecto depende de tu cooperación."
+      }
+    ],
+    "formal": "depend on",
+    "note_es": "Es más fuerte que 'depend on': indica que todo depende de un factor decisivo."
+  }
+}

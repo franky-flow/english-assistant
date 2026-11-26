@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "drop-off",
+  "level": "B1",
+  "title": "drop off",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "dejar",
+      "llevar",
+      "quedarse dormido"
+    ],
+    "meanings": [
+      {
+        "definition": "To take someone or something to a place and leave them there.",
+        "spanish": "dejar a alguien o algo en un lugar",
+        "pattern": "drop sb/sth off",
+        "separable": true,
+        "example": "I will drop you off at the station on my way to work.",
+        "example_es": "Te dejaré en la estación de camino al trabajo."
+      },
+      {
+        "definition": "To start to fall asleep.",
+        "spanish": "quedarse dormido",
+        "pattern": "drop off",
+        "separable": false,
+        "example": "I dropped off during the boring movie.",
+        "example_es": "Me quedé dormido durante la aburrida película."
+      }
+    ],
+    "formal": "deliver",
+    "note_es": "No confundas 'drop off' con 'leave'; 'drop off' implica que llevas a alguien o algo en un vehículo y lo dejas allí brevemente."
+  }
+}

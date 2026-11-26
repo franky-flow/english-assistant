@@ -1,0 +1,123 @@
+{
+  "kind": "confusable",
+  "key": "constipated-constipado",
+  "level": "B1",
+  "title": "constipated ≠ constipado",
+  "categories": [
+    "false_friend"
+  ],
+  "words": [
+    "constipated"
+  ],
+  "spanish": "constipado",
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: 'medicina para la gripe' -> 'el resfriado'; comma splice in es and en mistakes; en ex 1 'was constipated for three days' -> 'had been'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La palabra inglesa constipated se refiere a un problema digestivo, mientras que para un resfriado debes usar cold.",
+      "explanation_md": "El error más común es pensar que *constipated* significa estar resfriado, debido a la similitud con la palabra española *constipado*. Sin embargo, en inglés, *constipated* es un término médico que describe la dificultad para ir al baño (estreñimiento). Si tienes tos, estornudos o congestión nasal, la palabra correcta es *cold*. Por ejemplo, si dices *I am constipated* en una farmacia, el farmacéutico pensará que tienes un problema digestivo, no que necesitas medicina para el resfriado. Recuerda: *constipated* es para el estómago y *cold* es para los síntomas de un resfriado común.",
+      "examples": [
+        {
+          "word": "constipated",
+          "en": "He has been constipated for two days.",
+          "es": "Él ha estado estreñido por dos días."
+        },
+        {
+          "word": "constipated",
+          "en": "Eating more fiber helps if you are constipated.",
+          "es": "Comer más fibra ayuda si estás estreñido."
+        },
+        {
+          "word": "cold",
+          "en": "I cannot go to the party because I have a bad cold.",
+          "es": "No puedo ir a la fiesta porque tengo un resfriado fuerte."
+        },
+        {
+          "word": "cold",
+          "en": "She caught a cold after walking in the rain.",
+          "es": "Ella se resfrió después de caminar bajo la lluvia."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am very constipated. I have a runny nose and a cough.",
+          "right": "I have a bad cold. I have a runny nose and a cough.",
+          "why": "La palabra constipated se refiere exclusivamente a problemas intestinales, no a síntomas respiratorios."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have a terrible _____ and I cannot stop sneezing. (cold/constipated)",
+          "back": "I have a terrible cold and I cannot stop sneezing."
+        },
+        {
+          "front": "He needs to eat more fruit because he is _____. (cold/constipated)",
+          "back": "He needs to eat more fruit because he is constipated."
+        },
+        {
+          "front": "My nose is blocked and I have a fever; I think I caught a _____. (cold/constipated)",
+          "back": "My nose is blocked and I have a fever; I think I caught a cold."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Constipated refers to a medical digestive issue, while the Spanish word constipado refers to having a cold or respiratory illness.",
+      "explanation_md": "The word **constipated** is a classic false friend for Spanish speakers. In English, it is a medical term that describes a person who is unable to empty their bowels regularly. It has nothing to do with the nose or throat. If you have a runny nose, a cough, or a sore throat, you have a **cold**. Spanish speakers often confuse these because *constipado* in Spanish means having a cold. If you tell an English speaker you are constipated when you actually have a cold, they will be very confused because you are describing a digestive problem instead of a respiratory one. Always use cold for respiratory symptoms and save constipated strictly for digestive health discussions.",
+      "examples": [
+        {
+          "word": "constipated",
+          "en": "He felt very uncomfortable because he had been constipated for three days.",
+          "es": "Se sentía muy incómodo porque llevaba tres días estreñido."
+        },
+        {
+          "word": "constipated",
+          "en": "Eating more fiber can help if you are constipated.",
+          "es": "Comer más fibra puede ayudar si estás estreñido."
+        },
+        {
+          "word": "cold",
+          "en": "I cannot go to the party tonight because I have a bad cold.",
+          "es": "No puedo ir a la fiesta esta noche porque estoy muy constipado."
+        },
+        {
+          "word": "cold",
+          "en": "She stayed in bed all day to recover from her cold.",
+          "es": "Ella se quedó en cama todo el día para recuperarse de su resfriado."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am sorry I cannot come to work. I am constipated.",
+          "right": "I am sorry I cannot come to work. I have a cold.",
+          "why": "Using constipated implies a digestive issue, whereas having a cold is the correct way to describe respiratory symptoms."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I have been sneezing and coughing all morning, so I think I have a _____ (cold/constipated).",
+          "back": "I have been sneezing and coughing all morning, so I think I have a cold."
+        },
+        {
+          "front": "He ate too much cheese and now he is _____ (cold/constipated).",
+          "back": "He ate too much cheese and now he is constipated."
+        },
+        {
+          "front": "My nose is blocked and I have a fever; I definitely caught a _____ (cold/constipated).",
+          "back": "My nose is blocked and I have a fever; I definitely caught a cold."
+        }
+      ]
+    }
+  }
+}

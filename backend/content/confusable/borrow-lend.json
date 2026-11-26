@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "borrow-lend",
+  "level": "A2",
+  "title": "borrow / lend",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "borrow",
+    "lend"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es: explanation 'prestar para ambas' -> 'prestar / pedir prestado'; mistake 'why' rewritten (was confusing); card 2 'broke' -> 'has no money' (A2)."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia principal es la dirección del movimiento: borrow es recibir algo prestado y lend es dar algo prestado.",
+      "examples": [
+        {
+          "en": "Can I borrow your pen for a moment?",
+          "es": "¿Puedo tomar prestado tu bolígrafo un momento?",
+          "word": "borrow"
+        },
+        {
+          "en": "He had to borrow money from the bank.",
+          "es": "Él tuvo que pedir dinero prestado al banco.",
+          "word": "borrow"
+        },
+        {
+          "en": "Could you lend me your car tomorrow?",
+          "es": "¿Podrías prestarme tu coche mañana?",
+          "word": "lend"
+        },
+        {
+          "en": "I will lend you my book if you promise to return it.",
+          "es": "Te prestaré mi libro si prometes devolverlo.",
+          "word": "lend"
+        }
+      ],
+      "practice": [
+        {
+          "front": "I forgot my umbrella, so I need to _____ one from my friend. (borrow/lend)",
+          "back": "I forgot my umbrella, so I need to borrow one from my friend."
+        },
+        {
+          "front": "My brother has no money, so I decided to _____ him some until next week. (borrow/lend)",
+          "back": "My brother has no money, so I decided to lend him some until next week."
+        },
+        {
+          "front": "She never _____ her clothes to anyone because she is very careful with them. (borrows/lends)",
+          "back": "She never lends her clothes to anyone because she is very careful with them."
+        }
+      ],
+      "explanation_md": "Para los hispanohablantes, es fácil confundir estos verbos porque en español ambas acciones se expresan con \"prestar\" (prestar / pedir prestado). Sin embargo, en inglés son opuestos. Usamos **borrow** cuando tú recibes algo de otra persona temporalmente; es decir, tú \"tomas prestado\". Por otro lado, usamos **lend** cuando tú entregas algo tuyo a otra persona para que lo use por un tiempo; es decir, tú \"das prestado\". Recuerda: si el objeto viene hacia ti, usa *borrow*. Si el objeto sale de tus manos hacia alguien más, usa *lend*.",
+      "common_mistakes": [
+        {
+          "why": "Borrow es recibir algo prestado; cuando pides a alguien que te dé algo prestado, usa lend.",
+          "right": "Can you lend me five dollars?",
+          "wrong": "Can you borrow me five dollars?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Borrow means to take something temporarily, while lend means to give something temporarily.",
+      "examples": [
+        {
+          "en": "Can I borrow your pen for a minute?",
+          "es": "¿Puedo tomar prestado tu bolígrafo por un minuto?",
+          "word": "borrow"
+        },
+        {
+          "en": "He likes to borrow books from the library.",
+          "es": "A él le gusta pedir prestados libros de la biblioteca.",
+          "word": "borrow"
+        },
+        {
+          "en": "Could you lend me five dollars until tomorrow?",
+          "es": "¿Podrías prestarme cinco dólares hasta mañana?",
+          "word": "lend"
+        },
+        {
+          "en": "My friend will lend me his car for the weekend.",
+          "es": "Mi amigo me prestará su coche para el fin de semana.",
+          "word": "lend"
+        }
+      ],
+      "practice": [
+        {
+          "front": "I forgot my money, so I need to _____ some from you. (borrow/lend)",
+          "back": "I forgot my money, so I need to borrow some from you."
+        },
+        {
+          "front": "My brother is very kind; he will _____ me his laptop for my exam. (borrow/lend)",
+          "back": "My brother is very kind; he will lend me his laptop for my exam."
+        },
+        {
+          "front": "She doesn't have a coat, so she wants to _____ one from her sister. (borrow/lend)",
+          "back": "She doesn't have a coat, so she wants to borrow one from her sister."
+        }
+      ],
+      "explanation_md": "The difference between **borrow** and **lend** is about the direction of the object. You **borrow** something when you receive it from someone else with the promise to return it. You **lend** something when you give it to someone else for a short time. Spanish speakers often confuse these because the verb *prestar* can mean both actions depending on the context. Remember: if you are the one getting the item, use *borrow*. If you are the one giving the item, use *lend*.",
+      "common_mistakes": [
+        {
+          "why": "You cannot borrow something to someone else; you lend it.",
+          "right": "Can you lend me your umbrella?",
+          "wrong": "Can you borrow me your umbrella?"
+        },
+        {
+          "why": "You borrow from someone, you do not lend from them.",
+          "right": "I need to borrow a pencil from my classmate.",
+          "wrong": "I need to lend a pencil from my classmate."
+        }
+      ]
+    }
+  }
+}

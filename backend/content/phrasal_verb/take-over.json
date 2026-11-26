@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "take-over",
+  "level": "B1",
+  "title": "take over",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "meaning 1: pattern 'take over sth' -> 'take sth over', separable false -> true (take it over)"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "hacerse cargo de",
+      "tomar el control de",
+      "asumir"
+    ],
+    "meanings": [
+      {
+        "definition": "To take control of something or a situation.",
+        "spanish": "hacerse cargo de",
+        "pattern": "take sth over",
+        "separable": true,
+        "example": "She will take over the company next month.",
+        "example_es": "Ella se hará cargo de la empresa el próximo mes."
+      },
+      {
+        "definition": "To replace someone in a job or position.",
+        "spanish": "reemplazar a alguien",
+        "pattern": "take over from sb",
+        "separable": false,
+        "example": "He is taking over from the manager who retired.",
+        "example_es": "Él va a reemplazar al gerente que se jubiló."
+      }
+    ],
+    "formal": "assume control",
+    "note_es": "No confundas 'take over' con 'take on'; 'take over' implica asumir el control total de algo que ya existía."
+  }
+}

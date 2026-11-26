@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "rein-in",
+  "level": "C1",
+  "title": "rein in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 2: dropped redundant 'Ella'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "controlar",
+      "frenar",
+      "refrenar"
+    ],
+    "meanings": [
+      {
+        "definition": "To limit or control something to prevent it from becoming excessive.",
+        "spanish": "controlar o limitar algo",
+        "pattern": "rein sth in",
+        "separable": true,
+        "example": "The government needs to rein in public spending immediately.",
+        "example_es": "El gobierno necesita controlar el gasto público inmediatamente."
+      },
+      {
+        "definition": "To slow down or stop a horse by pulling on its reins.",
+        "spanish": "frenar un caballo",
+        "pattern": "rein sth in",
+        "separable": true,
+        "example": "She reined in her horse as they approached the steep cliff.",
+        "example_es": "Frenó a su caballo al acercarse al acantilado."
+      }
+    ],
+    "formal": "restrain",
+    "note_es": "A menudo se confunde con 'rain' (lluvia) o 'reign' (reinar); recuerda que proviene de las riendas del caballo."
+  }
+}

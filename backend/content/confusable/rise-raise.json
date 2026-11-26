@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "rise-raise",
+  "level": "B2",
+  "title": "rise / raise",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "rise",
+    "raise"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "ES mistake 2 'raise the dough' (unnatural; dough rises) -> 'The government wants to rise/raise taxes again'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "La diferencia clave es que rise es un verbo intransitivo que no requiere objeto, mientras que raise es transitivo y necesita un objeto directo.",
+      "explanation_md": "La confusión entre *rise* y *raise* ocurre porque en español ambos pueden traducirse como 'subir' o 'elevar'. La regla de oro es gramatical: *rise* es intransitivo, lo que significa que el sujeto realiza la acción por sí mismo sin afectar a nada más (ej. el sol, los precios, una persona levantándose). Por el contrario, *raise* es transitivo y siempre requiere un objeto directo, ya que alguien o algo debe estar ejerciendo fuerza sobre otro elemento para moverlo hacia arriba (ej. levantar la mano, aumentar un salario, criar a un niño). Si puedes preguntar '¿qué?' después del verbo, necesitas *raise*.",
+      "examples": [
+        {
+          "word": "rise",
+          "en": "The sun will rise at 6:00 AM tomorrow.",
+          "es": "El sol saldrá a las 6:00 AM mañana."
+        },
+        {
+          "word": "rise",
+          "en": "Prices tend to rise during the holiday season.",
+          "es": "Los precios tienden a subir durante la temporada festiva."
+        },
+        {
+          "word": "raise",
+          "en": "Please raise your hand if you have a question.",
+          "es": "Por favor, levante su mano si tiene una pregunta."
+        },
+        {
+          "word": "raise",
+          "en": "The company decided to raise our salaries this year.",
+          "es": "La empresa decidió aumentar nuestros salarios este año."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He raised from his chair to greet me.",
+          "right": "He rose from his chair to greet me.",
+          "why": "Como no hay un objeto directo después del verbo, se debe usar el verbo intransitivo rise en pasado."
+        },
+        {
+          "wrong": "The government wants to rise taxes again.",
+          "right": "The government wants to raise taxes again.",
+          "why": "El gobierno actúa sobre los impuestos (objeto directo), por lo que se requiere el verbo transitivo raise."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The water level began to _____ as the heavy rain continued. (rise/raise)",
+          "back": "The water level began to rise as the heavy rain continued."
+        },
+        {
+          "front": "You should _____ your voice so everyone in the back can hear you. (rise/raise)",
+          "back": "You should raise your voice so everyone in the back can hear you."
+        },
+        {
+          "front": "The smoke started to _____ slowly from the chimney into the cold air. (rise/raise)",
+          "back": "The smoke started to rise slowly from the chimney into the cold air."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Rise is an intransitive verb meaning to go up by itself, while raise is a transitive verb that requires an object to be lifted by someone.",
+      "explanation_md": "The confusion between **rise** and **raise** often stems from the Spanish verb *subir*, which can be used in both contexts. In English, you must distinguish between the two based on whether an object is involved. **Rise** is intransitive, meaning it does not take a direct object; the subject moves itself (e.g., *The sun rises*). **Raise** is transitive, meaning it requires a direct object; someone or something must perform the action on another thing (e.g., *She raises her hand*). Think of *raise* as needing a 'receiver' for the action. If you can ask 'what is being moved?', you need *raise*. If the subject is simply moving upward on its own, use *rise*.",
+      "examples": [
+        {
+          "word": "rise",
+          "en": "The bread will rise if you leave it in a warm place.",
+          "es": "El pan subirá si lo dejas en un lugar cálido."
+        },
+        {
+          "word": "rise",
+          "en": "Prices tend to rise during the holiday season.",
+          "es": "Los precios tienden a subir durante la temporada navideña."
+        },
+        {
+          "word": "raise",
+          "en": "Please raise your hand if you have a question.",
+          "es": "Por favor, levanta la mano si tienes una pregunta."
+        },
+        {
+          "word": "raise",
+          "en": "The company decided to raise the salaries of all employees.",
+          "es": "La empresa decidió subir los salarios de todos los empleados."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He rose his voice during the argument.",
+          "right": "He raised his voice during the argument.",
+          "why": "Because the voice is a direct object being moved by the subject, you must use the transitive verb raise."
+        },
+        {
+          "wrong": "The sun is raising early today.",
+          "right": "The sun is rising early today.",
+          "why": "The sun moves itself, so it cannot be a direct object; therefore, the intransitive verb rise is required."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The balloon started to _____ because the air inside was hot. (rise/raise)",
+          "back": "The balloon started to rise because the air inside was hot."
+        },
+        {
+          "front": "The teacher asked the students to _____ their notebooks to show their work. (rise/raise)",
+          "back": "The teacher asked the students to raise their notebooks to show their work."
+        },
+        {
+          "front": "Interest rates will likely _____ next month, but the bank has not confirmed it yet. (rise/raise)",
+          "back": "Interest rates will likely rise next month, but the bank has not confirmed it yet."
+        }
+      ]
+    }
+  }
+}

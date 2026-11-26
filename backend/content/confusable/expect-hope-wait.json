@@ -1,0 +1,149 @@
+{
+  "kind": "confusable",
+  "key": "expect-hope-wait",
+  "level": "B1",
+  "title": "expect / hope / wait",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "expect",
+    "hope",
+    "wait"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Translations 'He estado esperando durante una hora' -> 'Llevo una hora esperando' (es+en); en mistake 2 removed ('I hope the bus comes soon' is correct English); en mistake 1 why reworded."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Expect se usa para algo probable, hope para un deseo positivo y wait para el paso del tiempo.",
+      "explanation_md": "Estos tres verbos suelen confundirse porque en español a veces usamos 'esperar' para los tres conceptos. **Expect** se refiere a algo que creemos que va a ocurrir porque hay razones lógicas o pruebas (*I expect it to rain because the sky is grey*). **Hope** expresa un deseo sobre algo que queremos que pase, aunque no estemos seguros de que ocurra (*I hope you have a great day*). Finalmente, **wait** se refiere a quedarse en un lugar o no hacer nada hasta que algo suceda, enfocándose en el paso del tiempo (*I am waiting for the bus*). El error común ocurre porque el español no distingue entre la probabilidad (expect), el deseo (hope) y la acción física de aguardar (wait).",
+      "examples": [
+        {
+          "word": "expect",
+          "en": "I expect to finish the report by five.",
+          "es": "Espero terminar el informe para las cinco."
+        },
+        {
+          "word": "expect",
+          "en": "They expect a lot of people at the party.",
+          "es": "Esperan a mucha gente en la fiesta."
+        },
+        {
+          "word": "hope",
+          "en": "I hope you feel better soon.",
+          "es": "Espero que te sientas mejor pronto."
+        },
+        {
+          "word": "hope",
+          "en": "We hope to visit Japan next year.",
+          "es": "Esperamos visitar Japón el próximo año."
+        },
+        {
+          "word": "wait",
+          "en": "Please wait for me outside the cinema.",
+          "es": "Por favor, espérame fuera del cine."
+        },
+        {
+          "word": "wait",
+          "en": "I have been waiting for an hour.",
+          "es": "Llevo una hora esperando."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I expect that you win the lottery.",
+          "right": "I hope that you win the lottery.",
+          "why": "Ganar la lotería no es algo lógico o probable, sino un deseo, por lo que se usa hope."
+        },
+        {
+          "wrong": "I am hoping for the bus.",
+          "right": "I am waiting for the bus.",
+          "why": "No deseas al autobús, simplemente te quedas allí hasta que llega, por lo que se usa wait."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The clouds are dark, so I _____ it to rain soon. (expect/hope)",
+          "back": "The clouds are dark, so I expect it to rain soon."
+        },
+        {
+          "front": "I _____ to see you at the party tonight because you promised to come. (hope/wait)",
+          "back": "I hope to see you at the party tonight because you promised to come."
+        },
+        {
+          "front": "The train is late, so we have to _____ at the platform for twenty minutes. (expect/wait)",
+          "back": "The train is late, so we have to wait at the platform for twenty minutes."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Expect refers to a belief about the future, hope expresses a desire for a positive outcome, and wait describes staying in one place until something happens.",
+      "explanation_md": "These three verbs are often confused because Spanish speakers sometimes use them interchangeably. **Expect** means you believe something will happen based on logic or evidence (*I expect it to rain because the sky is grey*). **Hope** means you want something to happen, even if you are not sure it will (*I hope it doesn't rain so we can play soccer*). **Wait** is about time and location; it means staying in a place until an event occurs (*I am waiting for the bus at the station*). The confusion often arises because Spanish speakers might use 'esperar' for all three meanings. Remember: expect is a prediction, hope is a wish, and wait is a physical action involving time.",
+      "examples": [
+        {
+          "word": "expect",
+          "en": "I expect the meeting to finish by five.",
+          "es": "Espero que la reunión termine a las cinco."
+        },
+        {
+          "word": "expect",
+          "en": "They expect a lot of people at the party.",
+          "es": "Esperan a mucha gente en la fiesta."
+        },
+        {
+          "word": "hope",
+          "en": "I hope you have a wonderful birthday.",
+          "es": "Espero que tengas un cumpleaños maravilloso."
+        },
+        {
+          "word": "hope",
+          "en": "We hope to visit Japan next year.",
+          "es": "Esperamos visitar Japón el próximo año."
+        },
+        {
+          "word": "wait",
+          "en": "Please wait for me outside the cinema.",
+          "es": "Por favor, espérame fuera del cine."
+        },
+        {
+          "word": "wait",
+          "en": "I have been waiting for an hour.",
+          "es": "Llevo una hora esperando."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I wait that he arrives on time.",
+          "right": "I expect him to arrive on time.",
+          "why": "Wait means staying somewhere until something happens, while expect is for a prediction about a future event."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The sky is very dark and cloudy, so I _____ it to rain soon. (expect/hope)",
+          "back": "The sky is very dark and cloudy, so I expect it to rain soon."
+        },
+        {
+          "front": "I have a big exam tomorrow, so I _____ to get a good grade. (wait/hope)",
+          "back": "I have a big exam tomorrow, so I hope to get a good grade."
+        },
+        {
+          "front": "The train is delayed, so we have to _____ at the platform for another twenty minutes. (expect/wait)",
+          "back": "The train is delayed, so we have to wait at the platform for another twenty minutes."
+        }
+      ]
+    }
+  }
+}

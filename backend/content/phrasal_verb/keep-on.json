@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "keep-on",
+  "level": "B1",
+  "title": "keep on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "note_es: -ing rule applies when a verb follows"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "continuar",
+      "seguir"
+    ],
+    "meanings": [
+      {
+        "definition": "To continue doing something without stopping.",
+        "spanish": "continuar haciendo algo",
+        "pattern": "keep on doing sth",
+        "separable": false,
+        "example": "He kept on talking even though I was busy.",
+        "example_es": "Él siguió hablando aunque yo estaba ocupado."
+      }
+    ],
+    "formal": "continue",
+    "note_es": "Si 'keep on' va seguido de un verbo, este va en -ing, nunca en infinitivo: 'keep on talking', no 'keep on to talk'."
+  }
+}

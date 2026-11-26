@@ -1,0 +1,128 @@
+{
+  "kind": "confusable",
+  "key": "economic-economical",
+  "level": "B2",
+  "title": "economic / economical",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "economic",
+    "economical"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es card 3 replaced ('an economical solution' also fit); es mistake 2 why 'sistema financiero' -> 'sistema económico'."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Economic se refiere a la economía en general, mientras que economical describe algo que ahorra dinero o es eficiente.",
+      "explanation_md": "La confusión surge porque en español usamos 'económico' para ambos conceptos. **Economic** es un adjetivo relacionado con la economía, las finanzas o el sistema financiero de un país o empresa. Por ejemplo, hablamos de *economic growth* (crecimiento económico). Por otro lado, **economical** se refiere a algo que no desperdicia dinero, tiempo o recursos; es decir, algo que es rentable o barato de mantener. Si compras un coche que consume poca gasolina, dirías que es *economical*. Recuerda: si hablas de macroeconomía o finanzas, usa *economic*; si hablas de ahorro o eficiencia, usa *economical*.",
+      "examples": [
+        {
+          "word": "economic",
+          "en": "The country is facing a serious economic crisis.",
+          "es": "El país se enfrenta a una grave crisis económica."
+        },
+        {
+          "word": "economic",
+          "en": "We need to analyze the economic impact of this decision.",
+          "es": "Necesitamos analizar el impacto económico de esta decisión."
+        },
+        {
+          "word": "economical",
+          "en": "It is more economical to cook at home than to eat out every day.",
+          "es": "Es más económico (ahorrativo) cocinar en casa que comer fuera todos los días."
+        },
+        {
+          "word": "economical",
+          "en": "This small car is very economical on fuel.",
+          "es": "Este coche pequeño es muy económico (eficiente) en cuanto a combustible."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Buying a used car is an economic choice.",
+          "right": "Buying a used car is an economical choice.",
+          "why": "Se refiere a ahorrar dinero, no a la ciencia de la economía."
+        },
+        {
+          "wrong": "The government is planning an economical reform.",
+          "right": "The government is planning an economic reform.",
+          "why": "Se refiere a una reforma del sistema económico del país."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The _____ (economic/economical) situation of the country is improving after the new laws were passed.",
+          "back": "The economic situation of the country is improving after the new laws were passed."
+        },
+        {
+          "front": "LED light bulbs are more _____ (economic/economical) because they use less electricity.",
+          "back": "LED light bulbs are more economical because they use less electricity."
+        },
+        {
+          "front": "Many families have _____ (economic/economical) problems because prices are rising.",
+          "back": "Many families have economic problems because prices are rising."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Economic refers to the economy or finance in general, while economical means saving money or being efficient.",
+      "explanation_md": "The confusion between these two words arises because Spanish speakers often use the single word *económico* for both meanings. In English, **economic** relates to the system of trade, industry, and money (e.g., *economic growth* or *economic policy*). It is an adjective used to describe things connected to the economy of a country or business. On the other hand, **economical** describes a person, product, or process that avoids waste and saves money. If something is cheap to run or uses few resources, it is economical. Think of it this way: if it is about the macro-level of money, use economic; if it is about being thrifty or efficient, use economical.",
+      "examples": [
+        {
+          "word": "economic",
+          "en": "The country is facing a serious economic crisis.",
+          "es": "El país se enfrenta a una grave crisis económica."
+        },
+        {
+          "word": "economic",
+          "en": "We need to improve our economic situation.",
+          "es": "Necesitamos mejorar nuestra situación económica."
+        },
+        {
+          "word": "economical",
+          "en": "This small car is very economical to drive.",
+          "es": "Este coche pequeño es muy económico de conducir."
+        },
+        {
+          "word": "economical",
+          "en": "It is more economical to cook at home than to eat out.",
+          "es": "Es más económico cocinar en casa que comer fuera."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Buying a used bike is a very economic choice.",
+          "right": "Buying a used bike is a very economical choice.",
+          "why": "You are describing a way to save money, not the financial system of a country."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The government is worried about the _____ impact of the new law. (economic/economical)",
+          "back": "The government is worried about the economic impact of the new law."
+        },
+        {
+          "front": "LED light bulbs are more _____ because they use less electricity. (economic/economical)",
+          "back": "LED light bulbs are more economical because they use less electricity."
+        },
+        {
+          "front": "Due to the _____ recession, many people lost their jobs. (economic/economical)",
+          "back": "Due to the economic recession, many people lost their jobs."
+        }
+      ]
+    }
+  }
+}

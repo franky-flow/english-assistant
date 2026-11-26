@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "go-through",
+  "level": "B1",
+  "title": "go through",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "pasar por",
+      "revisar",
+      "experimentar"
+    ],
+    "meanings": [
+      {
+        "definition": "To experience a difficult or unpleasant situation or period.",
+        "spanish": "pasar por una situación difícil",
+        "pattern": "go through sth",
+        "separable": false,
+        "example": "She is going through a very difficult time right now.",
+        "example_es": "Ella está pasando por un momento muy difícil ahora mismo."
+      },
+      {
+        "definition": "To examine or read something carefully, especially to find something.",
+        "spanish": "revisar o examinar algo",
+        "pattern": "go through sth",
+        "separable": false,
+        "example": "I need to go through these documents before the meeting.",
+        "example_es": "Necesito revisar estos documentos antes de la reunión."
+      }
+    ],
+    "formal": "experience",
+    "note_es": "No confundas 'go through' con 'go over'; 'go through' implica atravesar una experiencia o revisar algo detalladamente."
+  }
+}

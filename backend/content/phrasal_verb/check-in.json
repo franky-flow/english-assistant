@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "check-in",
+  "level": "A2",
+  "title": "check in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "registrarse",
+      "facturar"
+    ],
+    "meanings": [
+      {
+        "definition": "To arrive and register at a hotel or airport.",
+        "spanish": "registrarse o facturar",
+        "pattern": "check in",
+        "separable": false,
+        "example": "We need to check in at the hotel before noon.",
+        "example_es": "Necesitamos registrarnos en el hotel antes del mediodía."
+      }
+    ],
+    "formal": "register",
+    "note_es": "No se debe confundir con 'check into', que requiere un objeto (ej. 'check into the hotel')."
+  }
+}

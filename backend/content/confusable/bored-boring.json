@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "bored-boring",
+  "level": "A2",
+  "title": "bored / boring",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "bored",
+    "boring"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "es explanation: Spanish distinguishes estar aburrido/ser aburrido (was 'estar aburrido para ambos'); comma splices fixed in example 3 and cards 2-3."
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Bored describe cómo te sientes, mientras que boring describe la característica de algo o alguien.",
+      "explanation_md": "La confusión ocurre porque en español ambas se traducen como 'aburrido' (*estar aburrido* = bored, *ser aburrido* = boring). En inglés, la diferencia es clave: usamos **bored** (terminado en -ed) para hablar de sentimientos o emociones personales. Por ejemplo, si no tienes nada que hacer, tú te sientes *bored*. Por otro lado, usamos **boring** (terminado en -ing) para describir la causa de ese sentimiento, es decir, algo que es aburrido por naturaleza. Si una película es muy lenta y no tiene acción, la película es *boring*. Recuerda: -ed es para personas y sus sentimientos, -ing es para las cosas o situaciones que provocan ese sentimiento.",
+      "examples": [
+        {
+          "word": "bored",
+          "en": "I am bored because there is nothing to do.",
+          "es": "Estoy aburrido porque no hay nada que hacer."
+        },
+        {
+          "word": "bored",
+          "en": "The students were bored during the long lecture.",
+          "es": "Los estudiantes estaban aburridos durante la larga conferencia."
+        },
+        {
+          "word": "boring",
+          "en": "This book is very boring; I want to read another one.",
+          "es": "Este libro es muy aburrido, quiero leer otro."
+        },
+        {
+          "word": "boring",
+          "en": "It was a boring party, so we left early.",
+          "es": "Fue una fiesta aburrida, así que nos fuimos temprano."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am so boring today.",
+          "right": "I am so bored today.",
+          "why": "Si dices I am boring, significa que tú eres una persona aburrida para los demás."
+        },
+        {
+          "wrong": "The movie was bored.",
+          "right": "The movie was boring.",
+          "why": "Las películas no tienen sentimientos, por lo que no pueden estar aburridas."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The teacher spoke for three hours without stopping, so the students were _____ (bored/boring).",
+          "back": "The teacher spoke for three hours without stopping, so the students were bored."
+        },
+        {
+          "front": "I don't like this game; it is very _____ (bored/boring).",
+          "back": "I don't like this game; it is very boring."
+        },
+        {
+          "front": "There is no internet and no TV; I am really _____ (bored/boring).",
+          "back": "There is no internet and no TV; I am really bored."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Bored describes how a person feels, while boring describes the thing or situation that causes that feeling.",
+      "explanation_md": "Many Spanish speakers confuse these words because they both translate to the adjective *aburrido*. To use them correctly, remember: use **bored** for your feelings. If you have nothing to do, you feel *bored*. Use **boring** for the cause of the feeling. If a movie is slow and not interesting, the movie is *boring*. A simple trick is to think: people are **bored** (ending in -ed), but things are **boring** (ending in -ing). If you say 'I am boring', you are telling people that you are not an interesting person, which is usually not what you mean!",
+      "examples": [
+        {
+          "word": "bored",
+          "en": "I was bored during the long meeting.",
+          "es": "Estaba aburrido durante la larga reunión."
+        },
+        {
+          "word": "bored",
+          "en": "The children are bored because it is raining.",
+          "es": "Los niños están aburridos porque está lloviendo."
+        },
+        {
+          "word": "boring",
+          "en": "This book is very boring.",
+          "es": "Este libro es muy aburrido."
+        },
+        {
+          "word": "boring",
+          "en": "It was a boring day at the office.",
+          "es": "Fue un día aburrido en la oficina."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am so boring today.",
+          "right": "I am so bored today.",
+          "why": "You should use bored to describe your internal feeling, not your personality."
+        },
+        {
+          "wrong": "The movie was bored.",
+          "right": "The movie was boring.",
+          "why": "The movie is the thing causing the feeling, so it must use the -ing form."
+        }
+      ],
+      "practice": [
+        {
+          "front": "The lecture was so _____ that I fell asleep. (bored/boring)",
+          "back": "The lecture was so boring that I fell asleep."
+        },
+        {
+          "front": "I have nothing to do, so I am very _____. (bored/boring)",
+          "back": "I have nothing to do, so I am very bored."
+        },
+        {
+          "front": "That _____ game lasted three hours and we had no fun. (bored/boring)",
+          "back": "That boring game lasted three hours and we had no fun."
+        }
+      ]
+    }
+  }
+}

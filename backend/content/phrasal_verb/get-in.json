@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "get-in",
+  "level": "A2",
+  "title": "get in",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "entrar",
+      "subir (a un coche)"
+    ],
+    "meanings": [
+      {
+        "definition": "To enter a car, taxi, or small vehicle.",
+        "spanish": "subir a un coche",
+        "pattern": "get in",
+        "separable": false,
+        "example": "Please get in the car quickly.",
+        "example_es": "Por favor, sube al coche rápido."
+      },
+      {
+        "definition": "To arrive at a place, especially home or work.",
+        "spanish": "llegar",
+        "pattern": "get in",
+        "separable": false,
+        "example": "What time did you get in last night?",
+        "example_es": "¿A qué hora llegaste anoche?"
+      }
+    ],
+    "formal": "enter",
+    "note_es": "No confundas 'get in' con 'get on'. Usamos 'get in' para coches y taxis, pero 'get on' para autobuses, trenes o aviones."
+  }
+}

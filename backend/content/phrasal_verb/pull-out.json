@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "pull-out",
+  "level": "B2",
+  "title": "pull out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "retirarse",
+      "sacar",
+      "abandonar"
+    ],
+    "meanings": [
+      {
+        "definition": "To stop being involved in an activity or agreement.",
+        "spanish": "retirarse",
+        "pattern": "pull out of sth",
+        "separable": false,
+        "example": "The company decided to pull out of the deal.",
+        "example_es": "La empresa decidió retirarse del acuerdo."
+      },
+      {
+        "definition": "To remove something from inside something else.",
+        "spanish": "sacar",
+        "pattern": "pull sth out",
+        "separable": true,
+        "example": "He pulled a letter out of his pocket.",
+        "example_es": "Sacó una carta de su bolsillo."
+      }
+    ],
+    "formal": "withdraw",
+    "note_es": "Recuerda que 'pull out of' es inseparable; no puedes decir 'pull out the deal of'."
+  }
+}

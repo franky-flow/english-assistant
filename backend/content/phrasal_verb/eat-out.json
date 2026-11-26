@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "eat-out",
+  "level": "A2",
+  "title": "eat out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "comer fuera",
+      "salir a comer"
+    ],
+    "meanings": [
+      {
+        "definition": "To have a meal in a restaurant instead of at home.",
+        "spanish": "comer en un restaurante",
+        "pattern": "eat out",
+        "separable": false,
+        "example": "We decided to eat out because the fridge was empty.",
+        "example_es": "Decidimos comer fuera porque la nevera estaba vacía."
+      }
+    ],
+    "formal": "dine out",
+    "note_es": "No confundas 'eat out' con 'eat up', que significa comerse todo lo que hay en el plato."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "knock-down",
+  "level": "B1",
+  "title": "knock down",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "derribar",
+      "demoler",
+      "atropellar"
+    ],
+    "meanings": [
+      {
+        "definition": "To destroy a building or part of a structure.",
+        "spanish": "demoler",
+        "pattern": "knock sth down",
+        "separable": true,
+        "example": "They are going to knock down the old library.",
+        "example_es": "Van a demoler la vieja biblioteca."
+      },
+      {
+        "definition": "To hit someone with a vehicle and make them fall.",
+        "spanish": "atropellar",
+        "pattern": "knock sb down",
+        "separable": true,
+        "example": "The cyclist was knocked down by a car.",
+        "example_es": "El ciclista fue atropellado por un coche."
+      }
+    ],
+    "formal": "demolish",
+    "note_es": "No confundas 'knock down' con 'knock out', que significa dejar inconsciente a alguien."
+  }
+}

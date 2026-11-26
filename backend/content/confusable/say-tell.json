@@ -1,0 +1,133 @@
+{
+  "kind": "confusable",
+  "key": "say-tell",
+  "level": "A2",
+  "title": "say / tell",
+  "categories": [
+    "word_choice"
+  ],
+  "words": [
+    "say",
+    "tell"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "3",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "EN mistake 2 'Please tell the truth -> say the truth' was backwards (tell the truth is correct) -> 'He told that he was tired -> He said that he was tired'; ES explanation 'Nunca digas tell that' (too broad) -> 'he told that... sin indicar a quién'"
+    ]
+  },
+  "data": {
+    "es": {
+      "summary": "Say se enfoca en las palabras dichas, mientras que tell requiere mencionar a quién va dirigido el mensaje.",
+      "explanation_md": "La diferencia principal es que **tell** necesita un objeto (una persona) después del verbo, mientras que **say** no lo necesita. Los hispanohablantes suelen confundirlos porque en español usamos \"decir\" para ambos casos. Recuerda: si dices a quién le hablas, usa *tell* (ej. *tell me*, *tell him*). Si solo te enfocas en el mensaje o la frase, usa *say* (ej. *say hello*, *say that again*). Nunca digas *say me* ni *he told that...* sin indicar a quién. Además, usamos *tell* para dar instrucciones o contar historias, pero usamos *say* para citas directas o expresar opiniones generales.",
+      "examples": [
+        {
+          "word": "say",
+          "en": "Can you say that again?",
+          "es": "¿Puedes decir eso otra vez?"
+        },
+        {
+          "word": "say",
+          "en": "She said she was tired.",
+          "es": "Ella dijo que estaba cansada."
+        },
+        {
+          "word": "tell",
+          "en": "Please tell me the truth.",
+          "es": "Por favor, dime la verdad."
+        },
+        {
+          "word": "tell",
+          "en": "He told his friend a secret.",
+          "es": "Él le contó un secreto a su amigo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He said me that he was happy.",
+          "right": "He told me that he was happy.",
+          "why": "No puedes usar say seguido de una persona; debes usar tell."
+        },
+        {
+          "wrong": "Please tell the answer.",
+          "right": "Please say the answer.",
+          "why": "Si no mencionas a la persona que recibe el mensaje, debes usar say."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Don't _____ me lies, I want the truth. (say/tell)",
+          "back": "Don't tell me lies, I want the truth."
+        },
+        {
+          "front": "She _____ 'hello' to everyone when she arrived. (said/told)",
+          "back": "She said 'hello' to everyone when she arrived."
+        },
+        {
+          "front": "Can you _____ him that the meeting is at five? (say/tell)",
+          "back": "Can you tell him that the meeting is at five?"
+        }
+      ]
+    },
+    "en": {
+      "summary": "Use say to focus on the words spoken, and tell when you mention who is receiving the information.",
+      "explanation_md": "The main difference is that **tell** usually needs an object (the person you are speaking to), while **say** does not. Spanish speakers often confuse these because both can be translated as 'decir'. Think of **tell** as 'tell someone something'. You say 'tell me', 'tell him', or 'tell the truth'. With **say**, you focus on the message itself. You can say 'she said hello' or 'he said that he was tired'. If you want to use a person with **say**, you must add 'to': 'He said to me that he was busy'. Remember: you tell a person, but you say words.",
+      "examples": [
+        {
+          "word": "say",
+          "en": "Please say that again.",
+          "es": "Por favor, di eso otra vez."
+        },
+        {
+          "word": "say",
+          "en": "She said she was hungry.",
+          "es": "Ella dijo que tenía hambre."
+        },
+        {
+          "word": "tell",
+          "en": "Can you tell me the time?",
+          "es": "¿Puedes decirme la hora?"
+        },
+        {
+          "word": "tell",
+          "en": "He told his friend a secret.",
+          "es": "Él le contó un secreto a su amigo."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "She said me that she was happy.",
+          "right": "She told me that she was happy.",
+          "why": "You cannot use an indirect object directly after say; you must use tell or say to."
+        },
+        {
+          "wrong": "He told that he was tired.",
+          "right": "He said that he was tired.",
+          "why": "Tell needs the person after it (he told me that...); with no person, use say to report what someone said."
+        }
+      ],
+      "practice": [
+        {
+          "front": "Can you _____ me your name? (say/tell)",
+          "back": "Can you tell me your name?"
+        },
+        {
+          "front": "She _____ that she would arrive at five o'clock. (said/told)",
+          "back": "She said that she would arrive at five o'clock."
+        },
+        {
+          "front": "Don't _____ him about the surprise party, keep it a secret. (say/tell)",
+          "back": "Don't tell him about the surprise party, keep it a secret."
+        }
+      ]
+    }
+  }
+}

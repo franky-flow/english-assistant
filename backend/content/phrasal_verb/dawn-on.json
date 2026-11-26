@@ -1,0 +1,41 @@
+{
+  "kind": "phrasal_verb",
+  "key": "dawn-on",
+  "level": "C1",
+  "title": "dawn on",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "darse cuenta de",
+      "caer en la cuenta de"
+    ],
+    "meanings": [
+      {
+        "definition": "To suddenly realize or understand something for the first time.",
+        "spanish": "darse cuenta de algo de repente",
+        "pattern": "it dawns on sb that...",
+        "separable": false,
+        "example": "It finally dawned on me that I had forgotten my keys.",
+        "example_es": "Finalmente me di cuenta de que había olvidado mis llaves."
+      }
+    ],
+    "formal": "realize",
+    "note_es": "Recuerda que el sujeto siempre es la idea o el hecho que se comprende, no la persona."
+  }
+}

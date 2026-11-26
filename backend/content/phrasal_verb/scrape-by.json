@@ -1,0 +1,50 @@
+{
+  "kind": "phrasal_verb",
+  "key": "scrape-by",
+  "level": "C1",
+  "title": "scrape by",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "example_es 1 -> 'Conseguimos ir tirando...'; example_es 2 -> 'aprobé por los pelos'"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "apañárselas",
+      "sobrevivir con lo justo",
+      "ir tirando"
+    ],
+    "meanings": [
+      {
+        "definition": "To manage to live on a very small amount of money.",
+        "spanish": "sobrevivir con lo justo",
+        "pattern": "scrape by",
+        "separable": false,
+        "example": "We managed to scrape by on my husband's salary alone.",
+        "example_es": "Conseguimos ir tirando solo con el sueldo de mi marido."
+      },
+      {
+        "definition": "To succeed in doing something with great difficulty.",
+        "spanish": "salir del paso",
+        "pattern": "scrape by",
+        "separable": false,
+        "example": "I didn't study much, but I scraped by with a passing grade.",
+        "example_es": "No estudié mucho, pero aprobé por los pelos."
+      }
+    ],
+    "formal": "subsist",
+    "note_es": "No confundas 'scrape by' con 'scrape off'; el primero se refiere a la supervivencia económica o al éxito ajustado."
+  }
+}

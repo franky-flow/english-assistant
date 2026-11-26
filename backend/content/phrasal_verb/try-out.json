@@ -1,0 +1,49 @@
+{
+  "kind": "phrasal_verb",
+  "key": "try-out",
+  "level": "B1",
+  "title": "try out",
+  "categories": [
+    "collocation"
+  ],
+  "generated": {
+    "model": "google/gemini-3.1-flash-lite",
+    "profile": "cloud",
+    "prompt_version": "2",
+    "date": "2026-11-26"
+  },
+  "review": {
+    "status": "approved",
+    "by": "claude",
+    "date": "2026-11-26",
+    "notes": [
+      "Reviewed, no changes"
+    ]
+  },
+  "data": {
+    "spanish": [
+      "probar",
+      "poner a prueba"
+    ],
+    "meanings": [
+      {
+        "definition": "To test something to see if it works or if you like it.",
+        "spanish": "probar algo",
+        "pattern": "try sth out",
+        "separable": true,
+        "example": "I want to try out this new software before I buy it.",
+        "example_es": "Quiero probar este nuevo software antes de comprarlo."
+      },
+      {
+        "definition": "To participate in a test to see if you are good enough for a team.",
+        "spanish": "hacer una prueba de selección",
+        "pattern": "try out for sth",
+        "separable": false,
+        "example": "She is going to try out for the basketball team tomorrow.",
+        "example_es": "Ella va a hacer una prueba para el equipo de baloncesto mañana."
+      }
+    ],
+    "formal": "test",
+    "note_es": "Recuerda que 'try out' implica una evaluación o prueba, mientras que 'try on' se usa exclusivamente para probarse ropa."
+  }
+}
