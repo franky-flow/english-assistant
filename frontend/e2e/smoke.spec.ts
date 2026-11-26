@@ -16,9 +16,11 @@ test('login → write → practise a mistake → review it', async ({ page }) =>
   await page.goto('/assistant/write')
   await page.locator('textarea').fill('I am agree with you.')
   await page.getByRole('button', { name: 'Correct', exact: true }).click()
-  await expect(page.getByRole('heading', { name: 'Corrected' }).first()).toBeVisible({ timeout: 200_000 })
-  await expect(page.getByText(/I agree with you/).first()).toBeVisible()
-  await page.getByRole('button', { name: 'Practise this' }).first().click()
+  // "Practise this" only appears on the final result (streamed or cached), never on the preview.
+  const practise = page.getByRole('button', { name: 'Practise this' }).first()
+  await expect(practise).toBeVisible({ timeout: 200_000 })
+  await expect(page.locator('main')).toContainText('I agree') // the mistake card's correction
+  await practise.click()
   await expect(page.getByText('In your deck').first()).toBeVisible()
 
   // Review: the new cloze card is due straight away.
