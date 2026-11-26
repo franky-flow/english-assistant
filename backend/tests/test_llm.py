@@ -112,7 +112,7 @@ async def test_deep_uses_cloud_when_allowed(app, backend):
     backend.responses = [{"reply": "x", "note": None}]
     done = (await run(app, user, Mode.deep))[-1]
     assert done.profile == "cloud" and done.model == "test/cloud-model" and done.fallback_reason is None
-    assert backend.calls[0]["extra_body"] is None
+    assert backend.calls[0]["extra_body"] == {"reasoning": {"enabled": False}}  # cloud default: reasoning off
 
 
 async def test_deep_falls_back_when_quota_used(app, backend):

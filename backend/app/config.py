@@ -27,7 +27,8 @@ class Settings(BaseSettings):
     cloud_llm_base_url: str = "https://openrouter.ai/api/v1"
     cloud_llm_api_key: str = ""
     cloud_llm_model: str = ""
-    cloud_llm_extra: dict[str, Any] = Field(default_factory=dict)
+    # OpenRouter's unified switch. The 2026-11-26 benchmark ran with reasoning off (fast, no quality loss).
+    cloud_llm_extra: dict[str, Any] = Field(default_factory=lambda: {"reasoning": {"enabled": False}})
     cloud_llm_concurrency: int = 4
     cloud_llm_timeout_s: float = 90
 
