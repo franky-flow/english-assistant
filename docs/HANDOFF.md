@@ -27,7 +27,7 @@ Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DE
 - **argument-argumento:** Spanish "argumento" also means a line of reasoning, so only the "plot" sense is a false friend.
 - **especially-specially:** dictionaries accept *especially* in the purpose sense ("made especially for you").
 
-Also worth setting: a **spending limit on the OpenRouter key**. It has none, and the account already shows earlier usage.
+**OpenRouter budget (done 2026-11-26):** the app has its own key with a $5 **lifetime** limit (no monthly reset), plus a per-user daily cap in the app (20 cloud calls, set in `/admin`). The key's usage and remaining credit are at openrouter.ai → Settings → API Keys. When the credit runs out, deep mode falls back to the local model (the reason shows in the UI); raise the limit there.
 
 ### B. HTTPS: done (2026-11-26)
 
