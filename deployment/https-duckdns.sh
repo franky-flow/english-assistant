@@ -6,7 +6,7 @@
 #   sudo install -m 600 /dev/null /root/duckdns.token && sudo nano /root/duckdns.token   # paste the token
 #   sudo bash deployment/https-duckdns.sh <subdomain>          # e.g. fran-english -> fran-english.duckdns.org
 #
-# What it changes: the DuckDNS A record; acme.sh in /root/.acme.sh (with its renewal cron job);
+# What it changes: the DuckDNS A record; acme.sh in /root/.acme.sh; a daily systemd timer (acme-renew);
 # /etc/ssl/duckdns/<name>/; a NEW nginx site /etc/nginx/sites-available/english-assistant (the existing
 # "openclaw" site is not touched). nginx is reloaded only if `nginx -t` passes.
 set -euo pipefail
@@ -32,8 +32,10 @@ reply="$(curl -fsS "https://www.duckdns.org/update?domains=$SUB&token=$TOKEN&ip=
 echo "2/5 acme.sh $ACME_VERSION"
 if [[ ! -x $ACME_HOME/acme.sh ]]; then
   tmp="$(mktemp -d)"
-  git clone -q --depth 1 --branch "$ACME_VERSION" https://github.com/acmesh-official/acme.sh.git "$tmp/acme.sh"
-  (cd "$tmp/acme.sh" && ./acme.sh --install --home "$ACME_HOME" --no-profile)
+  git -c advice.detachedHead=false clone -q --depth 1 --branch "$ACME_VERSION" \
+    https://github.com/acmesh-official/acme.sh.git "$tmp/acme.sh"
+  # --nocron: the server has no cron; renewal runs from a systemd timer (step 5).
+  (cd "$tmp/acme.sh" && ./acme.sh --install --home "$ACME_HOME" --no-profile --nocron --force)
   rm -rf "$tmp"
 fi
 acme() { "$ACME_HOME/acme.sh" --home "$ACME_HOME" "$@"; }
@@ -89,7 +91,30 @@ server {
 EOF
 ln -sf "$SITE" /etc/nginx/sites-enabled/english-assistant
 
-echo "5/5 nginx -t and reload"
+echo "5/5 renewal timer, nginx -t and reload"
+cat > /etc/systemd/system/acme-renew.service <<UNIT
+[Unit]
+Description=Renew Let's Encrypt certificates (acme.sh)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=$ACME_HOME/acme.sh --cron --home $ACME_HOME
+UNIT
+cat > /etc/systemd/system/acme-renew.timer <<UNIT
+[Unit]
+Description=Daily acme.sh renewal check
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now acme-renew.timer
 nginx -t
 systemctl reload nginx
-echo "Done: https://$DOMAIN/assistant/  (renewal: acme.sh cron job, $(crontab -l | grep -c acme.sh) entry)"
+echo "Done: https://$DOMAIN/assistant/  (renewal timer: $(systemctl is-enabled acme-renew.timer))"

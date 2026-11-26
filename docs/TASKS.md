@@ -74,7 +74,7 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 ## Phase 6 — PWA, admin, cut-over
 
 - [x] `vite-plugin-pwa`: manifest, icons, service worker (app shell), update prompt; IndexedDB due cards (next 24 h) and rating queue; offline review and sync (tested on localhost with the network cut)
-- [ ] Trusted TLS certificate (the host serves a self-signed one, so browsers refuse the service worker): owner chose DuckDNS + Let's Encrypt (2026-11-26); `deployment/https-duckdns.sh` is ready and needs the owner's subdomain and token
+- [x] Trusted TLS certificate: https://fran-english.duckdns.org/assistant/ (DuckDNS → Tailscale IP, Let's Encrypt via DNS-01, `deployment/https-duckdns.sh`, renewal by the `acme-renew` systemd timer); service worker verified (2026-11-26)
 - [x] Admin UI (`/admin`): users (create, edit, disable, reset password), cloud permission and limit, model usage
 - [x] Playwright smoke test (login → write → practise → review): `make smoke`, against the deployed app with a throwaway user
 - [ ] Cut-over on `oci-server`: stop v1, point `/assistant/` at v2, remove v1 volumes after confirmation

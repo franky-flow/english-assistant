@@ -8,8 +8,7 @@ export default defineConfig({
   retries: 0,
   reporter: 'list',
   use: {
-    baseURL: process.env.E2E_BASE_URL ?? 'https://frankyclaw-server.tailef14cf.ts.net',
-    ignoreHTTPSErrors: true, // the host currently serves a self-signed certificate
+    baseURL: process.env.E2E_BASE_URL ?? 'https://fran-english.duckdns.org',
     trace: 'retain-on-failure',
   },
   projects: [{ name: 'mobile', use: { ...devices['Pixel 7'] } }],

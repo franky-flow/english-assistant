@@ -3,6 +3,6 @@ REMOTE_HOST=oci-server
 REMOTE_PATH=/opt/apps/english-assistant-v2
 COMPOSE_FILE=deployment/compose.yml
 COMPOSE_DEV_FILE=deployment/compose.dev.yml
-APP_URL=https://frankyclaw-server.tailef14cf.ts.net/assistant/
+APP_URL=https://fran-english.duckdns.org/assistant/
 RSYNC_EXCLUDE=".env .git/ __pycache__/ *.pyc .venv/ node_modules/ frontend/dist/ .pytest_cache/ .ruff_cache/ *.db"
 WATCH_EXCLUDE="(\.git|__pycache__|\.pyc|\.env|\.venv|node_modules|dist|\.pytest_cache|\.ruff_cache)"

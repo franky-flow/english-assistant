@@ -165,7 +165,7 @@ Every Write, Lookup and Ask is an `entries` row. History is searchable and filte
 
 - `vite-plugin-pwa` (`registerType: 'prompt'`): manifest, icons generated from `public/icon.svg` (`npx pwa-assets-generator`), and a service worker that precaches the app shell. API responses are never cached by the service worker. A new version shows a "Reload" prompt instead of reloading in the middle of a correction.
 - Offline review: `/reviews/due?until=now+24h` is saved in IndexedDB (per user) every time Review loads; ratings go to an IndexedDB queue (atomic updates) and are sent as batches by the Review page and by a background sync (on login, on `online`, every 30 s). The last user is cached in localStorage so the app opens offline; logout clears the device data.
-- **Requires a trusted certificate.** Browsers only register service workers on secure origins; the host currently serves a self-signed certificate, so install and offline work only after it is replaced (proposal: `tailscale cert`).
+- **Requires a trusted certificate.** Browsers only register service workers on trusted HTTPS. The app's address is https://fran-english.duckdns.org/assistant/ (since 2026-11-26): a DuckDNS name pointing at the server's Tailscale IP (so only tailnet members can reach it), with a Let's Encrypt certificate obtained by DNS-01 through DuckDNS (`deployment/https-duckdns.sh`; no inbound port), renewed by the daily `acme-renew` systemd timer. The old Tailscale hostname still works but has a self-signed certificate, so install and offline don't work there.
 
 ## 6. Users and auth
 

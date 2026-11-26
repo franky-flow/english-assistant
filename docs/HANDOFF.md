@@ -29,15 +29,13 @@ Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DE
 
 Also worth setting: a **spending limit on the OpenRouter key**. It has none, and the account already shows earlier usage.
 
-### B. Trusted TLS certificate: DuckDNS + Let's Encrypt (owner's choice, 2026-11-26)
+### B. HTTPS: done (2026-11-26)
 
-The host serves a self-signed certificate, so browsers refuse the service worker: the app can't be installed or used offline. `deployment/https-duckdns.sh` does the whole setup and is safe to re-run:
-- A DuckDNS A record pointing at the Tailscale IP, so the name works only inside the tailnet.
-- A Let's Encrypt certificate through a DNS-01 challenge (acme.sh 3.1.1, pinned), so no port is opened.
-- A **new** nginx site file. The existing `openclaw` site is not touched, and nginx reloads only after `nginx -t` passes.
-- Automatic renewal through acme.sh's cron job.
-
-It needs from the owner a DuckDNS subdomain and the token in `/root/duckdns.token` (mode 600). Then run `sudo bash deployment/https-duckdns.sh <subdomain>` on oci-server, and update `APP_URL` in `.deploy`.
+- The app is at **https://fran-english.duckdns.org/assistant/**, with a Let's Encrypt certificate (valid until 2027-02-24).
+- It renews automatically through the `acme-renew` systemd timer; the server has no cron.
+- The name resolves to the Tailscale IP, so it only works inside the tailnet.
+- The old Tailscale hostname still works but has a self-signed certificate, so it can't install the app or run it offline. Optional: redirect it to the new address (a change to the existing `openclaw` nginx site, which needs approval).
+- To check renewal: `systemctl list-timers acme-renew.timer`, and `sudo /root/.acme.sh/acme.sh --list --home /root/.acme.sh`.
 
 ### C. Later (owner said to ignore for now)
 
