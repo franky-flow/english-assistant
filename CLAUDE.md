@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-English Assistant v2: a self-hosted English tutor for Spanish speakers (the owner plus family and friends), built around a learning loop: Write/Lookup/Ask → mistakes and cards → spaced-repetition Review → Progress.
+English Assistant v2: a self-hosted English tutor for Spanish speakers (the owner plus family and friends), built around a learning loop: Write/Lookup/Ask/Translate → mistakes and cards → spaced-repetition Review → Progress.
 
 - Design: `docs/DESIGN.md`. Task list by phase: `docs/TASKS.md`. Local model benchmark: `docs/benchmarks/RESULTS.md`.
 - v2 is the only version: `main` = `v2` since the cut-over on 2026-11-27, when v1 was removed from the server (backup in `~/backups/` on oci-server; its database had no tables). The app is at https://fran-english.duckdns.org/assistant/.
@@ -27,8 +27,8 @@ Always run Python through `env -u PYTHONPATH`: the shell has ROS Jazzy on `PYTHO
 - `backend/app/`: FastAPI. `main.py` is the app factory (`create_app(settings, llm_backend)`); all routes sit under `/assistant/api`.
   - `auth/`: argon2 passwords, session cookie (`ea_session`, hashed in the DB, 30-day sliding expiry), login rate limit, `deps.py` (`DB`, `CurrentUser`, `AdminUser`).
   - `llm/client.py`: `LLMService.stream_json(...)` is the only way to call a model. It handles routing (quick = local Ollama, deep = cloud via OpenRouter if allowed and under quota), the FIFO `Gate` with queue position, strict JSON-schema output with one retry, the cache (`llm_cache`) and accounting (`llm_calls`).
-  - `entries.py`: `stream_task(...)` runs one LLM task as SSE and saves the answer as an `entries` row (History); Write, Lookup and Ask all use it. `on_save` adds rows in the same transaction (Write: mistakes, auto-cloze cards).
-  - `write/`, `lookup/`, `ask/`: one folder per feature (schema, prompt building, routes). Prompts are `llm/prompts/<task>.md`; bump `version:` when you change one (it is part of the cache key).
+  - `entries.py`: `stream_task(...)` runs one LLM task as SSE and saves the answer as an `entries` row (History); Write, Lookup, Ask and Translate all use it. `on_save` adds rows in the same transaction (Write: mistakes, auto-cloze cards).
+  - `write/`, `lookup/`, `ask/`, `translate/`: one folder per feature (schema, prompt building, routes). Prompts are `llm/prompts/<task>.md`; bump `version:` when you change one (it is part of the cache key).
   - `cards/`: CRUD and `cloze.py` (mistake → cloze card). `history/`: list, search, detail, delete.
   - `content/`: pre-generated content. `lists.py` reads the curated `backend/content/lists/*.tsv`; `build.py` (prompts, checks, file format); `generate.py` and `seed.py` CLIs (seed runs on every API start); `routes.py` (browse, search, add to deck, focus-area topic links). Generated files: `backend/content/<kind>/<key>.json`, reviewed in git.
   - `reviews/`: FSRS (`scheduler.py` maps `cards` columns ↔ `fsrs.Card`), `/reviews/due`, `/reviews/batch` (idempotent by `client_id`). `progress/`: `/progress/summary` (streak, focus areas, weekly charts in the user's `tz`).

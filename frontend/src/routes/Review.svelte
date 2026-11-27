@@ -223,7 +223,8 @@
     {:else if !done}
       <p class="mt-1 text-sm text-slate-500">
         Add cards from <a href={href('/lookup')} class="text-indigo-600 hover:underline">Lookup</a>,
-        <a href={href('/ask')} class="text-indigo-600 hover:underline">Ask</a> or your
+        <a href={href('/ask')} class="text-indigo-600 hover:underline">Ask</a>,
+        <a href={href('/translate')} class="text-indigo-600 hover:underline">Translate</a> or your
         <a href={href('/mistakes')} class="text-indigo-600 hover:underline">mistakes</a>.
       </p>
     {/if}

@@ -1,4 +1,4 @@
-"""History: every Write/Lookup/Ask answer, stored so it can be reopened without calling the model."""
+"""History: every Write/Lookup/Ask/Translate answer, stored so it can be reopened without calling the model."""
 
 import re
 from typing import Annotated, Any
@@ -53,6 +53,8 @@ def summarize(kind: str, out: dict[str, Any]) -> str:
             return f"{out['headword']}: {', '.join(out['translations'])}"[:160]
         if kind == EntryKind.ask:
             return " ".join(_MD.sub("", out["answer_md"]).split())[:160]
+        if kind == EntryKind.translate:
+            return " ".join(out["translation"].split())[:160]
     except (KeyError, TypeError):
         pass
     return ""

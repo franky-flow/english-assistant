@@ -7,6 +7,8 @@
   import type { LookupResult } from '../lib/lookup'
   import LookupView from '../lib/LookupView.svelte'
   import { href, navigate, route } from '../lib/router.svelte'
+  import type { TranslateResult } from '../lib/translate'
+  import TranslateView from '../lib/TranslateView.svelte'
   import type { DiffOp, FalseFriendNote, WriteResult } from '../lib/write'
   import WriteResultView from '../lib/WriteResultView.svelte'
 
@@ -56,6 +58,8 @@
       />
     {:else if entry.kind === 'lookup'}
       <LookupView result={entry.output as unknown as LookupResult} entryId={entry.id} />
+    {:else if entry.kind === 'translate'}
+      <TranslateView result={entry.output as unknown as TranslateResult} source={entry.input} entryId={entry.id} />
     {:else}
       <AskView result={entry.output as unknown as AskResult} entryId={entry.id} />
     {/if}

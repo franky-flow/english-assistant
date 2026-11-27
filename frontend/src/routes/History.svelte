@@ -42,11 +42,11 @@
   })
 
   const fmt = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' })
-  const kinds: (EntryKind | null)[] = [null, 'write', 'lookup', 'ask']
+  const kinds: (EntryKind | null)[] = [null, 'write', 'lookup', 'ask', 'translate']
 </script>
 
 <h1 class="text-2xl font-semibold">History</h1>
-<p class="mt-1 text-sm text-slate-500">Everything you've corrected, looked up or asked. Opening an entry is instant.</p>
+<p class="mt-1 text-sm text-slate-500">Everything you've corrected, looked up, asked or translated. Opening an entry is instant.</p>
 
 <div class="mt-4 flex flex-wrap items-center gap-2">
   <input

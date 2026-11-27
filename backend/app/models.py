@@ -86,10 +86,11 @@ class EntryKind(StrEnum):
     write = "write"
     lookup = "lookup"
     ask = "ask"
+    translate = "translate"
 
 
 class Entry(Base):
-    """One Write/Lookup/Ask request and its final answer: the user's history."""
+    """One Write/Lookup/Ask/Translate request and its final answer: the user's history."""
 
     __tablename__ = "entries"
     __table_args__ = (
@@ -102,7 +103,7 @@ class Entry(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
-    kind: Mapped[str] = mapped_column(String(8))
+    kind: Mapped[str] = mapped_column(String(16))
     input: Mapped[str] = mapped_column(Text)
     output: Mapped[dict] = mapped_column(JSONType)
     profile: Mapped[str] = mapped_column(String(8))

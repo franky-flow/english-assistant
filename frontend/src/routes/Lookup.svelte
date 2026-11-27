@@ -5,7 +5,7 @@
   import LookupView from '../lib/LookupView.svelte'
   import ModeSelect from '../lib/ModeSelect.svelte'
   import ResultMeta from '../lib/ResultMeta.svelte'
-  import { route } from '../lib/router.svelte'
+  import { href, route } from '../lib/router.svelte'
   import { StreamTask } from '../lib/task.svelte'
 
   let { user }: { user: User } = $props()
@@ -16,6 +16,8 @@
   let direction = $state<Dir>('auto')
   let mode = $state<Mode>(untrack(() => user.default_mode))
   let asked = $state<{ query: string; direction: Dir } | null>(null)
+  // Whole sentences get a dictionary entry for one word; Translate is what the user wants.
+  const isSentence = $derived(query.trim().split(/\s+/).length >= 4 || /[.?!]$/.test(query.trim()))
 
   async function submit(e?: SubmitEvent) {
     e?.preventDefault()
@@ -65,6 +67,13 @@
     >
   {/if}
 </form>
+{#if isSentence && !task.busy}
+  <p class="mt-2 text-sm text-slate-500">
+    A whole sentence? <a href={href(`/translate?q=${encodeURIComponent(query.trim())}`)} class="text-indigo-600 hover:underline"
+      >Translate it</a
+    > instead.
+  </p>
+{/if}
 <p class="mt-2 text-sm text-slate-500" aria-live="polite">{task.status('Looking up…')}</p>
 
 {#if task.phase === 'error'}

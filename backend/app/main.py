@@ -23,6 +23,7 @@ from app.llm.warmup import keep_warm, native_base_url
 from app.lookup.routes import router as lookup_router
 from app.progress.routes import router as progress_router
 from app.reviews.routes import router as reviews_router
+from app.translate.routes import router as translate_router
 from app.write.routes import router as write_router
 
 
@@ -70,6 +71,7 @@ def create_app(settings: Settings | None = None, llm_backend: ChatBackend | None
         write_router,
         lookup_router,
         ask_router,
+        translate_router,
         cards_router,
         history_router,
         reviews_router,

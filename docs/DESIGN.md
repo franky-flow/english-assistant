@@ -155,7 +155,9 @@ The content was generated on 2026-11-26 with `google/gemini-3.1-flash-lite` (444
 
 - Mistakes per category per week (8 weeks), shown as a heatmap. **Focus:** the top 3 categories by `2 × last 14 days + previous 14 days` whose count is not decreasing (if all are decreasing, the most frequent anyway). Categories that at least halved are listed as "improving". Focus areas link to the filtered mistake log and to an Ask question; phase 5 will link them to grammar topics.
 - Review streak (consecutive days with a review, still alive if the last one was yesterday), reviews per day for 30 days, cards due now and by the end of the day, cards learned (stability > 21 days), and words in the deck per week (vocab + phrasal-verb cards).
-- Home shows the due count, streak and focus areas above the quick actions.
+- Navigation (2026-11-27): the four core tools, Write, Lookup, Ask and Translate, are always one tap away (bottom bar on mobile, top bar on desktop). Everything for learning over time sits under **Improve** (Overview, Review, Learn, Deck, Progress, Mistakes, History), with its own sub-navigation. `/` opens the last tool used (Write for a new user).
+- Improve's Overview shows the due count, streak and focus areas above links to its sections.
+- Translate: a sentence or short text (up to 1000 characters), Spanish → English or the other way, detected automatically. It returns a natural translation, up to 2 alternatives (more formal, more casual) and up to 3 notes in the explanation language on expressions that don't translate literally. A check retries when the translation comes back in the source language. Short translations can be added to the deck as vocabulary cards. Lookup suggests Translate for whole sentences, and Translate suggests Lookup for single words.
 
 ### 5.7 History
 

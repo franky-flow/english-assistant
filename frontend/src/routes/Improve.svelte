@@ -26,21 +26,19 @@
   })
 
   const actions = [
-    { path: '/write', title: 'Write', text: 'Get a text corrected and learn from each mistake.' },
-    { path: '/lookup', title: 'Lookup', text: 'Look up a word or phrase, English ⇄ Spanish.' },
-    { path: '/ask', title: 'Ask', text: 'Ask a grammar question or compare two words.' },
     { path: '/learn', title: 'Learn', text: 'Grammar topics, phrasal verbs and confusing words, ready to study.' },
     { path: '/progress', title: 'Progress', text: 'Your streak, recurring mistakes and vocabulary.' },
     { path: '/mistakes', title: 'Mistake log', text: 'Every mistake from your texts, by category.' },
     { path: '/deck', title: 'My deck', text: 'The cards you are learning: add, edit or pause them.' },
-    { path: '/history', title: 'History', text: 'Everything you wrote, looked up or asked, searchable.' },
+    { path: '/history', title: 'History', text: 'Everything you wrote, looked up, asked or translated, searchable.' },
   ]
   const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`
 </script>
 
-<h1 class="text-2xl font-semibold">Hi, {user.display_name}</h1>
+<h1 class="text-2xl font-semibold">Improve</h1>
 <p class="mt-1 text-slate-500">
-  Level {user.cefr_level} · explanations in {user.explain_lang === 'es' ? 'Spanish' : 'English'}
+  Practise what you have collected, {user.display_name}. Level {user.cefr_level} · explanations in
+  {user.explain_lang === 'es' ? 'Spanish' : 'English'}.
 </p>
 
 <a
@@ -61,7 +59,7 @@
       {:else if p.cards.total}
         All done for now{p.cards.due_today ? `; ${p.cards.due_today} more later today` : ''}.
       {:else}
-        Add cards from Lookup, Ask or your mistakes to start reviewing.
+        Add cards from Lookup, Ask, Translate or your mistakes to start reviewing.
       {/if}
       {#if unsynced}<span class="block text-xs">{unsynced} answers waiting to sync.</span>{/if}
     </p>

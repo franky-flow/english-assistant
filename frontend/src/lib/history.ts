@@ -1,8 +1,13 @@
 // History (backend: app/history/routes.py).
 
-export type EntryKind = 'write' | 'lookup' | 'ask'
+export type EntryKind = 'write' | 'lookup' | 'ask' | 'translate'
 
-export const KIND_LABELS: Record<EntryKind, string> = { write: 'Write', lookup: 'Lookup', ask: 'Ask' }
+export const KIND_LABELS: Record<EntryKind, string> = {
+  write: 'Write',
+  lookup: 'Lookup',
+  ask: 'Ask',
+  translate: 'Translate',
+}
 
 export interface EntrySummary {
   id: number

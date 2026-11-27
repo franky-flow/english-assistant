@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Nav from './lib/Nav.svelte'
-  import { route } from './lib/router.svelte'
+  import { navigate, route } from './lib/router.svelte'
   import { applyUpdate, pwa, startPwa } from './lib/pwa.svelte'
   import { startReviewSync } from './lib/reviews'
   import { loadSession, session } from './lib/session.svelte'
@@ -11,7 +11,7 @@
   import Deck from './routes/Deck.svelte'
   import Entry from './routes/Entry.svelte'
   import History from './routes/History.svelte'
-  import Home from './routes/Home.svelte'
+  import Improve from './routes/Improve.svelte'
   import Learn from './routes/Learn.svelte'
   import LearnItem from './routes/LearnItem.svelte'
   import Login from './routes/Login.svelte'
@@ -20,6 +20,7 @@
   import Progress from './routes/Progress.svelte'
   import Review from './routes/Review.svelte'
   import Settings from './routes/Settings.svelte'
+  import Translate from './routes/Translate.svelte'
   import Write from './routes/Write.svelte'
 
   onMount(() => {
@@ -33,6 +34,18 @@
     if (id !== undefined) return startReviewSync(id)
   })
 
+  // The app opens on the last tool used: it is a quick assistant first.
+  const TOOLS = ['/write', '/lookup', '/ask', '/translate']
+  const LAST_TOOL = 'ea.lastTool'
+  $effect(() => {
+    const path = route.path
+    if (TOOLS.includes(path)) localStorage.setItem(LAST_TOOL, path)
+    else if (path === '/') {
+      const last = localStorage.getItem(LAST_TOOL)
+      navigate(last && TOOLS.includes(last) ? last : '/write', true)
+    }
+  })
+
 </script>
 
 {#if session.loading}
@@ -44,18 +57,22 @@
     <Nav user={session.user} />
     {#if !pwa.online}
       <p class="bg-amber-50 px-4 py-2 text-center text-sm text-amber-900">
-        Offline. Review works with the cards saved on this device; Write, Lookup and Ask need a connection.
+        Offline. Review works with the cards saved on this device; Write, Lookup, Ask and Translate need a connection.
       </p>
     {/if}
     <main class="mx-auto max-w-3xl px-4 py-6">
       {#if route.path === '/'}
-        <Home user={session.user} />
+        <!-- redirected to the last tool -->
+      {:else if route.path === '/improve'}
+        <Improve user={session.user} />
       {:else if route.path === '/write'}
         <Write user={session.user} />
       {:else if route.path === '/lookup'}
         <Lookup user={session.user} />
       {:else if route.path === '/ask'}
         <Ask user={session.user} />
+      {:else if route.path === '/translate'}
+        <Translate user={session.user} />
       {:else if route.path === '/mistakes'}
         <Mistakes />
       {:else if route.path === '/history'}

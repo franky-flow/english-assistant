@@ -54,7 +54,7 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] `/reviews/due`, `/reviews/batch` (timestamp-ordered replay)
 - [x] Review UI (keyboard and touch), with the four ratings
 - [x] Progress: focus categories, streak, mistakes-per-category chart, vocabulary growth
-- [x] Home dashboard: due count, focus areas, quick actions
+- [x] Home dashboard: due count, focus areas, quick actions (moved to Improve → Overview on 2026-11-27)
 - [ ] Daily limit on new cards, if auto-cloze makes sessions too long
 - [ ] Offline "Hard"/"Good" on a new card does not bring it back in the same session (no schedule until sync); would need FSRS in the browser
 
@@ -79,3 +79,8 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] Playwright smoke test (login → write → practise → review): `make smoke`, against the deployed app with a throwaway user
 - [x] Cut-over on `oci-server` (2026-11-27): v1 containers, volumes (3), images and `/opt/apps/english-assistant` removed after a backup to `~/backups/` (v1's database had no tables); freed ~4.9 GB
 - [x] Merge `v2` → `main` (fast-forward, local; push to GitHub pending the owner's OK)
+
+## After phase 6 (2026-11-27)
+
+- [x] Translate: sentences and short texts, es ⇄ en, history, cards (migration 0006 widens `entries.kind`)
+- [x] Navigation: core tools (Write, Lookup, Ask, Translate) + Improve hub; `/` opens the last tool

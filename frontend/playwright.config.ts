@@ -4,7 +4,7 @@ import { defineConfig, devices } from '@playwright/test'
 // creates a throwaway user on the server, runs this, and deletes the user.
 export default defineConfig({
   testDir: 'e2e',
-  timeout: 240_000, // one real Write correction on the local model takes ~30 s, more if queued
+  timeout: 420_000, // a real Write correction and a translation on the local model, ~30 s each, more if queued
   retries: 0,
   reporter: 'list',
   use: {
