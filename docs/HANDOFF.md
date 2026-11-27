@@ -1,9 +1,10 @@
-# Handoff: state and pending decisions (2026-11-26)
+# Handoff: state and pending decisions (2026-11-27)
 
 Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DESIGN.md`. Visual summary of phases 0–4 and the model evaluation: `docs/reports/summary-2026-11-18.html`.
 
 ## Where things stand
 
+- **Cut-over done (2026-11-27):** v1 removed from the server (backup in `~/backups/`), `main` fast-forwarded to `v2` locally; pushing to GitHub awaits the owner's OK.
 - **Branch `v2`.** Phases 0–5 are done. Phase 6 is done except the cut-over, which the owner said to leave for now. Everything is deployed. 88 backend tests pass (`make check`), and `make smoke` (a browser test against production) passes.
 - **Live:** https://frankyclaw-server.tailef14cf.ts.net/assistant/ (oci-server, over Tailscale). Only user: `fran` (admin).
 - **Models:** quick = local `gemma4:e4b`; deep = cloud `google/gemini-3.1-flash-lite` via OpenRouter (configured 2026-11-26, reasoning off; ~$0.0004 and ~1.6 s per correction). Choice and benchmark: RESULTS.md, "Cloud model".
@@ -39,7 +40,6 @@ Read this first in a new session, then `CLAUDE.md`, `docs/TASKS.md` and `docs/DE
 
 ### C. Later (owner said to ignore for now)
 
-- Cut-over: stop v1, delete its volumes (irreversible), merge `v2` → `main`. `/assistant/` already points to v2.
 - Small open items in TASKS.md: daily limit on new cards, accent-insensitive search, Lookup/Ask latency.
 - Server maintenance: apt backlog and a pending reboot, as of 2026-11-13.
 - **Jetson Orin Nano 8 GB** (the owner's idea, to consider): run the model at home, on the Jetson's GPU, instead of on the server's CPU.

@@ -3,7 +3,7 @@
 English Assistant v2: a self-hosted English tutor for Spanish speakers (the owner plus family and friends), built around a learning loop: Write/Lookup/Ask → mistakes and cards → spaced-repetition Review → Progress.
 
 - Design: `docs/DESIGN.md`. Task list by phase: `docs/TASKS.md`. Local model benchmark: `docs/benchmarks/RESULTS.md`.
-- Branch `v2` replaces v1 in place. v1 is in git history and still runs on the server from `/opt/apps/english-assistant`; don't touch it until cut-over (phase 6).
+- v2 is the only version: `main` = `v2` since the cut-over on 2026-11-27, when v1 was removed from the server (backup in `~/backups/` on oci-server; its database had no tables). The app is at https://fran-english.duckdns.org/assistant/.
 
 ## Commands
 

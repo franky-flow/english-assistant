@@ -77,5 +77,5 @@ See [DESIGN.md](DESIGN.md). Each phase ends with something deployable that runs 
 - [x] Trusted TLS certificate: https://fran-english.duckdns.org/assistant/ (DuckDNS → Tailscale IP, Let's Encrypt via DNS-01, `deployment/https-duckdns.sh`, renewal by the `acme-renew` systemd timer); service worker verified (2026-11-26)
 - [x] Admin UI (`/admin`): users (create, edit, disable, reset password), cloud permission and limit, model usage
 - [x] Playwright smoke test (login → write → practise → review): `make smoke`, against the deployed app with a throwaway user
-- [ ] Cut-over on `oci-server`: stop v1, point `/assistant/` at v2, remove v1 volumes after confirmation
-- [ ] Merge `v2` → `main`
+- [x] Cut-over on `oci-server` (2026-11-27): v1 containers, volumes (3), images and `/opt/apps/english-assistant` removed after a backup to `~/backups/` (v1's database had no tables); freed ~4.9 GB
+- [x] Merge `v2` → `main` (fast-forward, local; push to GitHub pending the owner's OK)
