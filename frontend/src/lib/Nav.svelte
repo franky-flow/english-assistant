@@ -1,7 +1,9 @@
 <script lang="ts">
   import { api, type User } from './api'
   import { CHANGED_EVENT } from './reviews'
+  import Icon from './Icon.svelte'
   import { href, route } from './router.svelte'
+  import { IMPROVE, shortcutLabel, TOOLS } from './tools'
 
   let { user }: { user: User } = $props()
 
@@ -24,13 +26,6 @@
   })
   const badge = (n: number) => (n > 99 ? '99+' : String(n))
 
-  // The core of the app: quick answers to a doubt. Always one tap away.
-  const tools = [
-    { path: '/write', label: 'Write', icon: '✎' },
-    { path: '/lookup', label: 'Lookup', icon: '⌕' },
-    { path: '/ask', label: 'Ask', icon: '?' },
-    { path: '/translate', label: 'Translate', icon: '⇄' },
-  ]
   // Everything for learning over time lives under Improve.
   const improve = [
     { path: '/improve', label: 'Overview' },
@@ -43,25 +38,32 @@
   ]
   const under = (p: string) => route.path === p || route.path.startsWith(`${p}/`)
   const inImprove = $derived(improve.some((i) => under(i.path)))
-  const items = $derived([...tools, { path: '/improve', label: 'Improve', icon: '★' }])
+  const items = [...TOOLS, IMPROVE]
   const active = (p: string) => (p === '/improve' ? inImprove : under(p))
 </script>
 
 <!-- Desktop: top bar -->
 <header class="sticky top-0 z-10 hidden border-b border-slate-200 bg-white/90 backdrop-blur md:block">
-  <div class="mx-auto flex max-w-3xl items-center gap-1 px-4 py-2">
+  <div class="mx-auto flex max-w-4xl items-center gap-1 px-4 py-2">
     <a href={href('/')} class="mr-3 shrink-0 font-semibold whitespace-nowrap text-indigo-600">English Assistant</a>
     {#each items as item (item.path)}
       <a
         href={href(item.path)}
-        class="rounded-md px-2.5 py-1.5 text-sm {active(item.path)
-          ? 'bg-indigo-50 font-medium text-indigo-700'
-          : 'text-slate-600 hover:bg-slate-100'}"
-        >{item.label}{#if item.path === '/improve' && due}<span
-            class="ml-1.5 rounded-full bg-indigo-600 px-1.5 py-0.5 text-[10px] font-medium text-white"
-            aria-label="{due} cards due">{badge(due)}</span
-          >{/if}</a
+        title="{item.label}: {item.blurb.toLowerCase()} ({shortcutLabel(item.key)})"
+        class="flex items-center gap-1.5 rounded-lg py-1 pr-2 pl-1 text-sm ring-1 {active(item.path)
+          ? `${item.active} font-medium`
+          : 'text-slate-600 ring-transparent hover:bg-slate-100'}"
       >
+        <span class="grid size-7 place-items-center rounded-md {item.chip}"><Icon name={item.icon} /></span>
+        {item.label}
+        {#if item.path === '/improve' && due}<span
+            class="rounded-full bg-indigo-600 px-1.5 py-0.5 text-[10px] font-medium text-white"
+            aria-label="{due} cards due">{badge(due)}</span
+          >{/if}
+        <kbd class="hidden font-sans text-[10px] text-slate-400 lg:inline"
+          >{shortcutLabel(item.key)}</kbd
+        >
+      </a>
     {/each}
     {#if user.is_admin}
       <a
@@ -111,11 +113,15 @@
   {#each items as item (item.path)}
     <a
       href={href(item.path)}
-      class="flex flex-col items-center gap-0.5 py-2 text-xs {active(item.path) ? 'text-indigo-600' : 'text-slate-500'}"
+      class="flex flex-col items-center gap-0.5 py-1.5 text-[11px] {active(item.path)
+        ? 'font-medium text-slate-900'
+        : 'text-slate-500'}"
     >
-      <span class="relative text-lg leading-none" aria-hidden="true"
-        >{item.icon}{#if item.path === '/improve' && due}<span
-            class="absolute -top-1 left-3 rounded-full bg-indigo-600 px-1 text-[10px] leading-4 font-medium text-white"
+      <span
+        class="relative grid h-7 w-11 place-items-center rounded-full {active(item.path) ? item.chip : item.fg}"
+        aria-hidden="true"
+        ><Icon name={item.icon} class="size-5" />{#if item.path === '/improve' && due}<span
+            class="absolute -top-1 right-0 rounded-full bg-indigo-600 px-1 text-[10px] leading-4 font-medium text-white"
             >{badge(due)}</span
           >{/if}</span
       >{item.label}{#if item.path === '/improve' && due}<span class="sr-only">, {due} cards due</span>{/if}

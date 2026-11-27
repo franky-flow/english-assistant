@@ -8,6 +8,7 @@
   import ResultMeta from '../lib/ResultMeta.svelte'
   import { href, route } from '../lib/router.svelte'
   import { StreamTask } from '../lib/task.svelte'
+  import ToolHeader from '../lib/ToolHeader.svelte'
 
   let { user }: { user: User } = $props()
 
@@ -48,8 +49,8 @@
   onDestroy(() => task.destroy())
 </script>
 
-<h1 class="text-2xl font-semibold">Ask</h1>
-<p class="mt-1 text-sm text-slate-500">A grammar question or two words to compare. Answers take about 40 seconds.</p>
+<ToolHeader path="/ask" />
+<p class="mt-3 text-sm text-slate-500">A grammar question or two words to compare. Answers take about 40 seconds.</p>
 
 <form onsubmit={submit} class="mt-4 space-y-3">
   <textarea

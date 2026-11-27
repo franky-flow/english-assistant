@@ -4,6 +4,7 @@
   import { navigate, route } from './lib/router.svelte'
   import { applyUpdate, pwa, startPwa } from './lib/pwa.svelte'
   import { startReviewSync } from './lib/reviews'
+  import { shortcutTarget } from './lib/tools'
   import { loadSession, session } from './lib/session.svelte'
   import Admin from './routes/Admin.svelte'
   import AdminLLM from './routes/AdminLLM.svelte'
@@ -34,6 +35,18 @@
     if (id !== undefined) return startReviewSync(id)
   })
 
+  // Alt+1…4: the tools, Alt+5: Improve. The text box gets the focus, ready to type.
+  function onkeydown(e: KeyboardEvent) {
+    const path = session.user && shortcutTarget(e)
+    if (!path) return
+    e.preventDefault()
+    if (route.path !== path) navigate(path)
+    if (path === '/improve') return
+    requestAnimationFrame(() =>
+      document.querySelector<HTMLElement>('main textarea:not([disabled]), main input:not([type=hidden]):not([disabled])')?.focus(),
+    )
+  }
+
   // The app opens on the last tool used: it is a quick assistant first.
   const TOOLS = ['/write', '/lookup', '/ask', '/translate']
   const LAST_TOOL = 'ea.lastTool'
@@ -47,6 +60,8 @@
   })
 
 </script>
+
+<svelte:window {onkeydown} />
 
 {#if session.loading}
   <div class="grid min-h-dvh place-items-center text-slate-400">Loading…</div>

@@ -8,6 +8,7 @@
   import ResultMeta from '../lib/ResultMeta.svelte'
   import { href, route } from '../lib/router.svelte'
   import { StreamTask } from '../lib/task.svelte'
+  import ToolHeader from '../lib/ToolHeader.svelte'
   import type { DiffOp, FalseFriendNote, LTMatch, WriteResult } from '../lib/write'
   import WriteResultView from '../lib/WriteResultView.svelte'
 
@@ -72,11 +73,10 @@
   })
 </script>
 
-<div class="flex items-baseline justify-between">
-  <h1 class="text-2xl font-semibold">Write</h1>
+<ToolHeader path="/write">
   <a href={href('/mistakes')} class="text-sm text-indigo-600 hover:underline">Mistake log</a>
-</div>
-<p class="mt-1 text-sm text-slate-500">
+</ToolHeader>
+<p class="mt-3 text-sm text-slate-500">
   Write in English. Underlines are instant; the full correction takes about half a minute.
 </p>
 
