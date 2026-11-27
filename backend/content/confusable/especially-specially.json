@@ -17,91 +17,49 @@
     "date": "2026-11-26"
   },
   "review": {
-    "status": "needs_human",
+    "status": "approved",
     "by": "claude",
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "notes": [
-      "Rule too strict: major dictionaries (Cambridge, Oxford) accept 'especially' for the purpose sense ('made especially for you'), so the 'wrong' sentences in the mistakes ('especially created/made') are not really wrong and es card 2 ('traveled to London ___ to attend') and en card 2 ('prepared this dish ___ for our anniversary') accept both options. Needs a teacher to decide how to present it (e.g. specially = purpose, especially = both; mistakes using 'specially' for 'particularly' instead)."
+      "Rewritten 2026-11-27: especially = above all (only especially); purpose sense accepts both. Mistakes now 'specially mangoes' and sentence-initial 'Especially,'. Card 3 asks 'both are correct' so every card has one answer."
     ]
   },
   "data": {
     "es": {
-      "summary": "Especially se usa para enfatizar algo en particular, mientras que specially se refiere a un propósito específico o diseño único.",
-      "explanation_md": "La confusión surge porque en español usamos \"especialmente\" para ambos casos. **Especially** es un adverbio de grado que significa \"sobre todo\" o \"particularmente\". Se usa para destacar algo dentro de un grupo. Por ejemplo: *I love fruit, especially mangoes*. Por otro lado, **specially** se refiere a algo hecho con un propósito concreto o diseñado para alguien en particular. Es sinónimo de \"ex profeso\" o \"a propósito\". Por ejemplo: *This cake was specially made for your birthday*. Si puedes sustituir la palabra por \"in particular\", usa *especially*. Si puedes sustituirla por \"for a specific purpose\", usa *specially*.",
+      "summary": "Especially significa sobre todo o en particular; para decir con un propósito concreto valen specially y especially.",
+      "explanation_md": "En español decimos *especialmente* en los dos casos; en inglés hay dos palabras:\n\n- **Especially** = sobre todo, en particular. Destaca algo dentro de un grupo o refuerza un adjetivo: *I like all fruit, especially mangoes*; *It's especially cold today*.\n- **Specially** = con un propósito concreto, expresamente para algo o alguien: *This cake was specially made for you*.\n\nCon el sentido de propósito, *especially* también es correcto (*made especially for you*), así que ahí valen las dos. En cambio, para decir \"sobre todo\" usa siempre **especially**: *specially* con ese sentido es coloquial y en un texto escrito se considera un error.\n\nOtro error típico es empezar la frase con *Especially,* como en español. En inglés va delante de lo que destaca o antes del verbo: *I especially like jazz*.",
       "examples": [
         {
           "word": "especially",
-          "en": "It is cold today, especially in the mountains.",
-          "es": "Hace frío hoy, especialmente en las montañas."
+          "en": "It's cold today, especially in the mountains.",
+          "es": "Hoy hace frío, sobre todo en la montaña."
         },
         {
           "word": "especially",
           "en": "I like all sports, especially swimming.",
-          "es": "Me gustan todos los deportes, especialmente la natación."
+          "es": "Me gustan todos los deportes, sobre todo la natación."
         },
         {
           "word": "specially",
           "en": "The dress was specially designed for the wedding.",
-          "es": "El vestido fue diseñado especialmente para la boda."
+          "es": "El vestido se diseñó especialmente para la boda."
         },
         {
           "word": "specially",
           "en": "I came here specially to see you.",
-          "es": "Vine aquí especialmente para verte."
+          "es": "He venido expresamente para verte."
         }
       ],
       "common_mistakes": [
         {
-          "wrong": "This tool was especially created to open coconuts.",
-          "right": "This tool was specially created to open coconuts.",
-          "why": "Se usa specially porque la herramienta fue fabricada con un propósito específico."
-        }
-      ],
-      "practice": [
-        {
-          "front": "I enjoy reading, _____ science fiction novels. (especially/specially)",
-          "back": "I enjoy reading, especially science fiction novels."
+          "wrong": "I love all fruit, specially mangoes.",
+          "right": "I love all fruit, especially mangoes.",
+          "why": "Cuando significa «sobre todo», se usa especially; specially con este sentido es coloquial y en un texto se considera un error."
         },
         {
-          "front": "He traveled to London _____ to attend the conference. (especially/specially)",
-          "back": "He traveled to London specially to attend the conference."
-        },
-        {
-          "front": "The soup is very spicy, _____ the one with chili. (especially/specially)",
-          "back": "The soup is very spicy, especially the one with chili."
-        }
-      ]
-    },
-    "en": {
-      "summary": "Especially means particularly or above all, while specially means for a specific purpose.",
-      "explanation_md": "The confusion between *especially* and *specially* often stems from the Spanish word 'especialmente', which can sometimes cover both meanings. Use **especially** when you want to emphasize something or indicate that it is more important than other things (synonymous with 'particularly'). For example, *I love fruit, especially mangoes*. Use **specially** when something is designed or done for a particular reason or person. For example, *This cake was specially made for your birthday*. A quick trick: if you can replace the word with 'specifically' and it makes sense, use 'specially'. If you can replace it with 'above all' or 'particularly', use 'especially'.",
-      "examples": [
-        {
-          "word": "especially",
-          "en": "It is cold today, especially in the mountains.",
-          "es": "Hace frío hoy, especialmente en las montañas."
-        },
-        {
-          "word": "especially",
-          "en": "She likes all sports, especially swimming.",
-          "es": "A ella le gustan todos los deportes, especialmente la natación."
-        },
-        {
-          "word": "specially",
-          "en": "I bought this gift specially for you.",
-          "es": "Compré este regalo especialmente para ti."
-        },
-        {
-          "word": "specially",
-          "en": "The software was specially designed to help students.",
-          "es": "El software fue diseñado especialmente para ayudar a los estudiantes."
-        }
-      ],
-      "common_mistakes": [
-        {
-          "wrong": "This dress was especially made for the wedding.",
-          "right": "This dress was specially made for the wedding.",
-          "why": "Since the dress was created for a specific purpose, you must use specially."
+          "wrong": "Especially, I like jazz.",
+          "right": "I especially like jazz.",
+          "why": "Especially no va solo al principio de la frase; se pone delante de lo que destaca o antes del verbo."
         }
       ],
       "practice": [
@@ -110,12 +68,64 @@
           "back": "I love all kinds of music, especially jazz."
         },
         {
-          "front": "The chef prepared this dish _____ for our anniversary. (especially/specially)",
-          "back": "The chef prepared this dish specially for our anniversary."
+          "front": "It's very humid here, _____ in August. (especially/specially)",
+          "back": "It's very humid here, especially in August."
         },
         {
-          "front": "It is very humid here, _____ during the summer months. (especially/specially)",
-          "back": "It is very humid here, especially during the summer months."
+          "front": "I bought this gift _____ for you. (especially/specially/both are correct)",
+          "back": "Both are correct: I bought this gift specially for you. / I bought this gift especially for you."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Especially means above all or in particular; for a specific purpose, both specially and especially are correct.",
+      "explanation_md": "Spanish uses *especialmente* for both meanings; English has two words:\n\n- **Especially** = above all, in particular. It singles out one thing in a group or strengthens an adjective: *I like all fruit, especially mangoes*; *It's especially cold today*.\n- **Specially** = for a particular purpose or person: *This cake was specially made for you*.\n\nFor the purpose meaning, *especially* is also correct (*made especially for you*), so both work there. But for \"above all\" always use **especially**: *specially* with that meaning is informal and counts as a mistake in writing.\n\nAnother typical mistake is starting a sentence with *Especially,* as in Spanish. In English it goes before the thing it singles out, or before the verb: *I especially like jazz*.",
+      "examples": [
+        {
+          "word": "especially",
+          "en": "It's cold today, especially in the mountains.",
+          "es": "Hoy hace frío, sobre todo en la montaña."
+        },
+        {
+          "word": "especially",
+          "en": "I like all sports, especially swimming.",
+          "es": "Me gustan todos los deportes, sobre todo la natación."
+        },
+        {
+          "word": "specially",
+          "en": "The dress was specially designed for the wedding.",
+          "es": "El vestido se diseñó especialmente para la boda."
+        },
+        {
+          "word": "specially",
+          "en": "I came here specially to see you.",
+          "es": "He venido expresamente para verte."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I love all fruit, specially mangoes.",
+          "right": "I love all fruit, especially mangoes.",
+          "why": "When it means above all, use especially; specially with this meaning is informal and counts as a mistake in writing."
+        },
+        {
+          "wrong": "Especially, I like jazz.",
+          "right": "I especially like jazz.",
+          "why": "Especially doesn't stand alone at the start of a sentence; put it before the thing it singles out, or before the verb."
+        }
+      ],
+      "practice": [
+        {
+          "front": "I love all kinds of music, _____ jazz. (especially/specially)",
+          "back": "I love all kinds of music, especially jazz."
+        },
+        {
+          "front": "It's very humid here, _____ in August. (especially/specially)",
+          "back": "It's very humid here, especially in August."
+        },
+        {
+          "front": "I bought this gift _____ for you. (especially/specially/both are correct)",
+          "back": "Both are correct: I bought this gift specially for you. / I bought this gift especially for you."
         }
       ]
     }

@@ -1,8 +1,28 @@
 <script lang="ts">
-  import type { User } from './api'
+  import { api, type User } from './api'
+  import { CHANGED_EVENT } from './reviews'
   import { href, route } from './router.svelte'
 
   let { user }: { user: User } = $props()
+
+  // Review lives under Improve, so its tab shows how many cards are due.
+  let due = $state(0)
+  async function refreshDue() {
+    try {
+      due = (await api<{ total_due: number }>('/reviews/due?limit=1')).total_due
+    } catch {
+      // offline: keep the last count
+    }
+  }
+  $effect(() => {
+    void route.path // recount on every page change (cheap: one indexed count)
+    refreshDue()
+  })
+  $effect(() => {
+    window.addEventListener(CHANGED_EVENT, refreshDue)
+    return () => window.removeEventListener(CHANGED_EVENT, refreshDue)
+  })
+  const badge = (n: number) => (n > 99 ? '99+' : String(n))
 
   // The core of the app: quick answers to a doubt. Always one tap away.
   const tools = [
@@ -36,7 +56,11 @@
         href={href(item.path)}
         class="rounded-md px-2.5 py-1.5 text-sm {active(item.path)
           ? 'bg-indigo-50 font-medium text-indigo-700'
-          : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
+          : 'text-slate-600 hover:bg-slate-100'}"
+        >{item.label}{#if item.path === '/improve' && due}<span
+            class="ml-1.5 rounded-full bg-indigo-600 px-1.5 py-0.5 text-[10px] font-medium text-white"
+            aria-label="{due} cards due">{badge(due)}</span
+          >{/if}</a
       >
     {/each}
     {#if user.is_admin}
@@ -73,7 +97,8 @@
           href={href(item.path)}
           class="shrink-0 rounded-full px-3 py-1 text-sm {under(item.path)
             ? 'bg-indigo-600 text-white'
-            : 'text-slate-600 hover:bg-slate-200'}">{item.label}</a
+            : 'text-slate-600 hover:bg-slate-200'}"
+          >{item.label}{#if item.path === '/review' && due}&nbsp;· {badge(due)}{/if}</a
         >
       {/each}
     </div>
@@ -88,7 +113,12 @@
       href={href(item.path)}
       class="flex flex-col items-center gap-0.5 py-2 text-xs {active(item.path) ? 'text-indigo-600' : 'text-slate-500'}"
     >
-      <span class="text-lg leading-none" aria-hidden="true">{item.icon}</span>{item.label}
+      <span class="relative text-lg leading-none" aria-hidden="true"
+        >{item.icon}{#if item.path === '/improve' && due}<span
+            class="absolute -top-1 left-3 rounded-full bg-indigo-600 px-1 text-[10px] leading-4 font-medium text-white"
+            >{badge(due)}</span
+          >{/if}</span
+      >{item.label}{#if item.path === '/improve' && due}<span class="sr-only">, {due} cards due</span>{/if}
     </a>
   {/each}
 </nav>

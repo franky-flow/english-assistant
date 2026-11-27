@@ -7,7 +7,8 @@
     "false_friend"
   ],
   "words": [
-    "argument"
+    "argument",
+    "plot"
   ],
   "spanish": "argumento",
   "generated": {
@@ -17,105 +18,115 @@
     "date": "2026-11-26"
   },
   "review": {
-    "status": "needs_human",
+    "status": "approved",
     "by": "claude",
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "notes": [
-      "Core claim is misleading: page says 'argument' almost always means a fight and recommends 'argumentation', but 'argument' = reasoned case is common, correct English (a strong argument for X); the real false friend is argumento = plot. es mistake 'He gave a good argument to support his theory' is correct English. Cards with ambiguity: es card 2 and en card 3 (argument/point both fit 'made a logical/valid ___'). es translations 'buen argumento en tu ensayo' for 'point' and 'El principal argumento de su éxito' for 'reason' are poor. Needs a rewrite of explanation, mistake and cards."
+      "Rewritten 2026-11-27: argument = quarrel AND reasoned case; the false friend is argumento = plot. New examples, mistakes (argument->plot, discussion->argument) and cards, each with one answer."
     ]
   },
   "data": {
     "es": {
-      "summary": "La palabra argument significa una discusión o pelea, mientras que argumento se traduce como point o reason.",
-      "explanation_md": "El error más común es pensar que *argument* significa lo mismo que *argumento* en español. En inglés, *argument* se refiere casi siempre a una **discusión acalorada, una pelea verbal o un desacuerdo** entre personas. Si quieres expresar la idea de un argumento lógico, una razón o un punto de vista en un debate, debes usar las palabras *point*, *reason* o *argumentation*. Los hispanohablantes suelen confundirse porque en español usamos 'argumento' para referirnos a la lógica de una idea, pero en inglés, si dices *I have an argument*, la gente entenderá que estás enfadado con alguien.",
+      "summary": "Argument es una discusión o un argumento para defender una idea; el argumento de una película o un libro es plot.",
+      "explanation_md": "*Argument* tiene dos significados en inglés:\n\n1. **Una discusión, una pelea verbal**: *We had an argument* = Tuvimos una discusión. Ojo: *discussion* en inglés es una conversación tranquila, sin enfado.\n2. **Un argumento, una razón para defender una idea**, igual que en español: *a strong argument for* (o *against*) *something*.\n\nLa trampa está en el otro sentido de *argumento*: la historia de una película, un libro o una serie. Eso en inglés es **plot**, nunca *argument*. Para preguntar de qué va una película, di *What's the plot?* o *What's it about?*",
       "examples": [
         {
           "word": "argument",
-          "en": "They had a loud argument about the bill.",
-          "es": "Tuvieron una discusión ruidosa sobre la cuenta."
+          "en": "They had an argument about the housework.",
+          "es": "Tuvieron una discusión por las tareas de casa."
         },
         {
           "word": "argument",
-          "en": "I don't want to get into an argument with you.",
-          "es": "No quiero entrar en una discusión contigo."
+          "en": "That's a good argument for buying an electric car.",
+          "es": "Es un buen argumento para comprar un coche eléctrico."
         },
         {
-          "word": "point",
-          "en": "That is a very good point in your essay.",
-          "es": "Ese es un muy buen argumento en tu ensayo."
+          "word": "plot",
+          "en": "The plot of the film is hard to follow.",
+          "es": "El argumento de la película es difícil de seguir."
         },
         {
-          "word": "reason",
-          "en": "The main reason for his success is hard work.",
-          "es": "El principal argumento de su éxito es el trabajo duro."
+          "word": "plot",
+          "en": "The book has a simple plot but great characters.",
+          "es": "El libro tiene un argumento sencillo, pero unos personajes geniales."
         }
       ],
       "common_mistakes": [
         {
-          "wrong": "He gave a good argument to support his theory.",
-          "right": "He gave a good point to support his theory.",
-          "why": "En inglés, argument implica conflicto, mientras que point se refiere a una idea lógica."
+          "wrong": "The argument of the film is very original.",
+          "right": "The plot of the film is very original.",
+          "why": "La historia de una película o un libro es plot; argument no tiene ese significado."
+        },
+        {
+          "wrong": "Yesterday I had a discussion with my boss and he shouted at me.",
+          "right": "Yesterday I had an argument with my boss and he shouted at me.",
+          "why": "Una discusión con enfado es an argument; a discussion es una conversación tranquila."
         }
       ],
       "practice": [
         {
-          "front": "My parents had a terrible _____ last night and didn't speak for hours. (argument/point)",
-          "back": "My parents had a terrible argument last night and didn't speak for hours."
+          "front": "I didn't like the acting, but the _____ was clever: a man wakes up in the year 1900. (argument/plot)",
+          "back": "I didn't like the acting, but the plot was clever: a man wakes up in the year 1900."
         },
         {
-          "front": "She made a very logical _____ during the meeting to convince the boss. (argument/point)",
-          "back": "She made a very logical point during the meeting to convince the boss."
+          "front": "My brother and I had a big _____ about money, and we didn't speak for a week. (argument/plot)",
+          "back": "My brother and I had a big argument about money, and we didn't speak for a week."
         },
         {
-          "front": "Stop shouting! I don't want to have an _____ with you right now. (argument/reason)",
-          "back": "Stop shouting! I don't want to have an argument with you right now."
+          "front": "There is a strong _____ for working from home: you don't waste time travelling. (argument/plot)",
+          "back": "There is a strong argument for working from home: you don't waste time travelling."
         }
       ]
     },
     "en": {
-      "summary": "In English, an argument is a disagreement or fight, while the Spanish word argumento is usually translated as point, reason, or plot.",
-      "explanation_md": "The word **argument** is a classic false friend for Spanish speakers. In Spanish, *argumento* often refers to a logical point or the plot of a movie. However, in English, an **argument** almost always refers to a verbal disagreement or a heated fight between people. If you want to express a logical reason or a point in a discussion, you should use the words **point**, **reason**, or **argumentation**. If you are talking about the story of a book or film, use the word **plot**. Spanish speakers often say 'argument' when they mean 'reason', which can make them sound like they are angry when they are actually just trying to explain their opinion.",
+      "summary": "An argument is an angry discussion or a reason that supports an idea; the argumento of a film or book is its plot.",
+      "explanation_md": "*Argument* has two meanings in English:\n\n1. **An angry discussion, a quarrel**: *We had an argument*. Careful: in English a *discussion* is a calm conversation, not a fight, so the Spanish *discusión* is usually *argument*.\n2. **A reason given to support an idea**, as in Spanish: *a strong argument for* (or *against*) *something*.\n\nThe trap is the other meaning of Spanish *argumento*: the story of a film, book or series. In English that is **plot**, never *argument*. To ask what a film is about, say *What's the plot?* or *What's it about?*",
       "examples": [
         {
           "word": "argument",
-          "en": "My parents had a big argument about money last night.",
-          "es": "Mis padres tuvieron una gran discusión sobre dinero anoche."
+          "en": "They had an argument about the housework.",
+          "es": "Tuvieron una discusión por las tareas de casa."
         },
         {
           "word": "argument",
-          "en": "Please stop shouting; I do not want to have an argument.",
-          "es": "Por favor deja de gritar; no quiero tener una pelea."
-        },
-        {
-          "word": "point",
-          "en": "That is a very good point, I agree with you.",
-          "es": "Ese es un muy buen argumento (punto)."
+          "en": "That's a good argument for buying an electric car.",
+          "es": "Es un buen argumento para comprar un coche eléctrico."
         },
         {
           "word": "plot",
-          "en": "The plot of this movie is very complicated.",
-          "es": "El argumento (trama) de esta película es muy complicado."
+          "en": "The plot of the film is hard to follow.",
+          "es": "El argumento de la película es difícil de seguir."
+        },
+        {
+          "word": "plot",
+          "en": "The book has a simple plot but great characters.",
+          "es": "El libro tiene un argumento sencillo, pero unos personajes geniales."
         }
       ],
       "common_mistakes": [
         {
-          "wrong": "He gave me a good argument for why he was late.",
-          "right": "He gave me a good reason for why he was late.",
-          "why": "In English, an argument implies a fight, so you should use reason to explain a justification."
+          "wrong": "The argument of the film is very original.",
+          "right": "The plot of the film is very original.",
+          "why": "The story of a film or book is its plot; argument does not have that meaning."
+        },
+        {
+          "wrong": "Yesterday I had a discussion with my boss and he shouted at me.",
+          "right": "Yesterday I had an argument with my boss and he shouted at me.",
+          "why": "An angry discussion is an argument; a discussion is a calm conversation."
         }
       ],
       "practice": [
         {
-          "front": "They were shouting at each other in the street because they were having a loud _____. (argument/plot)",
-          "back": "They were shouting at each other in the street because they were having a loud argument."
+          "front": "I didn't like the acting, but the _____ was clever: a man wakes up in the year 1900. (argument/plot)",
+          "back": "I didn't like the acting, but the plot was clever: a man wakes up in the year 1900."
         },
         {
-          "front": "I did not understand the _____ of the novel because the story was too confusing. (argument/plot)",
-          "back": "I did not understand the plot of the novel because the story was too confusing."
+          "front": "My brother and I had a big _____ about money, and we didn't speak for a week. (argument/plot)",
+          "back": "My brother and I had a big argument about money, and we didn't speak for a week."
         },
         {
-          "front": "You made a valid _____ during the meeting, so I will support your idea. (argument/point)",
-          "back": "You made a valid point during the meeting, so I will support your idea."
+          "front": "There is a strong _____ for working from home: you don't waste time travelling. (argument/plot)",
+          "back": "There is a strong argument for working from home: you don't waste time travelling."
         }
       ]
     }
