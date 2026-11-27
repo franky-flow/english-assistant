@@ -40,7 +40,17 @@
           : 'text-slate-600 hover:bg-slate-100'}">{item.label}</a
       >
     {/each}
-    <a href={href('/settings')} class="ml-auto rounded-md px-3 py-1.5 text-sm text-slate-600 hover:bg-slate-100"
+    {#if user.is_admin}
+      <a
+        href={href('/admin')}
+        class="ml-auto rounded-md px-2.5 py-1.5 text-sm {route.path.startsWith('/admin')
+          ? 'bg-indigo-50 font-medium text-indigo-700'
+          : 'text-slate-600 hover:bg-slate-100'}">Admin</a
+      >
+    {/if}
+    <a
+      href={href('/settings')}
+      class="{user.is_admin ? '' : 'ml-auto'} rounded-md px-3 py-1.5 text-sm text-slate-600 hover:bg-slate-100"
       >{user.display_name}</a
     >
   </div>
@@ -49,7 +59,10 @@
 <!-- Mobile: title bar + bottom tab bar -->
 <header class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3 md:hidden">
   <a href={href('/')} class="font-semibold text-indigo-600">English Assistant</a>
-  <a href={href('/settings')} class="text-sm text-slate-600">{user.display_name}</a>
+  <span class="flex gap-4 text-sm text-slate-600">
+    {#if user.is_admin}<a href={href('/admin')}>Admin</a>{/if}
+    <a href={href('/settings')}>{user.display_name}</a>
+  </span>
 </header>
 <nav
   class="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:hidden"

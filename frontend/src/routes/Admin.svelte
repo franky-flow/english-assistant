@@ -94,6 +94,11 @@
     return Array.from(bytes, (b) => 'abcdefghjkmnpqrstuvwxyz23456789'[b % 31]).join('').replace(/(.{3})(?!$)/g, '$1-')
   }
 
+  function rename(u: AdminUser) {
+    const name = prompt(`Name shown for ${u.username}:`, u.display_name)?.trim()
+    if (name && name !== u.display_name) patch(u, { display_name: name })
+  }
+
   async function resetPassword(u: AdminUser) {
     const pw = randomPassword()
     if (!confirm(`Set a new password for ${u.username}? They will be logged out everywhere.`)) return
@@ -198,6 +203,7 @@
               >{u.is_active ? 'Disable' : 'Enable'}</button
             >
           {/if}
+          <button onclick={() => rename(u)} class="text-slate-600 hover:underline">Rename</button>
           <button onclick={() => resetPassword(u)} class="text-slate-600 hover:underline">Reset password</button>
         </div>
       </div>
